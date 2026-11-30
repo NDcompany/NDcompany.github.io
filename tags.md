@@ -29,7 +29,7 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 - [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
   25 Nov 2026
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
-  24 Nov 2026
+  30 Nov 2026
 - [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
   11 Nov 2026
 - [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
@@ -58,8 +58,8 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
   17 Nov 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
   17 Nov 2026
-- [Google Business Profile: a setup and upkeep guide for local businesses](https://ndcompany.in/blogs/google-business-profile-guide)
-  17 Nov 2026
+- [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
+  30 Nov 2026
 
 [Everything tagged Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 
@@ -71,8 +71,8 @@ The logo versions, file formats and sizes a business needs, from a square icon t
 
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   7 Nov 2026
-- [Logo file types: which format to use where](https://ndcompany.in/blogs/logo-file-types)
-  3 Nov 2026
+- [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
+  30 Nov 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
   17 Nov 2026
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
@@ -196,8 +196,8 @@ Brand style guides that others can follow without asking you: logo rules, colour
 
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   7 Nov 2026
-- [Logo file types: which format to use where](https://ndcompany.in/blogs/logo-file-types)
-  3 Nov 2026
+- [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
+  30 Nov 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
   17 Nov 2026
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
@@ -217,9 +217,9 @@ Brand style guides that others can follow without asking you: logo rules, colour
 Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work.
 
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  26 Nov 2026
-- [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
-  24 Nov 2026
+  30 Nov 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  30 Nov 2026
 - [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
   6 Nov 2026
 - [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
@@ -260,7 +260,7 @@ Social media posts, ad creatives and posters for dishes, offers, events and memb
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  26 Nov 2026
+  30 Nov 2026
 - [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
   14 Nov 2026
 - [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
@@ -305,8 +305,8 @@ Showing up when people nearby search for what you sell, and the relevance, dista
   30 Oct 2026
 - [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
   28 Oct 2026
-- [Google Business Profile: a setup and upkeep guide for local businesses](https://ndcompany.in/blogs/google-business-profile-guide)
-  17 Nov 2026
+- [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
+  30 Nov 2026
 
 - [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
   Software
@@ -319,8 +319,8 @@ Showing up when people nearby search for what you sell, and the relevance, dista
 
 What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
 
-- [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
-  24 Nov 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  30 Nov 2026
 - [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
   11 Nov 2026
 - [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
@@ -361,8 +361,8 @@ Claiming, verifying and keeping your free Google listing accurate on Search and 
   30 Oct 2026
 - [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
   28 Oct 2026
-- [Google Business Profile: a setup and upkeep guide for local businesses](https://ndcompany.in/blogs/google-business-profile-guide)
-  17 Nov 2026
+- [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
+  30 Nov 2026
 
 [Everything tagged Google Business Profile](https://ndcompany.in/tags/google-business-profile)
 
@@ -399,7 +399,7 @@ How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages,
 Publishing on Google Play and the App Store: developer accounts and fees, D-U-N-S numbers, review rules, yearly update requirements and the commission on digital sales.
 
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
-  24 Nov 2026
+  30 Nov 2026
 - [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
   31 Oct 2026
 
@@ -456,8 +456,8 @@ Asking customers for reviews, replying to them and reporting the ones that break
 
 - [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
   30 Oct 2026
-- [Google Business Profile: a setup and upkeep guide for local businesses](https://ndcompany.in/blogs/google-business-profile-guide)
-  17 Nov 2026
+- [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
+  30 Nov 2026
 
 ## Payment fraud
 

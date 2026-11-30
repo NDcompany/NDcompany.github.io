@@ -1,6 +1,6 @@
 ---
-title: "RankGuru: free on-page SEO checker | N&D Co."
-description: "Check a web page's title, meta description, headings, image alt text, links and structured data, and see the words competitor pages use that yours does not."
+title: "RankGuru: free on-page SEO checker, no sign-up | N&D Co."
+description: "RankGuru is a free on-page SEO checker that needs no sign-up. It checks a page's title, description, headings, alt text, links and structured data."
 url: "https://ndcompany.in/tools/rankguru"
 type: "WebPage"
 image: "https://ndcompany.in/assets/share/rankguru.png"
@@ -10,7 +10,7 @@ Free tool
 
 # RankGuru, a free on-page SEO checker
 
-Enter a page's address, or paste its HTML, and RankGuru checks what search engines read first: the title, the meta description, headings, image alt text, links, the canonical and robots tags and structured data. Add up to three competitor pages to see the words they use that your page does not.
+RankGuru is free, runs in your browser and needs no sign-up. Enter a page's address, or paste its HTML, and RankGuru checks what search engines read first: the title, the meta description, headings, image alt text, links, the canonical and robots tags and structured data. Add up to three competitor pages to see the words they use that your page does not.
 
 ## How to use it
 
@@ -74,6 +74,12 @@ Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on
 
 Open the tool
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
@@ -98,8 +104,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/tools/rankguru#webpage",
       "url": "https://ndcompany.in/tools/rankguru",
-      "name": "RankGuru: free on-page SEO checker | N&D Co.",
-      "description": "Check a web page's title, meta description, headings, image alt text, links and structured data, and see the words competitor pages use that yours does not.",
+      "name": "RankGuru: free on-page SEO checker, no sign-up | N&D Co.",
+      "description": "RankGuru is a free on-page SEO checker that needs no sign-up. It checks a page's title, description, headings, alt text, links and structured data.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

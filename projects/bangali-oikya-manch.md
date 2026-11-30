@@ -179,7 +179,7 @@ An application moves through three roles. The applicant registers, verifies thei
 10. The applicant brings the originals and the affidavit copies at the given date and time.
 11. The organisation's team helps submit the application in front of the applicant.
 
-*The application flowchart we drew for the platform, which also appears on its home page.*
+*The application flowchart we drew for the platform, which also appears on its home page. A detail; open it for the whole flowchart.*
 
 A send-back goes to the super administrator for clarification, then returns to the administrator's review. Comments from the applicant, the administrator and the super administrator are visible to all three, so a query and its answer stay together on the case.
 
@@ -247,13 +247,13 @@ Once in, applicants return to the same workspace instead of starting the intake 
 
 *The one-time code arrives by email and expires after 5 minutes.*
 
-*The applicant dashboard shows the status, staff instructions and next actions on one screen.*
+*The applicant dashboard shows the status, staff instructions and next actions on one screen. A detail; open it for the full screen.*
 
 *Each approved form lists the supporting documents generated for it.*
 
 *The applicant's documents, filed by form and by category.*
 
-*The applicant profile shows the role, account status and activity counts.*
+*The applicant profile shows the role, account status and activity counts. A detail; open it for the full screen.*
 
 ### Staff screens: queues, case records and document management
 
@@ -263,19 +263,19 @@ From the record, staff check the case's documents to see what is there and what 
 
 *An administrator's queue, counted and filtered by status.*
 
-*Administrator accounts carry their own role and permissions.*
+*Administrator accounts carry their own role and permissions. A detail; open it for the full screen.*
 
-*Every application in one searchable list, with its status and assigned administrator.*
+*Every application in one searchable list, with its status and assigned administrator. A detail; open it for the full screen.*
 
-*A full case record on one screen, filled with test values.*
+*A full case record on one screen, filled with test values. A detail; open it for the full screen.*
 
-*Staff with permission can view, download or delete each document on a case.*
+*Staff with permission can view, download or delete each document on a case. A detail; open it for the full screen.*
 
 *A status change and an instruction in one step, shown on the applicant's dashboard and sent by email.*
 
-*Three supporting documents generated from templates for one approved form.*
+*Three supporting documents generated from templates for one approved form. A detail; open it for the full screen.*
 
-*The export menu: a PDF report through the browser's print dialog, or a CSV file for spreadsheets.*
+*The export menu: a PDF report through the browser's print dialog, or a CSV file for spreadsheets. A detail; open it for the full screen.*
 
 ### Oversight: assignment, users, reports and logs
 
@@ -283,13 +283,13 @@ The super administrator's dashboard puts forms that still need an administrator 
 
 Reports break forms down by status, chart monthly submissions over the last 12 months and show how many forms each administrator holds, with PDF and CSV export, so a manager can see where cases pile up and how the work is spread without counting by hand. The activity log records logins, form actions and admin actions, with filters for action, user, entity, date and text and an export button. It shows what changed, when and which account made the change, for accountability and troubleshooting.
 
-*The super administrator sees what needs assigning and what waits for final approval.*
+*The super administrator sees what needs assigning and what waits for final approval. A detail; open it for the full screen.*
 
-*The highest role has its own profile and controls.*
+*The highest role has its own profile and controls. A detail; open it for the full screen.*
 
 *Every account in one table, with a district for each administrator.*
 
-*Reports drawn from test data, unrelated to the figures reported above.*
+*Reports drawn from test data, unrelated to the figures reported above. A detail; open it for the full screen.*
 
 *The activity log records which account did what, and when.*
 

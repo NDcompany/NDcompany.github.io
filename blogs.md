@@ -108,7 +108,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -238,7 +238,7 @@ Branding
 
 Guide · 3 Nov 2026
 
-### [Logo file types: which format to use where](https://ndcompany.in/blogs/logo-file-types)
+### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
@@ -398,9 +398,9 @@ SEO
 
 Guide · 23 Oct 2026
 
-### [Google Business Profile: a setup and upkeep guide for local businesses](https://ndcompany.in/blogs/google-business-profile-guide)
+### [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
 
-Eligibility, verification, categories, hours, photos, reviews within Google's and the FTC's rules, agency rules, and Bing Places and Apple Business Connect.
+A Google Business Profile is the free listing behind your place on Google Search and Maps. Setup, verification, owners and managers, reviews within Google's rules, suspensions, removal, the IDs and API, and our check of 76,158 websites.
 
 Read the guide
 
@@ -416,16 +416,16 @@ Read the guide
 
 ## Recently updated
 
-- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-  27 Nov 2026
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  26 Nov 2026
-- [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-  25 Nov 2026
-- [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
-  25 Nov 2026
-- [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-  25 Nov 2026
+  30 Nov 2026
+- [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
+  30 Nov 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  30 Nov 2026
+- [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
+  30 Nov 2026
+- [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
+  30 Nov 2026
 
 ## Trending tags
 
@@ -446,11 +446,23 @@ Read the guide
 
 If you would rather have the work done for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
 
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
@@ -458,17 +470,35 @@ Business websites, WordPress builds and landing pages, designed for phones first
 
 Learn more
 
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
+
 ### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
 
 A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.
 
 Learn more
 
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
+
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 
 Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
 
 Learn more
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
 
 ### [Full Branding Solutions](https://ndcompany.in/services/full-branding-solutions)
 
@@ -543,7 +573,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/how-long-does-seo-take-16x9.png",
           "url": "https://ndcompany.in/blogs/how-long-does-seo-take",
           "datePublished": "2026-11-26T00:00:00+05:30",
-          "dateModified": "2026-11-26T00:00:00+05:30",
+          "dateModified": "2026-11-30T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -621,7 +651,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/app-development-cost-india-16x9.png",
           "url": "https://ndcompany.in/blogs/app-development-cost-india",
           "datePublished": "2026-11-24T00:00:00+05:30",
-          "dateModified": "2026-11-24T00:00:00+05:30",
+          "dateModified": "2026-11-30T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -642,12 +672,12 @@ Send a few lines about your business and what you want to fix or build. We will 
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/google-core-update-november-2026#article",
-          "headline": "Google's November 2026 core update: what is happening and what to do",
-          "description": "Google's November 2026 core update ran 10 to 24 November. What Google says, what 51 pages claim, how to check a drop and what recovery offers cost.",
+          "headline": "Google's November 2026 core update is complete: what to do now",
+          "description": "Google's November 2026 core update is complete (10 to 24 November). What Google says, what 51 pages claim, how to check a drop and what recovery costs.",
           "image": "https://ndcompany.in/assets/blog/google-core-update-november-2026-16x9.png",
           "url": "https://ndcompany.in/blogs/google-core-update-november-2026",
           "datePublished": "2026-11-17T00:00:00+05:30",
-          "dateModified": "2026-11-24T00:00:00+05:30",
+          "dateModified": "2026-11-30T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -811,12 +841,12 @@ Send a few lines about your business and what you want to fix or build. We will 
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/logo-file-types#article",
-          "headline": "Logo file types: which format to use where",
-          "description": "Logo file types explained: SVG, PNG, JPG, PDF, AI and EPS, vector vs raster, logo sizes, and the files in a real package we delivered, with their sizes.",
+          "headline": "Logo file types and formats: which to use where",
+          "description": "What is a logo file? SVG, PNG, JPG, PDF, AI and EPS explained, the best logo format for websites and print, and the 59 files in a package we delivered.",
           "image": "https://ndcompany.in/assets/blog/logo-file-types-16x9.png",
           "url": "https://ndcompany.in/blogs/logo-file-types",
           "datePublished": "2026-11-03T00:00:00+05:30",
-          "dateModified": "2026-11-03T00:00:00+05:30",
+          "dateModified": "2026-11-30T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -1019,12 +1049,12 @@ Send a few lines about your business and what you want to fix or build. We will 
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/google-business-profile-guide#article",
-          "headline": "Google Business Profile: a setup and upkeep guide for local businesses",
-          "description": "Set up, verify and keep a Google Business Profile current: eligibility, categories, reviews within Google's rules, agencies, plus Bing Places and Apple.",
+          "headline": "Google Business Profile guide: setup, cost, suspensions and removal",
+          "description": "Is Google Business Profile free? Set up, verify, manage owners, appeal a suspension or remove a profile, and what 76,158 websites show about Maps links.",
           "image": "https://ndcompany.in/assets/blog/google-business-profile-guide-16x9.png",
           "url": "https://ndcompany.in/blogs/google-business-profile-guide",
           "datePublished": "2026-10-23T00:00:00+05:30",
-          "dateModified": "2026-11-17T00:00:00+05:30",
+          "dateModified": "2026-11-30T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }

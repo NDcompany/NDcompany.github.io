@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/plan-a-business-website-16x9.png"
 
 Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 23 October 2026 Updated 17 November 2026 16 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 23 October 2026
+
+Updated 17 November 2026
+
+16 min read
+
+![Illustration of a person at a desk sketching web page wireframes](https://ndcompany.in/assets/plan-a-business-website-DP3gdat7.svg)
 
 To plan a business website before you hire anyone, settle six things on paper: the one action the site must get visitors to take, a phone-sized sketch of each page, the content only you can supply, the accounts that must stay in the business's name, the speed and accessibility targets, and what the site collects from visitors. Put them in a one-page brief and send it to every provider, so the quotes describe the same job.
 
@@ -95,7 +103,7 @@ Use your own photos of the premises, products and finished work, shot in dayligh
 
 ### Logo and brand files
 
-Find the vector logo files (SVG, EPS, AI or PDF), colour codes and font names; a logo copied from social media blurs when enlarged. If the logo is all you have, read [what a brand identity includes beyond the logo](https://ndcompany.in/blogs/logo-vs-brand-identity) and [what goes into a brand style guide](https://ndcompany.in/blogs/brand-style-guide).
+Find the vector logo files (SVG, EPS, AI or PDF), colour codes and font names; a logo copied from social media blurs when enlarged. Our guide to [logo file formats](https://ndcompany.in/blogs/logo-file-types) says which one a website needs. If the logo is all you have, read [what a brand identity includes beyond the logo](https://ndcompany.in/blogs/logo-vs-brand-identity) and [what goes into a brand style guide](https://ndcompany.in/blogs/brand-style-guide).
 
 ### Forms and privacy
 
@@ -329,9 +337,11 @@ N&D Co. is a brand and growth agency based in India. We build websites for clien
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplan-a-business-website&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fplan-a-business-website-16x9.png&description=How%20to%20plan%20a%20business%20website%20before%20you%20hire%20anyone)
 - [Share by email](mailto:?subject=How%20to%20plan%20a%20business%20website%20before%20you%20hire%20anyone&body=Plan%20a%20business%20website%20before%20you%20hire%3A%20set%20its%20one%20job%2C%20own%20your%20domain%2C%20build%20in%20accessibility%20and%20privacy%2C%20and%20send%20every%20provider%20one%20brief.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fplan-a-business-website)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -371,17 +381,35 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Notion logo](https://ndcompany.in/assets/brands/notion.svg)
+
+![Grammarly logo](https://ndcompany.in/assets/brands/grammarly.svg)
 
 ### [Content Creation](https://ndcompany.in/services/content-creation)
 
@@ -393,7 +421,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -433,7 +461,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -447,8 +483,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "Website planning, Working with an agency, Core Web Vitals, Web accessibility",
       "genre": "Guide",
-      "wordCount": 3598,
-      "inLanguage": "en-IN"
+      "wordCount": 3610,
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

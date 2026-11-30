@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/quatgio-scam-email-16x9.png"
 
 A "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 5 November 2026 8 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 5 November 2026
+
+8 min read
+
+![Illustration of an email envelope with a fishing hook through it, beside a calendar card with a padlock](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20960%20600'%3e%3crect%20width='960'%20height='600'%20rx='40'%20fill='%23f2f2f2'/%3e%3crect%20x='80'%20y='170'%20width='430'%20height='290'%20rx='26'%20fill='%23fff'/%3e%3cpath%20d='M80%20196Q80%20170%20106%20170H484Q510%20170%20510%20196V206L295%20352L80%20206Z'%20fill='%23e6e6e6'/%3e%3cpath%20d='M96%20184L295%20320L494%20184V198L295%20334L96%20198Z'%20fill='%233f3d56'/%3e%3crect%20x='118'%20y='388'%20width='170'%20height='16'%20rx='8'%20fill='%23ccc'/%3e%3crect%20x='118'%20y='418'%20width='120'%20height='16'%20rx='8'%20fill='%23ccc'/%3e%3crect%20x='398'%20y='40'%20width='8'%20height='214'%20rx='4'%20fill='%233f3d56'/%3e%3ccircle%20cx='402'%20cy='40'%20r='12'%20fill='%233f3d56'/%3e%3cpath%20d='M394%20250H410V318A48%2048%200%200%201%20314%20318V300H330V318A32%2032%200%200%200%20394%20318Z'%20fill='%23333446'/%3e%3cpath%20d='M314%20306L298%20334L332%20314Z'%20fill='%23333446'/%3e%3crect%20x='580'%20y='140'%20width='300'%20height='320'%20rx='26'%20fill='%23fff'/%3e%3crect%20x='580'%20y='140'%20width='300'%20height='70'%20rx='26'%20fill='%23333446'/%3e%3crect%20x='580'%20y='180'%20width='300'%20height='30'%20fill='%23333446'/%3e%3crect%20x='630'%20y='118'%20width='18'%20height='50'%20rx='9'%20fill='%233f3d56'/%3e%3crect%20x='812'%20y='118'%20width='18'%20height='50'%20rx='9'%20fill='%233f3d56'/%3e%3crect%20x='610'%20y='236'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='668'%20y='236'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='726'%20y='236'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='784'%20y='236'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='610'%20y='284'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='784'%20y='284'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='610'%20y='332'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='784'%20y='332'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='610'%20y='392'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='668'%20y='392'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='726'%20y='392'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='784'%20y='392'%20width='44'%20height='34'%20rx='8'%20fill='%23e6e6e6'/%3e%3cpath%20d='M692%20318V298A27%2027%200%200%201%20746%20298V318H734V298A15%2015%200%200%200%20704%20298V318Z'%20fill='%233f3d56'/%3e%3crect%20x='678'%20y='312'%20width='82'%20height='66'%20rx='14'%20fill='%233f3d56'/%3e%3ccircle%20cx='719'%20cy='338'%20r='9'%20fill='%23fff'/%3e%3crect%20x='715'%20y='340'%20width='8'%20height='22'%20rx='4'%20fill='%23fff'/%3e%3c/svg%3e)
 
 Yes, treat it as a scam. On 5 November 2026 an email signed "Alice Green" from quatgio.com offered us a web and SEO project for a US homebuilder. When we replied, the answer came back in 2 minutes and 34 seconds with a booking link. That link opens a fake meeting calendar that asks you to "sign in with Google" on a page that is not Google. We read the pages' code without running it and never signed in. Here is what happened, what each step does, and what to do if the same email reaches you.
 
@@ -121,9 +127,11 @@ If an email from quatgio.com, or one like it, has reached you, compare it with t
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fquatgio-scam-email&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fquatgio-scam-email-16x9.png&description=The%20Quatgio%20email%3A%20a%20fake%20client%20brief%20that%20ends%20at%20a%20fake%20Google%20sign-in)
 - [Share by email](mailto:?subject=The%20Quatgio%20email%3A%20a%20fake%20client%20brief%20that%20ends%20at%20a%20fake%20Google%20sign-in&body=An%20email%20from%20quatgio.com%20offered%20us%20a%20client%20project%2C%20then%20sent%20a%20booking%20link%20that%20leads%20to%20a%20fake%20Google%20sign-in.%20What%20it%20looks%20like%20and%20what%20to%20do.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fquatgio-scam-email)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -163,11 +171,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
 
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
@@ -179,7 +199,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -219,7 +239,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -234,7 +262,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Website security, Phishing, Working with an agency",
       "genre": "News",
       "wordCount": 1766,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

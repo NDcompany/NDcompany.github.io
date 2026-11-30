@@ -220,17 +220,35 @@ We deliver Website Design & Development remotely to clients in the [USA](https:/
 
 Often combined with Website Design & Development.
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
 
 Learn more
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
 
 ### [Software Development](https://ndcompany.in/services/software-development)
 

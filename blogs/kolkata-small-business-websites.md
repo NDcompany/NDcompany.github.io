@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/kolkata-small-business-websites-16x9.pn
 
 52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and only 13% of working sites score 90 or more on mobile speed. What we found and what to fix first.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 30 October 2026 7 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 30 October 2026
+
+7 min read
+
+![Illustration of a food truck serving a customer at its counter](https://ndcompany.in/assets/kolkata-small-business-websites-7KDsVArs.svg)
 
 About half of Kolkata's small businesses have no website. On 30 October 2026 we took 901 businesses listed on Google Maps in Kolkata across 14 kinds of business, from restaurants and clinics to chartered accountants, and 471 of them (52%) listed no website at all. We then checked every website the rest listed. More than one link in ten was dead, only 30% of the working sites carry the structured data that tells Google they are a local business, and the median mobile PageSpeed score was 61 out of 100.
 
@@ -169,9 +175,11 @@ The figures for the whole sample and for each kind of business are in [a CSV fil
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fkolkata-small-business-websites&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fkolkata-small-business-websites-16x9.png&description=How%20healthy%20are%20Kolkata%20small-business%20websites%3F%20We%20checked%20901%20businesses)
 - [Share by email](mailto:?subject=How%20healthy%20are%20Kolkata%20small-business%20websites%3F%20We%20checked%20901%20businesses&body=Half%20of%20901%20Kolkata%20businesses%20on%20Google%20Maps%20have%20no%20website.%20We%20checked%20the%20rest%3A%20dead%20links%2C%20missing%20basics%2C%20local%20markup%20and%20mobile%20speed%2C%2030%20October%202026.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fkolkata-small-business-websites)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -211,11 +219,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
 
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
@@ -227,7 +247,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -267,7 +287,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -282,7 +310,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Local SEO, Core Web Vitals, Technical SEO",
       "genre": "Insight",
       "wordCount": 1565,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

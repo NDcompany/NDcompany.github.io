@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/check-ads-agency-report-16x9.png"
 
 ROAS is revenue divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 25 November 2026 8 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 25 November 2026
+
+8 min read
+
+![Illustration of a monitor showing rising columns and a green arrow going up, beside a shop receipt whose total a magnifying glass shows with a red arrow going down](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='180'%20y='160'%20width='760'%20height='500'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='202'%20y='182'%20width='716'%20height='456'%20rx='8'%20fill='%23ffffff'/%3e%3crect%20x='520'%20y='660'%20width='80'%20height='130'%20fill='%233f3d56'/%3e%3crect%20x='440'%20y='790'%20width='240'%20height='22'%20rx='8'%20fill='%233f3d56'/%3e%3cg%20fill='%23f2f2f2'%3e%3crect%20x='240'%20y='210'%20width='180'%20height='60'%20rx='10'/%3e%3crect%20x='440'%20y='210'%20width='180'%20height='60'%20rx='10'/%3e%3c/g%3e%3crect%20x='260'%20y='232'%20width='110'%20height='16'%20rx='8'%20fill='%23333446'/%3e%3crect%20x='460'%20y='232'%20width='80'%20height='16'%20rx='8'%20fill='%233f3d56'/%3e%3crect%20x='260'%20y='590'%20width='620'%20height='6'%20rx='3'%20fill='%23cccccc'/%3e%3cg%20fill='%23333446'%3e%3crect%20x='280'%20y='520'%20width='64'%20height='70'%20rx='6'/%3e%3crect%20x='380'%20y='480'%20width='64'%20height='110'%20rx='6'/%3e%3crect%20x='480'%20y='430'%20width='64'%20height='160'%20rx='6'/%3e%3crect%20x='580'%20y='380'%20width='64'%20height='210'%20rx='6'/%3e%3crect%20x='680'%20y='330'%20width='64'%20height='260'%20rx='6'/%3e%3crect%20x='780'%20y='290'%20width='64'%20height='300'%20rx='6'/%3e%3c/g%3e%3cpath%20d='M290%20486l170-80%20110%2020%20240-150'%20fill='none'%20stroke='%232fa36b'%20stroke-width='14'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M858%20245l-30%2060-38-52z'%20fill='%232fa36b'/%3e%3cpath%20d='M1040%20220h300v520l-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20z'%20fill='%23dfdfe0'%20transform='translate(14%2014)'/%3e%3cpath%20d='M1040%20220h300v520l-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20z'%20fill='%23ffffff'/%3e%3crect%20x='1080'%20y='256'%20width='220'%20height='40'%20rx='8'%20fill='%23333446'/%3e%3crect%20x='1130'%20y='312'%20width='120'%20height='10'%20rx='5'%20fill='%23cccccc'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='1080'%20y='350'%20width='140'%20height='14'%20rx='7'/%3e%3crect%20x='1080'%20y='386'%20width='110'%20height='14'%20rx='7'/%3e%3crect%20x='1080'%20y='422'%20width='130'%20height='14'%20rx='7'/%3e%3crect%20x='1080'%20y='458'%20width='100'%20height='14'%20rx='7'/%3e%3c/g%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='1250'%20y='350'%20width='50'%20height='14'%20rx='7'/%3e%3crect%20x='1250'%20y='386'%20width='50'%20height='14'%20rx='7'/%3e%3crect%20x='1250'%20y='422'%20width='50'%20height='14'%20rx='7'/%3e%3crect%20x='1250'%20y='458'%20width='50'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='1080'%20y='494'%20width='220'%20height='4'%20rx='2'%20fill='%23cccccc'/%3e%3crect%20x='1080'%20y='514'%20width='100'%20height='20'%20rx='10'%20fill='%23090814'/%3e%3crect%20x='1240'%20y='514'%20width='60'%20height='20'%20rx='10'%20fill='%23e5484d'/%3e%3cpath%20d='M1146%20640a84%2084%200%201%200%20168%200a84%2084%200%201%200-168%200zM1164%20640a66%2066%200%201%200%20132%200a66%2066%200%201%200-132%200z'%20fill='%233f3d56'%20fill-rule='evenodd'/%3e%3cpath%20d='M1284%20704l20-20%2098%2098-20%2020z'%20fill='%233f3d56'/%3e%3crect%20x='1218'%20y='592'%20width='24'%20height='52'%20rx='4'%20fill='%23e5484d'/%3e%3cpath%20d='M1196%20638h68l-34%2044z'%20fill='%23e5484d'/%3e%3c/svg%3e)
 
 An ads report can show a high return while your business loses money, because the ROAS in Google Ads and Meta Ads Manager is revenue divided by ad cost, counted by each platform's own rules. It leaves out your product costs, it credits sales up to 30 days after a click, it can include modelled and view-through sales, and two platforms can both claim the same order. To check a report, compare the platform's sales with your own orders for the same dates, work out the return you need to break even on your margin, and look at how the conversions are counted. This guide shows how, from Google's and Meta's own documentation, read on 15 November 2026.
 
@@ -116,9 +122,11 @@ Our [digital marketing service](https://ndcompany.in/services/digital-marketing)
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcheck-ads-agency-report&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fcheck-ads-agency-report-16x9.png&description=Your%20ads%20report%20shows%20a%20high%20return%20but%20you%20are%20losing%20money%3A%20how%20to%20check%20it)
 - [Share by email](mailto:?subject=Your%20ads%20report%20shows%20a%20high%20return%20but%20you%20are%20losing%20money%3A%20how%20to%20check%20it&body=Why%20Google%20Ads%20and%20Meta%20can%20report%20a%20high%20ROAS%20while%20you%20lose%20money%3A%20revenue%20not%20profit%2C%20attribution%20windows%2C%20double%20counting%2C%20brand%20searches.%20How%20to%20check.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fcheck-ads-agency-report)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -158,11 +166,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
+
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 
 Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
 
 Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
 
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
@@ -174,7 +194,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -214,7 +234,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -229,7 +257,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Online advertising, Working with an agency",
       "genre": "Guide",
       "wordCount": 1721,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

@@ -262,17 +262,35 @@ We deliver Mobile App Development remotely to clients in the [USA](https://ndcom
 
 Often combined with Mobile App Development.
 
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
+
 ### [Software Development](https://ndcompany.in/services/software-development)
 
 Custom web applications, CRMs and internal tools for the way your business runs.
 
 Learn more
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
 
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 

@@ -204,17 +204,35 @@ We deliver Graphic Design remotely to clients in the [USA](https://ndcompany.in/
 
 Often combined with Graphic Design.
 
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
+
 ### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
 
 A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.
 
 Learn more
 
+![Instagram logo](https://ndcompany.in/assets/brands/instagram.svg)
+
+![Facebook logo](https://ndcompany.in/assets/brands/facebook.svg)
+
+![TikTok logo](https://ndcompany.in/assets/brands/tiktok.svg)
+
 ### [Social Media Management](https://ndcompany.in/services/social-media-management)
 
 A monthly content calendar, designed posts and captions, reels, scheduled publishing and replies to your audience.
 
 Learn more
+
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
 
 ### [Logo Design](https://ndcompany.in/services/logo-design)
 

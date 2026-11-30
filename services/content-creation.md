@@ -40,7 +40,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -265,17 +265,35 @@ We deliver Content Creation remotely to clients in the [USA](https://ndcompany.i
 
 Often combined with Content Creation.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
 
+![Instagram logo](https://ndcompany.in/assets/brands/instagram.svg)
+
+![Facebook logo](https://ndcompany.in/assets/brands/facebook.svg)
+
+![TikTok logo](https://ndcompany.in/assets/brands/tiktok.svg)
+
 ### [Social Media Management](https://ndcompany.in/services/social-media-management)
 
 A monthly content calendar, designed posts and captions, reels, scheduled publishing and replies to your audience.
 
 Learn more
+
+![DaVinci Resolve logo](https://ndcompany.in/assets/brands/davinciResolve.svg)
+
+![Vimeo logo](https://ndcompany.in/assets/brands/vimeo.svg)
+
+![YouTube logo](https://ndcompany.in/assets/brands/youtube.svg)
 
 ### [Video Production & Editing](https://ndcompany.in/services/video-production-editing)
 

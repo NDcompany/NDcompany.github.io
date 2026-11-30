@@ -225,17 +225,35 @@ We deliver SEO Services remotely to clients in the [USA](https://ndcompany.in/lo
 
 Often combined with SEO Services.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Notion logo](https://ndcompany.in/assets/brands/notion.svg)
+
+![Grammarly logo](https://ndcompany.in/assets/brands/grammarly.svg)
+
 ### [Content Creation](https://ndcompany.in/services/content-creation)
 
 SEO blog posts, website copy, product descriptions and social captions, planned in a content calendar.
 
 Learn more
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
 
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 

@@ -66,7 +66,7 @@ When the tool is on, a left click on a cell does three things in a row: it press
 - Documentation in PDF and Markdown, then a manual with each later build
 - Screen recordings of the tool at work
 
-*Page 1 of the manual delivered with the final build.*
+*Page 1 of the manual delivered with the final build. A detail; open it for the full page.*
 
 ## How the tool works, step by step
 

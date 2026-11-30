@@ -124,17 +124,17 @@ Every concept for Sea Seven Fish answered the same question in a different way: 
 | 17. Water drop ecosystem concept | A fish inside a water droplet, with flowing patterns around it |
 | 18. Seven connections concept | A fish drawn from seven connected points, one for each state |
 
-*Concepts 1 to 3 of 18.*
+*Concepts 1 to 3 of 18. A detail; open it for the full page.*
 
-*Concepts 4 to 6 of 18.*
+*Concepts 4 to 6 of 18. A detail; open it for the full page.*
 
-*Concepts 7 to 9 of 18.*
+*Concepts 7 to 9 of 18. A detail; open it for the full page.*
 
-*Concepts 10 to 12 of 18.*
+*Concepts 10 to 12 of 18. A detail; open it for the full page.*
 
-*Concepts 13 to 15 of 18.*
+*Concepts 13 to 15 of 18. A detail; open it for the full page.*
 
-*Concepts 16 to 18 of 18.*
+*Concepts 16 to 18 of 18. A detail; open it for the full page.*
 
 ## Why did Sea Seven Fish choose the Mountains & Waters logo?
 
@@ -333,7 +333,7 @@ Branding
 
 Guide · 3 Nov 2026
 
-### [Logo file types: which format to use where](https://ndcompany.in/blogs/logo-file-types)
+### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 

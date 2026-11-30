@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/agency-prices-india-16x9.png"
 
 Only 35 of 101 agency websites we could read show any price. The rest of what we found: website builds from a median ₹15,000, SEO from ₹15,000 a month, and GST that almost nobody mentions.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 29 October 2026 Updated 14 November 2026 8 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 29 October 2026
+
+Updated 14 November 2026
+
+8 min read
+
+![Illustration of a computer monitor showing a table of figures](https://ndcompany.in/assets/agency-prices-india-BMsQmX6r.svg)
 
 Most Indian digital agencies do not publish their prices. On 29 October 2026 we checked the websites of 108 agencies that Google showed for "website design company" and "SEO company" searches in eight cities, and only 35 of the 101 whose sites we could read (35%) showed any price at all. Among those that did, the cheapest website package had a median starting price of ₹15,000, monthly SEO also started at a median of ₹15,000 a month, and an online store started at about ₹50,000. Only 6 of the 35 said whether GST was added.
 
@@ -168,9 +176,11 @@ The full dataset, one row per published price with the city searched, service, b
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fagency-prices-india&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fagency-prices-india-16x9.png&description=What%20Indian%20agencies%20charge%20in%202026%3A%20prices%20from%20108%20agency%20websites)
 - [Share by email](mailto:?subject=What%20Indian%20agencies%20charge%20in%202026%3A%20prices%20from%20108%20agency%20websites&body=What%20Indian%20digital%20agencies%20charge%20in%202026%3A%20published%20website%2C%20SEO%2C%20store%2C%20social%20and%20ads%20prices%20from%20108%20agency%20websites%20in%20eight%20cities%2C%20checked%2029%20October.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fagency-prices-india)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -210,17 +220,35 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
 
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 
@@ -232,7 +260,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -272,7 +300,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -287,7 +323,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Website costs, Working with an agency",
       "genre": "Insight",
       "wordCount": 1868,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

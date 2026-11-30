@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/outsource-content-writing-india-16x9.pn
 
 We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 27 November 2026 9 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 27 November 2026
+
+9 min read
+
+![Illustration of a written page under a magnifying glass with a tick, its source lines marked with a link, beside price tags hanging at different heights and a checklist with one box left empty](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='190'%20y='110'%20width='660'%20height='690'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='210'%20y='130'%20width='620'%20height='650'%20rx='12'%20fill='%23ffffff'/%3e%3crect%20x='260'%20y='180'%20width='420'%20height='34'%20rx='17'%20fill='%23333446'/%3e%3crect%20x='260'%20y='230'%20width='300'%20height='20'%20rx='10'%20fill='%23cccccc'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='260'%20y='300'%20width='520'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='334'%20width='480'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='368'%20width='500'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='476'%20width='520'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='510'%20width='440'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='544'%20width='510'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='652'%20width='470'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='686'%20width='380'%20height='16'%20rx='8'/%3e%3c/g%3e%3crect%20x='260'%20y='408'%20width='300'%20height='20'%20rx='10'%20fill='%23e0a33b'/%3e%3cg%20fill='none'%20stroke='%23333446'%20stroke-width='10'%3e%3crect%20x='584'%20y='402'%20width='56'%20height='32'%20rx='16'/%3e%3crect%20x='620'%20y='402'%20width='56'%20height='32'%20rx='16'/%3e%3c/g%3e%3crect%20x='260'%20y='592'%20width='380'%20height='20'%20rx='10'%20fill='%23e0a33b'/%3e%3cpath%20d='M640%20160a104%20104%200%201%200%20208%200a104%20104%200%201%200-208%200zM664%20160a80%2080%200%201%200%20160%200a80%2080%200%201%200-160%200z'%20fill='%233f3d56'%20fill-rule='evenodd'/%3e%3cpath%20d='M816%20236l20-20%2086%2086-20%2020z'%20fill='%233f3d56'/%3e%3cpath%20d='M706%20160l26%2026%2052-52'%20stroke='%233fa66b'%20stroke-width='18'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3cpath%20d='M1000%20130h480'%20stroke='%233f3d56'%20stroke-width='8'%20stroke-linecap='round'/%3e%3cpath%20d='M1080%20134v90M1240%20134v150M1400%20134v60'%20stroke='%23cccccc'%20stroke-width='4'/%3e%3cg%20fill='%23e0a33b'%3e%3cpath%20d='M1040%20224h80l20%2030-20%2030h-80z'/%3e%3cpath%20d='M1200%20284h80l20%2030-20%2030h-80z'/%3e%3cpath%20d='M1360%20194h80l20%2030-20%2030h-80z'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='1058'%20cy='254'%20r='8'/%3e%3ccircle%20cx='1218'%20cy='314'%20r='8'/%3e%3ccircle%20cx='1378'%20cy='224'%20r='8'/%3e%3c/g%3e%3crect%20x='1020'%20y='430'%20width='440'%20height='370'%20rx='20'%20fill='%23f2f2f2'/%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='1060'%20y='474'%20width='40'%20height='40'%20rx='8'/%3e%3crect%20x='1060'%20y='554'%20width='40'%20height='40'%20rx='8'/%3e%3crect%20x='1060'%20y='714'%20width='40'%20height='40'%20rx='8'/%3e%3c/g%3e%3crect%20x='1060'%20y='634'%20width='40'%20height='40'%20rx='8'%20fill='none'%20stroke='%23cccccc'%20stroke-width='6'/%3e%3cg%20stroke='%23ffffff'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'%3e%3cpath%20d='M1069%20494l8%208%2015-17'/%3e%3cpath%20d='M1069%20574l8%208%2015-17'/%3e%3cpath%20d='M1069%20734l8%208%2015-17'/%3e%3c/g%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='1124'%20y='484'%20width='280'%20height='20'%20rx='10'/%3e%3crect%20x='1124'%20y='564'%20width='240'%20height='20'%20rx='10'/%3e%3crect%20x='1124'%20y='644'%20width='300'%20height='20'%20rx='10'/%3e%3crect%20x='1124'%20y='724'%20width='220'%20height='20'%20rx='10'/%3e%3c/g%3e%3c/svg%3e)
 
 To outsource content writing to India, you need answers that most agency websites do not give: the price per post, the English they write in, how they use AI and who owns the words once you have paid. On 27 November 2026 we read the websites of 27 agencies on Semrush's directory for content marketing in India. 21 sell content writing. Only 4 of those 21 publish any price, 2 say which English they write, 3 say anything about who owns the content, and none offers a sample piece.
 
@@ -142,9 +148,11 @@ We are a brand and growth agency in Kolkata, and writing is one of our [content 
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Foutsource-content-writing-india&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Foutsource-content-writing-india-16x9.png&description=Outsourcing%20content%20writing%20to%20India%3A%20what%2021%20agency%20websites%20tell%20a%20buyer)
 - [Share by email](mailto:?subject=Outsourcing%20content%20writing%20to%20India%3A%20what%2021%20agency%20websites%20tell%20a%20buyer&body=We%20read%20Indian%20content%20agency%20websites%3A%204%20of%2021%20publish%20a%20price%2C%202%20name%20their%20English%2C%20none%20offers%20a%20sample.%20What%20to%20ask%20and%20put%20in%20writing%20first.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Foutsource-content-writing-india)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -184,11 +192,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Notion logo](https://ndcompany.in/assets/brands/notion.svg)
+
+![Grammarly logo](https://ndcompany.in/assets/brands/grammarly.svg)
+
 ### [Content Creation](https://ndcompany.in/services/content-creation)
 
 SEO blog posts, website copy, product descriptions and social captions, planned in a content calendar.
 
 Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
 
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
@@ -200,7 +220,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -240,7 +260,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -255,7 +283,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Content writing, Working with an agency",
       "genre": "Guide",
       "wordCount": 1894,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

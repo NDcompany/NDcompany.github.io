@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/choose-seo-agency-india-16x9.png"
 
 Dollar prices, ranking promises, links sold by count, lock-in contracts and account ownership on 37 Indian SEO agency websites, with a checklist for your first call.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 6 November 2026 11 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 6 November 2026
+
+11 min read
+
+![Illustration of a woman standing beside a board with a list of three options](https://ndcompany.in/assets/choose-seo-agency-india-BBRSc5UL.svg)
 
 To choose an SEO agency in India, check four things on its website before you ever get on a call: whether it promises rankings, whether it sells links by the hundred, what its contract says about a minimum term, and who owns your Google accounts when the work ends. On 6 November 2026 we read the websites of 37 Indian SEO agencies listed on Semrush's agency directory, and those four checks split them clearly. Eight promised rankings or "guaranteed results", ten sold or targeted links by count or by an authority score, four set a minimum term of three to twelve months, and only one said plainly that the client stays the administrator of its own Google accounts.
 
@@ -163,9 +169,11 @@ We are a brand and growth agency in Kolkata, and we hold our own [SEO services](
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fchoose-seo-agency-india&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fchoose-seo-agency-india-16x9.png&description=How%20to%20choose%20an%20SEO%20agency%20in%20India%3A%20what%2037%20agency%20websites%20show)
 - [Share by email](mailto:?subject=How%20to%20choose%20an%20SEO%20agency%20in%20India%3A%20what%2037%20agency%20websites%20show&body=We%20read%20the%20websites%20of%2037%20Indian%20SEO%20agencies%3A%20what%20they%20charge%20clients%20abroad%2C%20who%20promises%20rankings%2C%20who%20sells%20links%20and%20what%20to%20check%20before%20you%20hire.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fchoose-seo-agency-india)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -183,7 +191,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -205,6 +213,12 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
@@ -215,7 +229,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -255,7 +269,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -270,7 +292,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, Google Search Console",
       "genre": "Guide",
       "wordCount": 2410,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

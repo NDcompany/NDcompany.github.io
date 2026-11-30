@@ -20,6 +20,23 @@ Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We
 
 Een website laten maken kost bij ons € 349 voor een landingspagina of kleine website, € 699 voor een zakelijke website met meerdere pagina's en een CMS, en vanaf € 1.499 voor een webapplicatie op maat. Een webshop laten maken begint bij € 1.299. Daarna betaal je alleen nog voor hosting en je domeinnaam; bij het Business-pakket is het eerste jaar inbegrepen. Elke website is maatwerk, ook wel een custom website genoemd: een eigen ontwerp voor jouw bedrijf, ook wanneer we in WordPress bouwen.
 
+## Hoe kies je een bureau om je website te laten maken?
+
+Een webbureau kun je beoordelen voordat je iets tekent. Deze vragen kun je aan elk bureau stellen, ook aan ons, en de antwoorden kun je zelf controleren.
+
+- Staan de prijs, de pagina's die je krijgt, het aantal correctierondes en de opleverdatum in een schriftelijke offerte voordat je iets betaalt?
+- Op wiens naam staan de domeinnaam en de hosting, en hoe worden ze overgedragen als je later overstapt?
+- Krijg je beheerderstoegang tot het CMS, zodat je zelf teksten en pagina's kunt aanpassen?
+- Welke eindproducten worden jouw eigendom, en vanaf wanneer?
+- Wat valt onder de ondersteuning na oplevering, hoelang duurt die en wat kost onderhoud daarna?
+- Welke websites heeft het bureau eerder gebouwd die je zelf kunt bekijken en uitproberen?
+- Hoe snel is de eigen website van het bureau? Test de mobiele versie in Google PageSpeed Insights.
+- Ben je particulier? Vraag of je bedenktijd hebt, en onder welke voorwaarden.
+
+Onze eigen antwoorden staan verderop op deze pagina: wat elk pakket bevat bij Pakketten en prijzen, en eigendom, betaling en bedenktijd bij Goed om te weten en de veelgestelde vragen.
+
+Bronnen: [PageSpeed Insights (Google)](https://pagespeed.web.dev/)
+
 ## Pakketten en prijzen
 
 Startprijzen in euro. Je definitieve prijs staat in een schriftelijke offerte voordat we beginnen.
@@ -164,7 +181,7 @@ Van jou. Zodra je volledig hebt betaald, worden de in je offerte genoemde eindpr
 
 **Wat kost hosting na het eerste jaar?**
 
-Bij het Business-pakket zitten hosting en domeinnaam het eerste jaar bij de prijs (Hostinger). Daarna verlengen we ze tegen de kostprijs van de aanbieder, zonder opslag.
+Bij het Business-pakket zitten hosting en domeinnaam het eerste jaar bij de prijs (Hostinger). Daarna verlengen we ze tegen de kostprijs van de aanbieder, zonder opslag. De domeinnaam en het hostingaccount staan waar mogelijk op jouw naam; wij beheren ze met jouw toestemming.
 
 ## Ook in het Nederlands
 

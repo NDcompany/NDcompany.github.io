@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/small-business-website-accessibility-st
 
 87% of 385 US small business homepages we tested had a serious or critical accessibility failure. The most common errors by industry, what each means, how to fix it and what the ADA says.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 11 November 2026 13 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 11 November 2026
+
+13 min read
+
+![Illustration of a woman in a wheelchair holding up a panel of five bars, one per industry, each filled to the share of homepages with a serious accessibility failure: dentists, hair salons, cafes, law firms and restaurants](https://ndcompany.in/assets/small-business-website-accessibility-study-CF6b1ekj.svg)
 
 Most US small business websites fail basic accessibility checks. In November 2026 we tested the homepages of 385 independent restaurants, cafes, dentists, law firms and hair salons in five US cities with axe-core, the open-source engine that, in Google's words, [powers the Lighthouse panel](https://developer.chrome.com/docs/devtools/accessibility/reference) in Chrome. 335 of the 385 (87%) had at least one failure that axe rates serious or critical for people with disabilities. Dentists fared worst, at 65 of 68 sites (96%). The most common problem was text with too little contrast against its background, on 232 sites (60%).
 
@@ -184,9 +190,11 @@ We are a brand and growth agency in Kolkata, India, working with clients in the 
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fsmall-business-website-accessibility-study&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fsmall-business-website-accessibility-study-16x9.png&description=How%20accessible%20are%20US%20small%20business%20websites%3F%20A%20study%20of%20385%20sites)
 - [Share by email](mailto:?subject=How%20accessible%20are%20US%20small%20business%20websites%3F%20A%20study%20of%20385%20sites&body=We%20tested%20385%20US%20small%20business%20homepages%3A%2087%25%20had%20a%20serious%20or%20critical%20WCAG%20failure%2C%20dentists%2096%25%2C%20low%20contrast%2060%25.%20Common%20errors%2C%20fixes%20and%20the%20law.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fsmall-business-website-accessibility-study)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -226,6 +234,12 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
@@ -236,7 +250,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -276,7 +290,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -291,7 +313,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Web accessibility, Website planning",
       "genre": "Insight",
       "wordCount": 2794,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

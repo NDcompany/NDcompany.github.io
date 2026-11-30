@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/white-label-seo-explained-16x9.png"
 
 We read 16 white label SEO provider websites. 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts. How the model works and what to put in writing.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 11 November 2026 13 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 11 November 2026
+
+13 min read
+
+![Illustration of two hands shaking over a signed agreement](https://ndcompany.in/assets/white-label-seo-explained-DKPeBDgT.svg)
 
 White label SEO is search engine optimisation done by one company and sold by another under its own name. The agency keeps the client, sets the price and sends the reports with its own logo. The provider does the work and stays out of sight. It is safe when four things are written down: who talks to the client, who owns the client's Google accounts, how links are built and what happens when the work ends. On 11 November 2026 we read the websites of 16 white label SEO providers. 15 offer reports under the agency's brand, 3 publish a monthly price, 5 mention an NDA, and none says who keeps the client's Search Console, Analytics or Business Profile once the arrangement ends.
 
@@ -189,9 +195,11 @@ The SEO work is the same as our own [SEO services](https://ndcompany.in/services
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fwhite-label-seo-explained&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fwhite-label-seo-explained-16x9.png&description=White%20label%20SEO%20explained%3A%20how%20agencies%20resell%20SEO%20safely)
 - [Share by email](mailto:?subject=White%20label%20SEO%20explained%3A%20how%20agencies%20resell%20SEO%20safely&body=White%20label%20SEO%20explained%3A%20how%20reselling%20works%2C%20NDAs%2C%20who%20owns%20the%20accounts%20and%20the%20link%20spam%20risk.%20We%20read%2016%20provider%20sites%3B%20only%203%20publish%20a%20monthly%20price.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fwhite-label-seo-explained)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -209,7 +217,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -231,6 +239,12 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
@@ -241,7 +255,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -281,7 +295,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -296,7 +318,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, SEO audits",
       "genre": "Guide",
       "wordCount": 2816,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

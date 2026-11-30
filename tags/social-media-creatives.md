@@ -86,16 +86,16 @@ See the project
 
 ## Recently updated
 
-- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-  27 Nov 2026
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  26 Nov 2026
-- [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-  25 Nov 2026
-- [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
-  25 Nov 2026
-- [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-  25 Nov 2026
+  30 Nov 2026
+- [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
+  30 Nov 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  30 Nov 2026
+- [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
+  30 Nov 2026
+- [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
+  30 Nov 2026
 
 ## Trending tags
 
@@ -116,17 +116,35 @@ See the project
 
 If you would rather have the work done for you, these are the services that cover it.
 
+![Instagram logo](https://ndcompany.in/assets/brands/instagram.svg)
+
+![Facebook logo](https://ndcompany.in/assets/brands/facebook.svg)
+
+![TikTok logo](https://ndcompany.in/assets/brands/tiktok.svg)
+
 ### [Social Media Management](https://ndcompany.in/services/social-media-management)
 
 A monthly content calendar, designed posts and captions, reels, scheduled publishing and replies to your audience.
 
 Learn more
 
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
 ### [Graphic Design](https://ndcompany.in/services/graphic-design)
 
 Social media and ad creatives, posters, brochures, stationery and packaging, print-ready and in every platform size.
 
 Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
 
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 

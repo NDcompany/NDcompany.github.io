@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/bilingual-websites-dubai-16x9.png"
 
 20 of 37 Dubai agencies say they build Arabic websites; only 7 have an Arabic version of their own. What they charge, what Arabic adds to the price, and what a bilingual site needs.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 5 November 2026 9 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 5 November 2026
+
+9 min read
+
+![Illustration of a web page and its mirror image side by side, one laid out left to right and the other right to left, with a two-way arrow between them](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20960%20600'%3e%3crect%20width='960'%20height='600'%20rx='40'%20fill='%23f2f2f2'/%3e%3cg%3e%3crect%20x='60'%20y='110'%20width='360'%20height='380'%20rx='24'%20fill='%23fff'/%3e%3crect%20x='60'%20y='110'%20width='360'%20height='44'%20rx='24'%20fill='%23e6e6e6'/%3e%3crect%20x='60'%20y='132'%20width='360'%20height='22'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='88'%20cy='132'%20r='7'%20fill='%23ccc'/%3e%3ccircle%20cx='110'%20cy='132'%20r='7'%20fill='%23ccc'/%3e%3ccircle%20cx='132'%20cy='132'%20r='7'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='180'%20width='44'%20height='44'%20rx='10'%20fill='%23333446'/%3e%3crect%20x='268'%20y='197'%20width='36'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='316'%20y='197'%20width='36'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='364'%20y='197'%20width='28'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='252'%20width='190'%20height='18'%20rx='9'%20fill='%233f3d56'/%3e%3crect%20x='88'%20y='280'%20width='140'%20height='18'%20rx='9'%20fill='%233f3d56'/%3e%3crect%20x='88'%20y='318'%20width='186'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='338'%20width='166'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='358'%20width='180'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='396'%20width='110'%20height='36'%20rx='18'%20fill='%23333446'/%3e%3crect%20x='298'%20y='252'%20width='94'%20height='116'%20rx='14'%20fill='%23f2f2f2'/%3e%3ccircle%20cx='324'%20cy='282'%20r='11'%20fill='%23ccc'/%3e%3cpath%20d='M306%20356L340%20312L360%20334L372%20320L386%20356Z'%20fill='%23ccc'/%3e%3c/g%3e%3cg%20transform='translate(960%200)%20scale(-1%201)'%3e%3crect%20x='60'%20y='110'%20width='360'%20height='380'%20rx='24'%20fill='%23fff'/%3e%3crect%20x='60'%20y='110'%20width='360'%20height='44'%20rx='24'%20fill='%23e6e6e6'/%3e%3crect%20x='60'%20y='132'%20width='360'%20height='22'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='88'%20cy='132'%20r='7'%20fill='%23ccc'/%3e%3ccircle%20cx='110'%20cy='132'%20r='7'%20fill='%23ccc'/%3e%3ccircle%20cx='132'%20cy='132'%20r='7'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='180'%20width='44'%20height='44'%20rx='10'%20fill='%23333446'/%3e%3crect%20x='268'%20y='197'%20width='36'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='316'%20y='197'%20width='36'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='364'%20y='197'%20width='28'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='252'%20width='190'%20height='18'%20rx='9'%20fill='%233f3d56'/%3e%3crect%20x='88'%20y='280'%20width='140'%20height='18'%20rx='9'%20fill='%233f3d56'/%3e%3crect%20x='88'%20y='318'%20width='186'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='338'%20width='166'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='358'%20width='180'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3crect%20x='88'%20y='396'%20width='110'%20height='36'%20rx='18'%20fill='%23333446'/%3e%3crect%20x='298'%20y='252'%20width='94'%20height='116'%20rx='14'%20fill='%23f2f2f2'/%3e%3ccircle%20cx='324'%20cy='282'%20r='11'%20fill='%23ccc'/%3e%3cpath%20d='M306%20356L340%20312L360%20334L372%20320L386%20356Z'%20fill='%23ccc'/%3e%3c/g%3e%3cpath%20d='M452%20298H508V302H452Z'%20fill='%233f3d56'/%3e%3cpath%20d='M440%20300L458%20288V312Z'%20fill='%233f3d56'/%3e%3cpath%20d='M520%20300L502%20288V312Z'%20fill='%233f3d56'/%3e%3c/svg%3e)
 
 Most Dubai agencies say they can build you an Arabic website, but few have one themselves. On 5 November 2026 we checked 40 agencies that web searches returned for website design, SEO, digital marketing and branding in Dubai. Of the 37 sites we could read, 20 said they build Arabic, bilingual or right-to-left websites for clients. Only 7 of the 36 we could check had an Arabic version of their own site, and just 4 agencies did both. The two agencies that publish a price for a bilingual site charge about 1.6 to 1.9 times their price for an English-only one.
 
@@ -148,9 +154,11 @@ We build bilingual Arabic and English websites for businesses in Dubai and acros
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fbilingual-websites-dubai&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fbilingual-websites-dubai-16x9.png&description=Arabic%20websites%20in%20Dubai%3A%20what%2040%20agencies%20offer%2C%20and%20what%20bilingual%20costs)
 - [Share by email](mailto:?subject=Arabic%20websites%20in%20Dubai%3A%20what%2040%20agencies%20offer%2C%20and%20what%20bilingual%20costs&body=Of%2037%20Dubai%20agency%20websites%20we%20could%20read%2C%2020%20say%20they%20build%20Arabic%20sites%20but%20only%207%20have%20an%20Arabic%20version%20themselves.%20Prices%2C%20bilingual%20costs%2C%20a%20checklist.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fbilingual-websites-dubai)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -190,11 +198,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
 
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
@@ -206,7 +226,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -246,7 +266,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -261,7 +289,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Website costs, Working with an agency, Website planning",
       "genre": "Insight",
       "wordCount": 2042,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

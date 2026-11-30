@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/outsourcing-nda-ip-ownership-16x9.png"
 
 Paying an agency does not make the code yours. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 11 November 2026 13 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 11 November 2026
+
+13 min read
+
+![Illustration of a signed contract with three ticked clauses](https://ndcompany.in/assets/outsourcing-nda-ip-ownership-B8fixG0u.svg)
 
 When you outsource work to an agency, the agency owns the copyright in what it makes until a signed document transfers it to you. That is the starting point in the US, the UK and India alike. Paying does not change it, and a "work made for hire" clause often does not either. What makes the code or design yours is a written assignment signed by the agency. With an Indian agency it should also say how long it lasts and where, because Indian law reads an assignment with no period as five years and one with no territory as India only. An NDA is a separate document that protects what you share and transfers nothing. This guide links each rule to the law itself, as we read it on 11 November 2026. It is not legal advice, so have a lawyer in your own country read the contract.
 
@@ -206,9 +212,11 @@ For agencies that resell our work under their own name, our [white label](https:
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Foutsourcing-nda-ip-ownership&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Foutsourcing-nda-ip-ownership-16x9.png&description=NDAs%2C%20IP%20and%20ownership%20when%20you%20outsource%20to%20an%20agency)
 - [Share by email](mailto:?subject=NDAs%2C%20IP%20and%20ownership%20when%20you%20outsource%20to%20an%20agency&body=Who%20owns%20outsourced%20code%3F%20US%20work%20for%20hire%2C%20UK%20and%20Indian%20copyright%20law%2C%20why%20an%20Indian%20assignment%20needs%20a%20period%20and%20territory%2C%20and%20what%20your%20NDA%20must%20cover.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Foutsourcing-nda-ip-ownership)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -248,17 +256,35 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
+
 ### [Software Development](https://ndcompany.in/services/software-development)
 
 Custom web applications, CRMs and internal tools for the way your business runs.
 
 Learn more
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Expo logo](https://ndcompany.in/assets/brands/expo.svg)
+
+![Firebase logo](https://ndcompany.in/assets/brands/firebase.svg)
+
+![Android logo](https://ndcompany.in/assets/brands/android.svg)
 
 ### [Mobile App Development](https://ndcompany.in/services/mobile-app-development)
 
@@ -270,7 +296,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -310,7 +336,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -325,7 +359,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, Website planning",
       "genre": "Guide",
       "wordCount": 2862,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

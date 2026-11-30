@@ -209,17 +209,35 @@ We deliver Social Media Management remotely to clients in the [USA](https://ndco
 
 Often combined with Social Media Management.
 
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
+
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 
 Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
 
 Learn more
 
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
 ### [Graphic Design](https://ndcompany.in/services/graphic-design)
 
 Social media and ad creatives, posters, brochures, stationery and packaging, print-ready and in every platform size.
 
 Learn more
+
+![DaVinci Resolve logo](https://ndcompany.in/assets/brands/davinciResolve.svg)
+
+![Vimeo logo](https://ndcompany.in/assets/brands/vimeo.svg)
+
+![YouTube logo](https://ndcompany.in/assets/brands/youtube.svg)
 
 ### [Video Production & Editing](https://ndcompany.in/services/video-production-editing)
 

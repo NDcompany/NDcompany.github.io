@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/website-cost-india-16x9.png"
 
 The build price, then the running costs most quotes leave out: domain and hosting renewals, Shopify and gateway fees, the new UPI charge above ₹2,000, email and GST, with a two-year example.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 25 October 2026 Updated 24 November 2026 8 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 25 October 2026
+
+Updated 24 November 2026
+
+8 min read
+
+![Illustration of a person pointing at a large calculator](https://ndcompany.in/assets/website-cost-india-ur-c4-5g.svg)
 
 A website in India costs two things: the build, paid once, and the running costs, paid every year. With us the build is ₹9,999 for a landing page or small brochure site, ₹19,999 for a multi-page business site on WordPress or another CMS, and from ₹29,999 for an online store or web application. On top of that you pay for a domain (₹899 to ₹1,499 a year at renewal for .in and .com), hosting (₹289 to ₹649 a month at renewal on Hostinger's three main plans), business email if you want it, and payment gateway fees if you sell online. Most of these third-party prices are listed before GST, which adds 18%.
 
@@ -154,9 +162,11 @@ If you want a figure for your own site, our [pricing page](https://ndcompany.in/
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fwebsite-cost-india&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fwebsite-cost-india-16x9.png&description=How%20much%20does%20a%20website%20cost%20in%20India%20in%202026%3F)
 - [Share by email](mailto:?subject=How%20much%20does%20a%20website%20cost%20in%20India%20in%202026%3F&body=What%20a%20website%20costs%20in%20India%20in%202026%3A%20the%20build%20from%20%E2%82%B99%2C999%2C%20then%20domain%2C%20hosting%2C%20Shopify%2C%20payment%20gateway%20fees%2C%20email%20and%20GST%2C%20at%20each%20provider%27s%20own%20prices.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fwebsite-cost-india)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -196,11 +206,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
 
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
@@ -212,7 +234,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -252,7 +274,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -267,7 +297,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Website costs, Website planning, Working with an agency",
       "genre": "Guide",
       "wordCount": 1722,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

@@ -1,0 +1,81 @@
+"# N&D Co. study of 76,158 homepages from a random Common Crawl sample (CC-MAIN-2025-51), read 28 to 29 November 2026 with ShoutingToad. Aggregate counts only."
+measure,count,base,percent,base_is
+HTTPS,67151,76158,88.2,homepages
+HSTS,26684,67151,39.7,https homepages
+HSTS max-age 1 year or more,23234,67151,34.6,https homepages
+HSTS includeSubDomains,8772,67151,13.1,https homepages
+HSTS preload,5464,67151,8.1,https homepages
+Content-Security-Policy,12375,76158,16.2,homepages
+Content-Security-Policy with script-src or default-src,2892,76158,3.8,homepages
+Frame protection (X-Frame-Options or frame-ancestors),15388,76158,20.2,homepages
+X-Content-Type-Options nosniff,25737,76158,33.8,homepages
+Referrer-Policy,9746,76158,12.8,homepages
+Permissions-Policy,5342,76158,7.0,homepages
+Security headers sent: 0 of 6,35986,76158,47.3,homepages
+Security headers sent: 1 of 6,11968,76158,15.7,homepages
+Security headers sent: 2 of 6,14426,76158,18.9,homepages
+Security headers sent: 3 of 6,6074,76158,8.0,homepages
+Security headers sent: 4 of 6,3801,76158,5.0,homepages
+Security headers sent: 5 of 6,2390,76158,3.1,homepages
+Security headers sent: 6 of 6,1513,76158,2.0,homepages
+Server header shows a version,8645,76158,11.4,homepages
+X-Powered-By present,18414,76158,24.2,homepages
+PHP version shown,12334,76158,16.2,homepages
+PHP 8.1 or older (out of support),5356,12334,43.4,homepages showing PHP
+Active mixed content (http script or stylesheet),823,67151,1.2,https homepages
+Passive mixed content (http image),1713,67151,2.6,https homepages
+WordPress,29005,76158,38.1,homepages
+WordPress version visible,23028,29005,79.4,WordPress homepages
+WordPress on latest release 7.1.5,14230,23028,61.8,WordPress showing version
+WordPress on a branch older than 7.1,7855,23028,34.1,WordPress showing version
+WordPress older than 6.0,1778,23028,7.7,WordPress showing version
+WordPress missing its branch latest security release,4510,23028,19.6,WordPress showing version
+jQuery version visible,27363,76158,35.9,homepages
+jQuery older than 3.5.0,5162,27363,18.9,pages showing jQuery version
+jQuery 1.x or 2.x,4274,27363,15.6,pages showing jQuery version
+
+# By platform and by domain
+group,name,homepages,https,hsts_of_https,csp,frame_protection,no_security_headers,all_six_headers
+all,all,76158,67151,26684,12375,15388,35986,1513
+platform,other or unknown,34224,27145,10356,5801,8926,17636,998
+platform,WordPress,29005,27313,4370,4401,3825,17857,485
+platform,Wix,9381,9380,9358,4,2,17,0
+platform,GoDaddy builder,2163,2045,1961,2036,2040,118,0
+platform,Joomla,326,249,51,29,115,136,6
+platform,Drupal,279,255,124,62,257,6,12
+domain,.com,41957,37666,15780,7574,8689,18644,777
+domain,other,16446,13645,4659,2096,3087,8808,361
+domain,.org,4444,4068,1800,794,1047,1885,82
+domain,.net,4298,3557,1289,642,823,2270,68
+domain,.uk,3529,3191,1312,511,650,1663,77
+domain,.au,3248,3088,1327,526,690,1412,107
+domain,.de,2236,1936,517,232,402,1304,41
+
+"# Dutch sample: 13,827 .nl homepages answering 200 of 16,943 sampled from CC-MAIN-2025-51 (same 1-in-40 rule, any language), read 30 November 2026"
+measure,count,base,percent,base_is
+HTTPS,12641,13827,91.4,homepages
+HSTS,3740,12641,29.6,https homepages
+Content-Security-Policy,1781,13827,12.9,homepages
+Content-Security-Policy with script-src or default-src,603,13827,4.4,homepages
+Frame protection (X-Frame-Options or frame-ancestors),3195,13827,23.1,homepages
+X-Content-Type-Options nosniff,4160,13827,30.1,homepages
+Referrer-Policy,2320,13827,16.8,homepages
+Permissions-Policy,1232,13827,8.9,homepages
+Security headers sent: 0 of 6,7668,13827,55.5,homepages
+Security headers sent: 1 of 6,1922,13827,13.9,homepages
+Security headers sent: 2 of 6,1303,13827,9.4,homepages
+Security headers sent: 3 of 6,1179,13827,8.5,homepages
+Security headers sent: 4 of 6,829,13827,6.0,homepages
+Security headers sent: 5 of 6,509,13827,3.7,homepages
+Security headers sent: 6 of 6,417,13827,3.0,homepages
+PHP version shown,4014,13827,29.0,homepages
+PHP 8.1 or older (out of support),1154,4014,28.7,homepages showing PHP
+Active mixed content (http script or stylesheet),158,12641,1.2,https homepages
+WordPress,7342,13827,53.1,homepages
+WordPress on a branch older than 7.1,1731,5793,29.9,WordPress showing version
+WordPress missing its branch latest security release,1095,5793,18.9,WordPress showing version
+jQuery older than 3.5.0,820,6481,12.7,pages showing jQuery version
+sample,group,name,homepages,https,hsts_of_https,csp,frame_protection,no_security_headers,all_six_headers
+nl,all,all,13827,12641,3740,1781,3195,7668,417
+nl,platform,WordPress,7342,7023,1239,546,884,4963,211
+nl,platform,other or unknown,5730,4890,1922,1194,2168,2639,195

@@ -220,17 +220,35 @@ We deliver Software Development remotely to clients in the [USA](https://ndcompa
 
 Often combined with Software Development.
 
+![Expo logo](https://ndcompany.in/assets/brands/expo.svg)
+
+![Firebase logo](https://ndcompany.in/assets/brands/firebase.svg)
+
+![Android logo](https://ndcompany.in/assets/brands/android.svg)
+
 ### [Mobile App Development](https://ndcompany.in/services/mobile-app-development)
 
 Android and iOS apps for restaurants, shops and other businesses, built once and published on both stores.
 
 Learn more
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
 
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 

@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/logo-vs-brand-identity-16x9.png"
 
 What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 23 October 2026 Updated 17 November 2026 14 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 23 October 2026
+
+Updated 17 November 2026
+
+14 min read
+
+![Illustration of a designer at a desktop monitor surrounded by colour swatches and shapes](https://ndcompany.in/assets/logo-vs-brand-identity-BARHQDqF.svg)
 
 A logo is one mark: a symbol, your name set in a particular way, or both. A brand identity is the system around it: the logo in several layouts and colour versions, a palette, typefaces, an imagery style, often a tone of voice, and written rules that let other people use them correctly. Paying more for an identity buys more deliverables and fewer open decisions. Either way, the quote should name the files you will receive and say when the rights in them pass to you.
 
@@ -231,9 +239,11 @@ We are an agency based in India and we work with clients abroad, including in th
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-vs-brand-identity&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Flogo-vs-brand-identity-16x9.png&description=Logo%20vs%20brand%20identity%3A%20what%20you%20are%20paying%20for)
 - [Share by email](mailto:?subject=Logo%20vs%20brand%20identity%3A%20what%20you%20are%20paying%20for&body=A%20logo%20is%20one%20mark%3B%20a%20brand%20identity%20is%20the%20system%20around%20it.%20See%20what%20each%20includes%2C%20how%20to%20compare%20quotes%2C%20and%20who%20owns%20a%20logo%20in%20the%20US%20and%20UK.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-vs-brand-identity)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -251,7 +261,7 @@ Branding
 
 Guide · 3 Nov 2026
 
-### [Logo file types: which format to use where](https://ndcompany.in/blogs/logo-file-types)
+### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
@@ -273,17 +283,35 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
+
 ### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
 
 A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.
 
 Learn more
 
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
 ### [Logo Design](https://ndcompany.in/services/logo-design)
 
 Logo concepts, refinement and lockups, delivered as vector files with the colors and typefaces to use them.
 
 Learn more
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
 
 ### [Full Branding Solutions](https://ndcompany.in/services/full-branding-solutions)
 
@@ -295,7 +323,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -335,7 +363,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -350,7 +386,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Logos, Brand guidelines, Trade marks, Working with an agency",
       "genre": "Guide",
       "wordCount": 3022,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

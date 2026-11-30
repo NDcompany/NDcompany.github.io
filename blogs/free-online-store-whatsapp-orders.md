@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/free-online-store-whatsapp-orders-16x9.
 
 A free Blogger store with an Order on WhatsApp button and a product code on every piece: the setup we built for a solo jewellery maker, step by step.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 20 November 2026 11 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 20 November 2026
+
+11 min read
+
+![Illustration of a laptop showing an online store with a row of necklaces, beside a phone showing one necklace and a green order button, with a chat bubble reading SA-005](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTYwIDApIj48cGF0aCBkPSJNMTgwIDgxMmMtNi05MCAxMC0xNjAgNDAtMjEwIDYgNzAtOCAxNTAtMzAgMjEweiIgZmlsbD0iIzMzMzQ0NiIvPjxwYXRoIGQ9Ik0xOTYgODEyYzIyLTcwIDYwLTExMiAxMDgtMTMwLTMwIDUyLTU4IDk4LTk2IDEzMHoiIGZpbGw9IiMzZjNkNTYiLz48cGF0aCBkPSJNMTY4IDgxMmMtMzAtNjAtNzAtOTItMTIwLTEwNCAyNiA0NiA2MiA4MiAxMDggMTA0eiIgZmlsbD0iI2Q2ZDZlMyIvPjwvZz48cGF0aCBkPSJNODAgODEyaDE0NDAiIHN0cm9rZT0iI2U2ZTZlNiIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIi8+PHJlY3QgeD0iMjEwIiB5PSIyMTAiIHdpZHRoPSI4NDAiIGhlaWdodD0iNTIwIiByeD0iMjIiIGZpbGw9IiMwOTA4MTQiLz48cmVjdCB4PSIyMzIiIHk9IjIzMiIgd2lkdGg9Ijc5NiIgaGVpZ2h0PSI0NzYiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMjMyIiB5PSIyMzIiIHdpZHRoPSI3OTYiIGhlaWdodD0iNDgiIGZpbGw9IiNmMmYyZjIiLz48Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjciIGZpbGw9IiNjY2NjY2MiLz48Y2lyY2xlIGN4PSIyODAiIGN5PSIyNTYiIHI9IjciIGZpbGw9IiNjY2NjY2MiLz48Y2lyY2xlIGN4PSIzMDQiIGN5PSIyNTYiIHI9IjciIGZpbGw9IiNjY2NjY2MiLz48cmVjdCB4PSIyMzIiIHk9IjI4MCIgd2lkdGg9Ijc5NiIgaGVpZ2h0PSIxNjAiIGZpbGw9IiMzMzM0NDYiLz48cGF0aCBkPSJNNTYwIDMzMGM0MC0yNCAxMDAtMjQgMTQwIDAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI4IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI1NjAiIHk9IjM1MiIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI1OTAiIHk9IjM3OCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2Q2ZDZlMyIvPjxnIGZpbGw9IiNmMmYyZjIiPjxyZWN0IHg9IjI2MiIgeT0iNDY2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEwIi8+PHJlY3QgeD0iNDUyIiB5PSI0NjYiIHdpZHRoPSIxNjgiIGhlaWdodD0iMTY4IiByeD0iMTAiLz48cmVjdCB4PSI2NDIiIHk9IjQ2NiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMCIvPjxyZWN0IHg9IjgzMiIgeT0iNDY2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEwIi8+PC9nPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JkODUzMCIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0yOTYgNTIwYzIwIDUwIDgwIDUwIDEwMCAwIi8+PHBhdGggZD0iTTQ4NiA1MTJjMTQgNjIgODYgNjIgMTAwIDAiLz48cGF0aCBkPSJNNjc2IDUyNGMyMiA0MiA3OCA0MiAxMDAgMCIvPjxwYXRoIGQ9Ik04NjYgNTE2YzE4IDU0IDgyIDU0IDEwMCAwIi8+PC9nPjxnIGZpbGw9IiMzMzM0NDYiPjxjaXJjbGUgY3g9IjM0NiIgY3k9IjU3MiIgcj0iMTAiLz48Y2lyY2xlIGN4PSI1MzYiIGN5PSI1NzQiIHI9IjEwIi8+PGNpcmNsZSBjeD0iNzI2IiBjeT0iNTY2IiByPSIxMCIvPjxjaXJjbGUgY3g9IjkxNiIgY3k9IjU3MiIgcj0iMTAiLz48L2c+PGcgZmlsbD0iI2RmZGZlMCI+PHJlY3QgeD0iMjYyIiB5PSI2NTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAiIHJ4PSI1Ii8+PHJlY3QgeD0iNDUyIiB5PSI2NTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAiIHJ4PSI1Ii8+PHJlY3QgeD0iNjQyIiB5PSI2NTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAiIHJ4PSI1Ii8+PHJlY3QgeD0iODMyIiB5PSI2NTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAiIHJ4PSI1Ii8+PC9nPjxyZWN0IHg9IjE2MCIgeT0iNzMwIiB3aWR0aD0iOTQwIiBoZWlnaHQ9IjI2IiByeD0iMTMiIGZpbGw9IiMzZjNkNTYiLz48cmVjdCB4PSI1NjAiIHk9IjczMCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiNkNmQ2ZTMiLz48cmVjdCB4PSI5ODAiIHk9IjI1MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI1ODAiIHJ4PSI0MCIgZmlsbD0iIzA5MDgxNCIvPjxyZWN0IHg9Ijk5NiIgeT0iMjY2IiB3aWR0aD0iMjY4IiBoZWlnaHQ9IjU0OCIgcng9IjI4IiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMTA5MCIgeT0iMjc4IiB3aWR0aD0iODAiIGhlaWdodD0iMTgiIHJ4PSI5IiBmaWxsPSIjMDkwODE0Ii8+PHJlY3QgeD0iMTAxNiIgeT0iMzE0IiB3aWR0aD0iMjI4IiBoZWlnaHQ9IjIyOCIgcng9IjEyIiBmaWxsPSIjZjJmMmYyIi8+PHBhdGggZD0iTTEwNjAgMzgwYzI2IDEwMCAxNDYgMTAwIDE3MiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiZDg1MzAiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTYgMCkiLz48Y2lyY2xlIGN4PSIxMTMwIiBjeT0iNDY4IiByPSIxNiIgZmlsbD0iIzMzMzQ0NiIvPjxjaXJjbGUgY3g9IjExMzAiIGN5PSI0OTYiIHI9IjYiIGZpbGw9IiNiZDg1MzAiLz48cmVjdCB4PSIxMDE2IiB5PSI1NjIiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTQiIHJ4PSI3IiBmaWxsPSIjMzMzNDQ2Ii8+PHJlY3QgeD0iMTAxNiIgeT0iNTg4IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2RmZGZlMCIvPjxyZWN0IHg9IjEwMTYiIHk9IjYxMiIgd2lkdGg9IjExMCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiMwOTA4MTQiLz48cmVjdCB4PSIxMDE2IiB5PSI2NzIiIHdpZHRoPSIyMjgiIGhlaWdodD0iNTIiIHJ4PSIyNiIgZmlsbD0iIzI1ZDM2NiIvPjxjaXJjbGUgY3g9IjEwNTgiIGN5PSI2OTgiIHI9IjEzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjEwODIiIHk9IjY5MiIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSIxMDE2IiB5PSI3NDAiIHdpZHRoPSIyMjgiIGhlaWdodD0iMTAiIHJ4PSI1IiBmaWxsPSIjZGZkZmUwIi8+PHJlY3QgeD0iMTAxNiIgeT0iNzYwIiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2RmZGZlMCIvPjxwYXRoIGQ9Ik0xMTgwIDEyMGgzMDBhMjQgMjQgMCAwIDEgMjQgMjR2OTJhMjQgMjQgMCAwIDEtMjQgMjRoLTI2MmwtMzQgMzB2LTMwaC00YTI0IDI0IDAgMCAxLTI0LTI0di05MmEyNCAyNCAwIDAgMSAyNC0yNHoiIGZpbGw9IiNkY2Y4YzYiLz48dGV4dCB4PSIxMjE0IiB5PSIyMDAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjU0IiBmaWxsPSIjMDkwODE0Ij5TQS0wMDU8L3RleHQ+PHBhdGggZD0iTTE0MjQgMjE0bDEwIDEwIDIwLTI0TTE0NDAgMjIybDQgMiAyMC0yNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzRiN2YxIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMzkwIDgxMmgxMjB2LTk2YTYwIDYwIDAgMCAwLTEyMCAweiIgZmlsbD0iIzMzMzQ0NiIvPjxwYXRoIGQ9Ik0xNDA4IDcxNmE0MiA0MiAwIDAgMSA4NCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiZDg1MzAiIHN0cm9rZS13aWR0aD0iNiIvPjxyZWN0IHg9IjEzODAiIHk9Ijc5MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIyMiIgcng9IjYiIGZpbGw9IiMzZjNkNTYiLz48L3N2Zz4K)
 
 You can run a small online store for nothing a month: publish each product as a post on Google's free Blogger, give every piece a short code, and put an Order on WhatsApp button on each page that opens a chat with the code already typed. Payment and delivery are agreed in the chat. We built exactly this for Sokher Alankar, a handmade jewellery brand run by one woman, and it went live with 42 products on 15 November 2026. This guide shows each step, with the settings and the button code, so you can copy it.
 
@@ -209,9 +215,11 @@ Yes, through Instagram, a WhatsApp catalogue or a marketplace. A free website ad
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffree-online-store-whatsapp-orders&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Ffree-online-store-whatsapp-orders-16x9.png&description=How%20to%20run%20a%20free%20online%20store%20that%20takes%20orders%20on%20WhatsApp)
 - [Share by email](mailto:?subject=How%20to%20run%20a%20free%20online%20store%20that%20takes%20orders%20on%20WhatsApp&body=No%20domain%2C%20no%20hosting%2C%20no%20monthly%20fee%3A%20how%20we%20built%20a%20free%20Blogger%20store%20where%20every%20WhatsApp%20order%20arrives%20with%20a%20product%20code%2C%20and%20how%20to%20copy%20it.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Ffree-online-store-whatsapp-orders)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -251,11 +259,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
 
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
@@ -267,7 +287,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -307,7 +327,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -322,7 +350,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "WhatsApp orders, Blogger, Website costs",
       "genre": "Guide",
       "wordCount": 2481,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

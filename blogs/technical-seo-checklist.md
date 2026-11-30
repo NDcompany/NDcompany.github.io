@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/technical-seo-checklist-16x9.png"
 
 Twelve checks, in order, to find out if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 23 October 2026 Updated 17 November 2026 15 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 23 October 2026
+
+Updated 17 November 2026
+
+15 min read
+
+![Illustration of a person holding a large magnifying glass over a web page](https://ndcompany.in/assets/technical-seo-checklist-BmZvsEHc.svg)
 
 A technical SEO checklist for a small business website covers the checks that decide whether Google can find, read, index and show your pages: Search Console access, indexing, robots.txt, the sitemap, one address per page, HTTPS, phones, speed, JavaScript, errors and redirects, structured data, and page titles. Work through it in that order, because the later checks only matter once the early ones pass. Run the full list at launch or after a rebuild, then check the main Search Console reports once a month.
 
@@ -81,11 +89,11 @@ A property needs at least one verified owner, and if all of them are removed, th
 
 The [Page indexing report](https://support.google.com/webmasters/answer/7440203) lists the reasons pages are not indexed, such as noindex tags, redirects and duplicates. Google says not to expect every URL to be indexed, so duplicates there are normal, but important pages should not be on the list. After a fix, click Validate fix. Validation typically takes up to about two weeks, and sometimes much longer.
 
-*The reasons table in our own Page indexing report, 28 October 2026, a few days after the new site launched. Open any row to see the addresses it covers and decide whether it needs a fix.*
+*The reasons table in our own Page indexing report, 28 October 2026, a few days after the new site launched. Open any row to see the addresses it covers and decide whether it needs a fix. A detail; open it for the full page.*
 
 For one page, the [URL Inspection tool](https://support.google.com/webmasters/answer/9012289) shows whether it is indexed, which canonical Google chose and, in a live test, how Google sees it now. You can request indexing there, but a request guarantees nothing and there is a daily limit. Google says indexing typically takes a day or so, and can take up to a week or two. A site: search is no way to count indexed pages, because the [site: operator](https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site) doesn't necessarily return every indexed URL.
 
-*URL Inspection for this checklist, 28 October 2026: on Google, indexed, served over HTTPS and with valid breadcrumbs.*
+*URL Inspection for this checklist, 28 October 2026: on Google, indexed, served over HTTPS and with valid breadcrumbs. A detail; open it for the full page.*
 
 On WordPress, check Settings, Reading. The "Discourage search engines" box [adds a noindex,nofollow tag](https://wordpress.org/documentation/article/settings-reading-screen/) to your pages and [turns off the built-in sitemaps](https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/). Untick it when the site goes live.
 
@@ -141,7 +149,7 @@ A sitemap lists the pages you want Google to find. A site of about 500 pages or 
 - Keep `lastmod` accurate, because Google uses it only when it is consistently and verifiably right. Google ignores `priority` and `changefreq`.
 - Submit the sitemap in the Sitemaps report and add a Sitemap line to robots.txt, as above.
 
-*Part of our own Sitemaps report: one sitemap per kind of page, each read by Google with status Success.*
+*Part of our own Sitemaps report: one sitemap per kind of page, each read by Google with status Success. A detail; open it for the full page.*
 
 ### Do not forget Bing
 
@@ -246,7 +254,7 @@ Structured data is a standard format for telling Google what a page is about, an
 
 [LocalBusiness](https://developers.google.com/search/docs/appearance/structured-data/local-business) markup requires an address, so use it only if you have a real street address to show. If you travel to customers, keep Organization and set up a [service-area Google Business Profile](https://ndcompany.in/blogs/google-business-profile-guide). Whatever you add must be a [true representation of the page content](https://developers.google.com/search/docs/appearance/structured-data/sd-policies), and even correct markup does not guarantee a rich result. Two old tactics do not work: a business that controls the reviews about itself is [ineligible for review stars](https://developers.google.com/search/docs/appearance/structured-data/review-snippet), and FAQ rich results [stopped appearing](https://developers.google.com/search/updates) on 7 May 2026.
 
-*Our home page in the Schema.org validator, 28 October 2026: one WebPage, part of the WebSite, with no errors or warnings. Google's Rich Results Test then shows which rich results the markup can earn.*
+*Our home page in the Schema.org validator, 28 October 2026: one WebPage, part of the WebSite, with no errors or warnings. Google's Rich Results Test then shows which rich results the markup can earn. A detail; open it for the full page.*
 
 ## 12. Tidy titles, descriptions, links and favicon
 
@@ -307,9 +315,11 @@ We are an agency based in India that works with small businesses and agencies in
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ftechnical-seo-checklist&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Ftechnical-seo-checklist-16x9.png&description=Technical%20SEO%20checklist%20for%20small%20business%20websites)
 - [Share by email](mailto:?subject=Technical%20SEO%20checklist%20for%20small%20business%20websites&body=A%2012-step%20technical%20SEO%20checklist%20for%20small%20business%20sites%3A%20Search%20Console%2C%20robots.txt%2C%20sitemaps%2C%20HTTPS%2C%20Core%20Web%20Vitals%2C%20AI%20crawlers%20and%20Bing.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Ftechnical-seo-checklist)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -327,7 +337,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -349,11 +359,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
 
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
@@ -365,7 +387,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -405,7 +427,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -420,7 +450,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Technical SEO, Google Search Console, Core Web Vitals",
       "genre": "Guide",
       "wordCount": 3408,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

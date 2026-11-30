@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/seo-for-educational-institutions-16x9.p
 
 Parents search on phones and Google rewards clear pages, not tricks. What an institution should publish, fix and avoid, with our Kolkata data on schools and coaching centres.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 30 October 2026 11 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 30 October 2026
+
+11 min read
+
+![Illustration of a student sitting cross-legged reading a book beside a stack of books](https://ndcompany.in/assets/seo-for-educational-institutions-DsmYmvHI.svg)
 
 Schools, colleges and coaching institutes do SEO by making sure Google can find and read one clear page for each thing a parent or student searches for (admissions, fees, courses, results, how to reach the campus), by keeping an accurate Google Business Profile for each campus, and by collecting genuine reviews. There is no trick to it. Google says "there are no secrets here that'll automatically rank your site first in Google", so the work is mostly clear information, put where people and search engines can reach it.
 
@@ -158,9 +164,11 @@ None of this needs a large budget. It needs someone at the institution who keeps
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fseo-for-educational-institutions&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fseo-for-educational-institutions-16x9.png&description=How%20do%20schools%20and%20colleges%20do%20SEO%3F)
 - [Share by email](mailto:?subject=How%20do%20schools%20and%20colleges%20do%20SEO%3F&body=How%20schools%2C%20colleges%20and%20coaching%20institutes%20get%20found%20on%20Google%3A%20admission%20and%20fee%20pages%2C%20a%20Business%20Profile%20per%20campus%2C%20titles%2C%20reviews%20and%20language%20pages.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fseo-for-educational-institutions)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -178,7 +186,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -200,11 +208,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
 
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
@@ -216,7 +236,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -256,7 +276,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -271,7 +299,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Google Business Profile, Local SEO, Online reviews",
       "genre": "Guide",
       "wordCount": 2468,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

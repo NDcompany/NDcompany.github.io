@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/outsource-web-development-india-16x9.pn
 
 US agencies that publish prices start a monthly SEO plan at a median of $975; Indian agencies pricing in dollars start at $213. What that means, who owns the code, how to pay and how to start small.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 27 October 2026 Updated 7 November 2026 13 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 27 October 2026
+
+Updated 7 November 2026
+
+13 min read
+
+![Illustration of a woman beside a board with three pairs of bars comparing US and Indian median starting prices, the US bars much taller](https://ndcompany.in/assets/outsource-web-development-india-DkMEQFzI.svg)
 
 To outsource web development to India, choose a team whose past work you can open, agree the scope, price and ownership in writing before any work starts, keep your domain, hosting and ad accounts in your own name, and start with one small paid project before a larger commitment. On the numbers we collected on 7 November 2026, the price gap is real. The cheapest monthly SEO plan from US agencies that publish prices had a median of $975, against $213 for the entry package of Indian agencies that price in US dollars, about 4.6 times as much. This guide covers what that means, what the work costs, how the hours line up, who owns the code and how to pay.
 
@@ -209,9 +217,11 @@ We are a brand and growth agency in Kolkata. For US clients our prices are set i
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Foutsource-web-development-india&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Foutsource-web-development-india-16x9.png&description=How%20to%20outsource%20web%20development%20to%20India%3A%20costs%2C%20contracts%20and%20time%20zones)
 - [Share by email](mailto:?subject=How%20to%20outsource%20web%20development%20to%20India%3A%20costs%2C%20contracts%20and%20time%20zones&body=How%20to%20outsource%20web%20development%20to%20India%3A%20US%20and%20Indian%20prices%20side%20by%20side%2C%20time%20zone%20overlap%2C%20who%20owns%20the%20code%2C%20how%20to%20pay%20from%20abroad%20and%20a%20pilot%20project.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Foutsource-web-development-india)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -251,17 +261,35 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
 
 Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
 
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
@@ -273,7 +301,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -313,7 +341,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -328,7 +364,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, Website costs, Website planning",
       "genre": "Guide",
       "wordCount": 2763,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

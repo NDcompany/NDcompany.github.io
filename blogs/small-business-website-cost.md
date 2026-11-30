@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/small-business-website-cost-16x9.png"
 
 The build price, then the running costs: .com renewals, hosting after the introductory term, Shopify and card fees, business email and the ADA, with a two-year example in US dollars.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 25 October 2026 6 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 25 October 2026
+
+6 min read
+
+![Illustration of a computer screen showing a pricing page with three plan cards](https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg)
 
 A small business website costs a one-off build plus yearly running costs. With us the build starts at $149 for a landing page or small brochure site, $299 for a multi-page business site on WordPress or another CMS, and $449 for an online store or web application. After that you pay for the domain (about $11 to $23 a year for a .com), hosting (about $10 to $14 a month once the introductory price ends), email if you want it, and card fees of roughly 2.9% plus 30 cents on each online sale.
 
@@ -152,9 +158,11 @@ Agencies that want to resell our work under their own name can see our [white la
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fsmall-business-website-cost&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fsmall-business-website-cost-16x9.png&description=What%20does%20a%20small%20business%20website%20cost%20in%202026%3F)
 - [Share by email](mailto:?subject=What%20does%20a%20small%20business%20website%20cost%20in%202026%3F&body=What%20a%20small%20business%20website%20costs%20in%202026%3A%20the%20build%20from%20%24149%2C%20then%20domain%2C%20hosting%2C%20Shopify%2C%20card%20fees%2C%20email%20and%20the%20ADA%2C%20at%20each%20provider%27s%20own%20prices.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fsmall-business-website-cost)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -194,11 +202,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
 
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
@@ -210,7 +230,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -250,7 +270,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -265,7 +293,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Website costs, Website planning, Web accessibility",
       "genre": "Guide",
       "wordCount": 1302,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

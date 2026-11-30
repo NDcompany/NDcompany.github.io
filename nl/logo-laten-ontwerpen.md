@@ -20,6 +20,26 @@ Wij ontwerpen professionele logo's voor ondernemers in Nederland, op afstand van
 
 Een logo laten ontwerpen kost bij ons € 149 voor een conceptrichting met twee correctierondes, € 399 voor twee richtingen, een volledige logoset en een korte stijlgids, en vanaf € 799 voor submerken, briefpapier en een uitgebreide stijlgids.
 
+## Wat levert een professioneel logo op, en hoe kies je een ontwerper?
+
+Een logo is het teken waaraan klanten je herkennen: op je website, je factuur, je bus en je verpakking. Wat een professioneel ontwerp daaraan toevoegt, zie je aan wat een goede ontwerper aanlevert.
+
+- Vectorbestanden. Een vectorlogo blijft op elk formaat scherp, van het icoontje in een browsertab tot op een gevel. Een logo dat alleen als PNG of JPG wordt aangeleverd, kan wazig worden zodra je het groot afdrukt.
+- Versies voor elke ondergrond: in kleur, in één kleur en in zwart-wit, zodat het logo ook werkt op een donkere achtergrond, op een stempel of op een zwart-witfactuur.
+- Een eigen ontwerp, dat je als merk kunt aanvragen. Een inschrijving bij de KVK is geen merkregistratie. Wil je je logo als merk beschermen, dan registreer je het bij het Benelux-Bureau voor de Intellectuele Eigendom (BOIP). Zo'n registratie geldt 10 jaar en kun je daarna verlengen. Of een logo als merk wordt geregistreerd, beoordeelt het BOIP. Wij geven geen juridisch advies.
+
+### Vragen die je aan een logo-ontwerper kunt stellen
+
+- Hoeveel conceptrichtingen en correctierondes staan er in de offerte?
+- Welke bestanden krijg je: AI, EPS, SVG, PDF en PNG, in kleur en in zwart-wit?
+- Wordt het logo op maat ontworpen, of is het gebaseerd op een sjabloon, een stockicoon of een AI-afbeelding? Een sjabloon kan ook door anderen worden gebruikt.
+- Wie wordt eigenaar van het logo, en vanaf wanneer? Bij ons wordt het logo dat in je offerte staat jouw eigendom zodra je volledig hebt betaald.
+- Hoe test de ontwerper of het logo heel klein en heel groot herkenbaar blijft?
+
+Hoe het ontwerp bij ons verloopt, van briefing tot oplevering, staat hieronder stap voor stap bij Zo werken we.
+
+Bronnen: [BOIP: merken registreren](https://www.boip.int/nl/ondernemers/merken)
+
 ## Pakketten en prijzen
 
 Startprijzen in euro. Je definitieve prijs staat in een schriftelijke offerte voordat we beginnen.

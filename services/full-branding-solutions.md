@@ -216,17 +216,35 @@ We deliver Full Branding Solutions remotely to clients in the [USA](https://ndco
 
 Often combined with Full Branding Solutions.
 
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
+
 ### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
 
 A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.
 
 Learn more
 
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
 ### [Logo Design](https://ndcompany.in/services/logo-design)
 
 Logo concepts, refinement and lockups, delivered as vector files with the colors and typefaces to use them.
 
 Learn more
+
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
 
 ### [Graphic Design](https://ndcompany.in/services/graphic-design)
 

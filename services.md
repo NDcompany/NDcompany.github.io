@@ -20,11 +20,23 @@ Everything under one roof, from the first logo sketch to the campaigns that brin
 
 N&D Co. is a brand and growth agency in Barrackpore, Kolkata. We design brand identities and logos, build websites, online stores and custom software, and run SEO, digital marketing, social media, video and content for businesses across India and [worldwide](https://ndcompany.in/locations). Each service below has its own page with what is included, how the work runs and the starting tiers.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
 
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
@@ -32,11 +44,23 @@ A technical audit, keyword research, on-page fixes, content and link building, w
 
 Learn more
 
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
 ### [Full Branding Solutions](https://ndcompany.in/services/full-branding-solutions)
 
 A whole brand in one project: logo, colors and type, guidelines, stationery, social templates, print and packaging.
 
 Learn more
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
 
 ### [Software Development](https://ndcompany.in/services/software-development)
 
@@ -44,11 +68,23 @@ Custom web applications, CRMs and internal tools for the way your business runs.
 
 Learn more
 
+![Expo logo](https://ndcompany.in/assets/brands/expo.svg)
+
+![Firebase logo](https://ndcompany.in/assets/brands/firebase.svg)
+
+![Android logo](https://ndcompany.in/assets/brands/android.svg)
+
 ### [Mobile App Development](https://ndcompany.in/services/mobile-app-development)
 
 Android and iOS apps for restaurants, shops and other businesses, built once and published on both stores.
 
 Learn more
+
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
 
 ### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
 
@@ -56,11 +92,23 @@ A logo with its palette, typefaces and supporting graphics, written up in a guid
 
 Learn more
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
 
 Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
 
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 
@@ -68,11 +116,23 @@ Google Ads and Meta ads run in your own accounts, with conversion tracking and a
 
 Learn more
 
+![Instagram logo](https://ndcompany.in/assets/brands/instagram.svg)
+
+![Facebook logo](https://ndcompany.in/assets/brands/facebook.svg)
+
+![TikTok logo](https://ndcompany.in/assets/brands/tiktok.svg)
+
 ### [Social Media Management](https://ndcompany.in/services/social-media-management)
 
 A monthly content calendar, designed posts and captions, reels, scheduled publishing and replies to your audience.
 
 Learn more
+
+![DaVinci Resolve logo](https://ndcompany.in/assets/brands/davinciResolve.svg)
+
+![Vimeo logo](https://ndcompany.in/assets/brands/vimeo.svg)
+
+![YouTube logo](https://ndcompany.in/assets/brands/youtube.svg)
 
 ### [Video Production & Editing](https://ndcompany.in/services/video-production-editing)
 
@@ -80,17 +140,35 @@ Promotional and product videos, reels and motion graphics, shot for you or edite
 
 Learn more
 
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
 ### [Graphic Design](https://ndcompany.in/services/graphic-design)
 
 Social media and ad creatives, posters, brochures, stationery and packaging, print-ready and in every platform size.
 
 Learn more
 
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
 ### [Logo Design](https://ndcompany.in/services/logo-design)
 
 Logo concepts, refinement and lockups, delivered as vector files with the colors and typefaces to use them.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Notion logo](https://ndcompany.in/assets/brands/notion.svg)
+
+![Grammarly logo](https://ndcompany.in/assets/brands/grammarly.svg)
 
 ### [Content Creation](https://ndcompany.in/services/content-creation)
 

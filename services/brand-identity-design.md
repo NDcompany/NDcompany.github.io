@@ -215,17 +215,35 @@ We deliver Brand Identity Design remotely to clients in the [USA](https://ndcomp
 
 Often combined with Brand Identity Design.
 
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
 ### [Logo Design](https://ndcompany.in/services/logo-design)
 
 Logo concepts, refinement and lockups, delivered as vector files with the colors and typefaces to use them.
 
 Learn more
 
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
 ### [Full Branding Solutions](https://ndcompany.in/services/full-branding-solutions)
 
 A whole brand in one project: logo, colors and type, guidelines, stationery, social templates, print and packaging.
 
 Learn more
+
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
 
 ### [Graphic Design](https://ndcompany.in/services/graphic-design)
 
@@ -301,7 +319,7 @@ Branding
 
 Guide · 3 Nov 2026
 
-### [Logo file types: which format to use where](https://ndcompany.in/blogs/logo-file-types)
+### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 

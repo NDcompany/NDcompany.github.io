@@ -1,6 +1,6 @@
 ---
-title: "Gym creative for Iron Nerve Fitness, Barrackpore | N&D Co."
-description: "We designed a promotional creative for Iron Nerve Fitness, a gym in Barrackpore, Kolkata: its round badge, a stencil headline and Join now! tape over a lifter."
+title: "Iron Nerve Fitness, Barrackpore: our gym creative | N&D Co."
+description: "Iron Nerve Fitness is a Roman-themed gym in Barrackpore, Kolkata. See the Join now! creative we designed for it, with its badge, headline and the gym's address."
 url: "https://ndcompany.in/projects/iron-nerve-fitness"
 type: "CreativeWork"
 image: "https://ndcompany.in/assets/projects/iron-nerve-fitness-16x9.png"
@@ -8,7 +8,7 @@ image: "https://ndcompany.in/assets/projects/iron-nerve-fitness-16x9.png"
 
 Design · Iron Nerve Fitness
 
-# Gym promotion creative for Iron Nerve Fitness in Barrackpore, Kolkata
+# Iron Nerve Fitness, Barrackpore: the gym promotion creative we designed
 
 A promotion creative for Iron Nerve Fitness, a premium Roman-themed gym.
 
@@ -23,7 +23,7 @@ A promotion creative for Iron Nerve Fitness, a premium Roman-themed gym.
 
 ## Overview
 
-We designed a promotional creative for Iron Nerve Fitness, a Roman-themed gym on Ghosh Para Road in Barrackpore, Kolkata. It is one portrait graphic that asks people to join: the gym's round badge at the top, the headline "Stop dreaming. Start doing!" in stencil capitals, and a photo of a lifter crossed by two red bands printed with "Join now!"
+Iron Nerve Fitness is a Roman-themed gym on Ghosh Para Road in Barrackpore, Kolkata, and this page is our case study of the promotional creative we designed for it. The creative is one portrait graphic that asks people to join: the gym's round badge at the top, the headline "Stop dreaming. Start doing!" in stencil capitals, and a photo of a lifter crossed by two red bands printed with "Join now!"
 
 Promotional graphics like this one are part of our [graphic design](https://ndcompany.in/services/graphic-design) service.
 
@@ -131,8 +131,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       "@type": "WebPage",
       "@id": "https://ndcompany.in/projects/iron-nerve-fitness#webpage",
       "url": "https://ndcompany.in/projects/iron-nerve-fitness",
-      "name": "Gym creative for Iron Nerve Fitness, Barrackpore | N&D Co.",
-      "description": "We designed a promotional creative for Iron Nerve Fitness, a gym in Barrackpore, Kolkata: its round badge, a stencil headline and Join now! tape over a lifter.",
+      "name": "Iron Nerve Fitness, Barrackpore: our gym creative | N&D Co.",
+      "description": "Iron Nerve Fitness is a Roman-themed gym in Barrackpore, Kolkata. See the Join now! creative we designed for it, with its badge, headline and the gym's address.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -153,10 +153,10 @@ Tell us about your business in a few lines and we will reply with questions or a
     {
       "@type": "CreativeWork",
       "@id": "https://ndcompany.in/projects/iron-nerve-fitness#work",
-      "name": "Gym promotion creative for Iron Nerve Fitness in Barrackpore, Kolkata",
-      "headline": "Gym promotion creative for Iron Nerve Fitness in Barrackpore, Kolkata",
+      "name": "Iron Nerve Fitness, Barrackpore: the gym promotion creative we designed",
+      "headline": "Iron Nerve Fitness, Barrackpore: the gym promotion creative we designed",
       "description": "A promotion creative for Iron Nerve Fitness, a premium Roman-themed gym.",
-      "abstract": "We designed a promotional creative for Iron Nerve Fitness, a Roman-themed gym on Ghosh Para Road in Barrackpore, Kolkata. It is one portrait graphic that asks people to join: the gym's round badge at the top, the headline \"Stop dreaming. Start doing!\" in stencil capitals, and a photo of a lifter crossed by two red bands printed with \"Join now!\" Promotional graphics like this one are part of our graphic design service.",
+      "abstract": "Iron Nerve Fitness is a Roman-themed gym on Ghosh Para Road in Barrackpore, Kolkata, and this page is our case study of the promotional creative we designed for it. The creative is one portrait graphic that asks people to join: the gym's round badge at the top, the headline \"Stop dreaming. Start doing!\" in stencil capitals, and a photo of a lifter crossed by two red bands printed with \"Join now!\" Promotional graphics like this one are part of our graphic design service.",
       "url": "https://ndcompany.in/projects/iron-nerve-fitness",
       "image": [
         "https://ndcompany.in/assets/images/projects/iron-nerve-fitness-gym-poster.webp",

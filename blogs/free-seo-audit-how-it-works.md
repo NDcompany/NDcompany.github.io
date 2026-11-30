@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/free-seo-audit-how-it-works-16x9.png"
 
 From the four-field form to the PDF in your inbox: the checks before we read your site, the ten pages we audit, how findings are scored and ranked, and what happens to your details.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 25 October 2026 Updated 14 November 2026 14 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 25 October 2026
+
+Updated 14 November 2026
+
+14 min read
+
+![Illustration of a web page under a magnifying glass beside a report with a score ring, a shield with a tick and an envelope](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20960%20720'%3e%3ccircle%20cx='160'%20cy='150'%20r='96'%20fill='%23f2f2f2'/%3e%3ccircle%20cx='850'%20cy='560'%20r='70'%20fill='%23f2f2f2'/%3e%3crect%20x='40'%20y='110'%20width='540'%20height='420'%20rx='12'%20fill='%23e6e6e6'/%3e%3crect%20x='62'%20y='168'%20width='496'%20height='340'%20rx='8'%20fill='%23fff'/%3e%3cpath%20d='M52,110H568a12,12,0,0,1,12,12v32H40V122A12,12,0,0,1,52,110Z'%20fill='%23333446'/%3e%3ccircle%20cx='66'%20cy='132'%20r='7'%20fill='%23fff'/%3e%3ccircle%20cx='90'%20cy='132'%20r='7'%20fill='%23fff'/%3e%3ccircle%20cx='114'%20cy='132'%20r='7'%20fill='%23fff'/%3e%3crect%20x='90'%20y='196'%20width='230'%20height='22'%20rx='6'%20fill='%233f3d56'/%3e%3crect%20x='90'%20y='236'%20width='420'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3crect%20x='90'%20y='262'%20width='380'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3crect%20x='90'%20y='288'%20width='400'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3crect%20x='90'%20y='330'%20width='130'%20height='140'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='240'%20y='330'%20width='130'%20height='140'%20rx='8'%20fill='%23e6e6e6'/%3e%3crect%20x='390'%20y='330'%20width='130'%20height='140'%20rx='8'%20fill='%23333446'/%3e%3crect%20x='225'%20y='430'%20width='22'%20height='120'%20rx='11'%20transform='rotate(-45%20236%20490)'%20fill='%233f3d56'/%3e%3ccircle%20cx='300'%20cy='400'%20r='78'%20fill='%233f3d56'/%3e%3ccircle%20cx='300'%20cy='400'%20r='62'%20fill='%23fff'/%3e%3crect%20x='262'%20y='376'%20width='76'%20height='12'%20rx='6'%20fill='%23333446'/%3e%3crect%20x='262'%20y='400'%20width='54'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3crect%20x='262'%20y='424'%20width='66'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3crect%20x='574'%20y='186'%20width='320'%20height='430'%20rx='10'%20fill='%23e6e6e6'/%3e%3crect%20x='560'%20y='170'%20width='320'%20height='430'%20rx='10'%20fill='%23fff'/%3e%3cpath%20d='M570,170H870a10,10,0,0,1,10,10v24H560V180A10,10,0,0,1,570,170Z'%20fill='%23333446'/%3e%3ccircle%20cx='636'%20cy='282'%20r='56'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='636'%20cy='282'%20r='42'%20fill='%23fff'/%3e%3cpath%20d='M636,226A56,56,0,1,1,582.74,299.31L596.06,294.98A42,42,0,1,0,636,240Z'%20fill='%23333446'/%3e%3crect%20x='716'%20y='250'%20width='134'%20height='14'%20rx='7'%20fill='%233f3d56'/%3e%3crect%20x='716'%20y='276'%20width='110'%20height='10'%20rx='5'%20fill='%23e6e6e6'/%3e%3crect%20x='716'%20y='296'%20width='122'%20height='10'%20rx='5'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='598'%20cy='384'%20r='12'%20fill='%23333446'/%3e%3crect%20x='622'%20y='378'%20width='228'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='598'%20cy='428'%20r='12'%20fill='%23333446'/%3e%3crect%20x='622'%20y='422'%20width='190'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='598'%20cy='472'%20r='12'%20fill='%23ccc'/%3e%3crect%20x='622'%20y='466'%20width='210'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='598'%20cy='516'%20r='12'%20fill='%23ccc'/%3e%3crect%20x='622'%20y='510'%20width='160'%20height='12'%20rx='6'%20fill='%23e6e6e6'/%3e%3crect%20x='592'%20y='556'%20width='120'%20height='20'%20rx='10'%20fill='%233f3d56'/%3e%3cpath%20d='M820,96l70,26v58c0,48-30,82-70,98-40-16-70-50-70-98V122Z'%20fill='%23333446'/%3e%3cpath%20d='M806,196l-24-24-14,14,38,38,58-58-14-14Z'%20fill='%23fff'/%3e%3cpath%20d='M120,500h70l26,26v90H120Z'%20fill='%23333446'/%3e%3cpath%20d='M190,500v26h26Z'%20fill='%233f3d56'/%3e%3crect%20x='136'%20y='540'%20width='62'%20height='8'%20rx='4'%20fill='%23fff'/%3e%3crect%20x='136'%20y='558'%20width='46'%20height='8'%20rx='4'%20fill='%23fff'/%3e%3crect%20x='96'%20y='566'%20width='230'%20height='140'%20rx='10'%20fill='%23fff'/%3e%3cpath%20d='M106,566H316a10,10,0,0,1,10,10v4L211,652,96,580v-4A10,10,0,0,1,106,566Z'%20fill='%233f3d56'/%3e%3cpath%20d='M96,696V600l115,72,115-72v96a10,10,0,0,1-10,10H106A10,10,0,0,1,96,696Z'%20fill='%23e6e6e6'/%3e%3crect%20y='716'%20width='960'%20height='4'%20fill='%233f3d56'/%3e%3c/svg%3e)
 
 Our free SEO audit works in five steps. You send a short form with your name, email address, website and preferred language. We send you a short confirmation email and check that it arrives, and we check that your website is not on a list of dangerous sites. Our audit tool then opens your homepage and up to nine more pages in a real browser, runs technical, on-page, link, structured data, speed and design checks, and ranks what it finds. You get a PDF report in English, Bengali or Hindi by email within 5 working days. It costs nothing, and asking for one does not commit you to anything.
 
@@ -36,7 +44,7 @@ An SEO audit is a check of the things that decide whether search engines can fin
 
 It is meant for business owners who want a straight answer to "what is wrong with my site, and what should I fix first?" without a sales call first. The report is yours to keep. You can fix things yourself, hand it to your developer, or ask us for a quote.
 
-*The pipeline in our private audit dashboard. Every request moves through these nine numbered stages, and any stage can stop it. Taken from an empty demo copy, so every count is zero.*
+*The pipeline in our private audit dashboard. Every request moves through these nine numbered stages, and any stage can stop it. Taken from an empty demo copy, so every count is zero. A detail; open it for the full page.*
 
 ## How to ask for a free website SEO audit
 
@@ -61,7 +69,7 @@ Second, your website. The tool looks the site up on public lists of phishing and
 
 We may also decline a request when the website does not answer, or when the same website had a free audit in the last 90 days. If we decline and your email address works, we email you to say why.
 
-*One request from start to finish, with the email and safety checks and the scores. Sample data: the bakery, its owner and the email address are made up.*
+*One request from start to finish, with the email and safety checks and the scores. Sample data: the bakery, its owner and the email address are made up. A detail; open it for the full page.*
 
 ## Which pages the audit reads, and how
 
@@ -97,7 +105,7 @@ Many of these checks come straight from Google's documentation. Google asks for 
 
 For speed, the tool asks Google's PageSpeed Insights to test every page it reads, once on a phone and once on a computer. PageSpeed Insights reports two kinds of data. [Lab data from Lighthouse](https://developers.google.com/speed/docs/insights/v5/about) comes from a test run in a controlled setting, which is useful for finding the cause of a problem. Field data comes from real Chrome visitors over the previous 28 days, measured at the 75th percentile, and appears only when Google has enough of it for your site. A page passes Core Web Vitals when LCP is 2.5 seconds or less, INP 200 milliseconds or less and CLS 0.1 or less. The report shows both kinds of data and labels them as Google's, and says so plainly when Google has no real-visitor data for your site. Our guide to [Core Web Vitals](https://ndcompany.in/blogs/core-web-vitals-explained) explains what those three measures mean.
 
-*The result block of an audit of our own website: the overall score, the seven area scores and the two readiness scores.*
+*The result block of an audit of our own website: the overall score, the seven area scores and the two readiness scores. A detail; open it for the full page.*
 
 ### Design and conversion, with a predicted attention map
 
@@ -105,7 +113,7 @@ Because each page is opened on a phone-sized and a computer-sized screen, the to
 
 From the first screen of your homepage it draws a predicted attention map: warmer colours where a visitor's eye is likely to land first, judged from the size, contrast and position of each thing on the screen. It is a prediction, not data about real visitors, and the report says so beside every map. An AI model then turns the measured design findings into a few plain suggestions, such as where a button could go and what it could say. It works from the measurements alone.
 
-*The design and conversion check on our own homepage. The colours are a prediction from the page's layout, not visitor data.*
+*The design and conversion check on our own homepage. The colours are a prediction from the page's layout, not visitor data. A detail; open it for the full page.*
 
 ### Google Discover and AI search readiness
 
@@ -124,7 +132,7 @@ The report explains the most important findings one by one: what is wrong, why i
 
 The overall score is our own measure, built from the six weighted area scores. It is not a Google score, and the report says so on its first page. Use it to compare your site with itself after you fix things, not with other sites.
 
-*Findings sorted by severity, then by the number of pages affected. Sample data from a made-up website.*
+*Findings sorted by severity, then by the number of pages affected. Sample data from a made-up website. A detail; open it for the full page.*
 
 ## What is in the SEO audit report: a sample
 
@@ -139,11 +147,11 @@ The report is a PDF of about ten pages, kept under 1 MB so it reaches any inbox,
 7. A page on how we could fix these for you, with links to the matching services and their starting prices. If you unsubscribed from our offers earlier, this page is left out.
 8. The scope and its limits: the pages we read, how many were opened in a browser, whether your sitemap, robots.txt and llms.txt were found, and what the report does not promise.
 
-*Page one of a report on our own website, with the homepage on three screen sizes and the overall score. The report number is blurred.*
+*Page one of a report on our own website, with the homepage on three screen sizes and the overall score. The report number is blurred. A detail; open it for the full page.*
 
-*Scores by area, problems by severity and the two readiness scores.*
+*Scores by area, problems by severity and the two readiness scores. A detail; open it for the full page.*
 
-*Every page's PageSpeed Insights score on a computer and on a phone.*
+*Every page's PageSpeed Insights score on a computer and on a phone. A detail; open it for the full page.*
 
 The summary at the top, the design advice and the page about our services are drafted by an AI model, either Google's Gemini or a model that runs on our own server. It works from the audit's findings and your public pages only; it never receives your name, your email address or anything else you typed into the form. The tool checks each draft against rules before it goes into the PDF: what it says must match a finding, it may name only our real services, it may not add links and it may not bring in numbers the findings do not contain. If no AI model is available, the report uses plain text built from the findings instead. Your name is added by the tool afterwards, outside the AI step.
 
@@ -153,7 +161,7 @@ Every request lives in a private dashboard that only our team can open. It shows
 
 Most of the work is automatic. A person steps in when a request is held: a site that looks suspicious, a request that looks like spam, a site we audited recently or an email that could not be delivered.
 
-*The requests list, with each request's status, language and deadline. Sample data: every website and name is made up.*
+*The requests list, with each request's status, language and deadline. Sample data: every website and name is made up. A detail; open it for the full page.*
 
 ## What happens to your details
 
@@ -195,9 +203,11 @@ If you want to check a single page right now, our free [RankGuru on-page checker
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffree-seo-audit-how-it-works&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Ffree-seo-audit-how-it-works-16x9.png&description=How%20our%20free%20SEO%20audit%20works%2C%20from%20request%20to%20report)
 - [Share by email](mailto:?subject=How%20our%20free%20SEO%20audit%20works%2C%20from%20request%20to%20report&body=How%20our%20free%20website%20SEO%20audit%20works%3A%20what%20the%20form%20asks%2C%20the%20safety%20checks%2C%20the%20ten%20pages%20we%20read%2C%20how%20findings%20are%20ranked%2C%20and%20a%20sample%20SEO%20audit%20report.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Ffree-seo-audit-how-it-works)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -215,7 +225,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -237,11 +247,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
 
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
@@ -253,7 +275,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -293,7 +315,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -308,7 +338,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "SEO audits, Technical SEO, Core Web Vitals",
       "genre": "Guide",
       "wordCount": 3125,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

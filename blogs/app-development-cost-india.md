@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/app-development-cost-india"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-24T00:00:00+05:30"
-modified: "2026-11-24T00:00:00+05:30"
+modified: "2026-11-30T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/app-development-cost-india-16x9.png"
 ---
 
@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/app-development-cost-india-16x9.png"
 
 Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the costs after launch: store fees, backend, SMS, maps, commissions and yearly updates.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 24 November 2026 13 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 24 November 2026
+
+Updated 30 November 2026
+
+14 min read
+
+![Illustration of a phone full of app icons between an orange coin with a dollar sign, a pie chart with a slice taken out, and a cloud linked to a server](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCI+PHBhdGggZD0iTTgwIDgxMmgxNDQwIiBzdHJva2U9IiNlNmU2ZTYiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIvPjxnIGZpbGw9IiNkOTZhMTAiPjxyZWN0IHg9IjE0MCIgeT0iNzgyIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjMwIiByeD0iMTUiLz48cmVjdCB4PSIxNTAiIHk9Ijc1MCIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIzMCIgcng9IjE1Ii8+PHJlY3QgeD0iMTM2IiB5PSI3MTgiIHdpZHRoPSIxODAiIGhlaWdodD0iMzAiIHJ4PSIxNSIvPjwvZz48ZyBmaWxsPSIjZjU4MjIwIj48cmVjdCB4PSIxNDAiIHk9Ijc4MiIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIyMiIgcng9IjExIi8+PHJlY3QgeD0iMTUwIiB5PSI3NTAiIHdpZHRoPSIxODAiIGhlaWdodD0iMjIiIHJ4PSIxMSIvPjxyZWN0IHg9IjEzNiIgeT0iNzE4IiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjIyIiByeD0iMTEiLz48L2c+PGNpcmNsZSBjeD0iMzgwIiBjeT0iNjcyIiByPSIxNDAiIGZpbGw9IiNkOTZhMTAiLz48Y2lyY2xlIGN4PSIzODAiIGN5PSI2NzIiIHI9IjExNiIgZmlsbD0iI2Y1ODIyMCIvPjx0ZXh0IHg9IjM4MCIgeT0iNzI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNjAiIGZpbGw9IiNmZmZmZmYiPiQ8L3RleHQ+PHJlY3QgeD0iNTYwIiB5PSIxMzAiIHdpZHRoPSIzMzAiIGhlaWdodD0iNjcwIiByeD0iNDgiIGZpbGw9IiMwOTA4MTQiLz48cmVjdCB4PSI1NzYiIHk9IjE0NiIgd2lkdGg9IjI5OCIgaGVpZ2h0PSI2MzgiIHJ4PSIzNCIgZmlsbD0iI2ZmZmZmZiIvPjxyZWN0IHg9IjY4MCIgeT0iMTU4IiB3aWR0aD0iOTAiIGhlaWdodD0iMjAiIHJ4PSIxMCIgZmlsbD0iIzA5MDgxNCIvPjxyZWN0IHg9IjYwMCIgeT0iMjA0IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE4IiByeD0iOSIgZmlsbD0iIzMzMzQ0NiIvPjxyZWN0IHg9IjYwMCIgeT0iMjMyIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI2RmZGZlMCIvPjxnIGZpbGw9IiMzMzM0NDYiPjxyZWN0IHg9IjYwMCIgeT0iMjcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIvPjxyZWN0IHg9Ijc3NCIgeT0iMzcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIvPjxyZWN0IHg9IjY4NyIgeT0iNTcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIvPjwvZz48ZyBmaWxsPSIjZDZkNmUzIj48cmVjdCB4PSI2ODciIHk9IjI3MiIgd2lkdGg9Ijc2IiBoZWlnaHQ9Ijc2IiByeD0iMjAiLz48cmVjdCB4PSI2MDAiIHk9IjM3MiIgd2lkdGg9Ijc2IiBoZWlnaHQ9Ijc2IiByeD0iMjAiLz48cmVjdCB4PSI3NzQiIHk9IjQ3MiIgd2lkdGg9Ijc2IiBoZWlnaHQ9Ijc2IiByeD0iMjAiLz48cmVjdCB4PSI2MDAiIHk9IjU3MiIgd2lkdGg9Ijc2IiBoZWlnaHQ9Ijc2IiByeD0iMjAiLz48L2c+PGcgZmlsbD0iIzNmM2Q1NiI+PHJlY3QgeD0iNjg3IiB5PSIzNzIiIHdpZHRoPSI3NiIgaGVpZ2h0PSI3NiIgcng9IjIwIi8+PHJlY3QgeD0iNjAwIiB5PSI0NzIiIHdpZHRoPSI3NiIgaGVpZ2h0PSI3NiIgcng9IjIwIi8+PHJlY3QgeD0iNzc0IiB5PSI1NzIiIHdpZHRoPSI3NiIgaGVpZ2h0PSI3NiIgcng9IjIwIi8+PC9nPjxyZWN0IHg9Ijc3NCIgeT0iMjcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIgZmlsbD0iI2Y1ODIyMCIvPjxyZWN0IHg9IjY4NyIgeT0iNDcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIgZmlsbD0iI2Y1ODIyMCIvPjxyZWN0IHg9IjYwMCIgeT0iNjkwIiB3aWR0aD0iMjUwIiBoZWlnaHQ9IjYwIiByeD0iMjIiIGZpbGw9IiNmMmYyZjIiLz48ZyBmaWxsPSIjY2NjY2NjIj48Y2lyY2xlIGN4PSI2NTAiIGN5PSI3MjAiIHI9IjEwIi8+PGNpcmNsZSBjeD0iNzI1IiBjeT0iNzIwIiByPSIxMCIvPjxjaXJjbGUgY3g9IjgwMCIgY3k9IjcyMCIgcj0iMTAiLz48L2c+PHBhdGggZD0iTTEzMDAgMzAwaDExMGExMTAgMTEwIDAgMSAxLTExMC0xMTB6IiBmaWxsPSIjMzMzNDQ2Ii8+PHBhdGggZD0iTTEzMTYgMjg0di0xMTBhMTEwIDExMCAwIDAgMSAxMTAgMTEweiIgZmlsbD0iI2Y1ODIyMCIvPjxnIGZpbGw9IiMzMzM0NDYiPjxjaXJjbGUgY3g9IjEyNTAiIGN5PSI1NjAiIHI9IjUwIi8+PGNpcmNsZSBjeD0iMTMyMCIgY3k9IjUzMCIgcj0iNzAiLz48Y2lyY2xlIGN4PSIxMzkwIiBjeT0iNTY1IiByPSI0NSIvPjxyZWN0IHg9IjEyMDAiIHk9IjU2MCIgd2lkdGg9IjI0MCIgaGVpZ2h0PSI1NSIgcng9IjI3Ii8+PC9nPjxyZWN0IHg9IjEzMTQiIHk9IjYxMiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjUwIiBmaWxsPSIjM2YzZDU2Ii8+PHJlY3QgeD0iMTIzMCIgeT0iNjYwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMzZjNkNTYiLz48cmVjdCB4PSIxMjMwIiB5PSI3NDIiIHdpZHRoPSIxODAiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzNmM2Q1NiIvPjxnIGZpbGw9IiNmNTgyMjAiPjxjaXJjbGUgY3g9IjEyNjQiIGN5PSI2OTIiIHI9IjEwIi8+PGNpcmNsZSBjeD0iMTI2NCIgY3k9Ijc3NCIgcj0iMTAiLz48L2c+PGcgZmlsbD0iI2ZmZmZmZiI+PHJlY3QgeD0iMTMwMCIgeT0iNjg2IiB3aWR0aD0iODQiIGhlaWdodD0iMTIiIHJ4PSI2Ii8+PHJlY3QgeD0iMTMwMCIgeT0iNzY4IiB3aWR0aD0iODQiIGhlaWdodD0iMTIiIHJ4PSI2Ii8+PC9nPjwvc3ZnPgo=)
 
 App development in India costs a few thousand US dollars for a first business app on Android and iOS, and more once an app has several kinds of user. Our own starting prices are $949 for a Starter app, $2,399 for a Business app and $5,599 for a custom app, each built once for both stores and set in writing before work starts. For comparison, the median US software developer earned $135,980 in May 2025. The build is not the whole bill, though. Store fees, a backend, text messages, maps and a yearly update all cost money after launch, and this guide lists each one with the page that sets its price.
 
@@ -43,7 +51,7 @@ Here is what we charge, since that is the one price list we can vouch for. Our p
 
 Every tier includes store submission to Google Play and the App Store, with up to two rounds of changes if a store rejects the app, and a month of free bug fixes. Restaurant ordering apps (usually 6 to 10 weeks) and e-commerce apps (usually 8 to 12 weeks) are quoted as packages of their own. If you want two native apps, Kotlin for Android and Swift for iOS, we quote that separately because it means two builds. All of it is on the [mobile app development](https://ndcompany.in/services/mobile-app-development) page, and the [pricing page](https://ndcompany.in/pricing) has every service side by side.
 
-Most projects start with a 50% advance, and the balance is due before final delivery. A starting price describes the smallest version of a tier. The quote you get after a discovery call is the one that counts.
+Most projects start with a 50% advance, and the balance is due before final delivery, as our [terms of service](https://ndcompany.in/terms) set out. A starting price describes the smallest version of a tier. The quote you get after a discovery call is the one that counts.
 
 ## What do other Indian app developers charge?
 
@@ -179,9 +187,19 @@ Copyright law differs between the US, the UK and India, and the wording of an as
 7. Agree in writing when you will talk, in your time zone, and how fast each side replies.
 8. Make sure the quote names what you will own, and pay the balance on delivery, not before work starts.
 
+## What does white label app development cost an agency?
+
+Agencies pay from $1,429 per project for a Starter app, from $3,599 for Business and from $8,399 for Custom, in US dollars. That is our [white label app development](https://ndcompany.in/white-label/app-development): the same build as the tiers above, sold to an agency that hands the app to its own client as its own work. The agency price includes the NDA, unbranded files and calls in US hours.
+
+Nothing in the app, the code comments, the admin panel or the store listing names us. We sign your NDA before you share client details and never contact your client. If you want us on a call with them, we join as part of your team.
+
+The app is published in your client's own Google Play and App Store accounts, never in ours or yours. Your client opens and owns both accounts, and you invite us with a team role under a name and an email address on your agency's domain. We build custom apps only. Apple's [App Review Guideline 4.2.6](https://developer.apple.com/app-store/review/guidelines/#4.2.6) says apps made from a commercialized template or app generation service will be rejected unless the provider of the app's content submits them, so we do not sell one template app to many clients.
+
+Our agreement is with your agency, so you pay our invoices on the terms in your quote, whether or not your client has paid you. On full payment, ownership of the final deliverables named in your quote passes to your agency. Our [terms of service](https://ndcompany.in/terms) also stop us from approaching or knowingly taking work from a client you introduced, while we work with you and for 12 months after our last project for you. Our page on [white label work for agencies](https://ndcompany.in/white-label) lists every service with its agency price.
+
 ## How we build apps
 
-We are a brand and growth agency in Barrackpore, Kolkata, and we build Android and iOS apps for businesses in the US, the UK, Europe and India. Mobile app development is new for us, so we have no client results to show. What we can offer is a published price, a written scope, test builds on your phone as we go, and accounts that stay in your name. Agencies that want apps delivered under their own brand can read about our [white label app development](https://ndcompany.in/white-label/app-development) service. If you have an app in mind, the [mobile app development page](https://ndcompany.in/services/mobile-app-development) explains how to get a quote.
+We are a brand and growth agency in Barrackpore, Kolkata, and we build Android and iOS apps for businesses in the US, the UK, Europe and India. Mobile app development is new for us, so we have no client results to show. What we can offer is a published price, a written scope, test builds on your phone as we go, and accounts that stay in your name. If you have an app in mind, the [mobile app development page](https://ndcompany.in/services/mobile-app-development) explains how to get a quote.
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [App stores](https://ndcompany.in/tags#app-stores)
@@ -199,9 +217,11 @@ We are a brand and growth agency in Barrackpore, Kolkata, and we build Android a
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fapp-development-cost-india&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fapp-development-cost-india-16x9.png&description=How%20much%20does%20app%20development%20cost%20in%20India%3F%20A%20guide%20for%20US%20and%20UK%20buyers)
 - [Share by email](mailto:?subject=How%20much%20does%20app%20development%20cost%20in%20India%3F%20A%20guide%20for%20US%20and%20UK%20buyers&body=What%20app%20development%20costs%20in%20India%20in%202026%3A%20our%20US%20dollar%20prices%2C%2022%20Indian%20agencies%2C%20US%20and%20UK%20developer%20pay%2C%20store%20fees%20and%20running%20costs%20buyers%20forget.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fapp-development-cost-india)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -241,11 +261,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Expo logo](https://ndcompany.in/assets/brands/expo.svg)
+
+![Firebase logo](https://ndcompany.in/assets/brands/firebase.svg)
+
+![Android logo](https://ndcompany.in/assets/brands/android.svg)
+
 ### [Mobile App Development](https://ndcompany.in/services/mobile-app-development)
 
 Android and iOS apps for restaurants, shops and other businesses, built once and published on both stores.
 
 Learn more
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
 
 ### [Software Development](https://ndcompany.in/services/software-development)
 
@@ -257,7 +289,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -291,13 +323,21 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-24T00:00:00+05:30",
-      "dateModified": "2026-11-24T00:00:00+05:30",
+      "dateModified": "2026-11-30T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -311,8 +351,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Working with an agency, App stores",
       "genre": "Guide",
-      "wordCount": 2891,
-      "inLanguage": "en-IN"
+      "wordCount": 3179,
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/local-seo-audit-16x9.png"
 
 Seven checks in order, each with the Google or Bing rule behind it: search like a customer and size up competitors, the profile, matching details everywhere, your site, reviews, links and a baseline to measure against.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 26 October 2026 Updated 28 October 2026 9 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 26 October 2026
+
+Updated 28 October 2026
+
+9 min read
+
+![Illustration of a building inspected through a large magnifying glass](https://ndcompany.in/assets/local-seo-audit-LQFQ6CcK.svg)
 
 A local SEO audit checks the things that decide whether your business shows up when people nearby search for what you sell: your Google Business Profile, whether your name, address and phone number match everywhere, your website's location details, your reviews, the links that point to you, and the numbers that show what is working. This checklist takes you through each one in order, with the rule or source behind every check, so you can run it yourself in an afternoon.
 
@@ -119,9 +127,9 @@ Take a baseline before you change anything, so you can see what worked.
 - **Business Profile performance.** Available "only for verified Business Profiles", it shows the searches people used to find you, views, direction requests, calls and website clicks ([Google's help on profile performance](https://support.google.com/business/answer/9918094?hl=en)). The searches figure "is updated at the start of each month".
 - **Search Console.** Filter the Performance report to your country and to your location or contact pages to see the local searches that reach your site: "Filter by multiple countries or devices to see their combined data" ([Search Console Help on filtering](https://support.google.com/webmasters/answer/17011165?hl=en)). No Search Console yet? The first step of our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist#own-search-console) covers setting it up.
 
-*Our own Business Profile performance for May to October 2026: 8 interactions in six months, the kind of baseline to note before changing anything.*
+*Our own Business Profile performance for May to October 2026: 8 interactions in six months, the kind of baseline to note before changing anything. A detail; open it for the full page.*
 
-*Our own Performance report filtered to India, three months to 25 October 2026. Write down the four totals on the day you start, then compare the same filter a month later.*
+*Our own Performance report filtered to India, three months to 25 October 2026. Write down the four totals on the day you start, then compare the same filter a month later. A detail; open it for the full page.*
 
 Note the numbers on the day you start, fix the problems, and compare a month later.
 
@@ -167,9 +175,11 @@ If you would rather have someone else run it, our [SEO services](https://ndcompa
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flocal-seo-audit&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Flocal-seo-audit-16x9.png&description=How%20to%20run%20a%20local%20SEO%20audit%3A%20a%20checklist%20for%20small%20businesses)
 - [Share by email](mailto:?subject=How%20to%20run%20a%20local%20SEO%20audit%3A%20a%20checklist%20for%20small%20businesses&body=Run%20a%20local%20SEO%20audit%20in%20an%20afternoon%3A%20your%20Google%20Business%20Profile%2C%20matching%20details%20on%20Bing%2C%20Apple%20Maps%2C%20location%20pages%2C%20reviews%2C%20links%20and%20what%20to%20measure.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Flocal-seo-audit)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -187,7 +197,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -209,6 +219,12 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
@@ -219,7 +235,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -259,7 +275,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -274,7 +298,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Local SEO, SEO audits, Google Business Profile",
       "genre": "Guide",
       "wordCount": 1986,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

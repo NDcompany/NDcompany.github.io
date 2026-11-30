@@ -16,7 +16,7 @@ N&D Co. Brand and growth agency
 
 - 15 minutes
 - Google Meet, link sent by email
-- India Standard Time
+- Coordinated Universal Time
 
 Talk to us about your website, your free SEO audit or a project. Free, and you are not committing to anything.
 

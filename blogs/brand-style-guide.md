@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/brand-style-guide-16x9.png"
 
 Logo sizes for each platform, colour pairs that pass WCAG, font licences, Arabic and English type, voice rules, public examples from GOV.UK and the NHS, and a handover list.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 23 October 2026 Updated 17 November 2026 16 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 23 October 2026
+
+Updated 17 November 2026
+
+16 min read
+
+![Illustration of a person choosing colours from a row of swatches](https://ndcompany.in/assets/brand-style-guide-CEFxGspI.svg)
 
 A brand style guide (also called brand guidelines or a brand book) tells anyone making something for your business how to use your logo, colours, fonts, images and words, so the work looks and sounds like you without a call to check. It covers logo versions and clear space, colour values for screen and print, type, imagery, voice and templates. A useful one also records what people get stuck on: the sizes platforms show your logo at, which colour pairs are readable as text, each font's licence and where the files live. You use it by sending it with every brief to a freelancer, printer or agency and checking the finished work against it.
 
@@ -71,7 +79,7 @@ So the guide needs a square icon that still reads inside a small circle, and log
 
 ## Colour: exact values, print matches and contrast pairs
 
-List each colour in HEX and RGB for screens, CMYK for print and a Pantone reference for spot colours, with rough proportions, so nobody builds a poster out of the accent. Screen, CMYK and spot colours never match exactly, so record which paper each print colour was chosen for, and ask for a printed proof before a large run.
+List each colour in HEX and RGB for screens, CMYK for print and a Pantone reference for spot colours, with rough proportions, so nobody builds a poster out of the accent. Screen, CMYK and spot colours never match exactly, so record which paper each print colour was chosen for, and ask for a printed proof before a large run. Our [gym promotion creative for Iron Nerve Fitness](https://ndcompany.in/projects/iron-nerve-fitness) uses only the red, white and black of the gym's badge, apart from the photo.
 
 ### Approved text and background pairs
 
@@ -280,9 +288,11 @@ We are an agency based in India and we work with clients in the US, the UK, the 
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fbrand-style-guide&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fbrand-style-guide-16x9.png&description=What%20goes%20into%20a%20brand%20style%20guide%2C%20and%20how%20to%20use%20one)
 - [Share by email](mailto:?subject=What%20goes%20into%20a%20brand%20style%20guide%2C%20and%20how%20to%20use%20one&body=What%20brand%20guidelines%20need%3A%20logo%20versions%20and%20platform%20sizes%2C%20colour%20pairs%20that%20pass%20WCAG%20contrast%2C%20font%20licences%2C%20Arabic%20type%20notes%2C%20voice%20rules%20and%20templates.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fbrand-style-guide)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -300,7 +310,7 @@ Branding
 
 Guide · 3 Nov 2026
 
-### [Logo file types: which format to use where](https://ndcompany.in/blogs/logo-file-types)
+### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
@@ -322,17 +332,35 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
+
 ### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
 
 A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.
 
 Learn more
 
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
 ### [Graphic Design](https://ndcompany.in/services/graphic-design)
 
 Social media and ad creatives, posters, brochures, stationery and packaging, print-ready and in every platform size.
 
 Learn more
+
+![Instagram logo](https://ndcompany.in/assets/brands/instagram.svg)
+
+![Facebook logo](https://ndcompany.in/assets/brands/facebook.svg)
+
+![TikTok logo](https://ndcompany.in/assets/brands/tiktok.svg)
 
 ### [Social Media Management](https://ndcompany.in/services/social-media-management)
 
@@ -344,7 +372,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -384,7 +412,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -398,8 +434,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Branding",
       "keywords": "Brand guidelines, Logos, Web accessibility, Fonts",
       "genre": "Guide",
-      "wordCount": 3455,
-      "inLanguage": "en-IN"
+      "wordCount": 3478,
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

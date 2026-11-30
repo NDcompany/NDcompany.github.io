@@ -1,0 +1,49 @@
+group,name,homepages,with_a_form,form_pages_loading_a_captcha_script
+all,All homepages,76158,31017,4359
+platform,WordPress,29005,16414,3273
+platform,Other or unknown,34224,9414,1051
+platform,Wix,9381,3423,1
+platform,GoDaddy website builder,2163,1343,4
+platform,Joomla,326,111,7
+platform,Drupal,279,104,12
+platform,Squarespace,157,32,0
+platform,Framer,156,36,0
+connection,Homepage over HTTPS,67151,28999,4157
+connection,Homepage over plain HTTP,9007,2018,202
+form_plugin,Contact Form 7,7612,7612,2303
+form_plugin,Gravity Forms,1071,1071,574
+form_plugin,WPForms,918,918,196
+form_plugin,Formidable,294,294,58
+form_plugin,Fluent Forms,246,246,39
+form_plugin,Ninja Forms,149,149,31
+form_plugin,HubSpot,115,115,8
+form_plugin,Formspree,37,37,0
+form_plugin,Jotform,25,25,2
+form_plugin,Typeform,7,7,1
+captcha_on_form_pages,reCAPTCHA only,,,3946
+captcha_on_form_pages,Turnstile only,,,330
+captcha_on_form_pages,hCaptcha only,,,43
+captcha_on_form_pages,reCAPTCHA and Turnstile,,,24
+captcha_on_form_pages,reCAPTCHA and hCaptcha,,,13
+captcha_on_form_pages,Friendly Captcha,,,3
+captcha_on_form_pages,None in the HTML,,,26658
+
+"# Dutch sample: .nl homepages from CC-MAIN-2025-51 (same 1-in-40 rule, any language), read 30 November 2026"
+group,name,homepages,with_a_form,form_pages_loading_a_captcha_script
+nl_all,All .nl homepages,13827,5733,1193
+nl_platform,WordPress,7342,3673,910
+nl_platform,Other or unknown,5730,1853,276
+nl_platform,Wix,456,116,0
+nl_platform,Joomla,136,33,5
+group,name,,,count
+nl_captcha_on_form_pages,reCAPTCHA only,,,1080
+nl_captcha_on_form_pages,Turnstile only,,,84
+nl_captcha_on_form_pages,hCaptcha only,,,21
+nl_captcha_on_form_pages,reCAPTCHA and Turnstile,,,6
+nl_captcha_on_form_pages,reCAPTCHA and hCaptcha,,,2
+nl_captcha_on_form_pages,None in the HTML,,,4540
+nl_other,Known form tool,,,2603
+nl_other,Contact Form 7,,,1957
+nl_other,Known form tool pages loading a captcha script,,,1081
+nl_other,Plain http homepages,,,1186
+nl_other,Plain http homepages with a form,,,283

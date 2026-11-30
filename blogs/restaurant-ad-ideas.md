@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/restaurant-ad-ideas-16x9.png"
 
 Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 11 November 2026 10 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 11 November 2026
+
+10 min read
+
+![Illustration of a phone showing a food ordering app with dishes and an order button](https://ndcompany.in/assets/restaurant-ad-ideas-B1wOdGuE.svg)
 
 Good restaurant ad ideas are usually simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. The sizes each platform asks for, and a short checklist, come at the end.
 
@@ -151,9 +157,11 @@ We design posts and ad creatives, edit reels, run ads and manage social media fo
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Frestaurant-ad-ideas&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Frestaurant-ad-ideas-16x9.png&description=12%20restaurant%20ad%20examples%20and%20ideas%2C%20with%20food%20ads%20from%20our%20own%20work)
 - [Share by email](mailto:?subject=12%20restaurant%20ad%20examples%20and%20ideas%2C%20with%20food%20ads%20from%20our%20own%20work&body=Restaurant%20advertisement%20examples%3A%20eight%20food%20ads%20our%20team%20designed%2C%2012%20ideas%20for%20Instagram%2C%20Facebook%20and%20Google%2C%20image%20sizes%20and%20a%20checklist.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Frestaurant-ad-ideas)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -193,17 +201,35 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Instagram logo](https://ndcompany.in/assets/brands/instagram.svg)
+
+![Facebook logo](https://ndcompany.in/assets/brands/facebook.svg)
+
+![TikTok logo](https://ndcompany.in/assets/brands/tiktok.svg)
+
 ### [Social Media Management](https://ndcompany.in/services/social-media-management)
 
 A monthly content calendar, designed posts and captions, reels, scheduled publishing and replies to your audience.
 
 Learn more
 
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
 ### [Graphic Design](https://ndcompany.in/services/graphic-design)
 
 Social media and ad creatives, posters, brochures, stationery and packaging, print-ready and in every platform size.
 
 Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
 
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 
@@ -215,7 +241,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -255,7 +281,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -270,7 +304,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Social media creatives, Food and drink branding, Online advertising",
       "genre": "Tips",
       "wordCount": 2119,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

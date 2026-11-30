@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/agency-access-guide-16x9.png"
 
 Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 25 November 2026 9 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 25 November 2026
+
+9 min read
+
+![Illustration of a list of four users, the top one marked as owner with a crown, each with a bar of access levels and a switch, the last switched off, beside a padlock and a key](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cg%20transform='translate(-80%200)'%3e%3cpath%20d='M180%20812c-6-90%2010-160%2040-210%206%2070-8%20150-30%20210z'%20fill='%23333446'/%3e%3cpath%20d='M196%20812c22-70%2060-112%20108-130-30%2052-58%2098-96%20130z'%20fill='%233f3d56'/%3e%3cpath%20d='M168%20812c-30-60-70-92-120-104%2026%2046%2062%2082%20108%20104z'%20fill='%23d6d6e3'/%3e%3c/g%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='200'%20y='170'%20width='780'%20height='560'%20rx='32'%20fill='%23090814'/%3e%3crect%20x='216'%20y='186'%20width='748'%20height='528'%20rx='20'%20fill='%23ffffff'/%3e%3crect%20x='256'%20y='222'%20width='260'%20height='22'%20rx='11'%20fill='%23333446'/%3e%3crect%20x='256'%20y='258'%20width='170'%20height='14'%20rx='7'%20fill='%23dfdfe0'/%3e%3crect%20x='244'%20y='296'%20width='692'%20height='88'%20rx='18'%20fill='%23333446'/%3e%3cg%20fill='%23f2f2f2'%3e%3crect%20x='244'%20y='398'%20width='692'%20height='88'%20rx='18'/%3e%3crect%20x='244'%20y='500'%20width='692'%20height='88'%20rx='18'/%3e%3crect%20x='244'%20y='602'%20width='692'%20height='88'%20rx='18'/%3e%3c/g%3e%3ccircle%20cx='300'%20cy='340'%20r='28'%20fill='%23ffffff'/%3e%3cpath%20d='M284%20350v-22l10%209%206-14%206%2014%2010-9v22z'%20fill='%2314b8a6'/%3e%3cg%20fill='%233f3d56'%3e%3ccircle%20cx='300'%20cy='442'%20r='28'/%3e%3ccircle%20cx='300'%20cy='544'%20r='28'/%3e%3ccircle%20cx='300'%20cy='646'%20r='28'/%3e%3crect%20x='350'%20y='424'%20width='190'%20height='16'%20rx='8'/%3e%3crect%20x='350'%20y='526'%20width='190'%20height='16'%20rx='8'/%3e%3crect%20x='350'%20y='628'%20width='190'%20height='16'%20rx='8'/%3e%3c/g%3e%3crect%20x='350'%20y='322'%20width='190'%20height='16'%20rx='8'%20fill='%23ffffff'/%3e%3crect%20x='350'%20y='348'%20width='120'%20height='12'%20rx='6'%20fill='%23d6d6e3'/%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='350'%20y='450'%20width='120'%20height='12'%20rx='6'/%3e%3crect%20x='350'%20y='552'%20width='120'%20height='12'%20rx='6'/%3e%3crect%20x='350'%20y='654'%20width='120'%20height='12'%20rx='6'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%3e%3crect%20x='600'%20y='347'%20width='24'%20height='16'%20rx='4'/%3e%3crect%20x='634'%20y='337'%20width='24'%20height='26'%20rx='4'/%3e%3crect%20x='668'%20y='327'%20width='24'%20height='36'%20rx='4'/%3e%3crect%20x='702'%20y='317'%20width='24'%20height='46'%20rx='4'/%3e%3c/g%3e%3cg%20fill='%2314b8a6'%3e%3crect%20x='600'%20y='449'%20width='24'%20height='16'%20rx='4'/%3e%3crect%20x='634'%20y='439'%20width='24'%20height='26'%20rx='4'/%3e%3crect%20x='600'%20y='551'%20width='24'%20height='16'%20rx='4'/%3e%3c/g%3e%3cg%20fill='%23d6d6e3'%3e%3crect%20x='668'%20y='429'%20width='24'%20height='36'%20rx='4'/%3e%3crect%20x='702'%20y='419'%20width='24'%20height='46'%20rx='4'/%3e%3crect%20x='634'%20y='541'%20width='24'%20height='26'%20rx='4'/%3e%3crect%20x='668'%20y='531'%20width='24'%20height='36'%20rx='4'/%3e%3crect%20x='702'%20y='521'%20width='24'%20height='46'%20rx='4'/%3e%3crect%20x='600'%20y='653'%20width='24'%20height='16'%20rx='4'/%3e%3crect%20x='634'%20y='643'%20width='24'%20height='26'%20rx='4'/%3e%3crect%20x='668'%20y='633'%20width='24'%20height='36'%20rx='4'/%3e%3crect%20x='702'%20y='623'%20width='24'%20height='46'%20rx='4'/%3e%3c/g%3e%3cg%20fill='%2314b8a6'%3e%3crect%20x='800'%20y='318'%20width='96'%20height='44'%20rx='22'/%3e%3crect%20x='800'%20y='420'%20width='96'%20height='44'%20rx='22'/%3e%3crect%20x='800'%20y='522'%20width='96'%20height='44'%20rx='22'/%3e%3c/g%3e%3crect%20x='800'%20y='624'%20width='96'%20height='44'%20rx='22'%20fill='%23cccccc'/%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='874'%20cy='340'%20r='16'/%3e%3ccircle%20cx='874'%20cy='442'%20r='16'/%3e%3ccircle%20cx='874'%20cy='544'%20r='16'/%3e%3ccircle%20cx='822'%20cy='646'%20r='16'/%3e%3c/g%3e%3cpath%20d='M1205%20480v-80a95%2095%200%200%201%20190%200v80h-36v-80a59%2059%200%200%200-118%200v80z'%20fill='%233f3d56'/%3e%3crect%20x='1160'%20y='470'%20width='280'%20height='240'%20rx='30'%20fill='%23333446'/%3e%3ccircle%20cx='1300'%20cy='565'%20r='26'%20fill='%23ffffff'/%3e%3crect%20x='1289'%20y='575'%20width='22'%20height='60'%20rx='8'%20fill='%23ffffff'/%3e%3ccircle%20cx='1180'%20cy='772'%20r='38'%20fill='%2314b8a6'/%3e%3ccircle%20cx='1180'%20cy='772'%20r='15'%20fill='%23ffffff'/%3e%3cg%20fill='%2314b8a6'%3e%3crect%20x='1212'%20y='762'%20width='230'%20height='20'%20rx='6'/%3e%3crect%20x='1384'%20y='776'%20width='20'%20height='26'%20rx='3'/%3e%3crect%20x='1416'%20y='776'%20width='20'%20height='36'%20rx='3'/%3e%3c/g%3e%3c/svg%3e)
 
 Give a developer, SEO or ads agency its own login with the lowest role that lets it do the job, keep the owner role yourself, and never share your password. Every platform a small business uses works this way: Shopify has collaborator accounts, Google Search Console has full and restricted users, Google Business Profile has managers, and Google Ads lets an agency link its manager account to yours. When the work ends, remove the access, and on some platforms take one extra step, or the person can get back in. This guide covers each platform from its own help pages, read on 15 November 2026.
 
@@ -125,9 +131,11 @@ We ask clients to own every account, store, profile and domain, and we work thro
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fagency-access-guide&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fagency-access-guide-16x9.png&description=How%20much%20access%20should%20you%20give%20a%20developer%2C%20SEO%20or%20ads%20agency%3F)
 - [Share by email](mailto:?subject=How%20much%20access%20should%20you%20give%20a%20developer%2C%20SEO%20or%20ads%20agency%3F&body=Which%20role%20to%20give%20an%20agency%20on%20Shopify%2C%20WordPress%2C%20Search%20Console%2C%20GA4%2C%20Business%20Profile%2C%20Google%20Ads%20and%20Meta%2C%20what%20to%20keep%2C%20and%20how%20to%20take%20it%20back.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fagency-access-guide)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -167,17 +175,35 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
 
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 
@@ -189,7 +215,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -229,7 +255,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -244,7 +278,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, Website security",
       "genre": "Guide",
       "wordCount": 2020,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

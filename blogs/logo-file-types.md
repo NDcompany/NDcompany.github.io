@@ -1,23 +1,31 @@
 ---
-title: "Logo file types and formats explained | N&D Co."
-description: "Logo file types explained: SVG, PNG, JPG, PDF, AI and EPS, vector vs raster, logo sizes, and the files in a real package we delivered, with their sizes."
+title: "Logo file formats: which type to use where | N&D Co."
+description: "What is a logo file? SVG, PNG, JPG, PDF, AI and EPS explained, the best logo format for websites and print, and the 59 files in a package we delivered."
 url: "https://ndcompany.in/blogs/logo-file-types"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-03T00:00:00+05:30"
-modified: "2026-11-03T00:00:00+05:30"
+modified: "2026-11-30T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/logo-file-types-16x9.png"
 ---
 
 [Branding](https://ndcompany.in/blogs/topic/branding) · Guide
 
-# Logo file types: which format to use where
+# Logo file types and formats: which to use where
 
 SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 3 November 2026 11 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
-A business needs two kinds of logo file. The first is a vector master, which can be printed at any size: SVG for the web, PDF for printers, and AI or EPS for designers. The second is a set of PNG files with a transparent background, for everything else. JPG is for the few places that will not take PNG, and favicons need their own small square files. When we handed over the Sea Seven Fish brand identity, its logo folders held 59 image files for four versions of one logo. The smallest, the icon as an SVG, was 4.5 KB. The largest, the primary logo as a 2000 x 2000 pixel PNG, was 1,165 KB.
+Published 3 November 2026
+
+Updated 30 November 2026
+
+11 min read
+
+![Illustration of a leaf-shaped logo mark drawn as a vector with its anchor points and curve handles, beside the same mark as a grid of square pixels](https://ndcompany.in/assets/logo-file-types-DmwabL3B.svg)
+
+A logo file is your logo saved in a format that software can open, and a business needs two kinds. The first is a vector master, which can be printed at any size: SVG for the web, PDF for printers, and AI or EPS for designers. The second is a set of PNG files with a transparent background, for everything else. JPG is for the few places that will not take PNG, and favicons need their own small square files. When we handed over the Sea Seven Fish brand identity, its logo folders held 59 image files for four versions of one logo. The smallest, the icon as an SVG, was 4.5 KB. The largest, the primary logo as a 2000 x 2000 pixel PNG, was 1,165 KB.
 
 Key takeaways
 
@@ -183,20 +191,22 @@ If you already have a logo, open the files and check them against the list above
 
 ## Share this post
 
-- [Share on X](https://twitter.com/intent/tweet?text=Logo%20file%20types%3A%20which%20format%20to%20use%20where&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types&via=NDCoofficial)
+- [Share on X](https://twitter.com/intent/tweet?text=Logo%20file%20types%20and%20formats%3A%20which%20to%20use%20where&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types&via=NDCoofficial)
 - [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
 - [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
-- [Share on WhatsApp](https://wa.me/?text=Logo%20file%20types%3A%20which%20format%20to%20use%20where%20https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
-- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types&text=Logo%20file%20types%3A%20which%20format%20to%20use%20where)
-- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types&title=Logo%20file%20types%3A%20which%20format%20to%20use%20where)
-- [Share on Threads](https://www.threads.net/intent/post?text=Logo%20file%20types%3A%20which%20format%20to%20use%20where%20https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
-- [Share on Bluesky](https://bsky.app/intent/compose?text=Logo%20file%20types%3A%20which%20format%20to%20use%20where%20https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
-- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Flogo-file-types-16x9.png&description=Logo%20file%20types%3A%20which%20format%20to%20use%20where)
-- [Share by email](mailto:?subject=Logo%20file%20types%3A%20which%20format%20to%20use%20where&body=Logo%20file%20types%20explained%3A%20SVG%2C%20PNG%2C%20JPG%2C%20PDF%2C%20AI%20and%20EPS%2C%20vector%20vs%20raster%2C%20logo%20sizes%2C%20and%20the%20files%20in%20a%20real%20package%20we%20delivered%2C%20with%20their%20sizes.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
+- [Share on WhatsApp](https://wa.me/?text=Logo%20file%20types%20and%20formats%3A%20which%20to%20use%20where%20https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types&text=Logo%20file%20types%20and%20formats%3A%20which%20to%20use%20where)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types&title=Logo%20file%20types%20and%20formats%3A%20which%20to%20use%20where)
+- [Share on Threads](https://www.threads.net/intent/post?text=Logo%20file%20types%20and%20formats%3A%20which%20to%20use%20where%20https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
+- [Share on Bluesky](https://bsky.app/intent/compose?text=Logo%20file%20types%20and%20formats%3A%20which%20to%20use%20where%20https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
+- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Flogo-file-types-16x9.png&description=Logo%20file%20types%20and%20formats%3A%20which%20to%20use%20where)
+- [Share by email](mailto:?subject=Logo%20file%20types%20and%20formats%3A%20which%20to%20use%20where&body=What%20is%20a%20logo%20file%3F%20SVG%2C%20PNG%2C%20JPG%2C%20PDF%2C%20AI%20and%20EPS%20explained%2C%20the%20best%20logo%20format%20for%20websites%20and%20print%2C%20and%20the%2059%20files%20in%20a%20package%20we%20delivered.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Flogo-file-types)
+
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -236,11 +246,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
 ### [Logo Design](https://ndcompany.in/services/logo-design)
 
 Logo concepts, refinement and lockups, delivered as vector files with the colors and typefaces to use them.
 
 Learn more
+
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
 
 ### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
 
@@ -252,7 +274,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -263,8 +285,8 @@ Send a few lines about your business and what you are trying to fix. We will rep
     {
       "@type": "BlogPosting",
       "@id": "https://ndcompany.in/blogs/logo-file-types#article",
-      "headline": "Logo file types: which format to use where",
-      "description": "Logo file types explained: SVG, PNG, JPG, PDF, AI and EPS, vector vs raster, logo sizes, and the files in a real package we delivered, with their sizes.",
+      "headline": "Logo file types and formats: which to use where",
+      "description": "What is a logo file? SVG, PNG, JPG, PDF, AI and EPS explained, the best logo format for websites and print, and the 59 files in a package we delivered.",
       "image": [
         {
           "@type": "ImageObject",
@@ -286,13 +308,21 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-03T00:00:00+05:30",
-      "dateModified": "2026-11-03T00:00:00+05:30",
+      "dateModified": "2026-11-30T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -306,15 +336,22 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Branding",
       "keywords": "Logos, Brand guidelines",
       "genre": "Guide",
-      "wordCount": 2366,
-      "inLanguage": "en-IN"
+      "wordCount": 2378,
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",
       "@id": "https://ndcompany.in/blogs/logo-file-types#webpage",
       "url": "https://ndcompany.in/blogs/logo-file-types",
-      "name": "Logo file types and formats explained | N&D Co.",
-      "description": "Logo file types explained: SVG, PNG, JPG, PDF, AI and EPS, vector vs raster, logo sizes, and the files in a real package we delivered, with their sizes.",
+      "name": "Logo file formats: which type to use where | N&D Co.",
+      "description": "What is a logo file? SVG, PNG, JPG, PDF, AI and EPS explained, the best logo format for websites and print, and the 59 files in a package we delivered.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

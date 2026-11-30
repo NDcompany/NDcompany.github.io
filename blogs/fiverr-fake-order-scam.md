@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/fiverr-fake-order-scam-16x9.png"
 
 The morning our new gig went live, seven brand-new buyers messaged us within an hour, most claiming an order and sending a "project file". We opened every file and page safely. Here is the code, the pages and where they lead.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 11 November 2026 22 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 11 November 2026
+
+22 min read
+
+![Illustration of a chat window with an attached code file caught on a fishing hook, and an arrow to a bank card beside a crossed-out shield](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20960%20600'%3e%3crect%20width='960'%20height='600'%20rx='40'%20fill='%23f2f2f2'/%3e%3crect%20x='70'%20y='90'%20width='470'%20height='420'%20rx='26'%20fill='%23fff'/%3e%3crect%20x='70'%20y='90'%20width='470'%20height='62'%20rx='26'%20fill='%23333446'/%3e%3crect%20x='70'%20y='122'%20width='470'%20height='30'%20fill='%23333446'/%3e%3ccircle%20cx='112'%20cy='121'%20r='16'%20fill='%23fff'/%3e%3crect%20x='140'%20y='112'%20width='120'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3ccircle%20cx='108'%20cy='196'%20r='18'%20fill='%23ccc'/%3e%3crect%20x='138'%20y='178'%20width='250'%20height='36'%20rx='18'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='108'%20cy='252'%20r='18'%20fill='%23ccc'/%3e%3crect%20x='138'%20y='234'%20width='320'%20height='36'%20rx='18'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='108'%20cy='308'%20r='18'%20fill='%23ccc'/%3e%3cpath%20d='M138%20300Q138%20290%20148%20290H262L292%20320V438Q292%20448%20282%20448H148Q138%20448%20138%20438Z'%20fill='%23e6e6e6'/%3e%3cpath%20d='M262%20290V310Q262%20320%20272%20320H292Z'%20fill='%23ccc'/%3e%3cpath%20d='M182%20352L160%20370L182%20388'%20fill='none'%20stroke='%233f3d56'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M248%20352L270%20370L248%20388'%20fill='none'%20stroke='%233f3d56'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M206%20398L224%20342'%20fill='none'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'/%3e%3crect%20x='138'%20y='466'%20width='300'%20height='24'%20rx='12'%20fill='%23f2f2f2'/%3e%3crect%20x='211'%20y='30'%20width='8'%20height='250'%20rx='4'%20fill='%233f3d56'/%3e%3ccircle%20cx='215'%20cy='30'%20r='12'%20fill='%233f3d56'/%3e%3cpath%20d='M207%20276H223V318A44%2044%200%200%201%20135%20318V300H151V318A28%2028%200%200%200%20207%20318Z'%20fill='%23333446'/%3e%3cpath%20d='M135%20306L119%20334L153%20314Z'%20fill='%23333446'/%3e%3cpath%20d='M560%20300H640'%20fill='none'%20stroke='%23ccc'%20stroke-width='10'%20stroke-linecap='round'%20stroke-dasharray='2%2022'/%3e%3cpath%20d='M630%20284L650%20300L630%20316'%20fill='none'%20stroke='%23ccc'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3crect%20x='668'%20y='196'%20width='232'%20height='148'%20rx='18'%20fill='%23333446'/%3e%3crect%20x='668'%20y='226'%20width='232'%20height='28'%20fill='%233f3d56'/%3e%3crect%20x='692'%20y='276'%20width='44'%20height='32'%20rx='6'%20fill='%23d6d6e3'/%3e%3crect%20x='752'%20y='282'%20width='120'%20height='14'%20rx='7'%20fill='%23ccc'/%3e%3crect%20x='692'%20y='318'%20width='80'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3ccircle%20cx='846'%20cy='318'%20r='14'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='866'%20cy='318'%20r='14'%20fill='%23ccc'/%3e%3crect%20x='734'%20y='376'%20width='120'%20height='120'%20rx='20'%20fill='%23fff'/%3e%3cpath%20d='M794%20392L840%20410V440Q840%20470%20794%20484Q748%20470%20748%20440V410Z'%20fill='%23e6e6e6'/%3e%3cpath%20d='M776%20432L790%20446L816%20418'%20fill='none'%20stroke='%23ccc'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M766%20400L822%20480'%20fill='none'%20stroke='%233f3d56'%20stroke-width='10'%20stroke-linecap='round'/%3e%3c/svg%3e)
 
 Yes, it is a scam, and no order exists. The Fiverr fake order scam reached us on 11 November 2026: on the morning our new website gig went live, seven brand-new buyer accounts messaged us within an hour. Five claimed they had already placed an order, and most sent a "project file" to open. The files are small web pages and PDFs dressed up as Fiverr. Each one sends you through a chain of look-alike sites to a form that asks for your bank card "to receive your payout". We kept every file, read the code without running it, and clicked through the chain in an empty browser window with made-up details. Below are the code, the screenshots and where to report it.
 
@@ -42,13 +48,13 @@ The gig was "I will design and develop a fast responsive business website". The 
 | 8:00 | Catherine P. | France | "All done! The deposit is paid and the my order is in." | .pdf, 2 KB |
 | 8:00 | dla_j_7576 | United Kingdom | "Could you create a piece in a similar style?" | .pdf, 175 KB |
 
-*The open conversation claims an order. Fiverr's own panel on the right says there is none, and the account is days old.*
+*The open conversation claims an order. Fiverr's own panel on the right says there is none, and the account is days old. This detail shows the messages and, below them, the panel from the right of the page; open it for the full page.*
 
 Three details give it away before you open anything. Fiverr's panel beside each conversation said "This client has no orders with you", and two accounts sent word for word the same message a minute apart. One account used the display name "Catherine P." while its username was a different name altogether.
 
-*'The deposit is paid': there is no deposit on Fiverr. A buyer pays when they place the order, and the order shows on your Orders page.*
+*'The deposit is paid': there is no deposit on Fiverr. A buyer pays when they place the order, and the order shows on your Orders page. A detail; open it for the full page.*
 
-*The softer version: a compliment, a request and a PDF that looks like a client brief.*
+*The softer version: a compliment, a request and a PDF that looks like a client brief. A detail; open it for the full page.*
 
 ## How we looked at the files without getting hurt
 
@@ -60,7 +66,7 @@ To see where the links go, [our founder](https://ndcompany.in/team/nakshatra-ran
 
 A file ending in .html is a web page. Double-click it and it opens in your browser, with your browser's full power to load things and move you to other sites. That is the whole trick here. When the 268 KB file opens, you see this:
 
-*The page inside the .html file. Fiverr does not send order confirmations as files, and it never asks you to verify an order outside fiverr.com.*
+*The page inside the .html file. Fiverr does not send order confirmations as files, and it never asks you to verify an order outside fiverr.com. A detail; open it for the full page.*
 
 Below is the file's code, as it arrived. We only changed four things: the picture's data is cut short (about 268,000 characters of text that make up a JPEG), the addresses are broken on purpose so nothing here can be clicked ("hxxp" and "[.]"), one swear word is starred out, and a comment the file repeats five times is shown once.
 
@@ -321,17 +327,17 @@ Renee J.'s file is shorter and does one job: it forwards you to a page hosted on
 
 The Netlify page shows a "Continue to Website" card with the next address written on it. Free hosting on a known service makes the first hop look less suspicious, and the page can be swapped for another the moment it is reported.
 
-*The Netlify page between the 1 KB file and the scam site. The green button copies Fiverr's colour.*
+*The Netlify page between the 1 KB file and the scam site. The green button copies Fiverr's colour. A detail; open it for the full page.*
 
 ## The two PDFs
 
 The 175 KB PDF from dla_j_7576 is the most polished part of the operation. It is a two-page "Client details" brief with a Fiverr-style icon, a contents list, a message from "the client" and a box saying the client's website is attached "for reference". Its footer reads "mira by FIVERR". Mira is real: Fiverr's own help page calls it "Fiverr's AI headhunter", and genuine Mira job descriptions reach sellers as PDFs ([Fiverr's page on finding talent with Mira](https://help.fiverr.com/hc/en-us/articles/48756531483537-Finding-talent-with-Mira)). That is what makes this costume convincing. A seller warned on the Fiverr Community forum in August 2026 that a PDF exported from Mira can be edited to add outside links while keeping the branding ([the forum post about Mira PDFs](https://community.fiverr.com/public/forum/boards/feedback-and-suggestions-mdo/posts/mira-a-new-tool-for-buyers-and-scammers-greater-than-be-on-your-guard-0oh1bw3cmz)). Every link in it goes to `prodomainblog[.]com`. The file's own details say it was printed from a headless Chrome browser on 10 November 2026, the day before it reached us.
 
-*The fake brief. 'I have already purchased the basic package', it says, but no order existed.*
+*The fake brief. 'I have already purchased the basic package', it says, but no order existed. A detail; open it for the full page.*
 
 Catherine P.'s PDF is the opposite: 1.6 KB, a blank page and one blue box reading "Click Here to check out the project". The box is a link to `zelendor[.]pro`. Its title, stored inside the file, is "Just a moment...", the same title Cloudflare's bot check page has, which suggests whoever made it printed that page to PDF and then added the link by hand.
 
-*The whole of MyProject.pdf: a blank page and a link.*
+*The whole of MyProject.pdf: a blank page and a link. A detail; open it for the full page.*
 
 ```plaintext
 777 0 obj
@@ -371,35 +377,35 @@ Each file starts on a different address, but they all end up in the same few pag
 
 Chrome warned us about the first hop of 5254.html, a bare IP address on plain HTTP with no secure connection:
 
-*When Chrome stops you on an address with no secure connection, go back.*
+*When Chrome stops you on an address with no secure connection, go back. A detail; open it for the full page.*
 
 Every domain except the Netlify page sat behind Cloudflare, and three of them showed its "Performing security verification" check. Cloudflare is a normal service used by millions of sites, and here it does a job for the scammers too: some automated security scanners stop at the check and never see the page behind it.
 
-*A real Cloudflare check in front of a fake page.*
+*A real Cloudflare check in front of a fake page. A detail; open it for the full page.*
 
 ### "It needs a human touch"
 
 Every domain then showed the same page with Fiverr's logo: a "Hold to continue" button, and the text "The request to proceed to the funds collection step for your listed services could not be completed. No signs of fraud were detected, however the system requires a short verification".
 
-*A press-and-hold check copied from real bot protection, to make the page feel official.*
+*A press-and-hold check copied from real bot protection, to make the page feel official. A detail; open it for the full page.*
 
 After the hold, it asks for your Fiverr username, with a little guide showing where to find it. We don't know exactly what they do with it. A real username lets the next page greet you by name and show your own profile, which makes the card form far more convincing.
 
-*We typed a made-up username. Never give a real one to a page that is not fiverr.com.*
+*We typed a made-up username. Never give a real one to a page that is not fiverr.com. A detail; open it for the full page.*
 
-*The 'where to find it' helper. Real Fiverr pages already know who you are.*
+*The 'where to find it' helper. Real Fiverr pages already know who you are. A detail; open it for the full page.*
 
 ### The fake Resolution Center and the card form
 
 The last pages copy Fiverr's header, menu and footer closely. One calls itself the "Resolution Center" and says "Your order has already been confirmed and is waiting for a final security check". A "Customer Support" chat opens by itself and repeats the message in several ways.
 
-*'Funds secured', 'Card release': the words of a payout, on a domain that is not Fiverr's. The support agent's photo is blurred by us.*
+*'Funds secured', 'Card release': the words of a payout, on a domain that is not Fiverr's. The support agent's photo is blurred by us. A detail; open it for the full page.*
 
-*'This verification only supports bank cards.' PayPal and Google Pay are shown and then ruled out.*
+*'This verification only supports bank cards.' PayPal and Google Pay are shown and then ruled out. A detail; open it for the full page.*
 
-*The goal of the whole chain: card number, expiry date and the three-digit code from the back.*
+*The goal of the whole chain: card number, expiry date and the three-digit code from the back. A detail; open it for the full page.*
 
-*The chat even tells you not to accept other orders or click other links until you finish, so you stay on their page.*
+*The chat even tells you not to accept other orders or click other links until you finish, so you stay on their page. A detail; open it for the full page.*
 
 We stopped there and entered no card. The chat on one page explained that the details were needed for the card's "3D-Secure" check. 3-D Secure is the step where your bank sends a one-time code to approve a payment. A page that has your card number, expiry date and CVC, and then asks for that code, has everything it needs to spend your money, and that is what we would expect the next step to ask for.
 
@@ -455,7 +461,7 @@ Report inside Fiverr first, then report the pages so browsers start warning othe
 
 On a computer, hover over the message, click the three dots, choose Report, pick a reason and submit. You can block the user in the same step. On the app, press and hold the message and tap Report Spam. Fiverr says reports are "reviewed by our Trust & Safety team", and that spam won't affect your response rate if you report it "within 24 hours" ([Fiverr's spam and safety page](https://help.fiverr.com/hc/en-us/articles/360010978898-Avoiding-spam-and-staying-safe-on-Fiverr)). Its [reporting help page](https://help.fiverr.com/hc/en-us/articles/9596156809105-Reporting-content-or-behavior-on-Fiverr) notes that you report from your Inbox, one message at a time. We chose "The user asked for payment or wanted to communicate outside of Fiverr" and ticked the box to block the user.
 
-*Fiverr's report dialog. The report is anonymous, and the next screen lets you block the user.*
+*Fiverr's report dialog. The report is anonymous, and the next screen lets you block the user. A detail; open it for the full page.*
 
 ### The pages and files
 
@@ -553,9 +559,11 @@ We still answer every real enquiry on Fiverr, through Fiverr, and most buyers ar
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffiverr-fake-order-scam&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Ffiverr-fake-order-scam-16x9.png&description=The%20Fiverr%20fake%20order%20scam%3A%20a%20case%20study%20of%20the%20files%2C%20pages%20and%20card%20form)
 - [Share by email](mailto:?subject=The%20Fiverr%20fake%20order%20scam%3A%20a%20case%20study%20of%20the%20files%2C%20pages%20and%20card%20form&body=Seven%20new%20Fiverr%20accounts%20claimed%20an%20order%20and%20sent%20.html%20and%20PDF%20files.%20We%20read%20the%20code%3A%20fake%20Fiverr%20pages%20ending%20at%20a%20bank%20card%20form%2C%20and%20where%20to%20report%20it.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Ffiverr-fake-order-scam)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -595,11 +603,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
 
 ### [Software Development](https://ndcompany.in/services/software-development)
 
@@ -611,7 +631,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -651,7 +671,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -666,7 +694,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Phishing, Payment fraud",
       "genre": "News",
       "wordCount": 4882,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

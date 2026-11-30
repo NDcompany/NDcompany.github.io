@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/optimize-content-for-llms-16x9.png"
 
 Optimizing for AI answers is still SEO. What each company states about its crawlers, and how a small business should set up robots.txt, content and measurement.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 30 October 2026 Updated 6 November 2026 12 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 30 October 2026
+
+Updated 6 November 2026
+
+12 min read
+
+![Illustration of a person with a question mark above their head looking at a computer screen linked to two documents](https://ndcompany.in/assets/optimize-content-for-llms-Cez20TAL.svg)
 
 To optimize content for LLMs, do what you would do for search, then check three things the AI products add. Make sure the search crawler behind each product can fetch your pages, answer the question near the top of the page in text that sits in the HTML, and say something other pages don't, under a named author and with real dates. Google states that [optimizing for generative AI search is still SEO](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). Nobody outside these companies knows exactly how an answer picks its sources, so this guide sticks to what each one says in its own documentation.
 
@@ -166,9 +174,11 @@ If you'd like a second pair of eyes on any of this, our [SEO services](https://n
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Foptimize-content-for-llms&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Foptimize-content-for-llms-16x9.png&description=How%20do%20you%20optimize%20content%20for%20LLMs%3F)
 - [Share by email](mailto:?subject=How%20do%20you%20optimize%20content%20for%20LLMs%3F&body=What%20Google%2C%20OpenAI%2C%20Anthropic%20and%20Perplexity%20say%20about%20their%20crawlers%2C%20robots.txt%2C%20llms.txt%20and%20content%2C%20and%20how%20to%20check%20your%20own%20site%20for%20AI%20search.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Foptimize-content-for-llms)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -186,7 +196,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -208,11 +218,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Notion logo](https://ndcompany.in/assets/brands/notion.svg)
+
+![Grammarly logo](https://ndcompany.in/assets/brands/grammarly.svg)
 
 ### [Content Creation](https://ndcompany.in/services/content-creation)
 
@@ -224,7 +246,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -264,7 +286,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -279,7 +309,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "AI search, Technical SEO, Google Search Console",
       "genre": "Guide",
       "wordCount": 2711,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

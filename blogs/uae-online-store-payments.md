@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/uae-online-store-payments-16x9.png"
 
 Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 25 November 2026 13 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 25 November 2026
+
+13 min read
+
+![Illustration of a card machine with a bank card in its slot and the dirham sign on its screen, beside a licence with a gold seal and a stack of gold coins showing the dirham sign](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='224'%20y='264'%20width='320'%20height='440'%20rx='16'%20fill='%23dfdfe0'/%3e%3crect%20x='210'%20y='250'%20width='320'%20height='440'%20rx='16'%20fill='%23ffffff'/%3e%3crect%20x='244'%20y='286'%20width='180'%20height='26'%20rx='10'%20fill='%23333446'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='244'%20y='342'%20width='250'%20height='14'%20rx='7'/%3e%3crect%20x='244'%20y='372'%20width='220'%20height='14'%20rx='7'/%3e%3crect%20x='244'%20y='402'%20width='240'%20height='14'%20rx='7'/%3e%3crect%20x='244'%20y='432'%20width='180'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='244'%20y='490'%20width='110'%20height='14'%20rx='7'%20fill='%233f3d56'/%3e%3cpath%20d='M412%20636l-16%2074%2032-18%2024%2026%208-66z'%20fill='%23b8893a'/%3e%3cpath%20d='M468%20636l16%2074-32-18-24%2026-8-66z'%20fill='%23b8893a'/%3e%3ccircle%20cx='440'%20cy='600'%20r='56'%20fill='%23d4a84b'/%3e%3ccircle%20cx='440'%20cy='600'%20r='40'%20fill='%23b8893a'/%3e%3cpath%20d='M418%20602l16%2016%2030-34'%20fill='none'%20stroke='%23ffffff'%20stroke-width='12'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3crect%20x='700'%20y='150'%20width='220'%20height='150'%20rx='16'%20fill='%23333446'/%3e%3crect%20x='726'%20y='182'%20width='48'%20height='38'%20rx='7'%20fill='%23d4a84b'/%3e%3crect%20x='650'%20y='262'%20width='320'%20height='550'%20rx='44'%20fill='%233f3d56'/%3e%3crect%20x='690'%20y='310'%20width='240'%20height='150'%20rx='14'%20fill='%23ffffff'/%3e%3cg%20transform='translate(750%20385)%20scale(.5)'%20fill='%23090814'%3e%3cpath%20d='M-34-60h24a60%2060%200%200%201%200%20120h-24zM-16-42v84h6a42%2042%200%200%200%200-84z'%20fill-rule='evenodd'/%3e%3crect%20x='-62'%20y='-24'%20width='124'%20height='12'%20rx='4'/%3e%3crect%20x='-62'%20y='10'%20width='124'%20height='12'%20rx='4'/%3e%3c/g%3e%3crect%20x='800'%20y='366'%20width='100'%20height='20'%20rx='10'%20fill='%23333446'/%3e%3crect%20x='800'%20y='398'%20width='70'%20height='14'%20rx='7'%20fill='%23cccccc'/%3e%3cg%20fill='%23d6d6e3'%3e%3crect%20x='700'%20y='500'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='780'%20y='500'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='860'%20y='500'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='700'%20y='562'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='780'%20y='562'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='860'%20y='562'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='700'%20y='624'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='780'%20y='624'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='860'%20y='624'%20width='60'%20height='44'%20rx='12'/%3e%3c/g%3e%3crect%20x='700'%20y='690'%20width='220'%20height='56'%20rx='16'%20fill='%23d4a84b'/%3e%3cpath%20d='M786%20718l16%2016%2034-34'%20fill='none'%20stroke='%23ffffff'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20fill='%23b8893a'%3e%3crect%20x='1100'%20y='778'%20width='210'%20height='34'%20rx='17'/%3e%3crect%20x='1110'%20y='742'%20width='210'%20height='34'%20rx='17'/%3e%3crect%20x='1096'%20y='706'%20width='210'%20height='34'%20rx='17'/%3e%3crect%20x='1106'%20y='670'%20width='210'%20height='34'%20rx='17'/%3e%3c/g%3e%3cg%20fill='%23d4a84b'%3e%3crect%20x='1100'%20y='778'%20width='210'%20height='26'%20rx='13'/%3e%3crect%20x='1110'%20y='742'%20width='210'%20height='26'%20rx='13'/%3e%3crect%20x='1096'%20y='706'%20width='210'%20height='26'%20rx='13'/%3e%3crect%20x='1106'%20y='670'%20width='210'%20height='26'%20rx='13'/%3e%3c/g%3e%3ccircle%20cx='1400'%20cy='682'%20r='130'%20fill='%23b8893a'/%3e%3ccircle%20cx='1400'%20cy='682'%20r='108'%20fill='%23d4a84b'/%3e%3cg%20transform='translate(1400%20682)%20scale(1.1)'%20fill='%23ffffff'%3e%3cpath%20d='M-34-60h24a60%2060%200%200%201%200%20120h-24zM-16-42v84h6a42%2042%200%200%200%200-84z'%20fill-rule='evenodd'/%3e%3crect%20x='-62'%20y='-24'%20width='124'%20height='12'%20rx='4'/%3e%3crect%20x='-62'%20y='10'%20width='124'%20height='12'%20rx='4'/%3e%3c/g%3e%3c/svg%3e)
 
 To take card payments on a UAE online store you almost always need a UAE trade licence or freelancer permit first. Shopify Payments now works in the UAE, and it, Stripe, Telr and Amazon Payment Services all ask for one before they pay you. The only route we found that starts without a licence is a Ziina Professional account, which needs an Emirates ID and is capped at AED 50,000 received a month, and its Shopify connection asks for a verified account. Separately from what any gateway accepts, the UAE government portal says online sellers need a licence that includes e-commerce activity. We read the pages of ten payment providers (two refused our requests), Shopify's help centre and the UAE government sites on 16 November 2026.
 
@@ -155,9 +161,11 @@ We do not set up companies or give legal or tax advice, so the licence and VAT s
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fuae-online-store-payments&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fuae-online-store-payments-16x9.png&description=How%20to%20take%20card%20payments%20on%20a%20UAE%20online%20store%2C%20with%20or%20without%20a%20trade%20licence)
 - [Share by email](mailto:?subject=How%20to%20take%20card%20payments%20on%20a%20UAE%20online%20store%2C%20with%20or%20without%20a%20trade%20licence&body=Which%20payment%20gateways%20accept%20UAE%20online%20stores%2C%20what%20licence%20each%20asks%20for%2C%20Apple%20Pay%20and%20mada%20for%20GCC%20buyers%2C%20VAT%20and%20the%20new%20dirham%20symbol.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fuae-online-store-payments)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -197,11 +205,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
 
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
@@ -213,7 +233,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -253,7 +273,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -268,7 +296,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Online payments, Website costs",
       "genre": "Guide",
       "wordCount": 2831,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

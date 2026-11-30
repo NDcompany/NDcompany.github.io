@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/hire-wordpress-developer-india-16x9.png
 
 We read the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 7 November 2026 11 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 7 November 2026
+
+11 min read
+
+![Illustration of a man pointing at a board of 30 agency cards, each with three marks filled in where the agency publishes an hourly rate, says the client owns the code and mentions an NDA](https://ndcompany.in/assets/hire-wordpress-developer-india-CvzO-JXf.svg)
 
 To hire a WordPress developer in India, you mostly need to settle things the agencies' own websites leave unsaid: who owns the code, whose name the hosting and licences are in, and what support you get after launch. On 7 November 2026 we read the websites of 30 Indian web development agencies listed on Semrush's agency directory. 22 offer WordPress, only 4 publish an hourly developer rate, and only 8 say that you own the code or site once you have paid. The other 20 say nothing about ownership at all.
 
@@ -151,9 +157,11 @@ We are a brand and growth agency in Kolkata. Our [website design and development
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fhire-wordpress-developer-india&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fhire-wordpress-developer-india-16x9.png&description=Hire%20a%20WordPress%20developer%20in%20India%3A%20what%2030%20agency%20websites%20show)
 - [Share by email](mailto:?subject=Hire%20a%20WordPress%20developer%20in%20India%3A%20what%2030%20agency%20websites%20show&body=We%20read%2030%20Indian%20agency%20websites%3A%2022%20offer%20WordPress%2C%204%20publish%20an%20hourly%20rate%2C%208%20say%20you%20own%20the%20code.%20What%20to%20ask%20and%20put%20in%20writing%20before%20you%20hire.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fhire-wordpress-developer-india)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -193,11 +201,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
 
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
@@ -209,7 +229,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -249,7 +269,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -264,7 +292,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, Website costs, Website planning",
       "genre": "Guide",
       "wordCount": 2328,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

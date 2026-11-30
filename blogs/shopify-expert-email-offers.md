@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/shopify-expert-email-offers-16x9.png"
 
 New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 25 November 2026 12 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 25 November 2026
+
+12 min read
+
+![Illustration of an open envelope with a letter and a yellow warning sign, more envelopes flying in, and a shield with a check mark](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3cg%20transform='translate(960%20130)%20rotate(-12)'%3e%3crect%20width='170'%20height='112'%20rx='12'%20fill='%23d6d6e3'/%3e%3cpath%20d='M0%2012a12%2012%200%200%201%2012-12h146a12%2012%200%200%201%2012%2012l-85%2062z'%20fill='%233f3d56'/%3e%3c/g%3e%3cg%20transform='translate(1180%20210)%20rotate(10)'%3e%3crect%20width='170'%20height='112'%20rx='12'%20fill='%23d6d6e3'/%3e%3cpath%20d='M0%2012a12%2012%200%200%201%2012-12h146a12%2012%200%200%201%2012%2012l-85%2062z'%20fill='%233f3d56'/%3e%3c/g%3e%3cg%20transform='translate(1000%20330)%20rotate(-4)'%3e%3crect%20width='150'%20height='100'%20rx='12'%20fill='%23d6d6e3'/%3e%3cpath%20d='M0%2012a12%2012%200%200%201%2012-12h126a12%2012%200%200%201%2012%2012l-75%2055z'%20fill='%233f3d56'/%3e%3c/g%3e%3cpath%20d='M236%20340L550%20130%20864%20340z'%20fill='%233f3d56'/%3e%3crect%20x='300'%20y='190'%20width='500'%20height='380'%20rx='14'%20fill='%23ffffff'/%3e%3crect%20x='340'%20y='228'%20width='260'%20height='24'%20rx='12'%20fill='%23333446'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='340'%20y='272'%20width='400'%20height='14'%20rx='7'/%3e%3crect%20x='340'%20y='300'%20width='360'%20height='14'%20rx='7'/%3e%3crect%20x='340'%20y='328'%20width='380'%20height='14'%20rx='7'/%3e%3crect%20x='340'%20y='356'%20width='300'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='230'%20y='330'%20width='640'%20height='390'%20rx='22'%20fill='%233f3d56'/%3e%3cpath%20d='M234%20346l300%20230c10%208%2022%208%2032%200l300-230v350a20%2020%200%200%201-20%2020H254a20%2020%200%200%201-20-20z'%20fill='%23333446'/%3e%3cpath%20d='M234%20700l250-190M866%20700L616%20510'%20stroke='%233f3d56'%20stroke-width='10'%20fill='none'/%3e%3cpath%20d='M820%20530L924%20716H716z'%20fill='%23f5b301'%20stroke='%23f5b301'%20stroke-width='28'%20stroke-linejoin='round'/%3e%3crect%20x='809'%20y='590'%20width='22'%20height='78'%20rx='11'%20fill='%23090814'/%3e%3ccircle%20cx='820'%20cy='696'%20r='13'%20fill='%23090814'/%3e%3cpath%20d='M1340%20430l140%2050v120c0%20100-70%20160-140%20200-70-40-140-100-140-200V480z'%20fill='%23333446'/%3e%3cpath%20d='M1282%20612l42%2042%2080-92'%20fill='none'%20stroke='%23ffffff'%20stroke-width='28'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e)
 
 Treat it as unverified until you have checked it, and never reply with your login. Shopify says it never asks for sensitive information such as passwords by email, and its real emails come from shopify.com addresses, never Gmail. A real Shopify Partner can be found in Shopify's own Partner Directory and will ask for access through a collaborator request that you approve, with only the permissions the job needs. Nobody needs your password, an upfront fee to a stranger or a "code" you must buy before your store can sell. We read Shopify's help centre, the regulators' pages in five countries and nine Shopify Community threads from store owners who got these messages, on 16 November 2026.
 
@@ -163,9 +169,11 @@ We are a brand and growth agency in Kolkata, India, and we work with store owner
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fshopify-expert-email-offers&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fshopify-expert-email-offers-16x9.png&description=Got%20an%20email%20from%20a%20%22Shopify%20expert%22%3F%20How%20to%20check%20it%20before%20you%20reply)
 - [Share by email](mailto:?subject=Got%20an%20email%20from%20a%20%22Shopify%20expert%22%3F%20How%20to%20check%20it%20before%20you%20reply&body=Cold%20emails%20offering%20to%20fix%20your%20Shopify%20store%3F%20How%20to%20check%20a%20real%20Shopify%20Partner%2C%20give%20safe%20collaborator%20access%2C%20and%20what%20to%20do%20if%20you%20already%20paid.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fshopify-expert-email-offers)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -205,11 +213,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
 
 Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
 
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
@@ -221,7 +241,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -261,7 +281,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -276,7 +304,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Phishing, Working with an agency, Payment fraud",
       "genre": "Guide",
       "wordCount": 2712,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

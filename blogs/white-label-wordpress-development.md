@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/white-label-wordpress-development-16x9.
 
 What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 25 November 2026 14 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 25 November 2026
+
+14 min read
+
+![Illustration of a monitor showing a website with a blue top bar, a banner and three cards, a plain draft window behind it, and a blank label tied to its corner](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cg%20transform='translate(-60%200)'%3e%3cpath%20d='M180%20812c-6-90%2010-160%2040-210%206%2070-8%20150-30%20210z'%20fill='%23333446'/%3e%3cpath%20d='M196%20812c22-70%2060-112%20108-130-30%2052-58%2098-96%20130z'%20fill='%233f3d56'/%3e%3cpath%20d='M168%20812c-30-60-70-92-120-104%2026%2046%2062%2082%20108%20104z'%20fill='%23d6d6e3'/%3e%3c/g%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='170'%20y='130'%20width='560'%20height='400'%20rx='18'%20fill='%23cccccc'/%3e%3crect%20x='184'%20y='144'%20width='532'%20height='372'%20rx='10'%20fill='%23f2f2f2'/%3e%3crect%20x='184'%20y='144'%20width='532'%20height='44'%20fill='%23dfdfe0'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='212'%20y='214'%20width='190'%20height='110'%20rx='10'/%3e%3crect%20x='212'%20y='340'%20width='150'%20height='14'%20rx='7'/%3e%3crect%20x='212'%20y='366'%20width='110'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='400'%20y='230'%20width='760'%20height='520'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='418'%20y='248'%20width='724'%20height='484'%20rx='10'%20fill='%23ffffff'/%3e%3crect%20x='418'%20y='248'%20width='724'%20height='60'%20fill='%2321759b'/%3e%3ccircle%20cx='456'%20cy='278'%20r='16'%20fill='%23ffffff'/%3e%3cg%20fill='%23ffffff'%3e%3crect%20x='900'%20y='272'%20width='50'%20height='12'%20rx='6'/%3e%3crect%20x='970'%20y='272'%20width='50'%20height='12'%20rx='6'/%3e%3crect%20x='1040'%20y='272'%20width='50'%20height='12'%20rx='6'/%3e%3c/g%3e%3crect%20x='446'%20y='330'%20width='668'%20height='180'%20rx='14'%20fill='%23333446'/%3e%3crect%20x='486'%20y='374'%20width='300'%20height='22'%20rx='11'%20fill='%23ffffff'/%3e%3crect%20x='486'%20y='410'%20width='220'%20height='14'%20rx='7'%20fill='%23d6d6e3'/%3e%3crect%20x='486'%20y='446'%20width='140'%20height='38'%20rx='19'%20fill='%2321759b'/%3e%3ccircle%20cx='1000'%20cy='420'%20r='52'%20fill='%23ffffff'/%3e%3cg%20fill='%23f2f2f2'%3e%3crect%20x='446'%20y='530'%20width='208'%20height='186'%20rx='14'/%3e%3crect%20x='676'%20y='530'%20width='208'%20height='186'%20rx='14'/%3e%3crect%20x='906'%20y='530'%20width='208'%20height='186'%20rx='14'/%3e%3c/g%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='462'%20y='546'%20width='176'%20height='86'%20rx='8'/%3e%3crect%20x='692'%20y='546'%20width='176'%20height='86'%20rx='8'/%3e%3crect%20x='922'%20y='546'%20width='176'%20height='86'%20rx='8'/%3e%3c/g%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='462'%20y='648'%20width='120'%20height='14'%20rx='7'/%3e%3crect%20x='692'%20y='648'%20width='120'%20height='14'%20rx='7'/%3e%3crect%20x='922'%20y='648'%20width='120'%20height='14'%20rx='7'/%3e%3c/g%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='462'%20y='674'%20width='90'%20height='12'%20rx='6'/%3e%3crect%20x='692'%20y='674'%20width='90'%20height='12'%20rx='6'/%3e%3crect%20x='922'%20y='674'%20width='90'%20height='12'%20rx='6'/%3e%3c/g%3e%3crect%20x='740'%20y='750'%20width='80'%20height='40'%20fill='%233f3d56'/%3e%3crect%20x='660'%20y='790'%20width='240'%20height='22'%20rx='8'%20fill='%233f3d56'/%3e%3ccircle%20cx='1150'%20cy='238'%20r='12'%20fill='%233f3d56'/%3e%3cpath%20d='M1145%20240l9-4%2078%20186-9%204z'%20fill='%233f3d56'/%3e%3cg%20transform='translate(1230%20300)%20rotate(28)'%3e%3cpath%20d='M0%2060L60%200h240a20%2020%200%200%201%2020%2020v180a20%2020%200%200%201-20%2020H60L0%20160z'%20fill='%23090814'/%3e%3cpath%20d='M16%2066L66%2016h234a4%204%200%200%201%204%204v180a4%204%200%200%201-4%204H66l-50-50z'%20fill='%23ffffff'/%3e%3ccircle%20cx='56'%20cy='110'%20r='15'%20fill='%23090814'/%3e%3c/g%3e%3c/svg%3e)
 
 White label WordPress development is when a developer builds WordPress sites that your agency sells to its clients under your agency's name. You keep the client and set the price. The partner builds on a staging site, you review it, and the site goes live on your client's hosting with no credit to the partner. It works when you agree the brief, the staging setup, who holds the hosting, domain and plugin licences, and the checks the site must pass before you put your name on it. On 16 November 2026 we read the websites of 16 providers that sell white label WordPress work to agencies. 11 publish a price, 11 mention an NDA and 10 mention a staging site, but only 2 say anything about who holds the premium plugin licences, and only 2 name WCAG, the accessibility standard.
 
@@ -228,9 +234,11 @@ Hosting and the domain go in an account your agency or your client controls, and
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fwhite-label-wordpress-development&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fwhite-label-wordpress-development-16x9.png&description=White%20label%20WordPress%20development%3A%20what%2016%20providers%20charge%20and%20how%20a%20build%20runs)
 - [Share by email](mailto:?subject=White%20label%20WordPress%20development%3A%20what%2016%20providers%20charge%20and%20how%20a%20build%20runs&body=We%20read%20the%20sites%20of%2016%20white%20label%20WordPress%20providers%3A%20what%20they%20charge%2C%20how%20staging%20works%2C%20who%20holds%20plugin%20licences%2C%20and%20what%20to%20check%20before%20you%20resell.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fwhite-label-wordpress-development)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -270,6 +278,12 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
@@ -280,7 +294,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -320,7 +334,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -335,7 +357,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, Website costs, Web accessibility",
       "genre": "Guide",
       "wordCount": 3027,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

@@ -1,23 +1,31 @@
 ---
-title: "Google November 2026 Core Update: What To Do | N&D Co."
-description: "Google's November 2026 core update ran 10 to 24 November. What Google says, what 51 pages claim, how to check a drop and what recovery offers cost."
+title: "November 2026 Core Update Is Complete: What To Do | N&D Co."
+description: "Google's November 2026 core update is complete (10 to 24 November). What Google says, what 51 pages claim, how to check a drop and what recovery costs."
 url: "https://ndcompany.in/blogs/google-core-update-november-2026"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-17T00:00:00+05:30"
-modified: "2026-11-24T00:00:00+05:30"
+modified: "2026-11-30T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/google-core-update-november-2026-16x9.png"
 ---
 
 [SEO](https://ndcompany.in/blogs/topic/seo) · News
 
-# Google's November 2026 core update: what is happening and what to do
+# Google's November 2026 core update is complete: what to do now
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 17 November 2026 Updated 24 November 2026 19 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
-Google's November 2026 core update started on 10 November 2026, and Google marked the rollout complete on 24 November, about two weeks later. It applies to every country and language. Google has given no advice specific to it and has not said what it changes. For most sites the right move now is still to do nothing drastic: wait one more full week, then compare 25 November to 1 December with the week before 10 November in Search Console. We wrote this on 17 November, day 7 of the rollout, and added Google's completion notice on 24 November.
+Published 17 November 2026
+
+Updated 30 November 2026
+
+19 min read
+
+![Illustration of a monitor showing a rankings line that wobbles inside a shaded update window and then settles, beside a results list where one row moved up and one moved down, with a person looking at it](https://ndcompany.in/assets/google-core-update-november-2026-CHEKaShJ.svg)
+
+Google's November 2026 core update is complete. It started on 10 November 2026, and Google marked the rollout complete on 24 November, about two weeks later. It applies to every country and language. Google has given no advice specific to it and has not said what it changes. For most sites the right move now is still to do nothing drastic: wait one more full week, then compare 25 November to 1 December with the week before 10 November in Search Console. We wrote this on 17 November, day 7 of the rollout, and added Google's completion notice on 24 November.
 
 Key takeaways
 
@@ -102,7 +110,7 @@ You cannot tell yet, and a drop on or after 10 November is not enough to blame t
 2. Set the date range to the last 16 months. If the same dip appears every year at this time, it is seasonal. Compare with the same weeks last year too, because the wait overlaps Black Friday.
 3. Wait for the rollout to be marked complete, then at least a full week. Compare that week with the week before 10 November.
 4. Use Compare, then sort Pages and Queries by the change in clicks. Break it down by country, device and search type, because Web, Images, Video and News move separately.
-5. Read impressions, clicks and average position together. If impressions and clicks both fell, look at your content and site. If only clicks fell, look at titles, snippets and rich results.
+5. Read impressions, clicks and average position together. If impressions and clicks both fell, look at your content and site. If only clicks fell, look at titles, snippets and rich results. Our [free on-page SEO checker](https://ndcompany.in/tools/rankguru) shows a page's title, description and headings as a search engine reads them.
 6. Judge the size of the move. Google's own examples treat a page falling from position 2 to 4 as small, and one falling from 4 to 29 as worth a deeper look.
 
 ### What did our own Search Console show?
@@ -267,20 +275,22 @@ We are an agency based in India that works with clients abroad. If you want a se
 
 ## Share this post
 
-- [Share on X](https://twitter.com/intent/tweet?text=Google%27s%20November%202026%20core%20update%3A%20what%20is%20happening%20and%20what%20to%20do&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026&via=NDCoofficial)
+- [Share on X](https://twitter.com/intent/tweet?text=Google%27s%20November%202026%20core%20update%20is%20complete%3A%20what%20to%20do%20now&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026&via=NDCoofficial)
 - [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
 - [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
-- [Share on WhatsApp](https://wa.me/?text=Google%27s%20November%202026%20core%20update%3A%20what%20is%20happening%20and%20what%20to%20do%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
-- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026&text=Google%27s%20November%202026%20core%20update%3A%20what%20is%20happening%20and%20what%20to%20do)
-- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026&title=Google%27s%20November%202026%20core%20update%3A%20what%20is%20happening%20and%20what%20to%20do)
-- [Share on Threads](https://www.threads.net/intent/post?text=Google%27s%20November%202026%20core%20update%3A%20what%20is%20happening%20and%20what%20to%20do%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
-- [Share on Bluesky](https://bsky.app/intent/compose?text=Google%27s%20November%202026%20core%20update%3A%20what%20is%20happening%20and%20what%20to%20do%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
-- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fgoogle-core-update-november-2026-16x9.png&description=Google%27s%20November%202026%20core%20update%3A%20what%20is%20happening%20and%20what%20to%20do)
-- [Share by email](mailto:?subject=Google%27s%20November%202026%20core%20update%3A%20what%20is%20happening%20and%20what%20to%20do&body=Google%27s%20November%202026%20core%20update%20ran%2010%20to%2024%20November.%20What%20Google%20says%2C%20what%2051%20pages%20claim%2C%20how%20to%20check%20a%20drop%20and%20what%20recovery%20offers%20cost.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
+- [Share on WhatsApp](https://wa.me/?text=Google%27s%20November%202026%20core%20update%20is%20complete%3A%20what%20to%20do%20now%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026&text=Google%27s%20November%202026%20core%20update%20is%20complete%3A%20what%20to%20do%20now)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026&title=Google%27s%20November%202026%20core%20update%20is%20complete%3A%20what%20to%20do%20now)
+- [Share on Threads](https://www.threads.net/intent/post?text=Google%27s%20November%202026%20core%20update%20is%20complete%3A%20what%20to%20do%20now%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
+- [Share on Bluesky](https://bsky.app/intent/compose?text=Google%27s%20November%202026%20core%20update%20is%20complete%3A%20what%20to%20do%20now%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
+- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fgoogle-core-update-november-2026-16x9.png&description=Google%27s%20November%202026%20core%20update%20is%20complete%3A%20what%20to%20do%20now)
+- [Share by email](mailto:?subject=Google%27s%20November%202026%20core%20update%20is%20complete%3A%20what%20to%20do%20now&body=Google%27s%20November%202026%20core%20update%20is%20complete%20(10%20to%2024%20November).%20What%20Google%20says%2C%20what%2051%20pages%20claim%2C%20how%20to%20check%20a%20drop%20and%20what%20recovery%20costs.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fgoogle-core-update-november-2026)
+
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -320,11 +330,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
 
 ### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 
@@ -336,7 +358,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -347,8 +369,8 @@ Send a few lines about your business and what you are trying to fix. We will rep
     {
       "@type": "BlogPosting",
       "@id": "https://ndcompany.in/blogs/google-core-update-november-2026#article",
-      "headline": "Google's November 2026 core update: what is happening and what to do",
-      "description": "Google's November 2026 core update ran 10 to 24 November. What Google says, what 51 pages claim, how to check a drop and what recovery offers cost.",
+      "headline": "Google's November 2026 core update is complete: what to do now",
+      "description": "Google's November 2026 core update is complete (10 to 24 November). What Google says, what 51 pages claim, how to check a drop and what recovery costs.",
       "image": [
         {
           "@type": "ImageObject",
@@ -370,13 +392,21 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-17T00:00:00+05:30",
-      "dateModified": "2026-11-24T00:00:00+05:30",
+      "dateModified": "2026-11-30T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -390,15 +420,22 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Google Search Console, SEO audits",
       "genre": "News",
-      "wordCount": 4155,
-      "inLanguage": "en-IN"
+      "wordCount": 4176,
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",
       "@id": "https://ndcompany.in/blogs/google-core-update-november-2026#webpage",
       "url": "https://ndcompany.in/blogs/google-core-update-november-2026",
-      "name": "Google November 2026 Core Update: What To Do | N&D Co.",
-      "description": "Google's November 2026 core update ran 10 to 24 November. What Google says, what 51 pages claim, how to check a drop and what recovery offers cost.",
+      "name": "November 2026 Core Update Is Complete: What To Do | N&D Co.",
+      "description": "Google's November 2026 core update is complete (10 to 24 November). What Google says, what 51 pages claim, how to check a drop and what recovery costs.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

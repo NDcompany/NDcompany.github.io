@@ -20,6 +20,19 @@ Wij ontwerpen huisstijlen voor ondernemers in Nederland, op afstand vanuit Kolka
 
 Een huisstijl laten maken kost bij ons € 449 voor een logo, kleuren, lettertypen en een korte stijlgids, € 899 met een volledig huisstijlhandboek, visitekaartjes, briefpapier, e-mailhandtekening en templates, en vanaf € 1.799 voor submerken, verpakkingen of een rebranding.
 
+## Hoe kies je een bureau voor je huisstijl?
+
+Een huisstijl gaat jaren mee en wordt ook door anderen toegepast: je drukker, je webbouwer en je medewerkers. Vraag daarom vooraf goed na wat je precies krijgt.
+
+- Wat staat er in het huisstijlhandboek? Vraag in elk geval naar het gebruik van het logo, de kleurcodes voor drukwerk en scherm (CMYK, RGB en HEX), de lettertypen en voorbeelden van toepassingen.
+- Welke toepassingen zijn inbegrepen, zoals visitekaartjes, briefpapier, een e-mailhandtekening en templates voor sociale media, en welke worden apart berekend?
+- Welke lettertypen worden gebruikt, en mag je ze zakelijk gebruiken? Sommige lettertypen mag je gratis zakelijk gebruiken; voor andere heb je een betaalde licentie nodig. Vraag wie die licentie koopt en op wiens naam.
+- Hoeveel correctierondes zijn bij de prijs inbegrepen?
+- Welke bestandsformaten krijg je, en kun je de templates zelf aanpassen?
+- Wie wordt eigenaar van de huisstijl, en vanaf wanneer? Bij ons worden de in je offerte genoemde eindproducten jouw eigendom zodra je volledig hebt betaald.
+
+Wat elk pakket bij ons bevat, staat hieronder bij Pakketten en prijzen. Wil je eerst alleen een logo, dan is een logo laten ontwerpen een kleinere eerste stap.
+
 ## Pakketten en prijzen
 
 Startprijzen in euro. Je definitieve prijs staat in een schriftelijke offerte voordat we beginnen.

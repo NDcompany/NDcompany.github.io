@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/shopify-development-india-16x9.png"
 
 What do Shopify partners in India charge? We read 160 profiles in Shopify's Partner Directory and compared starting prices, tiers, reviews and experience for India-based and US-based partners.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 7 November 2026 11 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 7 November 2026
+
+11 min read
+
+![Illustration of a man in front of a large screen showing a dot chart of Shopify partners' starting prices for a store build, US partners in one row and India-based partners in another](https://ndcompany.in/assets/shopify-development-india-sM0URY-B.svg)
 
 Shopify development in India costs about half of what the same work costs from a US partner, going by the prices partners publish themselves. On 7 November 2026 we read 160 profiles in Shopify's own Partner Directory and sorted each partner by where it is based. The 30 based in India publish a median "starting at" price of $500 for a store build or redesign, against $1,150 for the 58 based in the US. Theme customization is the exception: $100 in both countries. This post is part of our wider guide to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india).
 
@@ -168,9 +174,11 @@ We are a brand and growth agency in Kolkata. Our [ecommerce solutions](https://n
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fshopify-development-india&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fshopify-development-india-16x9.png&description=Shopify%20development%20in%20India%3A%20what%20partners%20charge%2C%20from%20Shopify%27s%20own%20directory)
 - [Share by email](mailto:?subject=Shopify%20development%20in%20India%3A%20what%20partners%20charge%2C%20from%20Shopify%27s%20own%20directory&body=We%20read%20160%20Shopify%20Partner%20Directory%20profiles%3A%20India-based%20partners%20start%20a%20store%20build%20at%20a%20median%20%24500%2C%20US-based%20ones%20at%20%241%2C150.%20Prices%2C%20tiers%2C%20tips.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fshopify-development-india)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -210,11 +218,23 @@ Read the post
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
 
 Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
 
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
@@ -226,7 +246,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -266,7 +286,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -281,7 +309,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, Website costs, Website planning",
       "genre": "Guide",
       "wordCount": 2322,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

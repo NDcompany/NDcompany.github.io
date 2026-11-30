@@ -15,7 +15,13 @@ image: "https://ndcompany.in/assets/blog/play-store-app-store-requirements-16x9.
 
 Developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 31 October 2026 12 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 31 October 2026
+
+12 min read
+
+![Illustration of a person standing beside a large phone showing an app screen](https://ndcompany.in/assets/play-store-app-store-requirements-DY3u9oJ8.svg)
 
 To publish a business app you need a developer account on each store: Google Play charges US$25 once, and the Apple Developer Program charges US$99 for each membership year. Both stores then want the same set of things before a review: a build made with their current tools, a privacy policy page, a statement of what data the app collects, and a way to delete an account if the app has sign-up. Apple also checks the app against its written guidelines, and a business app that is only a website in a frame can be refused. Each requirement below is as Google and Apple state it on 31 October 2026.
 
@@ -167,9 +173,11 @@ Rules change, so check Google's and Apple's pages again before you rely on any d
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fplay-store-app-store-requirements-16x9.png&description=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F)
 - [Share by email](mailto:?subject=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F&body=What%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3A%20developer%20accounts%2C%20D-U-N-S%2C%2012-tester%20closed%20testing%2C%20privacy%20forms%20and%20review%20times.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -209,11 +217,23 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Expo logo](https://ndcompany.in/assets/brands/expo.svg)
+
+![Firebase logo](https://ndcompany.in/assets/brands/firebase.svg)
+
+![Android logo](https://ndcompany.in/assets/brands/android.svg)
+
 ### [Mobile App Development](https://ndcompany.in/services/mobile-app-development)
 
 Android and iOS apps for restaurants, shops and other businesses, built once and published on both stores.
 
 Learn more
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
 
 ### [Software Development](https://ndcompany.in/services/software-development)
 
@@ -225,7 +245,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -265,7 +285,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -280,7 +308,14 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "keywords": "Working with an agency, App stores",
       "genre": "Guide",
       "wordCount": 2595,
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",

@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/how-long-does-seo-take"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-26T00:00:00+05:30"
-modified: "2026-11-26T00:00:00+05:30"
+modified: "2026-11-30T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/how-long-does-seo-take-16x9.png"
 ---
 
@@ -15,7 +15,15 @@ image: "https://ndcompany.in/assets/blog/how-long-does-seo-take-16x9.png"
 
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder Published 26 November 2026 8 min read
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 26 November 2026
+
+Updated 30 November 2026
+
+9 min read
+
+![Illustration of a search results page with one green result and an arrow pointing up toward the top, beside an hourglass and a small sprout](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cg%20transform='translate(-60%200)'%3e%3cpath%20d='M180%20812c-6-90%2010-160%2040-210%206%2070-8%20150-30%20210z'%20fill='%23333446'/%3e%3cpath%20d='M196%20812c22-70%2060-112%20108-130-30%2052-58%2098-96%20130z'%20fill='%233f3d56'/%3e%3cpath%20d='M168%20812c-30-60-70-92-120-104%2026%2046%2062%2082%20108%20104z'%20fill='%23d6d6e3'/%3e%3c/g%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='180'%20y='150'%20width='820'%20height='590'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='200'%20y='170'%20width='780'%20height='550'%20rx='10'%20fill='%23ffffff'/%3e%3crect%20x='200'%20y='170'%20width='780'%20height='46'%20fill='%23f2f2f2'/%3e%3ccircle%20cx='226'%20cy='193'%20r='7'%20fill='%23cccccc'/%3e%3ccircle%20cx='250'%20cy='193'%20r='7'%20fill='%23cccccc'/%3e%3ccircle%20cx='274'%20cy='193'%20r='7'%20fill='%23cccccc'/%3e%3crect%20x='240'%20y='246'%20width='700'%20height='72'%20rx='36'%20fill='%23e6e6e6'/%3e%3crect%20x='290'%20y='274'%20width='300'%20height='16'%20rx='8'%20fill='%23cccccc'/%3e%3cpath%20d='M866%20278a22%2022%200%201%200%2044%200a22%2022%200%201%200-44%200zM876%20278a12%2012%200%201%200%2024%200a12%2012%200%201%200-24%200z'%20fill='%23333446'%20fill-rule='evenodd'/%3e%3cpath%20d='M898%20300l8-8%2022%2022-8%208z'%20fill='%23333446'/%3e%3cg%20fill='%23cccccc'%3e%3ccircle%20cx='262'%20cy='386'%20r='20'/%3e%3ccircle%20cx='262'%20cy='476'%20r='20'/%3e%3ccircle%20cx='262'%20cy='656'%20r='20'/%3e%3c/g%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='300'%20y='368'%20width='380'%20height='18'%20rx='9'/%3e%3crect%20x='300'%20y='458'%20width='340'%20height='18'%20rx='9'/%3e%3crect%20x='300'%20y='638'%20width='360'%20height='18'%20rx='9'/%3e%3c/g%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='300'%20y='396'%20width='240'%20height='12'%20rx='6'/%3e%3crect%20x='300'%20y='486'%20width='260'%20height='12'%20rx='6'/%3e%3crect%20x='300'%20y='666'%20width='220'%20height='12'%20rx='6'/%3e%3c/g%3e%3crect%20x='226'%20y='526'%20width='640'%20height='88'%20rx='16'%20fill='%233fa66b'/%3e%3ccircle%20cx='262'%20cy='570'%20r='20'%20fill='%23ffffff'/%3e%3crect%20x='300'%20y='548'%20width='380'%20height='18'%20rx='9'%20fill='%23ffffff'/%3e%3crect%20x='300'%20y='576'%20width='250'%20height='12'%20rx='6'%20fill='%23ffffff'/%3e%3crect%20x='906'%20y='420'%20width='20'%20height='190'%20rx='10'%20fill='%233fa66b'/%3e%3cpath%20d='M878%20436l38-56%2038%2056z'%20fill='%233fa66b'/%3e%3crect%20x='1120'%20y='252'%20width='300'%20height='34'%20rx='12'%20fill='%233f3d56'/%3e%3crect%20x='1120'%20y='778'%20width='300'%20height='34'%20rx='12'%20fill='%233f3d56'/%3e%3crect%20x='1136'%20y='286'%20width='16'%20height='492'%20fill='%233f3d56'/%3e%3crect%20x='1388'%20y='286'%20width='16'%20height='492'%20fill='%233f3d56'/%3e%3cpath%20d='M1170%20286h200c0%20130-80%20160-80%20222%200%2062%2080%2092%2080%20270h-200c0-178%2080-208%2080-270%200-62-80-92-80-222z'%20fill='%23e6e6e6'/%3e%3cpath%20d='M1214%20402h112c-14%2040-42%2058-56%2066-14-8-42-26-56-66z'%20fill='%23333446'/%3e%3crect%20x='1266'%20y='468'%20width='8'%20height='230'%20fill='%23333446'/%3e%3cpath%20d='M1180%20778c20-70%2060-96%2090-100%2030%204%2070%2030%2090%20100z'%20fill='%23333446'/%3e%3crect%20x='1494'%20y='700'%20width='10'%20height='112'%20rx='5'%20fill='%233fa66b'/%3e%3cpath%20d='M1498%20740c-40%200-70-24-76-60%2040%200%2070%2024%2076%2060z'%20fill='%233fa66b'/%3e%3cpath%20d='M1500%20712c40%200%2070-28%2072-66-40%202-68%2028-72%2066z'%20fill='%233fa66b'/%3e%3c/svg%3e)
 
 SEO takes months, not weeks. Google's own guide says "some changes might take effect in a few hours, others could take several months", and that crawling a page "can take anywhere from a few days to a few weeks". A new website spends its first weeks being found and indexed before it ranks for much at all: in an Ahrefs study of a million new pages, only 1.74% reached Google's top 10 within a year. Our own site, relaunched on 23 October 2026, shows what those first weeks look like, and we publish its Search Console numbers below.
 
@@ -86,9 +94,9 @@ How long Google's recent core updates took to roll out, in days
 | March 2026 | 12.2 |
 | May 2026 | 11.9 |
 
-*Days and hours as listed by Google, converted to days. The November 2026 core update started on 10 November and was still rolling out on 15 November. Source: [Google Search Status Dashboard, ranking incident history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history).*
+*Days and hours as listed by Google, converted to days. The November 2026 core update started on 10 November and Google marked it complete on 24 November. Source: [Google Search Status Dashboard, ranking incident history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history).*
 
-Google's guidance is to "wait at least a full week after a core update completes before analyzing your site in Search Console" ([core updates guide](https://developers.google.com/search/docs/appearance/core-updates)). If you lost positions and improved the site, the same page says it can take "several months" for that to show, and that "If it's been a few months and you still haven't seen any effect, that could mean waiting until the next core update." So a fair test of SEO work spans at least one core update, and often two.
+Google's guidance is to "wait at least a full week after a core update completes before analyzing your site in Search Console" ([core updates guide](https://developers.google.com/search/docs/appearance/core-updates)). If you lost positions and improved the site, the same page says it can take "several months" for that to show, and that "If it's been a few months and you still haven't seen any effect, that could mean waiting until the next core update." So a fair test of SEO work spans at least one core update, and often two. Our guide to [Google's November 2026 core update](https://ndcompany.in/blogs/google-core-update-november-2026) shows how to check a drop in Search Console.
 
 ## What makes SEO faster?
 
@@ -142,9 +150,11 @@ Our [SEO service](https://ndcompany.in/services/seo-services) starts with an aud
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fhow-long-does-seo-take&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fhow-long-does-seo-take-16x9.png&description=How%20long%20does%20SEO%20take%3F%20What%20Google%20says%2C%20and%20our%20own%20first%20weeks)
 - [Share by email](mailto:?subject=How%20long%20does%20SEO%20take%3F%20What%20Google%20says%2C%20and%20our%20own%20first%20weeks&body=How%20long%20SEO%20takes%2C%20from%20Google%27s%20own%20documentation%2C%20an%20Ahrefs%20study%20of%20a%20million%20new%20pages%20and%20our%20relaunched%20site%27s%20first%20weeks%20in%20Search%20Console.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fhow-long-does-seo-take)
 
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 ## Keep reading
 
@@ -152,7 +162,7 @@ SEO
 
 News · 17 Nov 2026
 
-### [Google's November 2026 core update: what is happening and what to do](https://ndcompany.in/blogs/google-core-update-november-2026)
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
@@ -184,6 +194,12 @@ Read the guide
 
 If you would rather have this handled for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
@@ -194,7 +210,7 @@ Learn more
 
 Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
 
-[Get in touch](https://ndcompany.in/#contact)
+[Get started](https://ndcompany.in/#contact)
 
 ## Structured data
 
@@ -228,13 +244,21 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-26T00:00:00+05:30",
-      "dateModified": "2026-11-26T00:00:00+05:30",
+      "dateModified": "2026-11-30T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
         "jobTitle": "CEO & Founder",
-        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha"
+        "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
+        "sameAs": [
+          "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",
+          "https://github.com/OCEANOFANYTHING",
+          "https://x.com/oceanofanything",
+          "https://www.instagram.com/oceanofanything/",
+          "https://www.facebook.com/nakshatra.ranjan.saha",
+          "https://dev.to/oceanofanythingofficial"
+        ]
       },
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
@@ -248,8 +272,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Google Search Console, Technical SEO",
       "genre": "Guide",
-      "wordCount": 1868,
-      "inLanguage": "en-IN"
+      "wordCount": 1885,
+      "inLanguage": "en-IN",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".blog-post-hero h1",
+          ".svc-lead"
+        ]
+      }
     },
     {
       "@type": "WebPage",
