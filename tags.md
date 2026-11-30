@@ -188,6 +188,29 @@ Decisions to settle before anyone designs or builds your site: its one job, its 
 
 [Everything tagged Website planning](https://ndcompany.in/tags/website-planning)
 
+## Technical SEO
+
+7 posts
+
+Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
+
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  1 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  30 Nov 2026
+- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+  14 Nov 2026
+- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+  6 Nov 2026
+- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+  30 Oct 2026
+- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+  14 Nov 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  17 Nov 2026
+
+[Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
+
 ## Brand guidelines
 
 4 posts, 2 projects
@@ -252,27 +275,6 @@ Social media posts, ad creatives and posters for dishes, offers, events and memb
   Design
 
 [Everything tagged Social media creatives](https://ndcompany.in/tags/social-media-creatives)
-
-## Technical SEO
-
-6 posts
-
-Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
-
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  30 Nov 2026
-- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-  14 Nov 2026
-- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  6 Nov 2026
-- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
-  30 Oct 2026
-- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  14 Nov 2026
-- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  17 Nov 2026
-
-[Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
 
 ## Core Web Vitals
 
@@ -381,6 +383,21 @@ Fake sign-in pages, fake orders and fake client briefs built to take passwords o
 
 [Everything tagged Phishing](https://ndcompany.in/tags/phishing)
 
+## Website security
+
+3 posts
+
+Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
+
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  1 Dec 2026
+- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+  25 Nov 2026
+- [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
+  5 Nov 2026
+
+[Everything tagged Website security](https://ndcompany.in/tags/website-security)
+
 ## AI search
 
 2 posts
@@ -469,17 +486,6 @@ Fake payout, verification and checkout pages that collect card numbers and one-t
   25 Nov 2026
 - [The Fiverr fake order scam: a case study of the files, pages and card form](https://ndcompany.in/blogs/fiverr-fake-order-scam)
   11 Nov 2026
-
-## Website security
-
-2 posts
-
-Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
-
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  25 Nov 2026
-- [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
-  5 Nov 2026
 
 ## WhatsApp orders
 
@@ -644,26 +650,26 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 6,
+            "name": "Technical SEO",
+            "url": "https://ndcompany.in/tags/technical-seo"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
             "name": "Brand guidelines",
             "url": "https://ndcompany.in/tags/brand-guidelines"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "Google Search Console",
             "url": "https://ndcompany.in/tags/google-search-console"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "Social media creatives",
             "url": "https://ndcompany.in/tags/social-media-creatives"
-          },
-          {
-            "@type": "ListItem",
-            "position": 9,
-            "name": "Technical SEO",
-            "url": "https://ndcompany.in/tags/technical-seo"
           },
           {
             "@type": "ListItem",
@@ -704,56 +710,56 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 16,
+            "name": "Website security",
+            "url": "https://ndcompany.in/tags/website-security"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
             "name": "AI search",
             "url": "https://ndcompany.in/tags#ai-search"
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 18,
             "name": "App stores",
             "url": "https://ndcompany.in/tags#app-stores"
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 19,
             "name": "Blogger",
             "url": "https://ndcompany.in/tags#blogger"
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 20,
             "name": "Community platforms",
             "url": "https://ndcompany.in/tags#community-platforms"
           },
           {
             "@type": "ListItem",
-            "position": 20,
+            "position": 21,
             "name": "Document generation",
             "url": "https://ndcompany.in/tags#document-generation"
           },
           {
             "@type": "ListItem",
-            "position": 21,
+            "position": 22,
             "name": "Online advertising",
             "url": "https://ndcompany.in/tags#online-advertising"
           },
           {
             "@type": "ListItem",
-            "position": 22,
+            "position": 23,
             "name": "Online reviews",
             "url": "https://ndcompany.in/tags#online-reviews"
           },
           {
             "@type": "ListItem",
-            "position": 23,
+            "position": 24,
             "name": "Payment fraud",
             "url": "https://ndcompany.in/tags#payment-fraud"
-          },
-          {
-            "@type": "ListItem",
-            "position": 24,
-            "name": "Website security",
-            "url": "https://ndcompany.in/tags#website-security"
           },
           {
             "@type": "ListItem",

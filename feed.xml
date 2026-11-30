@@ -6,8 +6,21 @@
 <atom:link href="https://ndcompany.in/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Insights, quick tips and plain guides from N&amp;D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.</description>
 <language>en-in</language>
-<lastBuildDate>Sun, 29 Nov 2026 18:30:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 18:30:00 GMT</lastBuildDate>
 <image><url>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</url><title>N&amp;D Co. Blogs</title><link>https://ndcompany.in/blogs</link></image>
+<item>
+<title>How secure are Dutch websites? What 13,827 .nl homepages show</title>
+<link>https://ndcompany.in/blogs/dutch-website-security</link>
+<guid isPermaLink="true">https://ndcompany.in/blogs/dutch-website-security</guid>
+<pubDate>Mon, 30 Nov 2026 18:30:00 GMT</pubDate>
+<dc:creator>Nakshatra Ranjan Saha</dc:creator>
+<category>Websites</category>
+<category>Website security</category>
+<category>Technical SEO</category>
+<description>We read 13,827 .nl homepages in 2026: 91% use HTTPS, but 56% send no security headers and two thirds of Dutch WordPress sites send none. What to fix first.</description>
+<enclosure url="https://ndcompany.in/assets/pins/dutch-website-security.jpg" length="87842" type="image/jpeg"/>
+<media:content url="https://ndcompany.in/assets/pins/dutch-website-security.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+</item>
 <item>
 <title>Outsourcing content writing to India: what 21 agency websites tell a buyer</title>
 <link>https://ndcompany.in/blogs/outsource-content-writing-india</link>

@@ -5,9 +5,22 @@
 <link href="https://ndcompany.in/blogs" rel="alternate" type="text/html"/>
 <link href="https://ndcompany.in/atom.xml" rel="self" type="application/atom+xml"/>
 <id>https://ndcompany.in/blogs</id>
-<updated>2026-11-30T00:00:00+05:30</updated>
+<updated>2026-12-01T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <icon>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</icon>
+<entry>
+<title>How secure are Dutch websites? What 13,827 .nl homepages show</title>
+<link href="https://ndcompany.in/blogs/dutch-website-security" rel="alternate" type="text/html"/>
+<media:content url="https://ndcompany.in/assets/blog/dutch-website-security-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
+<id>https://ndcompany.in/blogs/dutch-website-security</id>
+<published>2026-12-01T00:00:00+05:30</published>
+<updated>2026-12-01T00:00:00+05:30</updated>
+<author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
+<category term="websites" label="Websites" scheme="https://ndcompany.in/blogs/topic/"/>
+<category term="website-security" label="Website security" scheme="https://ndcompany.in/tags/"/>
+<category term="technical-seo" label="Technical SEO" scheme="https://ndcompany.in/tags/"/>
+<summary>We read 13,827 .nl homepages in 2026: 91% use HTTPS, but 56% send no security headers and two thirds of Dutch WordPress sites send none. What to fix first.</summary>
+</entry>
 <entry>
 <title>Outsourcing content writing to India: what 21 agency websites tell a buyer</title>
 <link href="https://ndcompany.in/blogs/outsource-content-writing-india" rel="alternate" type="text/html"/>

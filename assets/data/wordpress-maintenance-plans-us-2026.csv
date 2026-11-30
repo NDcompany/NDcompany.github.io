@@ -1,0 +1,35 @@
+group,measure,value,note
+all,US sites with a published monthly maintenance plan price,316,"N&D Co. study, pages read 30 November 2026"
+WordPress plans,sites,213,"WordPress named on the priced page (126) or in the plan text near the price (87)"
+WordPress plans,cheapest plan median USD a month,99,
+WordPress plans,cheapest plan 10th percentile,39.99,
+WordPress plans,cheapest plan 25th percentile,59,
+WordPress plans,cheapest plan 75th percentile,150,
+WordPress plans,cheapest plan 90th percentile,295,
+WordPress plans,sites with 2 or more plans,136,
+WordPress plans,dearest plan median (sites with 2 or more plans),275,
+WordPress plans,cheapest plan under $50,42,
+WordPress plans,cheapest plan $50 to $99,86,
+WordPress plans,cheapest plan $100 to $199,51,
+WordPress plans,cheapest plan $200 to $499,27,
+WordPress plans,cheapest plan $500 or more,7,
+WordPress plans,mentions backups,159,share 75%
+WordPress plans,mentions security checks,131,share 62%
+WordPress plans,mentions plugin updates,115,share 54%
+WordPress plans,mentions uptime monitoring,93,share 44%
+WordPress plans,mentions speed work,58,share 27%
+WordPress plans,mentions monthly reports,50,share 23%
+WordPress plans,mentions theme updates,48,share 23%
+WordPress plans,mentions core updates,44,share 21%
+WordPress plans,mentions malware removal,25,share 12%
+WordPress plans,mentions a staging copy,23,share 11%
+other plans,sites,103,"WordPress not named on the priced page or near the price"
+other plans,cheapest plan median USD a month,100,
+other plans,cheapest plan 25th percentile,75,
+other plans,cheapest plan 75th percentile,249.99,
+other plans,sites with 2 or more plans,36,
+other plans,dearest plan median (sites with 2 or more plans),461,
+other plans,mentions backups,61,share 59%
+other plans,mentions security checks,31,share 30%
+other plans,mentions plugin updates,17,share 17%
+other plans,mentions uptime monitoring,21,share 20%

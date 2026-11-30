@@ -1,0 +1,47 @@
+section,item,count,base,share_percent,note
+sample,WordPress homepages,29005,76158,38.1,"random homepages read 28 and 29 November 2026 (N&D Co.)"
+sample,WordPress version visible,23028,29005,79.4,
+branch,7.1,15166,23028,65.9,"7 sites showing a number above 7.1 included"
+branch,7.0,1017,23028,4.4,
+branch,6.9,1191,23028,5.2,
+branch,6.8,1220,23028,5.3,
+branch,6.0 to 6.7,2649,23028,11.5,
+branch,5.x,1251,23028,5.4,
+branch,4.x or older,527,23028,2.3,
+security,on latest 7.1.5,14230,23028,61.8,
+security,on an older branch than 7.1,7855,23028,34.1,
+security,older branch but on its latest release,4295,7855,54.7,
+security,missing own branch's latest security release,4510,23028,19.6,
+security,below 6.0,1778,23028,7.7,
+php,PHP version shown,9684,29005,33.4,
+php,8.4 or newer,1933,9684,20.0,
+php,8.3,2252,9684,23.3,
+php,8.2,1688,9684,17.4,"security support ends 31 December 2026 (php.net)"
+php,8.0 or 8.1,1397,9684,14.4,
+php,7.x,2207,9684,22.8,
+php,5.x or older,207,9684,2.1,
+php,unsupported in November 2026 (8.1 or older),3811,9684,39.4,
+php,unsupported from 1 January 2027 (8.2 or older),5499,9684,56.8,
+php,unsupported PHP among sites on 7.1,1308,4827,27.1,
+php,unsupported PHP among sites on an older branch,2042,3528,57.9,
+jquery,jQuery version visible,22574,29005,77.8,
+jquery,below 3.5.0,1677,22574,7.4,
+builder,Elementor,7757,29005,26.7,
+builder,WPBakery,2539,29005,8.8,
+builder,Divi,2203,29005,7.6,
+builder,Beaver Builder,572,29005,2.0,
+builder,Avada (Fusion),392,29005,1.4,
+builder,none detected,15134,29005,52.2,
+plugin,any plugin file on the homepage,24581,29005,84.7,"median 4 plugins per site with any"
+plugin,Contact Form 7,7451,29005,25.7,
+plugin,WooCommerce,4095,29005,14.1,"plugin files or generator tag"
+plugin,Slider Revolution,3177,29005,11.0,
+market,.com,15580,,,"on 7.1 66.5%; missing release 18.6%; PHP 8.1 or older 40.1% of those showing PHP"
+market,Netherlands (.nl; separate sample),7342,,,"on 7.1 70.1%; missing release 18.9%; PHP 8.1 or older 26.6%"
+market,Australia (.au),1550,,,"on 7.1 67.6%; missing release 19.3%; PHP 8.1 or older 33.1%"
+market,UK (.uk),1485,,,"on 7.1 64.7%; missing release 18.9%; PHP 8.1 or older 33.8%"
+market,Germany (.de),1049,,,"on 7.1 63.6%; missing release 20.4%; PHP 8.1 or older 27.8%"
+market,Switzerland (.ch),832,,,"on 7.1 70.7%; missing release 14.4%; PHP 8.1 or older 31.6%"
+market,Denmark (.dk),581,,,"on 7.1 67.0%; missing release 25.2%; PHP 8.1 or older 20.6%"
+market,Italy (.it),526,,,"on 7.1 57.6%; missing release 24.6%; PHP 8.1 or older 45.2%"
+market,France (.fr),291,,,"on 7.1 62.1%; missing release 17.0%; PHP 8.1 or older 48.6%"

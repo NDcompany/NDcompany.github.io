@@ -1,0 +1,24 @@
+# US logo design sites with published package prices, read 28 November 2026 by N&D Co. (ndcompany.in); package level = counts stated after each price, site level = what a site's priced pages mention, by its cheapest package
+level,sites,price_band,count,with_concept_count,median_concepts,with_revision_count,median_revisions,unlimited_pct
+package,all,under $100,270,92,4.0,21,5,4.8
+package,all,$100 to $299,409,116,6.0,20,5.5,11.5
+package,all,$300 to $699,270,53,3,17,3,8.5
+package,all,$700 or more,157,14,4.0,5,6,3.2
+package,independent,under $100,213,56,4.0,19,5,4.2
+package,independent,$100 to $299,282,70,6.0,20,5.5,13.5
+package,independent,$300 to $699,208,38,3.0,17,3,6.7
+package,independent,$700 or more,130,12,4.0,5,6,3.8
+package,template,under $100,57,36,4.0,2,4.0,7.0
+package,template,$100 to $299,127,46,8.0,0,,7.1
+package,template,$300 to $699,62,15,2,0,,14.5
+package,template,$700 or more,27,2,6.0,0,,0.0
+
+level,sites,price_band,site_count,concepts_pct,revisions_pct,unlimited_revisions_pct,vector_pct,ownership_pct,refund_pct
+site_by_cheapest,all,under $100,133,82.0,86.5,80.5,80.5,76.7,62.4
+site_by_cheapest,all,$100 to $299,83,69.9,80.7,59.0,73.5,61.4,47.0
+site_by_cheapest,all,$300 to $699,55,76.4,80.0,43.6,78.2,49.1,21.8
+site_by_cheapest,all,$700 or more,48,35.4,47.9,20.8,66.7,39.6,12.5
+site_by_cheapest,independent,under $100,101,76.2,82.2,74.3,74.3,70.3,52.5
+site_by_cheapest,independent,$100 to $299,66,62.1,75.8,50.0,66.7,51.5,33.3
+site_by_cheapest,independent,$300 to $699,52,75.0,78.8,40.4,76.9,50.0,17.3
+site_by_cheapest,independent,$700 or more,46,32.6,45.7,17.4,65.2,37.0,10.9

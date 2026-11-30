@@ -1,0 +1,206 @@
+---
+title: "Website security: posts and guides | N&D Co."
+description: "Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong."
+url: "https://ndcompany.in/tags/website-security"
+type: "CollectionPage"
+image: "https://ndcompany.in/assets/share/tag-website-security.png"
+---
+
+Tag
+
+# Website security
+
+Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
+
+## Latest posts
+
+Websites
+
+Insight · 1 Dec 2026
+
+### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+
+Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
+
+Read the post
+
+Business
+
+Guide · 25 Nov 2026
+
+### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+
+Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+
+Read the guide
+
+Websites
+
+News · 5 Nov 2026
+
+### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
+
+A "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
+
+Read the post
+
+## Recently updated
+
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  1 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  30 Nov 2026
+- [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
+  30 Nov 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  30 Nov 2026
+- [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
+  30 Nov 2026
+
+## Trending tags
+
+- [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
+- [Logos](https://ndcompany.in/tags/logos)
+- [Website costs](https://ndcompany.in/tags/website-costs)
+- [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
+- [Website planning](https://ndcompany.in/tags/website-planning)
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
+- [Google Search Console](https://ndcompany.in/tags/google-search-console)
+- [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
+- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
+
+[All tags](https://ndcompany.in/tags)
+
+## Rather hand it over?
+
+If you would rather have the work done for you, these are the services that cover it.
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
+
+### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
+
+Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
+
+Learn more
+
+## Want this done for your business?
+
+Send a few lines about your business and what you want to fix or build. We will reply with questions or a quote.
+
+[Get in touch](https://ndcompany.in/#contact)
+
+## Structured data
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://ndcompany.in/tags/website-security#webpage",
+      "url": "https://ndcompany.in/tags/website-security",
+      "name": "Website security: posts and guides | N&D Co.",
+      "description": "Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.",
+      "isPartOf": {
+        "@id": "https://ndcompany.in/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://ndcompany.in/tags/website-security#breadcrumb"
+      },
+      "inLanguage": "en-IN",
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
+            "url": "https://ndcompany.in/blogs/dutch-website-security"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How much access should you give a developer, SEO or ads agency?",
+            "url": "https://ndcompany.in/blogs/agency-access-guide"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Quatgio email: a fake client brief that ends at a fake Google sign-in",
+            "url": "https://ndcompany.in/blogs/quatgio-scam-email"
+          }
+        ]
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://ndcompany.in/assets/share/tag-website-security.png",
+        "width": 1200,
+        "height": 675
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://ndcompany.in/blogs#blog",
+      "url": "https://ndcompany.in/blogs",
+      "name": "N&D Co. Blogs",
+      "description": "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.",
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ndcompany.in/tags/website-security#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ndcompany.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tags",
+          "item": "https://ndcompany.in/tags"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Website security"
+        }
+      ]
+    }
+  ]
+}
+```

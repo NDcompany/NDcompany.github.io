@@ -78,6 +78,8 @@ See the project
 
 ## Recently updated
 
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  1 Dec 2026
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
   30 Nov 2026
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -85,8 +87,6 @@ See the project
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
   30 Nov 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-  30 Nov 2026
-- [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
   30 Nov 2026
 
 ## Trending tags
@@ -96,10 +96,10 @@ See the project
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
-- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 [All tags](https://ndcompany.in/tags)

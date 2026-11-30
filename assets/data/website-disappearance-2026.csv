@@ -1,0 +1,50 @@
+"# N&D Co. study: websites first seen in Common Crawl December 2025, rechecked 27 to 30 November 2026 (94034 sites). Aggregates only, no site named."
+section,key,count,base,percent
+disappeared,all sites,13785,94034,14.7
+cause,domain no longer resolves,6221,13785,45.1
+cause,server does not answer,2449,13785,17.8
+cause,HTTPS certificate broken,2296,13785,16.7
+cause,server error on every page,1060,13785,7.7
+cause,moved to another site,1759,13785,12.8
+by domain ending,.com,6971,51168,13.6
+by domain ending,other country domains,1692,12203,13.9
+by domain ending,other generic domains,2079,6613,31.4
+by domain ending,.net,841,5350,15.7
+by domain ending,.org,541,5186,10.4
+by domain ending,.uk,377,4107,9.2
+by domain ending,.au,574,4014,14.3
+by domain ending,.de,276,2585,10.7
+by domain ending,.it,118,1062,11.1
+by domain ending,.info,197,870,22.6
+by domain ending,.fr,104,772,13.5
+by popularity,in the Tranco top 1M,120,1662,7.2
+by popularity,not in the top 1M,13665,92372,14.8
+whole-site broken HTTPS,name mismatch,691,2296,30.1
+whole-site broken HTTPS,expired,552,2296,24.0
+whole-site broken HTTPS,unknown issuer,407,2296,17.7
+whole-site broken HTTPS,handshake,302,2296,13.2
+whole-site broken HTTPS,alert,274,2296,11.9
+whole-site broken HTTPS,certificate,63,2296,2.7
+whole-site broken HTTPS,other,7,2296,0.3
+"moved away, destination",another website,1648,1759,93.7
+"moved away, destination",domain parking or sale page,111,1759,6.3
+by new generic ending,.shop,331,578,57.3
+by new generic ending,.top,251,445,56.4
+by new generic ending,.xyz,162,329,49.2
+by new generic ending,.store,87,173,50.3
+by new generic ending,.biz,138,744,18.5
+by new generic ending,.tech,96,368,26.1
+by new generic ending,.club,95,342,27.8
+by new generic ending,.live,69,229,30.1
+by new generic ending,.life,83,228,36.4
+by new generic ending,.cloud,41,180,22.8
+by new generic ending,.world,39,170,22.9
+by new generic ending,.studio,40,275,14.5
+rdap sample of vanished domains (domain no longer resolved),not registered (registry answered not found),132,200,66.0
+rdap sample of vanished domains (domain no longer resolved),no clear answer from the registry,15,200,7.5
+rdap sample of vanished domains (domain no longer resolved),lookup failed,1,200,0.5
+rdap sample of vanished domains (domain no longer resolved),still registered,52,200,26.0
+rdap sample of vanished domains (domain no longer resolved),still registered and past listed expiry,25,52,48.1
+hand check,Verisign registry confirms not registered,20,20,100.0
+hand check,parked sites landed on a domain marketplace,20,20,100.0
+hand check,expired certificate still expired on recheck,17,20,85.0

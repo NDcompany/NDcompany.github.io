@@ -116,7 +116,7 @@ Unwanted access requests are worth a second look too. Shopify asks store owners 
 We ask clients to own every account, store, profile and domain, and we work through the roles above: a collaborator account on Shopify, a user role in WordPress and Google's tools, and partner access on Meta. When a project ends we hand over what your quote names and you remove our access. If you are choosing an agency abroad, our guide to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india) and our study of [37 Indian SEO agencies](https://ndcompany.in/blogs/choose-seo-agency-india), which found only 1 that says plainly the client stays the super admin of its Google properties, are good next reads.
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
-- [Website security](https://ndcompany.in/tags#website-security)
+- [Website security](https://ndcompany.in/tags/website-security)
 
 ## Share this post
 

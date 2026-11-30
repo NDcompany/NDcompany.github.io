@@ -22,6 +22,16 @@ AI search adds crawlers, not new rules. Google says a page must be indexed and e
 
 ## Latest posts
 
+Websites
+
+Insight · 1 Dec 2026
+
+### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+
+Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
+
+Read the post
+
 SEO
 
 Guide · 26 Nov 2026
@@ -84,6 +94,8 @@ Read the guide
 
 ## Recently updated
 
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  1 Dec 2026
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
   30 Nov 2026
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -91,8 +103,6 @@ Read the guide
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
   30 Nov 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-  30 Nov 2026
-- [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
   30 Nov 2026
 
 ## Trending tags
@@ -102,10 +112,10 @@ Read the guide
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
-- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 [All tags](https://ndcompany.in/tags)
@@ -113,18 +123,6 @@ Read the guide
 ## Rather hand it over?
 
 If you would rather have the work done for you, these are the services that cover it.
-
-![Google logo](https://ndcompany.in/assets/brands/google.svg)
-
-![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
-
-![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
-
-### [SEO Services](https://ndcompany.in/services/seo-services)
-
-A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
-
-Learn more
 
 ![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
 
@@ -135,6 +133,18 @@ Learn more
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
 
@@ -181,36 +191,42 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
+            "url": "https://ndcompany.in/blogs/dutch-website-security"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How long does SEO take? What Google says, and our own first weeks",
             "url": "https://ndcompany.in/blogs/how-long-does-seo-take"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "Technical SEO checklist for small business websites",
             "url": "https://ndcompany.in/blogs/technical-seo-checklist"
           }

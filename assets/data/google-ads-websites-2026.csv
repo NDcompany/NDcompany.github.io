@@ -1,0 +1,71 @@
+"# N&D Co. study: random homepages from Common Crawl December 2025 (one site in 40), read 30 November 2026 (first read 9948 answered; reread 9921). Aggregates only, no site named."
+section,key,count,base,percent
+"first read (9,948 homepages)",ads_tag,318,9948,3.2
+first read,google_tag (gtag.js any id),2154,9948,21.7
+first read by platform,WordPress ads_tag,156,3771,4.1
+first read by platform,other or unknown ads_tag,146,4472,3.3
+first read by platform,Wix ads_tag,12,1237,1.0
+first read by platform,GoDaddy builder ads_tag,0,280,0.0
+first read by ending,.au ads_tag,24,442,5.4
+first read by ending,.uk ads_tag,19,456,4.2
+first read by ending,.com ads_tag,181,5463,3.3
+first read by ending,other country ads_tag,45,1528,2.9
+first read by ending,.org ads_tag,13,606,2.1
+first read by ending,.net ads_tag,12,563,2.1
+first read by ending,.de ads_tag,3,274,1.1
+first read by popularity,in the Tranco top 1M ads_tag,4,141,2.8
+first read by popularity,not in the top 1M ads_tag,314,9807,3.2
+reread,google_tag without ads id,1880,9921,18.9
+hand check,first read ads_tag matched,39,39,100.0
+hand check,reread ads_tag matched,20,20,100.0
+hand check,reread tag_manager matched (answered),19,19,100.0
+hand check,reread meta_pixel matched,19,20,95.0
+reread all homepages,ads_tag,319,9921,3.2
+reread all homepages,tag_manager,1109,9921,11.2
+reread all homepages,google_tag,2146,9921,21.6
+reread all homepages,meta_pixel,649,9921,6.5
+reread all homepages,microsoft_uet,19,9921,0.2
+reread all homepages,ads_tag or tag_manager,1290,9921,13.0
+reread all homepages,tag_manager without visible ads_tag,971,9921,9.8
+reread platform:ads_tag,other or unknown,146,4447,3.3
+reread platform:tag_manager,other or unknown,485,4447,10.9
+reread platform:meta_pixel,other or unknown,324,4447,7.3
+reread platform:ads_tag,WordPress,157,3768,4.2
+reread platform:tag_manager,WordPress,565,3768,15.0
+reread platform:meta_pixel,WordPress,288,3768,7.6
+reread platform:ads_tag,Wix,12,1239,1.0
+reread platform:tag_manager,Wix,28,1239,2.3
+reread platform:meta_pixel,Wix,10,1239,0.8
+reread platform:ads_tag,GoDaddy builder,0,279,0.0
+reread platform:tag_manager,GoDaddy builder,2,279,0.7
+reread platform:meta_pixel,GoDaddy builder,20,279,7.2
+reread tld:ads_tag,.com,181,5447,3.3
+reread tld:tag_manager,.com,629,5447,11.5
+reread tld:meta_pixel,.com,348,5447,6.4
+reread tld:ads_tag,other country domains,46,1524,3.0
+reread tld:tag_manager,other country domains,178,1524,11.7
+reread tld:meta_pixel,other country domains,112,1524,7.3
+reread tld:ads_tag,other generic domains,21,609,3.4
+reread tld:tag_manager,other generic domains,61,609,10.0
+reread tld:meta_pixel,other generic domains,36,609,5.9
+reread tld:ads_tag,.org,13,603,2.2
+reread tld:tag_manager,.org,43,603,7.1
+reread tld:meta_pixel,.org,33,603,5.5
+reread tld:ads_tag,.net,12,564,2.1
+reread tld:tag_manager,.net,34,564,6.0
+reread tld:meta_pixel,.net,27,564,4.8
+reread tld:ads_tag,.uk,19,459,4.1
+reread tld:tag_manager,.uk,65,459,14.2
+reread tld:meta_pixel,.uk,34,459,7.4
+reread tld:ads_tag,.au,24,442,5.4
+reread tld:tag_manager,.au,87,442,19.7
+reread tld:meta_pixel,.au,54,442,12.2
+reread tld:ads_tag,.de,3,273,1.1
+reread tld:tag_manager,.de,12,273,4.4
+reread tld:meta_pixel,.de,5,273,1.8
+reread popular:ads_tag,not in the top 1M,315,9782,3.2
+reread popular:tag_manager,not in the top 1M,1058,9782,10.8
+reread popular:meta_pixel,not in the top 1M,625,9782,6.4
+reread popular:ads_tag,in the top 1M,4,139,2.9
+reread popular:tag_manager,in the top 1M,51,139,36.7
+reread popular:meta_pixel,in the top 1M,24,139,17.3

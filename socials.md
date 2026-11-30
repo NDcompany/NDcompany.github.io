@@ -28,9 +28,9 @@ You came from one of our profiles. Here is where to go next.
 
 ## Latest from the blog
 
+- [How secure are Dutch websites? What 13,827 .nl homepages show: 1 Dec 2026](https://ndcompany.in/blogs/dutch-website-security)
 - [Outsourcing content writing to India: what 21 agency websites tell a buyer: 27 Nov 2026](https://ndcompany.in/blogs/outsource-content-writing-india)
 - [How long does SEO take? What Google says, and our own first weeks: 26 Nov 2026](https://ndcompany.in/blogs/how-long-does-seo-take)
-- [White label WordPress development: what 16 providers charge and how a build runs: 25 Nov 2026](https://ndcompany.in/blogs/white-label-wordpress-development)
 
 [All posts](https://ndcompany.in/blogs)
 
