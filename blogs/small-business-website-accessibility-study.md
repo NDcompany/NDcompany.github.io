@@ -352,6 +352,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
       }
     },
     {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/small-business-website-accessibility-study#dataset",
+      "name": "How accessible are US small business websites? A study of 385 sites",
+      "description": "We tested 385 US small business homepages: 87% had a serious or critical WCAG failure, dentists 96%, low contrast 60%. Common errors, fixes and the law. Sample: 385 homepages, United States, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/small-business-website-accessibility-study",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Web accessibility",
+        "Website planning"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "United States",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/website-accessibility-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/small-business-website-accessibility-study#article"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
       "@id": "https://ndcompany.in/blogs/small-business-website-accessibility-study#breadcrumb",
       "itemListElement": [

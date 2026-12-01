@@ -5779,7 +5779,7 @@ Talk to us about your website, your free SEO audit or a project. Free, and you a
 
 Pick a day and time
 
-### November 2026
+### December 2026
 
 Prefer to write? [Send us a message](https://ndcompany.in/#contact) instead.
 
@@ -16856,6 +16856,12 @@ Use the website test on Internet.nl, an initiative of the internet community and
 
 On some measures. In our 2026 samples, Dutch homepages use HTTPS more often (91.4% against 88.2%) and run old PHP less often, but they send no security header more often (55.5% against 47.3%). The difference is mostly WordPress, which runs 53.1% of the Dutch sample.
 
+How to cite this study
+
+N&D Co. (2026). "How secure are Dutch websites? What 13,827 .nl homepages show". Data collected November 2026. https://ndcompany.in/blogs/dutch-website-security
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/website-security-2026.csv).
+
 - [Website security](https://ndcompany.in/tags/website-security)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 
@@ -17061,6 +17067,12 @@ The rows for all 27 agencies are in [a CSV file (content-writing-india-2026.csv)
 ## How we write for clients abroad
 
 We are a brand and growth agency in Kolkata, and writing is one of our [content and SEO copywriting services](https://ndcompany.in/services/content-creation). We publish our starting prices, write in US, UK or Indian English as your readers need, link every claim to its source and follow your rule on AI. The service page picks three of our own posts as writing samples, so you can judge the writing before you write to us. Agencies that want content for their clients, delivered under their own name, can read our [white label content writing](https://ndcompany.in/white-label/content-writing) page. We make no promise about rankings, and a call costs you nothing.
+
+How to cite this study
+
+N&D Co. (2026). "Outsourcing content writing to India: what 21 agency websites tell a buyer". Data collected November 2026. https://ndcompany.in/blogs/outsource-content-writing-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/content-writing-india-2026.csv).
 
 - [Content writing](https://ndcompany.in/tags#content-writing)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
@@ -17572,6 +17584,12 @@ The rows for all 16 providers are in [a CSV file (white-label-wordpress-2026-11.
 We are a brand and growth agency in Kolkata, India, and every service on our site is also available [white label for agencies](https://ndcompany.in/white-label). For WordPress, you send the brief and your client's brand files, we design to your brief or build from your design, and you review every draft before your client sees it. We sign your NDA before you share client details, leave no credit in the footer, the theme, the code comments or the admin panel, and never contact your client. If you want us on a call with them, we join as part of your team.
 
 Hosting and the domain go in an account your agency or your client controls, and your quote says whether a package includes them. Each project is quoted in writing before work starts, including the deliverables, with a 7-day support window after delivery for minor corrections, and maintenance available as a separate white label package. On full payment, ownership of the final deliverables named in your quote passes to your agency. The work is the same as our own [website design and development](https://ndcompany.in/services/website-design-development), and our [white label WordPress page](https://ndcompany.in/white-label/wordpress) lists what you can resell.
+
+How to cite this study
+
+N&D Co. (2026). "White label WordPress development: what 16 providers charge and how a build runs". Data collected November 2026. https://ndcompany.in/blogs/white-label-wordpress-development
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/white-label-wordpress-2026-11.csv).
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website costs](https://ndcompany.in/tags/website-costs)
@@ -21551,6 +21569,12 @@ The 160 rows are in [a CSV file (shopify-partners-2026.csv)](https://ndcompany.i
 
 We are a brand and growth agency in Kolkata. Our [ecommerce solutions](https://ndcompany.in/services/ecommerce-solutions) page lists what a store project includes, and every project has a quote set in writing before work starts, with the scope, apps and support named. We ask you to own the store, and we work through a collaborator account. Agencies that want a Shopify build delivered under their own name can read about our [white label Shopify](https://ndcompany.in/white-label/shopify) service. Once the store is live, our [Shopify marketing](https://ndcompany.in/shopify-marketing) page covers the SEO, ads and email work that brings it visitors. We make no promise about sales or rankings, because neither depends on a build alone.
 
+How to cite this study
+
+N&D Co. (2026). "Shopify development in India: what partners charge, from Shopify's own directory". Data collected November 2026. https://ndcompany.in/blogs/shopify-development-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/shopify-partners-2026.csv).
+
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -21777,6 +21801,12 @@ The rows for all 30 agencies are in [a CSV file (wordpress-india-2026.csv)](http
 ## How we work with clients abroad
 
 We are a brand and growth agency in Kolkata. Our [website design and development](https://ndcompany.in/services/website-design-development) projects start from a written scope, run on a staging copy and end with a handover of the deliverables named in your quote, with hosting and domain in your name. Prices are set in writing before work starts, in US dollars for most clients abroad. Agencies that want WordPress or WooCommerce work built under their own name can read our [white label WordPress](https://ndcompany.in/white-label/wordpress) page. We make no promise about rankings or sales, and a call costs you nothing.
+
+How to cite this study
+
+N&D Co. (2026). "Hire a WordPress developer in India: what 30 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/hire-wordpress-developer-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/wordpress-india-2026.csv).
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website costs](https://ndcompany.in/tags/website-costs)
@@ -22051,6 +22081,12 @@ We design logos for restaurants, cafes, cloud kitchens and bars, under our [logo
 
 The table behind this post is [a CSV file (restaurant-chain-logos-2026.csv)](https://ndcompany.in/assets/data/restaurant-chain-logos-2026.csv). It has one row per chain, with the type of food, country, dominant colours, whether there is a symbol or mascot, the lettering style, whether the name is spelled out and the Commons file we read. If you use the figures, please link to this page as the source.
 
+How to cite this study
+
+N&D Co. (2026). "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business". Data collected November 2026. https://ndcompany.in/blogs/food-restaurant-logo-ideas
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/restaurant-chain-logos-2026.csv).
+
 - [Logos](https://ndcompany.in/tags/logos)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 
@@ -22289,6 +22325,12 @@ The rows for all 37 agencies are in [a CSV file (seo-agencies-india-2026.csv)](h
 ## How we work with clients abroad
 
 We are a brand and growth agency in Kolkata, and we hold our own [SEO services](https://ndcompany.in/services/seo-services) to the checklist above: an audit first, a monthly scope set in writing, access through your own accounts, a monthly report, and no ranking guarantees. Prices for clients in the US and most other countries are set in US dollars; our [page for US businesses](https://ndcompany.in/locations/usa) covers time zones and payment, and agencies that want to resell SEO under their own name can see our [white label SEO](https://ndcompany.in/white-label/seo) page. Before you talk to anyone, you can run a page through [RankGuru](https://ndcompany.in/tools/rankguru), our free on-page checker, to see where your site stands.
+
+How to cite this study
+
+N&D Co. (2026). "How to choose an SEO agency in India: what 37 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/choose-seo-agency-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/seo-agencies-india-2026.csv).
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
@@ -24196,6 +24238,12 @@ The limits: Google Maps lists the more prominent businesses first, so very small
 
 The figures for the whole sample and for each kind of business are in [a CSV file (kolkata-websites-2026.csv)](https://ndcompany.in/assets/data/kolkata-websites-2026.csv), with no business names or addresses. If you use them, please link to this page as the source. For comparison, our survey of [what Indian agencies charge](https://ndcompany.in/blogs/agency-prices-india) shows what fixing these gaps usually costs.
 
+How to cite this study
+
+N&D Co. (2026). "How healthy are Kolkata small-business websites? We checked 901 businesses". Data collected October 2026. https://ndcompany.in/blogs/kolkata-small-business-websites
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/kolkata-websites-2026.csv).
+
 - [Local SEO](https://ndcompany.in/tags/local-seo)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
@@ -24442,6 +24490,12 @@ The limits: search results change by day and by person, so a repeat search will 
 ## Download the data
 
 The full dataset, one row per published price with the city searched, service, billing period, price basis, amount and GST wording, is [a CSV file (agency-prices-india-2026.csv)](https://ndcompany.in/assets/data/agency-prices-india-2026.csv). Agencies are numbered, not named. If you use the figures, please link to this page as the source.
+
+How to cite this study
+
+N&D Co. (2026). "What Indian agencies charge in 2026: prices from 108 agency websites". Data collected October 2026. https://ndcompany.in/blogs/agency-prices-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/agency-prices-india-2026.csv).
 
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
@@ -24740,6 +24794,12 @@ The rows for the 43 US agencies are in [a CSV file (us-agency-prices-2026.csv)](
 ## How we work with clients abroad
 
 We are a brand and growth agency in Kolkata. For US clients our prices are set in US dollars, quotes are set in writing before work starts, and we work inside accounts you own. Our [page for US businesses](https://ndcompany.in/locations/usa) covers time zones and payment, and agencies that want to resell our work under their own name can read about our [white label service](https://ndcompany.in/white-label). If you want to try us, you can [book a free 15-minute call](https://ndcompany.in/book-a-call).
+
+How to cite this study
+
+N&D Co. (2026). "How to outsource web development to India: costs, contracts and time zones". Data collected November 2026. https://ndcompany.in/blogs/outsource-web-development-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/us-agency-prices-2026.csv).
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website costs](https://ndcompany.in/tags/website-costs)
@@ -27661,6 +27721,12 @@ This is the order we would follow for a business with no profile yet.
 6. Copy the same details to Bing Places and Apple Business Connect.
 
 In practice, step 1 takes one search, so start there today. We are an agency based in India and work with clients in the [USA](https://ndcompany.in/locations/usa) and other countries. Found a listing you cannot get into, or two listings for one business? [Send us the Maps link](https://ndcompany.in/#contact) and we will tell you what we would do.
+
+How to cite this study
+
+N&D Co. (2026). "Google Business Profile guide: setup, cost, suspensions and removal". Data collected November 2026. https://ndcompany.in/blogs/google-business-profile-guide
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/google-business-website-signals-2026.csv).
 
 - [Google Business Profile](https://ndcompany.in/tags/google-business-profile)
 - [Local SEO](https://ndcompany.in/tags/local-seo)

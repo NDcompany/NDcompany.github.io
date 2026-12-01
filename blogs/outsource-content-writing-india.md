@@ -132,6 +132,12 @@ The rows for all 27 agencies are in [a CSV file (content-writing-india-2026.csv)
 
 We are a brand and growth agency in Kolkata, and writing is one of our [content and SEO copywriting services](https://ndcompany.in/services/content-creation). We publish our starting prices, write in US, UK or Indian English as your readers need, link every claim to its source and follow your rule on AI. The service page picks three of our own posts as writing samples, so you can judge the writing before you write to us. Agencies that want content for their clients, delivered under their own name, can read our [white label content writing](https://ndcompany.in/white-label/content-writing) page. We make no promise about rankings, and a call costs you nothing.
 
+How to cite this study
+
+N&D Co. (2026). "Outsourcing content writing to India: what 21 agency websites tell a buyer". Data collected November 2026. https://ndcompany.in/blogs/outsource-content-writing-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/content-writing-india-2026.csv).
+
 - [Content writing](https://ndcompany.in/tags#content-writing)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 
@@ -319,6 +325,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/outsource-content-writing-india#dataset",
+      "name": "Outsourcing content writing to India: what 21 agency websites tell a buyer",
+      "description": "We read Indian content agency websites: 4 of 21 publish a price, 2 name their English, none offers a sample. What to ask and put in writing first. Sample: 27 agency websites, India, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/outsource-content-writing-india",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Content writing",
+        "Working with an agency"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "India",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/content-writing-india-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/outsource-content-writing-india#article"
       }
     },
     {

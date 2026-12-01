@@ -384,6 +384,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
       }
     },
     {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/ai-crawler-blocking-study#dataset",
+      "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
+      "description": "We read the robots.txt of 4,564 small business websites in 10 countries: 3.4% block an AI crawler, two thirds through Cloudflare. 20% have an llms.txt. Sample: 4,564 small business websites, Ten countries, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "AI search",
+        "Technical SEO"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "Ten countries",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/ai-crawlers-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/ai-crawler-blocking-study#article"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
       "@id": "https://ndcompany.in/blogs/ai-crawler-blocking-study#breadcrumb",
       "itemListElement": [

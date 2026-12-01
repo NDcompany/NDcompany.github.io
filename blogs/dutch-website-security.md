@@ -168,6 +168,12 @@ Use the website test on Internet.nl, an initiative of the internet community and
 
 On some measures. In our 2026 samples, Dutch homepages use HTTPS more often (91.4% against 88.2%) and run old PHP less often, but they send no security header more often (55.5% against 47.3%). The difference is mostly WordPress, which runs 53.1% of the Dutch sample.
 
+How to cite this study
+
+N&D Co. (2026). "How secure are Dutch websites? What 13,827 .nl homepages show". Data collected November 2026. https://ndcompany.in/blogs/dutch-website-security
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/website-security-2026.csv).
+
 - [Website security](https://ndcompany.in/tags/website-security)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 
@@ -343,6 +349,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/dutch-website-security#dataset",
+      "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
+      "description": "We read 13,827 .nl homepages in 2026: 91% use HTTPS, but 56% send no security headers and two thirds of Dutch WordPress sites send none. What to fix first. Sample: 13,827 homepages, Netherlands, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/dutch-website-security",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Website security",
+        "Technical SEO"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "Netherlands",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/website-security-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/dutch-website-security#article"
       }
     },
     {

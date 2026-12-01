@@ -153,6 +153,12 @@ The rows for all 37 agencies are in [a CSV file (seo-agencies-india-2026.csv)](h
 
 We are a brand and growth agency in Kolkata, and we hold our own [SEO services](https://ndcompany.in/services/seo-services) to the checklist above: an audit first, a monthly scope set in writing, access through your own accounts, a monthly report, and no ranking guarantees. Prices for clients in the US and most other countries are set in US dollars; our [page for US businesses](https://ndcompany.in/locations/usa) covers time zones and payment, and agencies that want to resell SEO under their own name can see our [white label SEO](https://ndcompany.in/white-label/seo) page. Before you talk to anyone, you can run a page through [RankGuru](https://ndcompany.in/tools/rankguru), our free on-page checker, to see where your site stands.
 
+How to cite this study
+
+N&D Co. (2026). "How to choose an SEO agency in India: what 37 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/choose-seo-agency-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/seo-agencies-india-2026.csv).
+
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
 
@@ -328,6 +334,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/choose-seo-agency-india#dataset",
+      "name": "How to choose an SEO agency in India: what 37 agency websites show",
+      "description": "We read the websites of 37 Indian SEO agencies: what they charge clients abroad, who promises rankings, who sells links and what to check before you hire. Sample: 37 agency websites, India, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/choose-seo-agency-india",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Working with an agency",
+        "Google Search Console"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "India",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/seo-agencies-india-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/choose-seo-agency-india#article"
       }
     },
     {

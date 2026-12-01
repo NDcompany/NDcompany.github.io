@@ -157,6 +157,12 @@ The 160 rows are in [a CSV file (shopify-partners-2026.csv)](https://ndcompany.i
 
 We are a brand and growth agency in Kolkata. Our [ecommerce solutions](https://ndcompany.in/services/ecommerce-solutions) page lists what a store project includes, and every project has a quote set in writing before work starts, with the scope, apps and support named. We ask you to own the store, and we work through a collaborator account. Agencies that want a Shopify build delivered under their own name can read about our [white label Shopify](https://ndcompany.in/white-label/shopify) service. Once the store is live, our [Shopify marketing](https://ndcompany.in/shopify-marketing) page covers the SEO, ads and email work that brings it visitors. We make no promise about sales or rankings, because neither depends on a build alone.
 
+How to cite this study
+
+N&D Co. (2026). "Shopify development in India: what partners charge, from Shopify's own directory". Data collected November 2026. https://ndcompany.in/blogs/shopify-development-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/shopify-partners-2026.csv).
+
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -345,6 +351,38 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/shopify-development-india#dataset",
+      "name": "Shopify development in India: what partners charge, from Shopify's own directory",
+      "description": "We read 160 Shopify Partner Directory profiles: India-based partners start a store build at a median $500, US-based ones at $1,150. Prices, tiers, tips. Sample: 160 partner profiles, India, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/shopify-development-india",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Working with an agency",
+        "Website costs",
+        "Website planning"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "India",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/shopify-partners-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/shopify-development-india#article"
       }
     },
     {

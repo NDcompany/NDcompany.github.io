@@ -158,6 +158,12 @@ The limits: Google Maps lists the more prominent businesses first, so very small
 
 The figures for the whole sample and for each kind of business are in [a CSV file (kolkata-websites-2026.csv)](https://ndcompany.in/assets/data/kolkata-websites-2026.csv), with no business names or addresses. If you use them, please link to this page as the source. For comparison, our survey of [what Indian agencies charge](https://ndcompany.in/blogs/agency-prices-india) shows what fixing these gaps usually costs.
 
+How to cite this study
+
+N&D Co. (2026). "How healthy are Kolkata small-business websites? We checked 901 businesses". Data collected October 2026. https://ndcompany.in/blogs/kolkata-small-business-websites
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/kolkata-websites-2026.csv).
+
 - [Local SEO](https://ndcompany.in/tags/local-seo)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
@@ -346,6 +352,38 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/kolkata-small-business-websites#dataset",
+      "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
+      "description": "Half of 901 Kolkata businesses on Google Maps have no website. We checked the rest: dead links, missing basics, local markup and mobile speed, 30 October 2026. Sample: 901 businesses, Kolkata, India, collected October 2026.",
+      "url": "https://ndcompany.in/blogs/kolkata-small-business-websites",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Local SEO",
+        "Core Web Vitals",
+        "Technical SEO"
+      ],
+      "temporalCoverage": "2026-10",
+      "spatialCoverage": "Kolkata, India",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/kolkata-websites-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/kolkata-small-business-websites#article"
       }
     },
     {

@@ -217,6 +217,12 @@ We are a brand and growth agency in Kolkata, India, and every service on our sit
 
 Hosting and the domain go in an account your agency or your client controls, and your quote says whether a package includes them. Each project is quoted in writing before work starts, including the deliverables, with a 7-day support window after delivery for minor corrections, and maintenance available as a separate white label package. On full payment, ownership of the final deliverables named in your quote passes to your agency. The work is the same as our own [website design and development](https://ndcompany.in/services/website-design-development), and our [white label WordPress page](https://ndcompany.in/white-label/wordpress) lists what you can resell.
 
+How to cite this study
+
+N&D Co. (2026). "White label WordPress development: what 16 providers charge and how a build runs". Data collected November 2026. https://ndcompany.in/blogs/white-label-wordpress-development
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/white-label-wordpress-2026-11.csv).
+
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
@@ -393,6 +399,38 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/white-label-wordpress-development#dataset",
+      "name": "White label WordPress development: what 16 providers charge and how a build runs",
+      "description": "We read the sites of 16 white label WordPress providers: what they charge, how staging works, who holds plugin licences, and what to check before you resell. Sample: 16 provider websites, Worldwide, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/white-label-wordpress-development",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Working with an agency",
+        "Website costs",
+        "Web accessibility"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "Worldwide",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/white-label-wordpress-2026-11.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/white-label-wordpress-development#article"
       }
     },
     {

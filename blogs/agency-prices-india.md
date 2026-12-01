@@ -160,6 +160,12 @@ The limits: search results change by day and by person, so a repeat search will 
 
 The full dataset, one row per published price with the city searched, service, billing period, price basis, amount and GST wording, is [a CSV file (agency-prices-india-2026.csv)](https://ndcompany.in/assets/data/agency-prices-india-2026.csv). Agencies are numbered, not named. If you use the figures, please link to this page as the source.
 
+How to cite this study
+
+N&D Co. (2026). "What Indian agencies charge in 2026: prices from 108 agency websites". Data collected October 2026. https://ndcompany.in/blogs/agency-prices-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/agency-prices-india-2026.csv).
+
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 
@@ -359,6 +365,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/agency-prices-india#dataset",
+      "name": "What Indian agencies charge in 2026: prices from 108 agency websites",
+      "description": "What Indian digital agencies charge in 2026: published website, SEO, store, social and ads prices from 108 agency websites in eight cities, checked 29 October. Sample: 108 agency websites, India, collected October 2026.",
+      "url": "https://ndcompany.in/blogs/agency-prices-india",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Website costs",
+        "Working with an agency"
+      ],
+      "temporalCoverage": "2026-10",
+      "spatialCoverage": "India",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/agency-prices-india-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/agency-prices-india#article"
       }
     },
     {

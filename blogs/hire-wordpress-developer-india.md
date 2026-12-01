@@ -140,6 +140,12 @@ The rows for all 30 agencies are in [a CSV file (wordpress-india-2026.csv)](http
 
 We are a brand and growth agency in Kolkata. Our [website design and development](https://ndcompany.in/services/website-design-development) projects start from a written scope, run on a staging copy and end with a handover of the deliverables named in your quote, with hosting and domain in your name. Prices are set in writing before work starts, in US dollars for most clients abroad. Agencies that want WordPress or WooCommerce work built under their own name can read our [white label WordPress](https://ndcompany.in/white-label/wordpress) page. We make no promise about rankings or sales, and a call costs you nothing.
 
+How to cite this study
+
+N&D Co. (2026). "Hire a WordPress developer in India: what 30 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/hire-wordpress-developer-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/wordpress-india-2026.csv).
+
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -328,6 +334,38 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/hire-wordpress-developer-india#dataset",
+      "name": "Hire a WordPress developer in India: what 30 agency websites show",
+      "description": "We read 30 Indian agency websites: 22 offer WordPress, 4 publish an hourly rate, 8 say you own the code. What to ask and put in writing before you hire. Sample: 30 agency websites, India, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/hire-wordpress-developer-india",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Working with an agency",
+        "Website costs",
+        "Website planning"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "India",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/wordpress-india-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/hire-wordpress-developer-india#article"
       }
     },
     {

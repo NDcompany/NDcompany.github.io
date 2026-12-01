@@ -200,6 +200,12 @@ The rows for the 43 US agencies are in [a CSV file (us-agency-prices-2026.csv)](
 
 We are a brand and growth agency in Kolkata. For US clients our prices are set in US dollars, quotes are set in writing before work starts, and we work inside accounts you own. Our [page for US businesses](https://ndcompany.in/locations/usa) covers time zones and payment, and agencies that want to resell our work under their own name can read about our [white label service](https://ndcompany.in/white-label). If you want to try us, you can [book a free 15-minute call](https://ndcompany.in/book-a-call).
 
+How to cite this study
+
+N&D Co. (2026). "How to outsource web development to India: costs, contracts and time zones". Data collected November 2026. https://ndcompany.in/blogs/outsource-web-development-india
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/us-agency-prices-2026.csv).
+
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -400,6 +406,38 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/outsource-web-development-india#dataset",
+      "name": "How to outsource web development to India: costs, contracts and time zones",
+      "description": "How to outsource web development to India: US and Indian prices side by side, time zone overlap, who owns the code, how to pay from abroad and a pilot project. Sample: 43 agency websites, United States, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/outsource-web-development-india",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Working with an agency",
+        "Website costs",
+        "Website planning"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "United States",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/us-agency-prices-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/outsource-web-development-india#article"
       }
     },
     {

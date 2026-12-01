@@ -186,6 +186,12 @@ We design logos for restaurants, cafes, cloud kitchens and bars, under our [logo
 
 The table behind this post is [a CSV file (restaurant-chain-logos-2026.csv)](https://ndcompany.in/assets/data/restaurant-chain-logos-2026.csv). It has one row per chain, with the type of food, country, dominant colours, whether there is a symbol or mascot, the lettering style, whether the name is spelled out and the Commons file we read. If you use the figures, please link to this page as the source.
 
+How to cite this study
+
+N&D Co. (2026). "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business". Data collected November 2026. https://ndcompany.in/blogs/food-restaurant-logo-ideas
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/restaurant-chain-logos-2026.csv).
+
 - [Logos](https://ndcompany.in/tags/logos)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 
@@ -373,6 +379,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#dataset",
+      "name": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
+      "description": "The logos and names of the 50 largest restaurant chains: 62% use red, 34 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work. Sample: 50 restaurant chain logos, Worldwide, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Logos",
+        "Brand guidelines"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "Worldwide",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/restaurant-chain-logos-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#article"
       }
     },
     {

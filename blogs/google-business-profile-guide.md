@@ -373,6 +373,12 @@ This is the order we would follow for a business with no profile yet.
 
 In practice, step 1 takes one search, so start there today. We are an agency based in India and work with clients in the [USA](https://ndcompany.in/locations/usa) and other countries. Found a listing you cannot get into, or two listings for one business? [Send us the Maps link](https://ndcompany.in/#contact) and we will tell you what we would do.
 
+How to cite this study
+
+N&D Co. (2026). "Google Business Profile guide: setup, cost, suspensions and removal". Data collected November 2026. https://ndcompany.in/blogs/google-business-profile-guide
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/google-business-website-signals-2026.csv).
+
 - [Google Business Profile](https://ndcompany.in/tags/google-business-profile)
 - [Local SEO](https://ndcompany.in/tags/local-seo)
 - [Online reviews](https://ndcompany.in/tags#online-reviews)
@@ -562,6 +568,39 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "name": "N&D Co. Blogs",
       "publisher": {
         "@id": "https://ndcompany.in/#ndco-organization"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/google-business-profile-guide#dataset",
+      "name": "Google Business Profile guide: setup, cost, suspensions and removal",
+      "description": "Is Google Business Profile free? Set up, verify, manage owners, appeal a suspension or remove a profile, and what 76,158 websites show about Maps links. Sample: 76,158 homepages, Worldwide, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/google-business-profile-guide",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Google Business Profile",
+        "Local SEO",
+        "Online reviews",
+        "Working with an agency"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "Worldwide",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/google-business-website-signals-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/google-business-profile-guide#article"
       }
     },
     {
