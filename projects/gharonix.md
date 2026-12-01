@@ -192,7 +192,7 @@ Google review
 
 Mumtaj Ahmad
 
-a week ago
+2 weeks ago
 
 ## Frequently asked questions
 

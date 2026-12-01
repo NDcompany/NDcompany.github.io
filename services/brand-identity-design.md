@@ -299,7 +299,7 @@ Google review
 
 Adrija Rivu
 
-a week ago
+2 weeks ago
 
 ## From our blogs
 

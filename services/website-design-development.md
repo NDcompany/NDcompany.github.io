@@ -294,7 +294,7 @@ Google review
 
 Mumtaj Ahmad
 
-a week ago
+2 weeks ago
 
 Google review
 
@@ -302,7 +302,7 @@ Google review
 
 Adrija Rivu
 
-a week ago
+2 weeks ago
 
 ## From our blogs
 
