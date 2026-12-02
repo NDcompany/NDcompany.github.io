@@ -14,6 +14,16 @@ What we learn building brands, websites and campaigns for businesses across Indi
 
 ## Latest posts
 
+SEO
+
+Guide · 2 Dec 2026
+
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+
+Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+
+Read the guide
+
 Websites
 
 Insight · 1 Dec 2026
@@ -426,6 +436,8 @@ Read the guide
 
 ## Recently updated
 
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  2 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
   1 Dec 2026
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
@@ -433,8 +445,6 @@ Read the guide
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
   30 Nov 2026
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  30 Nov 2026
-- [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
   30 Nov 2026
 
 ## Trending tags
@@ -562,6 +572,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/shopify-ai-search#article",
+          "headline": "Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do",
+          "description": "What Shopify already does for AI search, why llms.txt redirects stopped working, how products reach ChatGPT and Gemini, and how to check your visibility.",
+          "image": "https://ndcompany.in/assets/blog/shopify-ai-search-16x9.png",
+          "url": "https://ndcompany.in/blogs/shopify-ai-search",
+          "datePublished": "2026-12-02T00:00:00+05:30",
+          "dateModified": "2026-12-02T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/dutch-website-security#article",

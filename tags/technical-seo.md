@@ -22,6 +22,16 @@ AI search adds crawlers, not new rules. Google says a page must be indexed and e
 
 ## Latest posts
 
+SEO
+
+Guide · 2 Dec 2026
+
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+
+Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+
+Read the guide
+
 Websites
 
 Insight · 1 Dec 2026
@@ -94,6 +104,8 @@ Read the guide
 
 ## Recently updated
 
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  2 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
   1 Dec 2026
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
@@ -101,8 +113,6 @@ Read the guide
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
   30 Nov 2026
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  30 Nov 2026
-- [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
   30 Nov 2026
 
 ## Trending tags
@@ -124,18 +134,6 @@ Read the guide
 
 If you would rather have the work done for you, these are the services that cover it.
 
-![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
-
-![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
-
-![React logo](https://ndcompany.in/assets/brands/react.svg)
-
-### [Website Design & Development](https://ndcompany.in/services/website-design-development)
-
-Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
-
-Learn more
-
 ![Google logo](https://ndcompany.in/assets/brands/google.svg)
 
 ![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
@@ -148,15 +146,27 @@ A technical audit, keyword research, on-page fixes, content and link building, w
 
 Learn more
 
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
+### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
+
+Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
+
+Learn more
+
 ![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
 
-![Notion logo](https://ndcompany.in/assets/brands/notion.svg)
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
 
-![Grammarly logo](https://ndcompany.in/assets/brands/grammarly.svg)
+![React logo](https://ndcompany.in/assets/brands/react.svg)
 
-### [Content Creation](https://ndcompany.in/services/content-creation)
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
-SEO blog posts, website copy, product descriptions and social captions, planned in a content calendar.
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
@@ -191,42 +201,48 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do",
+            "url": "https://ndcompany.in/blogs/shopify-ai-search"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How long does SEO take? What Google says, and our own first weeks",
             "url": "https://ndcompany.in/blogs/how-long-does-seo-take"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "Technical SEO checklist for small business websites",
             "url": "https://ndcompany.in/blogs/technical-seo-checklist"
           }

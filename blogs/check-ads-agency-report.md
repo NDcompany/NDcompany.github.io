@@ -140,6 +140,16 @@ Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish p
 
 Read the post
 
+SEO
+
+Guide · 2 Dec 2026
+
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+
+Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+
+Read the guide
+
 Websites
 
 Insight · 1 Dec 2026
@@ -149,16 +159,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Business
-
-Guide · 27 Nov 2026
-
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
-
-Read the guide
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 

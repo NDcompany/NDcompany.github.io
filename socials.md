@@ -28,9 +28,9 @@ You came from one of our profiles. Here is where to go next.
 
 ## Latest from the blog
 
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do: 2 Dec 2026](https://ndcompany.in/blogs/shopify-ai-search)
 - [How secure are Dutch websites? What 13,827 .nl homepages show: 1 Dec 2026](https://ndcompany.in/blogs/dutch-website-security)
 - [Outsourcing content writing to India: what 21 agency websites tell a buyer: 27 Nov 2026](https://ndcompany.in/blogs/outsource-content-writing-india)
-- [How long does SEO take? What Google says, and our own first weeks: 26 Nov 2026](https://ndcompany.in/blogs/how-long-does-seo-take)
 
 [All posts](https://ndcompany.in/blogs)
 

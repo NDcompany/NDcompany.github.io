@@ -260,6 +260,16 @@ Learn more
 
 Guides on the work behind E-commerce Solutions.
 
+SEO
+
+Guide · 2 Dec 2026
+
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+
+Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+
+Read the guide
+
 Business
 
 Guide · 25 Nov 2026
@@ -277,16 +287,6 @@ Guide · 25 Nov 2026
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
 New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
-
-Read the guide
-
-Marketing
-
-Guide · 25 Nov 2026
-
-### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
-
-ROAS is revenue divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
 
 Read the guide
 

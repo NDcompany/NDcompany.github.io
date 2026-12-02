@@ -194,7 +194,7 @@ Please cite it as: N&D Co., "How many small business websites block AI crawlers?
 
 We are a brand and growth agency in Kolkata, India, working with clients in the US, the Netherlands, the UAE and elsewhere. Our [SEO services](https://ndcompany.in/services/seo-services) start with an audit that covers crawling and robots.txt, and we set up AI crawler rules to match what the business has decided, not a default. Agencies that resell SEO under their own name can order the same audit unbranded from our [white label SEO](https://ndcompany.in/white-label/seo) page.
 
-- [AI search](https://ndcompany.in/tags#ai-search)
+- [AI search](https://ndcompany.in/tags/ai-search)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 
 ## Share this post
@@ -220,6 +220,16 @@ CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nak
 
 SEO
 
+Guide · 2 Dec 2026
+
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+
+Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+
+Read the guide
+
+SEO
+
 Guide · 26 Nov 2026
 
 ### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
@@ -237,16 +247,6 @@ News · 17 Nov 2026
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
 Read the post
-
-SEO
-
-Guide · 11 Nov 2026
-
-### [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
-
-We read 16 white label SEO provider websites. 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts. How the model works and what to put in writing.
-
-Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 

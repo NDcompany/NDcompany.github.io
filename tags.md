@@ -190,10 +190,12 @@ Decisions to settle before anyone designs or builds your site: its one job, its 
 
 ## Technical SEO
 
-7 posts
+8 posts
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  2 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
   1 Dec 2026
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
@@ -353,6 +355,21 @@ WCAG in plain words: contrast ratios for text, alt text, labelled form fields an
 
 [Everything tagged Web accessibility](https://ndcompany.in/tags/web-accessibility)
 
+## AI search
+
+3 posts
+
+How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
+
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  2 Dec 2026
+- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+  14 Nov 2026
+- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+  6 Nov 2026
+
+[Everything tagged AI search](https://ndcompany.in/tags/ai-search)
+
 ## Google Business Profile
 
 3 posts
@@ -397,17 +414,6 @@ Hacked sites, phishing pages planted on real domains, scam emails aimed at busin
   5 Nov 2026
 
 [Everything tagged Website security](https://ndcompany.in/tags/website-security)
-
-## AI search
-
-2 posts
-
-How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
-
-- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-  14 Nov 2026
-- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  6 Nov 2026
 
 ## App stores
 
@@ -698,26 +704,26 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 14,
+            "name": "AI search",
+            "url": "https://ndcompany.in/tags/ai-search"
+          },
+          {
+            "@type": "ListItem",
+            "position": 15,
             "name": "Google Business Profile",
             "url": "https://ndcompany.in/tags/google-business-profile"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "name": "Phishing",
             "url": "https://ndcompany.in/tags/phishing"
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 17,
             "name": "Website security",
             "url": "https://ndcompany.in/tags/website-security"
-          },
-          {
-            "@type": "ListItem",
-            "position": 17,
-            "name": "AI search",
-            "url": "https://ndcompany.in/tags#ai-search"
           },
           {
             "@type": "ListItem",

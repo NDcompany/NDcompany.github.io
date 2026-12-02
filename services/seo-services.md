@@ -293,6 +293,16 @@ See the project
 
 Guides on the work behind SEO Services.
 
+SEO
+
+Guide · 2 Dec 2026
+
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+
+Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+
+Read the guide
+
 Business
 
 Guide · 27 Nov 2026
@@ -310,16 +320,6 @@ Guide · 26 Nov 2026
 ### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
 
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
