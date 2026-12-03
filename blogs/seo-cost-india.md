@@ -23,7 +23,7 @@ Updated 6 November 2026
 
 12 min read
 
-![Illustration of a computer monitor showing a pricing page with three plans](https://ndcompany.in/assets/small-business-website-cost--1sb6m_1.svg)
+![Illustration of a computer monitor showing a pricing page with three plans](https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg)
 
 The SEO price in India is usually a monthly charge: a retainer costs a median of ₹25,000 across published packages, and ₹15,000 at the cheapest tier of the agencies that publish prices. On 29 October 2026 we read the websites of 108 Indian agencies, and 15 of them showed monthly SEO prices in rupees, 37 packages in all. The cheapest package was ₹5,000 a month and the dearest ₹2,00,000, with the middle half between ₹15,000 and ₹45,000. Almost all of it is sold by the month: 37 of the 38 SEO prices we recorded were monthly. Our own SEO packages start at ₹7,999 a month.
 
