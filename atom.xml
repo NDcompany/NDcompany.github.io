@@ -5,9 +5,23 @@
 <link href="https://ndcompany.in/blogs" rel="alternate" type="text/html"/>
 <link href="https://ndcompany.in/atom.xml" rel="self" type="application/atom+xml"/>
 <id>https://ndcompany.in/blogs</id>
-<updated>2026-12-02T00:00:00+05:30</updated>
+<updated>2026-12-04T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <icon>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</icon>
+<entry>
+<title>SEO for React and single-page apps: how our React site scores 100</title>
+<link href="https://ndcompany.in/blogs/react-seo-single-page-apps" rel="alternate" type="text/html"/>
+<media:content url="https://ndcompany.in/assets/blog/react-seo-single-page-apps-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
+<id>https://ndcompany.in/blogs/react-seo-single-page-apps</id>
+<published>2026-12-04T00:00:00+05:30</published>
+<updated>2026-12-04T00:00:00+05:30</updated>
+<author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
+<category term="seo" label="SEO" scheme="https://ndcompany.in/blogs/topic/"/>
+<category term="technical-seo" label="Technical SEO" scheme="https://ndcompany.in/tags/"/>
+<category term="core-web-vitals" label="Core Web Vitals" scheme="https://ndcompany.in/tags/"/>
+<category term="ai-search" label="AI search" scheme="https://ndcompany.in/tags/"/>
+<summary>Is React bad for SEO? How our client-rendered React site sends crawlable HTML and scores 100 on Lighthouse, and what React sites score on phones.</summary>
+</entry>
 <entry>
 <title>Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do</title>
 <link href="https://ndcompany.in/blogs/shopify-ai-search" rel="alternate" type="text/html"/>

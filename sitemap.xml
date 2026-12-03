@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: every page (167 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: every page (172 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/</loc>
@@ -242,11 +242,11 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tools</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/website-cost-calculator</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-24</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/rankguru</loc>
@@ -254,19 +254,35 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tools/invoice-generator</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-10-25</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/image-to-pdf</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/restaurant-schema-generator</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/color-palette-contrast-checker</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/ai-crawler-checker</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/brand-style-guide-generator</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/seo</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/websites</loc>
@@ -286,7 +302,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tags</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/working-with-an-agency</loc>
@@ -305,16 +321,20 @@
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
+    <loc>https://ndcompany.in/tags/technical-seo</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://ndcompany.in/tags/website-planning</loc>
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
-    <loc>https://ndcompany.in/tags/technical-seo</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://ndcompany.in/tags/brand-guidelines</loc>
     <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tags/core-web-vitals</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/google-search-console</loc>
@@ -323,10 +343,6 @@
   <url>
     <loc>https://ndcompany.in/tags/social-media-creatives</loc>
     <lastmod>2026-11-24</lastmod>
-  </url>
-  <url>
-    <loc>https://ndcompany.in/tags/core-web-vitals</loc>
-    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/local-seo</loc>
@@ -342,7 +358,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tags/ai-search</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/google-business-profile</loc>
@@ -362,7 +378,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/team/nakshatra-ranjan-saha</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp</image:loc>
     </image:image>
@@ -1023,6 +1039,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ndcompany.in/blogs/react-seo-single-page-apps</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ndcompany.in/blogs/shopify-ai-search</loc>
     <lastmod>2026-12-02</lastmod>
     <image:image>
@@ -1346,7 +1369,7 @@
     <loc>https://ndcompany.in/blogs/seo-cost-india</loc>
     <lastmod>2026-11-06</lastmod>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg</image:loc>
+      <image:loc>https://ndcompany.in/assets/small-business-website-cost--1sb6m_1.svg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp</image:loc>
@@ -1432,7 +1455,7 @@
     <loc>https://ndcompany.in/blogs/small-business-website-cost</loc>
     <lastmod>2026-10-25</lastmod>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg</image:loc>
+      <image:loc>https://ndcompany.in/assets/small-business-website-cost--1sb6m_1.svg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp</image:loc>
@@ -1562,11 +1585,11 @@
   </url>
   <url>
     <loc>https://ndcompany.in/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/cookies-policy</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/disclaimer</loc>
@@ -1578,7 +1601,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/security-policy</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/free-seo-audit</loc>
@@ -1592,7 +1615,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/socials</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/reviews</loc>

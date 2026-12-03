@@ -308,6 +308,16 @@ Adrija Rivu
 
 Guides on the work behind Website Design & Development.
 
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
 Websites
 
 Insight · 1 Dec 2026
@@ -325,16 +335,6 @@ Guide · 25 Nov 2026
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
 What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
-
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 

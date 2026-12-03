@@ -3,6 +3,8 @@ title: "RankGuru: free on-page SEO checker, no sign-up | N&D Co."
 description: "RankGuru is a free on-page SEO checker that needs no sign-up. It checks a page's title, description, headings, alt text, links and structured data."
 url: "https://ndcompany.in/tools/rankguru"
 type: "WebPage"
+published: "2026-10-07"
+modified: "2026-11-30"
 image: "https://ndcompany.in/assets/share/rankguru.png"
 ---
 
@@ -11,6 +13,8 @@ Free tool
 # RankGuru, a free on-page SEO checker
 
 RankGuru is free, runs in your browser and needs no sign-up. Enter a page's address, or paste its HTML, and RankGuru checks what search engines read first: the title, the meta description, headings, image alt text, links, the canonical and robots tags and structured data. Add up to three competitor pages to see the words they use that your page does not.
+
+Updated 30 November 2026
 
 ## How to use it
 
@@ -74,6 +78,30 @@ Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
 ![Google logo](https://ndcompany.in/assets/brands/google.svg)
 
 ![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
@@ -117,6 +145,8 @@ Send a few lines about your business and we will reply with questions or a quote
       },
       "isAccessibleForFree": true,
       "inLanguage": "en-IN",
+      "datePublished": "2026-10-07",
+      "dateModified": "2026-11-30",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/rankguru.png",

@@ -116,6 +116,8 @@ Read the guide
 
 ## Recently updated
 
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
   2 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
@@ -124,8 +126,6 @@ Read the guide
   30 Nov 2026
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
   30 Nov 2026
-- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  30 Nov 2026
 
 ## Trending tags
 
@@ -133,14 +133,18 @@ Read the guide
 - [Logos](https://ndcompany.in/tags/logos)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
-- [Website planning](https://ndcompany.in/tags/website-planning)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Website planning](https://ndcompany.in/tags/website-planning)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
+- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
-- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 [All tags](https://ndcompany.in/tags)
+
+## Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Rather hand it over?
 

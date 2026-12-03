@@ -4,13 +4,13 @@ description: "Cookies policy for ndcompany.in: the browser storage we use, the a
 url: "https://ndcompany.in/cookies-policy"
 type: "WebPage"
 published: "2026-10-23"
-modified: "2026-11-15"
+modified: "2026-12-01"
 image: "https://ndcompany.in/assets/share/cookies.png"
 ---
 
 # Cookies policy
 
-Effective date: 23 October 2026 · Last updated: 15 November 2026
+Effective date: 23 October 2026 · Last updated: 1 December 2026
 
 This policy lists the cookies and other browser storage that https://ndcompany.in uses, what each one does and how long it lasts. A few small items are always on. Google Analytics, Microsoft Clarity, PostHog and offline copies of our pages wait until you allow them in our cookie box. Our free tools at ndcompany.in/tools are part of the site and follow the same rules.
 
@@ -187,7 +187,7 @@ With offline access off, or never turned on, our main website runs no service wo
 
 ## 3. Third-party cookies and services
 
-Two third parties set cookies through our website. Google does, through Google Analytics and Google's advertising features only after you allow them in our cookie box. Microsoft does, through Microsoft Clarity, only after you allow analytics cookies. PostHog, which also waits for analytics cookies, sets its own on ndcompany.in, as listed above. Until then, our website, free tools included, loads nothing from other websites: its fonts, images and videos are served with the site itself. There are two exceptions, both described below: RankGuru, which asks each website you name for its page, and Cloudflare Turnstile, which our contact and SEO audit forms and our book a call page load when you start using them.
+Two third parties set cookies through our website. Google does, through Google Analytics and Google's advertising features only after you allow them in our cookie box. Microsoft does, through Microsoft Clarity, only after you allow analytics cookies. PostHog, which also waits for analytics cookies, sets its own on ndcompany.in, as listed above. Until then, our website, free tools included, loads nothing from other websites: its fonts, images and videos are served with the site itself. There are two exceptions, both described below: RankGuru, which asks each website you name for its page, and Cloudflare Turnstile, which our contact, SEO audit and newsletter forms and our book a call page load when you start using them.
 
 **Google's own explanation:** [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
@@ -196,7 +196,7 @@ Two third parties set cookies through our website. Google does, through Google A
 Other services that receive information when you use our website:
 
 - **Cloudflare** delivers this website and protects it, so it processes your IP address. It sets no cookies on our site. Its responses ask your browser to report a page that fails to load (Network Error Logging), and your browser keeps that request for up to seven days. See the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
-- **Cloudflare Turnstile** protects our contact and SEO audit forms and our book a call page from bots. It loads from challenges.cloudflare.com, in a frame of its own, only when you start filling in a form. It sets no cookies and keeps one item, cf.turnstile.u, in that frame's local storage until you clear your browser's data. It uses your IP address and your browser's TLS fingerprint and user agent to tell people from bots, and does not read what you type. The form cannot be protected without it, so we treat it as essential and it does not wait for your consent. See the [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/).
+- **Cloudflare Turnstile** protects our contact, SEO audit and newsletter forms and our book a call page from bots. It loads from challenges.cloudflare.com, in a frame of its own, only when you start filling in a form. It sets no cookies and keeps one item, cf.turnstile.u, in that frame's local storage until you clear your browser's data. It uses your IP address and your browser's TLS fingerprint and user agent to tell people from bots, and does not read what you type. The form cannot be protected without it, so we treat it as essential and it does not wait for your consent. See the [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/).
 - **Google Calendar** holds the calls booked on our [book a call page](https://ndcompany.in/book-a-call). The page loads nothing from Google: it asks our own server for the free times when you select Show available times, and when you book, our server adds the call to our Google Calendar with your name, email address and the time you picked, and Google emails you the invitation with the Google Meet link. Nothing from Google runs on our page and it sets no cookies there. See the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Sentry** receives a report when a page of this website breaks with an error, through our own address on Cloudflare. The code that sends it loads only after an error, from this website, and sets no cookies and stores nothing in your browser. Because a report has little or no effect on your privacy and helps us keep the website working, we send it without asking for consent. Our [privacy policy](https://ndcompany.in/privacy) says what a report holds. See the [Sentry Privacy Policy](https://sentry.io/privacy/).
 - **GitHub** hosts this website on GitHub Pages, behind Cloudflare, and logs visitors' IP addresses for security. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
@@ -277,7 +277,7 @@ Our [privacy policy](https://ndcompany.in/privacy) explains your rights over you
       },
       "inLanguage": "en-IN",
       "datePublished": "2026-10-23",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-01",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/cookies.png",

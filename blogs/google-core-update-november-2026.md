@@ -292,7 +292,21 @@ We are an agency based in India that works with clients abroad. If you want a se
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -313,16 +327,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-Insight · 14 Nov 2026
-
-### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-
-Only 3 in 100 small business websites that let Google in block an AI crawler, and two thirds of those blocks come from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 

@@ -3,6 +3,8 @@ title: "Free online invoice generator, no login | N&D Co."
 description: "Make an invoice online for free: your logo, items, GST or other taxes, discount and a UPI QR code. Watch the preview update, then save it as a PDF. No sign-up."
 url: "https://ndcompany.in/tools/invoice-generator"
 type: "WebPage"
+published: "2026-10-07"
+modified: "2026-10-25"
 image: "https://ndcompany.in/assets/share/invoice-generator.png"
 ---
 
@@ -11,6 +13,8 @@ Free tool
 # Free invoice generator
 
 Fill in your business and client details, add your items, and set the tax, discount and any amount already paid. For India you can split GST into CGST and SGST or show IGST, add HSN/SAC codes and print a UPI QR code. The invoice updates as you type, and you can print it or save it as a PDF. Nothing you enter leaves your browser.
+
+Updated 25 October 2026
 
 Invoice
 
@@ -85,6 +89,30 @@ Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
 [Every free tool, and how they handle your data](https://ndcompany.in/tools)
 
 ## Need more than a tool?
@@ -116,6 +144,8 @@ Send a few lines about your business and we will reply with questions or a quote
       },
       "isAccessibleForFree": true,
       "inLanguage": "en-IN",
+      "datePublished": "2026-10-07",
+      "dateModified": "2026-10-25",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/invoice-generator.png",

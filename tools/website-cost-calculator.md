@@ -3,6 +3,8 @@ title: "Website cost calculator: estimate your price | N&D Co."
 description: "Estimate what your website or online store costs: pick the pages and features you need and see the plan it fits, its starting price and what is included."
 url: "https://ndcompany.in/tools/website-cost-calculator"
 type: "WebPage"
+published: "2026-11-06"
+modified: "2026-11-24"
 image: "https://ndcompany.in/assets/share/website-cost-calculator.png"
 ---
 
@@ -11,6 +13,8 @@ Free tool
 # Website cost calculator
 
 Choose what you need, a small site, a business website, an online store or a web app, and tick the features you want. The calculator shows which of our plans your project fits, its published starting price in your currency, how long it takes and everything the plan includes.
+
+Updated 24 November 2026
 
 What do you need?
 
@@ -113,6 +117,30 @@ Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
 ![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
 
 ![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
@@ -156,6 +184,8 @@ Send a few lines about your business and we will reply with questions or a quote
       },
       "isAccessibleForFree": true,
       "inLanguage": "en-IN",
+      "datePublished": "2026-11-06",
+      "dateModified": "2026-11-24",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/website-cost-calculator.png",

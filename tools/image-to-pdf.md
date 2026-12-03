@@ -3,6 +3,8 @@ title: "Free image to PDF converter: no upload, no sign-up | N&D Co."
 description: "Save a picture as a PDF for free. Turn JPEG, PNG and WebP images into one PDF in your browser, in your order, on A4 or Letter. No upload, no sign-up."
 url: "https://ndcompany.in/tools/image-to-pdf"
 type: "WebPage"
+published: "2026-10-07"
+modified: "2026-10-27"
 image: "https://ndcompany.in/assets/share/image-to-pdf.png"
 ---
 
@@ -11,6 +13,8 @@ Free tool
 # Image to PDF converter
 
 Add your photos or scans, put them in order, choose the page size and margin, and download them as one PDF. The conversion happens in your browser, so your images are never uploaded anywhere.
+
+Updated 27 October 2026
 
 Drop images here, or
 
@@ -106,6 +110,30 @@ Makes an invoice, proforma invoice or quote with GST or other taxes, discounts a
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
 [Every free tool, and how they handle your data](https://ndcompany.in/tools)
 
 ## Need more than a tool?
@@ -137,6 +165,8 @@ Send a few lines about your business and we will reply with questions or a quote
       },
       "isAccessibleForFree": true,
       "inLanguage": "en-IN",
+      "datePublished": "2026-10-07",
+      "dateModified": "2026-10-27",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/image-to-pdf.png",

@@ -6,8 +6,22 @@
 <atom:link href="https://ndcompany.in/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Insights, quick tips and plain guides from N&amp;D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.</description>
 <language>en-in</language>
-<lastBuildDate>Tue, 01 Dec 2026 18:30:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 18:30:00 GMT</lastBuildDate>
 <image><url>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</url><title>N&amp;D Co. Blogs</title><link>https://ndcompany.in/blogs</link></image>
+<item>
+<title>SEO for React and single-page apps: how our React site scores 100</title>
+<link>https://ndcompany.in/blogs/react-seo-single-page-apps</link>
+<guid isPermaLink="true">https://ndcompany.in/blogs/react-seo-single-page-apps</guid>
+<pubDate>Thu, 03 Dec 2026 18:30:00 GMT</pubDate>
+<dc:creator>Nakshatra Ranjan Saha</dc:creator>
+<category>SEO</category>
+<category>Technical SEO</category>
+<category>Core Web Vitals</category>
+<category>AI search</category>
+<description>Is React bad for SEO? How our client-rendered React site sends crawlable HTML and scores 100 on Lighthouse, and what React sites score on phones.</description>
+<enclosure url="https://ndcompany.in/assets/pins/react-seo-single-page-apps.jpg" length="92320" type="image/jpeg"/>
+<media:content url="https://ndcompany.in/assets/pins/react-seo-single-page-apps.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+</item>
 <item>
 <title>Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do</title>
 <link>https://ndcompany.in/blogs/shopify-ai-search</link>

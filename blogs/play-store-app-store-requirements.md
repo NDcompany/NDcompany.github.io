@@ -179,6 +179,10 @@ Rules change, so check Google's and Apple's pages again before you rely on any d
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Business

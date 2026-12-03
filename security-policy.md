@@ -4,19 +4,19 @@ description: "Security policy for N&D Co.: how our static website runs, what loa
 url: "https://ndcompany.in/security-policy"
 type: "WebPage"
 published: "2026-10-23"
-modified: "2026-10-28"
+modified: "2026-12-01"
 image: "https://ndcompany.in/assets/share/security.png"
 ---
 
 # Security policy
 
-Effective date: 23 October 2026 · Last updated: 28 October 2026
+Effective date: 23 October 2026 · Last updated: 1 December 2026
 
 This is a public summary of our security practices. It explains how our website works, what runs only with your consent, how we handle client data and how to report a security problem. It leaves out credentials and other details that could help an attacker.
 
 ## 1. How our website works
 
-This website is static: we build each page as a file in advance, GitHub Pages hosts the files, and Cloudflare sits in front of it. The site does not run on a server of ours, and it has no accounts or logins. Its only databases hold the messages sent through our contact form and the requests sent through our free SEO audit form.
+This website is static: we build each page as a file in advance, GitHub Pages hosts the files, and Cloudflare sits in front of it. The site does not run on a server of ours, and it has no accounts or logins. Its only databases hold the messages sent through our contact form, the requests sent through our free SEO audit form and the newsletter sign-ups.
 
 Cloudflare serves every page over HTTPS, with TLS 1.2 or later, so what passes between your browser and the site is encrypted in transit. It redirects a request for the plain http:// address to https:// and tells browsers to use only HTTPS for our site from then on (HSTS). Its responses also stop other websites from showing our pages inside theirs, keep our pages in a browsing context of their own and stop browsers from guessing a file's type. Every page also carries a Content Security Policy that lets only our own scripts run, and the ones they load.
 
@@ -24,7 +24,9 @@ The contact form on our homepage sends your message over HTTPS to our own addres
 
 The free SEO audit form works the same way, through a Worker of its own with the same checks and the same limit on requests, and saves each request in a separate database. Requests are deleted 24 months after they arrive, unless you became our client. The audit tool that prepares the reports runs on a server we rent from Oracle Cloud in Mumbai, India: it stores each request and report encrypted with a key of its own, keeps encrypted backups that its storage providers cannot read, and keeps security logs for a year.
 
-Our fonts, scripts, styles, images and videos all load from ndcompany.in. Until you give consent, our pages load nothing from any other service, except Cloudflare Turnstile once you start filling in the contact form or the SEO audit form, and Google Analytics, Microsoft Clarity and PostHog stay off.
+The newsletter form works the same way too, through a Worker and a database of its own. It saves only your email address and what you agreed to, and nobody is on the list until they confirm from the email it sends. Our newsletter emails carry no tracking pixels or tracked links, and each one has a link that unsubscribes with one click.
+
+Our fonts, scripts, styles, images and videos all load from ndcompany.in. Until you give consent, our pages load nothing from any other service, except Cloudflare Turnstile once you start filling in the contact, SEO audit or newsletter form, and Google Analytics, Microsoft Clarity and PostHog stay off.
 
 Our free tools at ndcompany.in/tools are pages of this website and work the same way. They handle what you enter or add inside your browser and do not send it to us. RankGuru asks each website you name for its page straight from your browser.
 
@@ -99,7 +101,7 @@ Phone: [+91 89021 09455](tel:+918902109455)
       },
       "inLanguage": "en-IN",
       "datePublished": "2026-10-23",
-      "dateModified": "2026-10-28",
+      "dateModified": "2026-12-01",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/security.png",

@@ -1,6 +1,6 @@
 # N&D Co.
 
-> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (133 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
+> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (138 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
 
 # We build brands that convert
 
@@ -710,6 +710,16 @@ Adrija Rivu
 
 Guides on the work behind Website Design & Development.
 
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
 Websites
 
 Insight · 1 Dec 2026
@@ -727,16 +737,6 @@ Guide · 25 Nov 2026
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
 What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
-
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
@@ -1039,6 +1039,16 @@ Guides on the work behind SEO Services.
 
 SEO
 
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
+SEO
+
 Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
@@ -1054,16 +1064,6 @@ Guide · 27 Nov 2026
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
 We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -10862,8 +10862,11 @@ Free tool
 # Website cost calculator
 
 Source: https://ndcompany.in/tools/website-cost-calculator
+Updated: 2026-11-24
 
 Choose what you need, a small site, a business website, an online store or a web app, and tick the features you want. The calculator shows which of our plans your project fits, its published starting price in your currency, how long it takes and everything the plan includes.
+
+Updated 24 November 2026
 
 What do you need?
 
@@ -10966,6 +10969,30 @@ Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
 ![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
 
 ![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
@@ -10993,8 +11020,11 @@ Free tool
 # RankGuru, a free on-page SEO checker
 
 Source: https://ndcompany.in/tools/rankguru
+Updated: 2026-11-30
 
 RankGuru is free, runs in your browser and needs no sign-up. Enter a page's address, or paste its HTML, and RankGuru checks what search engines read first: the title, the meta description, headings, image alt text, links, the canonical and robots tags and structured data. Add up to three competitor pages to see the words they use that your page does not.
+
+Updated 30 November 2026
 
 ## How to use it
 
@@ -11058,6 +11088,30 @@ Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
 ![Google logo](https://ndcompany.in/assets/brands/google.svg)
 
 ![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
@@ -11085,8 +11139,11 @@ Free tool
 # Free invoice generator
 
 Source: https://ndcompany.in/tools/invoice-generator
+Updated: 2026-10-25
 
 Fill in your business and client details, add your items, and set the tax, discount and any amount already paid. For India you can split GST into CGST and SGST or show IGST, add HSN/SAC codes and print a UPI QR code. The invoice updates as you type, and you can print it or save it as a PDF. Nothing you enter leaves your browser.
+
+Updated 25 October 2026
 
 Invoice
 
@@ -11161,6 +11218,30 @@ Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
 [Every free tool, and how they handle your data](https://ndcompany.in/tools)
 
 ## Need more than a tool?
@@ -11176,8 +11257,11 @@ Free tool
 # Image to PDF converter
 
 Source: https://ndcompany.in/tools/image-to-pdf
+Updated: 2026-10-27
 
 Add your photos or scans, put them in order, choose the page size and margin, and download them as one PDF. The conversion happens in your browser, so your images are never uploaded anywhere.
+
+Updated 27 October 2026
 
 Drop images here, or
 
@@ -11273,6 +11357,875 @@ Makes an invoice, proforma invoice or quote with GST or other taxes, discounts a
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
+[Every free tool, and how they handle your data](https://ndcompany.in/tools)
+
+## Need more than a tool?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+Free tool
+
+# Restaurant schema generator
+
+Source: https://ndcompany.in/tools/restaurant-schema-generator
+Updated: 2026-12-01
+
+Fill in the form and copy the code. The generator writes schema markup (JSON-LD) for a restaurant, cafe, bar or other local business, following Google's local business guidelines, and tells you which details Google requires and which it recommends. It runs in your browser and needs no account.
+
+Updated 1 December 2026
+
+## How to use it
+
+### Choose the type
+
+Pick restaurant, cafe, bar, bakery or another kind of local business. Google asks for the most specific type that fits.
+
+### Fill in the details
+
+Name and address are required. Add your phone, hours, cuisine, price range and menu link as well.
+
+### Copy the code
+
+Copy the JSON-LD or download it, and paste it into the page it describes, usually your homepage or contact page.
+
+### Test it
+
+Check the page with Google's Rich Results Test, then ask Search Console to crawl it again.
+
+## What restaurant schema markup does
+
+Schema markup is a short block of code that tells search engines the facts about your business in a form they read without guessing: what kind of place it is, where it is, when it opens and what it serves. Google uses it for local business results, and it never promises to show any of it.
+
+### What Google requires
+
+Two things: the business name and its address. Google asks for as much of the address as you can give. See [Google's local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business).
+
+### What Google recommends
+
+Your phone number with the country and area code, the address of the page for this location, opening hours, a price range under 100 characters (at 100 or more Google shows none), coordinates to at least five decimal places, the cuisine you serve and, for a food place, the full address of your menu.
+
+### Hours past midnight and closed days
+
+Hours that run past midnight are one entry: open Saturday at 18:00, close at 03:00. A day you are closed is written with both times at 00:00. The generator does both for you.
+
+### Keep it the same as the page
+
+Google's rules ask that markup describes what visitors can see on the page. Whenever your hours or menu change, update the markup with them. See [Google's structured data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies).
+
+### Your Business Profile comes first
+
+Google's advice for showing up in local results starts with a complete, accurate Business Profile. Use the same name, address and phone in your profile, on your site and in this markup. See [Google's tips to improve your local ranking](https://support.google.com/business/answer/7091).
+
+## Frequently asked questions
+
+**What is restaurant schema?**
+
+Code in JSON-LD format that describes a restaurant with the Restaurant type from schema.org: its name, address, hours, cuisine, price range and menu. Search engines read it. Visitors never see it.
+
+**Where do I put the code?**
+
+In the page it describes, inside the head or the body. On WordPress, Wix, Squarespace or Shopify, use the setting or plugin that adds custom code to one page.
+
+**Will schema markup make my restaurant rank higher?**
+
+Google does not describe it as a ranking boost. It helps Google read your details correctly and can make the page eligible for richer results, which Google may or may not show.
+
+**Should I add my menu?**
+
+Yes, if you have a menu page. Google recommends the full address of the menu for food places. A PDF menu works as the link, but a menu written as text on a web page is easier for search engines and screen readers to read.
+
+**Can I use it for a business that is not a restaurant?**
+
+Yes. Choose Other local business for a shop, salon, clinic or service. Google asks for the most specific type that fits, so pick a food type when you serve food or drink.
+
+**Is the generator free?**
+
+Yes. It runs in your browser, needs no account and sends nothing you type to us or anyone else.
+
+## More free tools
+
+### [Website cost calculator](https://ndcompany.in/tools/website-cost-calculator)
+
+Answer a few questions about the website or online store you need and see which of our plans it fits, its starting price in your currency and what it includes.
+
+Open the tool
+
+### [RankGuru](https://ndcompany.in/tools/rankguru)
+
+Checks a web page's title, description, headings, links, images and structured data, and compares its words with up to three competitor pages.
+
+Open the tool
+
+### [Invoice generator](https://ndcompany.in/tools/invoice-generator)
+
+Makes an invoice, proforma invoice or quote with GST or other taxes, discounts and a UPI QR code, with a live preview, then prints it or saves it as a PDF.
+
+Open the tool
+
+### [Image to PDF](https://ndcompany.in/tools/image-to-pdf)
+
+Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on A4, Letter or image-sized pages. Your images never leave your device.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+See the service
+
+[Every free tool, and how they handle your data](https://ndcompany.in/tools)
+
+## Need more than a tool?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+Free tool
+
+# Color palette contrast checker
+
+Source: https://ndcompany.in/tools/color-palette-contrast-checker
+Updated: 2026-12-01
+
+Add your brand colors, or pick them from your logo, and see every text and background pair at once: which pass WCAG for body text, large text and buttons, and the nearest shade that passes for each color that does not. It runs in your browser and needs no account.
+
+Updated 1 December 2026
+
+Brand palette colors
+
+Color 1 name
+
+Hex or RGB
+
+Picker
+
+Color 2 name
+
+Hex or RGB
+
+Picker
+
+Color 3 name
+
+Hex or RGB
+
+Picker
+
+Color 4 name
+
+Hex or RGB
+
+Picker
+
+Pick colors from your logo
+
+## Contrast grid
+
+Rows set the text color and columns set the background color. Body text needs 4.5:1, large text and buttons 3:1 (WCAG 2.2, level AA).
+
+**Contrast ratios between every pair in your brand palette**
+
+| Text \ Background | Primary #11121a | Background #ffffff | Accent #6c63ff | Highlight #f2b443 |
+| --- | --- | --- | --- | --- |
+| Primary #11121a | Same color | 18.66:1 AAA Body text Large text | 4.32:1 Large text | 10.12:1 AAA Body text Large text |
+| Background #ffffff | 18.66:1 AAA Body text Large text | Same color | 4.32:1 Large text | 1.84:1 Fails |
+| Accent #6c63ff | 4.32:1 Large text | 4.32:1 Large text | Same color | 2.34:1 Fails |
+| Highlight #f2b443 | 10.12:1 AAA Body text Large text | 1.84:1 Fails | 2.34:1 Fails | Same color |
+
+### Pairs you can use
+
+Aa Sample Text
+
+The quick brown fox jumps over the lazy dog.
+
+**Primary** on **Background**
+
+#11121a on #ffffff
+
+18.66:1
+
+AAA
+
+Body text
+
+Large text
+
+Aa Sample Text
+
+The quick brown fox jumps over the lazy dog.
+
+**Background** on **Primary**
+
+#ffffff on #11121a
+
+18.66:1
+
+AAA
+
+Body text
+
+Large text
+
+Aa Sample Text
+
+The quick brown fox jumps over the lazy dog.
+
+**Primary** on **Highlight**
+
+#11121a on #f2b443
+
+10.12:1
+
+AAA
+
+Body text
+
+Large text
+
+Aa Sample Text
+
+The quick brown fox jumps over the lazy dog.
+
+**Highlight** on **Primary**
+
+#f2b443 on #11121a
+
+10.12:1
+
+AAA
+
+Body text
+
+Large text
+
+### Fixes for failing shades
+
+#### Background
+
+Against White (#ffffff)
+
+Current
+
+#ffffff
+
+Suggested
+
+#757575
+
+Ratio: 4.61:1
+
+#### Accent
+
+Against White (#ffffff)
+
+Current
+
+#6c63ff
+
+Suggested
+
+#675eff
+
+Ratio: 4.54:1
+
+#### Accent
+
+Against Primary (#11121a)
+
+Current
+
+#6c63ff
+
+Suggested
+
+#7168ff
+
+Ratio: 4.56:1
+
+#### Highlight
+
+Against White (#ffffff)
+
+Current
+
+#f2b443
+
+Suggested
+
+#a06b0b
+
+Ratio: 4.56:1
+
+## How to use it
+
+### Add your colors
+
+Type or paste hex codes, use the color picker, or pick colors from your logo. Nothing is uploaded.
+
+### Read the grid
+
+Each cell shows one color as text on another as background, the contrast ratio and what the pair is good for.
+
+### Fix what fails
+
+For a color that fails, the checker suggests the nearest darker or lighter shade of the same hue that passes.
+
+### Save the results
+
+Copy the pairs that pass or download them as a CSV for your style guide.
+
+## What the contrast numbers mean
+
+The contrast ratio compares how light two colors are, from 1:1 (the same color) to 21:1 (black on white). WCAG 2.2, the W3C's accessibility standard, sets these minimums.
+
+### Body text: 4.5 to 1
+
+Text at normal size needs a ratio of at least 4.5:1 against its background (success criterion 1.4.3, level AA). 7:1 meets the stricter AAA level (success criterion 1.4.6). See [the W3C's explanation of minimum contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html).
+
+### Large text: 3 to 1
+
+Large text, at least 18 point (24 pixels) or 14 point bold (about 18.7 pixels), needs 3:1. Many brand colors that fail for body copy still work for headings.
+
+### Buttons, icons and field borders: 3 to 1
+
+The edges of buttons and form fields, icons people need to understand and focus outlines need 3:1 against the colors next to them (success criterion 1.4.11). See [the W3C's explanation of non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html).
+
+### The most common failure we found
+
+We tested 385 US small business homepages in November 2026, and text with too little contrast was the most common accessibility failure, on 232 of them (60%). It usually starts as a design choice, such as pale grey body text or thin text over a photo, so the palette is the cheapest place to fix it. See [our accessibility study of 385 small business homepages](https://ndcompany.in/blogs/small-business-website-accessibility-study).
+
+### Keep the brand color, change where it goes
+
+If your main color fails on white, keep it for large headings and for buttons, and use a darker shade of the same hue for links and body text.
+
+## Frequently asked questions
+
+**What is a good contrast ratio for text?**
+
+At least 4.5:1 for normal text and 3:1 for large text, the WCAG 2.2 level AA minimums. Black on white is 21:1.
+
+**Can I check more than two colors at once?**
+
+Yes. Add up to 12 colors and the checker tests every pair both ways, each color as text and as background.
+
+**Can it read the colors from my logo?**
+
+Yes. Choose your logo file and the checker picks up to six main colors from it in your browser. The file is never uploaded.
+
+**Do I need level AAA?**
+
+Usually not. The W3C does not recommend requiring AAA for whole sites, because some content cannot meet it. Level AA is the level most checks test against.
+
+**Does passing contrast make my site accessible?**
+
+No. Contrast is one check among many, and automated checks find only some problems. Also try your site with only a keyboard, zoom it to 200% and read your image descriptions aloud.
+
+**Is the checker free?**
+
+Yes. It runs in your browser, needs no account and sends nothing you enter to us or anyone else.
+
+## More free tools
+
+### [Website cost calculator](https://ndcompany.in/tools/website-cost-calculator)
+
+Answer a few questions about the website or online store you need and see which of our plans it fits, its starting price in your currency and what it includes.
+
+Open the tool
+
+### [RankGuru](https://ndcompany.in/tools/rankguru)
+
+Checks a web page's title, description, headings, links, images and structured data, and compares its words with up to three competitor pages.
+
+Open the tool
+
+### [Invoice generator](https://ndcompany.in/tools/invoice-generator)
+
+Makes an invoice, proforma invoice or quote with GST or other taxes, discounts and a UPI QR code, with a live preview, then prints it or saves it as a PDF.
+
+Open the tool
+
+### [Image to PDF](https://ndcompany.in/tools/image-to-pdf)
+
+Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on A4, Letter or image-sized pages. Your images never leave your device.
+
+Open the tool
+
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
+
+### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
+
+A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.
+
+See the service
+
+[Every free tool, and how they handle your data](https://ndcompany.in/tools)
+
+## Need more than a tool?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+Free tool
+
+# AI crawler checker for robots.txt
+
+Source: https://ndcompany.in/tools/ai-crawler-checker
+Updated: 2026-12-01
+
+Paste your robots.txt and see, crawler by crawler, which AI bots it lets read your site: the ones that collect pages to train AI models, the ones behind AI search answers, and Google and Bing for comparison. It shows the rule behind each answer and spots files written by Cloudflare and website builders. It runs in your browser and needs no account.
+
+Updated 1 December 2026
+
+Paste your robots.txt
+
+Open yourdomain.com/robots.txt in a new tab, select everything, copy it and paste it here.
+
+Path to test (optional)
+
+The results appear here as soon as you paste a file.
+
+## How to use it
+
+### Open your robots.txt
+
+Go to yourdomain.com/robots.txt in a new tab. Every site that has one shows it at that address.
+
+### Paste it in
+
+Copy the whole file and paste it into the box. Nothing is sent anywhere.
+
+### Read the result
+
+See which crawlers can read the page, which rule decided it and what each crawler is used for.
+
+### Decide what to change
+
+Keep the search crawlers you want answers from, and block the training crawlers you do not want, if any.
+
+## Training crawlers and search crawlers are not the same
+
+Most AI companies now run separate crawlers for separate jobs, and robots.txt treats each one on its own. Blocking the wrong one can take you out of AI search answers while doing nothing about training.
+
+### Training crawlers
+
+GPTBot, ClaudeBot and meta-externalagent collect pages to help train AI models. Google-Extended and Applebot-Extended are not crawlers at all: they are robots.txt names that Google and Apple read to decide whether pages their normal crawlers fetched may be used for AI training. Blocking them does not remove a site from Google Search, AI Overviews or Apple search results. See [Google's list of its crawlers](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers).
+
+### AI search crawlers
+
+OAI-SearchBot decides whether a site can appear in ChatGPT search answers: OpenAI says a site that blocks it will not be shown there, though it can still appear as a plain link. PerplexityBot finds and links sites for Perplexity's search results, and Anthropic says Claude-SearchBot crawls to improve the search results Claude gives. See [OpenAI's page on its crawlers](https://developers.openai.com/api/docs/bots).
+
+### Fetches a person asks for
+
+ChatGPT-User, Claude-User and Perplexity-User fetch a page when someone asks about it. OpenAI says robots.txt may not apply to ChatGPT-User and Perplexity says Perplexity-User generally ignores it, while Anthropic says its bots, Claude-User included, follow robots.txt. See [Anthropic's page on its crawlers](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler).
+
+### Files you did not write
+
+Cloudflare can add its own block of rules to the top of your robots.txt when its AI crawler settings are switched on, and Squarespace, Wix, Shopify and WordPress write files of their own. In our study of 4,564 small business websites, 3.4% of the sites that let Google in blocked at least one AI crawler, and 68% of those blocks came from Cloudflare's managed robots.txt rather than from the business. See [our study of robots.txt on 4,564 small business websites](https://ndcompany.in/blogs/ai-crawler-blocking-study).
+
+### robots.txt is a request
+
+Crawlers that follow the standard obey it, but it does not lock anything. To stop a crawler that ignores it, you need a firewall rule at your host or CDN. See [the robots.txt standard, RFC 9309](https://www.rfc-editor.org/rfc/rfc9309).
+
+## Frequently asked questions
+
+**How do I check if my site blocks AI crawlers?**
+
+Open yourdomain.com/robots.txt, copy the file and paste it into the checker. It lists every AI crawler it knows, whether the file lets it read the page you name and which rule decided it.
+
+**Should I block GPTBot?**
+
+That is your choice. Blocking GPTBot asks OpenAI not to use your pages to train its models, and it does not affect ChatGPT search, which uses OAI-SearchBot. If you want to appear in ChatGPT search answers, leave OAI-SearchBot allowed.
+
+**Does blocking Google-Extended remove my site from Google?**
+
+No. Google says Google-Extended does not affect inclusion or ranking in Google Search, and AI Overviews are part of Search. Only rules for Googlebot and snippet settings change what Search shows.
+
+**Why does my robots.txt block AI bots when I never set that up?**
+
+Your host, CDN or website builder may have written it. Cloudflare adds a block of rules marked BEGIN Cloudflare Managed content when its AI crawler settings ask for it, and the checker points that out.
+
+**Why can the checker not fetch my robots.txt by itself?**
+
+Browsers do not let one website read files from another, so you paste the file in. That also means nothing you paste leaves your browser.
+
+**Is the checker free?**
+
+Yes. It runs in your browser, needs no account and sends nothing you paste to us or anyone else.
+
+## More free tools
+
+### [Website cost calculator](https://ndcompany.in/tools/website-cost-calculator)
+
+Answer a few questions about the website or online store you need and see which of our plans it fits, its starting price in your currency and what it includes.
+
+Open the tool
+
+### [RankGuru](https://ndcompany.in/tools/rankguru)
+
+Checks a web page's title, description, headings, links, images and structured data, and compares its words with up to three competitor pages.
+
+Open the tool
+
+### [Invoice generator](https://ndcompany.in/tools/invoice-generator)
+
+Makes an invoice, proforma invoice or quote with GST or other taxes, discounts and a UPI QR code, with a live preview, then prints it or saves it as a PDF.
+
+Open the tool
+
+### [Image to PDF](https://ndcompany.in/tools/image-to-pdf)
+
+Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on A4, Letter or image-sized pages. Your images never leave your device.
+
+Open the tool
+
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+See the service
+
+[Every free tool, and how they handle your data](https://ndcompany.in/tools)
+
+## Need more than a tool?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+Free tool
+
+# Brand style guide generator
+
+Source: https://ndcompany.in/tools/brand-style-guide-generator
+Updated: 2026-12-01
+
+Add your logo, colors, fonts and the words that describe your brand, and save a one-page style guide as a PDF to share with anyone who makes things for you. Every color gets a contrast check, so the guide says which ones work for text. It runs in your browser, needs no account and uses no AI.
+
+Updated 1 December 2026
+
+Brand style guide
+
+Your brand name
+
+## Logo
+
+On light
+
+Logo mark
+
+On dark
+
+Logo mark
+
+**Minimum size:** 120 px
+
+**Clear space:** the height of the logo's first letter
+
+### Logo rules
+
+- Don't stretch or squash it
+- Don't change its colors
+- Don't put it on a busy photo
+
+## Color palette
+
+Primary
+
+Text
+
+#11121A
+
+RGB: 17, 18, 26
+
+White: Body text (18.66:1)
+
+Background
+
+#FFFFFF
+
+RGB: 255, 255, 255
+
+White: Not for text (1:1)
+
+Text: Body text (18.66:1)
+
+Accent
+
+#6C63FF
+
+RGB: 108, 99, 255
+
+White: Large text only (4.32:1)
+
+Text: Large text only (4.32:1)
+
+Highlight
+
+Secondary
+
+#F2B443
+
+RGB: 242, 180, 67
+
+White: Not for text (1.84:1)
+
+Text: Body text (10.12:1)
+
+## Typography
+
+Heading font
+
+Inter
+
+Aa
+
+The quick brown fox jumps over the lazy dog
+
+Body font
+
+Inter
+
+This is how a paragraph of body text looks in your chosen font, at your base size, on a page or a screen.
+
+**Base size:** 16 px
+
+**Weights:** 400, 700
+
+The preview uses the font only if it is installed on this device.
+
+## Brand voice
+
+## How to use it
+
+### Add your logo
+
+Choose your logo file and set its smallest size and the space it needs around it. The file stays on your device.
+
+### Set your colors and fonts
+
+Enter each color with its role, and name your heading and body fonts. Each color shows which text it works for.
+
+### Describe your voice
+
+Pick three words for how you sound, and list the words you use and the words you avoid.
+
+### Save the PDF
+
+Press Save as PDF and choose Save as PDF in the print window. Put it behind one link for everyone who needs it.
+
+## What a one-page style guide should answer
+
+A style guide is the written half of a brand: it lets a new freelancer, printer or employee use your logo, colors and fonts without asking you. Test each line with one question: could someone follow it on their own? "Use our blue" fails. "Use #1F3A5F for text on white" passes.
+
+### Logo
+
+Which file to use, the smallest size it can be shown at, the clear space around it and the few things nobody should do to it, such as stretching it or changing its colors. Keep a square version for profile pictures, where round crops cut a wide logo.
+
+### Colors with exact values
+
+Every color with its hex code and RGB values and the job it does, plus which pairs are safe for text. A light brand color may pass on dark backgrounds and fail on white: the guide should say so, so nobody guesses. See [our color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker).
+
+### Fonts and their licences
+
+The heading and body font, the weights you use and a base size. A font is software and its licence decides where you may use it, so note where each one came from and keep a fallback for places it cannot be installed.
+
+### A voice in pairs, not adjectives
+
+"Friendly" means something different to every writer. Three words with the words you use and avoid, or a short "we write, we don't write" example, give people something to follow.
+
+### One page first
+
+Published advice on length runs from 2 to 80 pages. Start with one page that covers the files, codes and names people ask for most, and grow it only when more people make things for you. See [our guide to what goes into a brand style guide](https://ndcompany.in/blogs/brand-style-guide).
+
+## Frequently asked questions
+
+**What is a brand style guide?**
+
+A document that tells anyone making things for your business how to use your logo, colors, fonts and voice, so your website, posts, print and signs look and sound like the same brand.
+
+**What should a simple brand style guide include?**
+
+Your logo with its smallest size and clear space, your colors with exact codes and which pairs work for text, your fonts with weights and sizes, and a few lines on how you write. This maker covers all four on one page.
+
+**Is my logo uploaded anywhere?**
+
+No. Your browser reads the file and shrinks it on your device to place it in the guide. Nothing is sent to us or anyone else, and nothing is kept after you close the page.
+
+**Why does the preview not show my font?**
+
+The preview uses a font only if it is installed on the device you are using. The guide still names it correctly, so a designer with the font installed sees it as intended.
+
+**How do I save the guide as a PDF?**
+
+Press Save as PDF, then choose Save as PDF or Microsoft Print to PDF as the printer in the window that opens. On a phone, use the share or print option your browser offers.
+
+**Is it free?**
+
+Yes. It runs in your browser, needs no account and uses no AI. Everything you type stays on your device.
+
+## More free tools
+
+### [Website cost calculator](https://ndcompany.in/tools/website-cost-calculator)
+
+Answer a few questions about the website or online store you need and see which of our plans it fits, its starting price in your currency and what it includes.
+
+Open the tool
+
+### [RankGuru](https://ndcompany.in/tools/rankguru)
+
+Checks a web page's title, description, headings, links, images and structured data, and compares its words with up to three competitor pages.
+
+Open the tool
+
+### [Invoice generator](https://ndcompany.in/tools/invoice-generator)
+
+Makes an invoice, proforma invoice or quote with GST or other taxes, discounts and a UPI QR code, with a live preview, then prints it or saves it as a PDF.
+
+Open the tool
+
+### [Image to PDF](https://ndcompany.in/tools/image-to-pdf)
+
+Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on A4, Letter or image-sized pages. Your images never leave your device.
+
+Open the tool
+
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
+
+### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
+
+A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.
+
+See the service
+
 [Every free tool, and how they handle your data](https://ndcompany.in/tools)
 
 ## Need more than a tool?
@@ -11288,7 +12241,7 @@ Team
 # Nakshatra Ranjan Saha
 
 Source: https://ndcompany.in/team/nakshatra-ranjan-saha
-Updated: 2026-12-02
+Updated: 2026-12-04
 
 - CEO
 - Founder
@@ -11318,6 +12271,16 @@ Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -12038,6 +13001,16 @@ Guides from our blogs on the same kind of work.
 
 SEO
 
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
+SEO
+
 Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
@@ -12055,16 +13028,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Business
-
-Guide · 27 Nov 2026
-
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
-
-Read the guide
 
 ## More projects
 
@@ -12415,6 +13378,16 @@ Guides from our blogs on the same kind of work.
 
 SEO
 
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
+SEO
+
 Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
@@ -12432,16 +13405,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Business
-
-Guide · 27 Nov 2026
-
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
-
-Read the guide
 
 ## More projects
 
@@ -16706,6 +17669,311 @@ Our [software development](https://ndcompany.in/services/software-development) s
 
 [SEO](https://ndcompany.in/blogs/topic/seo) · Guide
 
+# SEO for React and single-page apps: how our React site scores 100
+
+Source: https://ndcompany.in/blogs/react-seo-single-page-apps
+Updated: 2026-12-04
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 4 December 2026
+
+16 min read
+
+![Illustration of an empty browser window with a faint atom inside a dashed box, a camera on an arrow pointing to a second browser window full of headings, text lines and pictures under a magnifying glass, with a green tick in a full ring at its corner](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='110'%20y='230'%20width='500'%20height='540'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='128'%20y='248'%20width='464'%20height='504'%20rx='12'%20fill='%23ffffff'/%3e%3cg%20fill='%23cccccc'%3e%3ccircle%20cx='160'%20cy='280'%20r='9'/%3e%3ccircle%20cx='190'%20cy='280'%20r='9'/%3e%3ccircle%20cx='220'%20cy='280'%20r='9'/%3e%3c/g%3e%3crect%20x='160'%20y='320'%20width='400'%20height='400'%20rx='12'%20stroke='%23cccccc'%20stroke-width='5'%20stroke-dasharray='16%2012'%20fill='none'/%3e%3cg%20stroke='%234a7fd4'%20stroke-width='10'%20fill='none'%20opacity='.45'%3e%3cellipse%20cx='360'%20cy='520'%20rx='120'%20ry='44'/%3e%3cellipse%20cx='360'%20cy='520'%20rx='120'%20ry='44'%20transform='rotate(60%20360%20520)'/%3e%3cellipse%20cx='360'%20cy='520'%20rx='120'%20ry='44'%20transform='rotate(-60%20360%20520)'/%3e%3c/g%3e%3ccircle%20cx='360'%20cy='520'%20r='18'%20fill='%234a7fd4'%20opacity='.45'/%3e%3cpath%20d='M650%20500h240'%20stroke='%233f3d56'%20stroke-width='10'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M870%20466l44%2034-44%2034z'%20fill='%233f3d56'/%3e%3crect%20x='700'%20y='372'%20width='140'%20height='100'%20rx='16'%20fill='%233f3d56'/%3e%3crect%20x='730'%20y='352'%20width='50'%20height='28'%20rx='6'%20fill='%233f3d56'/%3e%3ccircle%20cx='770'%20cy='422'%20r='34'%20fill='%23ffffff'/%3e%3ccircle%20cx='770'%20cy='422'%20r='20'%20fill='%234a7fd4'/%3e%3ccircle%20cx='815'%20cy='392'%20r='7'%20fill='%23e6e6e6'/%3e%3crect%20x='960'%20y='130'%20width='520'%20height='640'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='978'%20y='148'%20width='484'%20height='604'%20rx='12'%20fill='%23ffffff'/%3e%3cg%20fill='%23cccccc'%3e%3ccircle%20cx='1010'%20cy='180'%20r='9'/%3e%3ccircle%20cx='1040'%20cy='180'%20r='9'/%3e%3ccircle%20cx='1070'%20cy='180'%20r='9'/%3e%3c/g%3e%3crect%20x='1010'%20y='214'%20width='420'%20height='40'%20rx='8'%20fill='%23333446'/%3e%3crect%20x='1010'%20y='284'%20width='300'%20height='30'%20rx='8'%20fill='%233f3d56'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='1010'%20y='336'%20width='420'%20height='16'%20rx='8'/%3e%3crect%20x='1010'%20y='366'%20width='390'%20height='16'%20rx='8'/%3e%3crect%20x='1010'%20y='396'%20width='410'%20height='16'%20rx='8'/%3e%3crect%20x='1010'%20y='590'%20width='420'%20height='16'%20rx='8'/%3e%3crect%20x='1010'%20y='620'%20width='360'%20height='16'%20rx='8'/%3e%3crect%20x='1010'%20y='650'%20width='400'%20height='16'%20rx='8'/%3e%3c/g%3e%3crect%20x='1010'%20y='430'%20width='200'%20height='132'%20rx='10'%20fill='%23f2f2f2'/%3e%3cpath%20d='M1030%20542l52-62%2038%2040%2026-24%2044%2046z'%20fill='%23cccccc'/%3e%3crect%20x='1230'%20y='430'%20width='200'%20height='132'%20rx='10'%20fill='%23f2f2f2'/%3e%3ccircle%20cx='1330'%20cy='496'%20r='40'%20fill='%234a7fd4'/%3e%3ccircle%20cx='1440'%20cy='730'%20r='100'%20fill='%23ffffff'/%3e%3ccircle%20cx='1440'%20cy='730'%20r='80'%20stroke='%23e6e6e6'%20stroke-width='22'%20fill='none'/%3e%3ccircle%20cx='1440'%20cy='730'%20r='80'%20stroke='%232a9d8f'%20stroke-width='22'%20fill='none'/%3e%3cpath%20d='M1404%20732l26%2026%2048-54'%20stroke='%232a9d8f'%20stroke-width='16'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3ccircle%20cx='1150'%20cy='380'%20r='62'%20stroke='%233f3d56'%20stroke-width='14'%20fill='%23ffffff'%20fill-opacity='.35'/%3e%3cpath%20d='M1106%20424l-56%2056'%20stroke='%233f3d56'%20stroke-width='22'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
+
+React is not bad for SEO, but sending search engines an empty page is. A plain React single-page app is a site that sends an almost empty HTML file and builds the page in the browser with JavaScript. Google can run that JavaScript, according to Google Search Central, but only in a second pass that waits in a queue. Many other crawlers do not run it at all. The fix is to send real HTML for every address, either rendered on the server or saved at build time. Our own site, ndcompany.in, is a client-rendered React app. A build step saves each of its pages as static HTML, and in 2026 it scores 100 on all four Lighthouse categories on phones.
+
+Key takeaways
+
+- Google runs JavaScript in a headless Chromium after it crawls a page. A page waits in a queue for a few seconds or longer. Google itself says server-side rendering or prerendering is still a great idea because not all bots can run JavaScript.
+- A plain single-page app is fine behind a login or for a tool nobody searches for. Pages you want found need their text, title, canonical and robots tag in the HTML the server sends.
+- In October 2026, 44% of React sites passed Core Web Vitals on phones worldwide, against 53% of all websites. Angular sites passed least often, at 17%.
+- We kept our site client-rendered and added a prerender step. A real Chrome saves each route as HTML at build time, and the build stops if a page's canonical or robots tag is wrong.
+- Most of our speed work went into keeping the app's own code out of the first paint. Loading it after the first paint took our mobile Lighthouse score from 89 to 100.
+
+This post is for founders and developers who already have a React, Vue or Angular site, or are about to build one. React is the most common of the three: in October 2026 it was on 15% of the websites HTTP Archive tested on phones. If you want the wider list first, our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers crawling, indexing and sitemaps for any kind of site.
+
+## How Google handles a JavaScript site
+
+According to Google's guide to [JavaScript SEO basics on Google Search Central](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics), Google processes a JavaScript site in three phases: crawling, rendering and indexing. Googlebot first fetches the HTML and reads the links in it. Every page that answers with a 200 status then goes into a rendering queue. There, a headless Chromium runs the JavaScript once Google has the resources. Google says a page may wait there for a few seconds, but it can take longer. Only after rendering does Google read the links and content that your JavaScript added. The official documentation states the rule:
+
+> "Googlebot queues all pages with a 200 HTTP status code for rendering, unless a robots meta tag or header tells Google not to index the page."
+>
+> Google Search Central, [Understand the JavaScript SEO basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics).
+
+For a client-rendered single-page app, the first fetch finds very little. For example, this is roughly everything a default React build sends:
+
+```html
+<body>
+  <div id="root"></div>
+  <script type="module" src="/assets/index-4f2a.js"></script>
+</body>
+```
+
+There is no heading, text or link in that file. Google can still see the page once it has rendered it. However, three things go wrong more often than people expect.
+
+- Many other crawlers read only the HTML. In the same guide, Google writes that prerendering is still a great idea because it makes a site faster and "not all bots can run JavaScript." According to a December 2024 study by the hosting company [Vercel on how AI crawlers fetch pages](https://vercel.com/blog/the-rise-of-the-ai-crawler), none of the major AI crawlers it measured rendered JavaScript. That includes the crawlers of OpenAI, Anthropic and Perplexity. An empty shell gives them nothing to read or quote.
+- Missing pages can look like real ones. A single-page app usually answers every address with the same HTML and a 200 status, then shows "not found" in the browser. A soft 404 is a missing page that answers as if it exists, and Google calls these soft 404s. It suggests a JavaScript redirect to an address that returns a real 404, or a robots `noindex` tag on the error page.
+- Head tags change after the first fetch. You can set the title, description and canonical with JavaScript. However, Google says you should not use JavaScript to change the canonical to a different address from the one in the original HTML. If the HTML has no canonical at all, the rendered one is the only signal, and it arrives late.
+
+## When a plain single-page app is fine, and when it is not
+
+Not every React app needs prerendering. An app behind a login is the clearest example. The main difference is whether anyone should find the page in a search engine or an AI answer.
+
+**When a client-rendered single-page app is fine for search**
+
+| Kind of page | Plain client-rendered app | Why |
+| --- | --- | --- |
+| Dashboard or account area behind a login | Fine | Crawlers cannot sign in, so there is nothing to index. |
+| Internal tool or admin panel | Fine | Nobody should find it in search. Add a `noindex` and block it. |
+| A free tool page people search for | Needs HTML | The tool can run in the browser, but its heading, explanation and FAQ should be in the HTML. |
+| Marketing pages, service pages, blog posts | Needs HTML | These are the pages you want ranked and quoted. Every crawler should get the text on the first fetch. |
+| Product and category pages in a store | Needs HTML | Prices and stock change, so server-side rendering usually fits better than a build-time snapshot. |
+
+Most business sites are in the bottom three rows. A product with a login usually has both kinds. The app behind the login can stay client-rendered, and the public pages in front of it should be HTML.
+
+## What React, Next.js, Vue and Angular sites score on real phones
+
+[Core Web Vitals](https://ndcompany.in/blogs/core-web-vitals-explained) are the speed and stability measures Google takes from real Chrome visits. JavaScript-heavy sites tend to do worse there. We pulled the October 2026 figures from the [HTTP Archive Technology Report](https://httparchive.org/reports/techreport/tech?tech=ALL,React,Next.js,Gatsby,Vue.js,Nuxt.js,Angular&geo=ALL&rank=ALL). According to HTTP Archive, the report matches the technologies it detects on millions of home pages with data from the Chrome UX Report.
+
+Websites that passed Core Web Vitals on phones, October 2026
+
+**Websites that passed Core Web Vitals on phones, October 2026**
+
+| Category | Worldwide (%) | United States (%) |
+| --- | --- | --- |
+| All websites | 53 | 64 |
+| React | 44 | 57 |
+| Gatsby | 44 | 45 |
+| Next.js | 37 | 53 |
+| Vue.js | 36 | 52 |
+| Nuxt.js | 28 | 49 |
+| Angular | 17 | 21 |
+
+*Share of websites whose real Chrome visits on phones were good for LCP, INP and CLS at the 75th percentile. HTTP Archive counts a site under every technology it detects, so Next.js and Gatsby sites also count as React and Nuxt sites as Vue, and a site with one React widget counts as React. Results also reflect hosting and build quality, not the framework alone. Source: [HTTP Archive Technology Report (Chrome UX Report data), October 2026](https://httparchive.org/reports/techreport/tech?tech=ALL,React,Next.js,Gatsby,Vue.js,Nuxt.js,Angular&geo=ALL&rank=ALL).*
+
+Our data shows React on 1,298,021 of the 8,466,939 websites HTTP Archive tested on phones in October 2026, about 15%. In the United States it is 268,757 of 1,264,304, about 21%. Next.js is on 424,877 sites worldwide, Vue on 602,889, Angular on 118,130, Nuxt on 96,533 and Gatsby on 8,888. Compared to the web as a whole, every framework here passes less often. In particular, Angular sites pass on phones about a third as often.
+
+Server-side rendering alone does not fix speed. Next.js and Nuxt sites usually render on the server or at build time, and in October 2026 they still sat below the 53% average. What decides the result is how much JavaScript a phone has to download and run before the page responds. That is the part we spent most of our time on.
+
+## What we did on ndcompany.in
+
+Our site is built with Vite, React and React Router, and it is a client-rendered app. No server renders its pages. They are static files on GitHub Pages behind Cloudflare, which is the network in front of our host. Rewriting it for a server framework was not needed. We added one build step, a prerender, and then worked through what Lighthouse flagged until every page reached 100 in October 2026.
+
+### 1. Save every route as HTML at build time
+
+A prerender is a build step that saves pages as HTML. After `vite build`, our script starts a local preview server. It opens each route in a real Chrome set up like a phone. It waits until the page's meta description and structured data are in place, then saves the whole document as an HTML file. GitHub Pages serves `/services` from `services.html`, so every address answers with full text, headings and links on the first fetch. You can check it yourself without a browser:
+
+```bash
+curl -s https://ndcompany.in/services | grep -o '<h1>[^<]*</h1>'
+# <h1>Services</h1>
+```
+
+According to the web.dev guide to [rendering on the web](https://web.dev/articles/rendering-on-the-web), this is prerendering: running a client-side app at build time to capture its first state as static HTML. Anything random or timed on a page renders in its settled form during the snapshot, such as a rotating word or twinkling stars. The saved page therefore looks like the app's first frame.
+
+When the app's code loads, React does not reuse the saved HTML. It renders the page again from scratch and replaces it. The reason is that our first render is not identical every time. Swapping in the same layout does no harm. The saved HTML exists for crawlers, link previews and the first paint.
+
+### 2. Put titles, canonicals and robots tags in the HTML, and check them
+
+Each page sets its title, description, canonical, robots tag, Open Graph tags and JSON-LD with react-helmet-async, which is a library for head tags in React. The snapshot captures them all. The build then checks every page against the route list. A page must have exactly one canonical and one robots tag, and the canonical must be its own address. Also, `noindex` must appear exactly on the pages left out of the sitemap. If any of that is wrong, the build stops. In practice, this is the check we would add first to any React site, because a wrong canonical is silent until traffic drops.
+
+Missing pages get a real 404, and the not-found page is part of the build. The script also saves the not-found page as `404.html`, with a `noindex` tag, and GitHub Pages sends that file with a 404 status for any address it does not have. An address that does not exist on our site answers 404 before any JavaScript runs, so there is no soft 404 for Google to guess about.
+
+### 3. Keep the app's code out of the first paint
+
+A prerendered page still loads its JavaScript. On a phone that JavaScript competes with the page for bandwidth and the main thread. We replaced the usual script tag with a small inline loader. It adds the app's code only after the browser reports the first contentful paint. It also waits until the page's main image has loaded and painted, with a three second limit. Those files are also requested at low priority, so they never compete with the main image.
+
+This was the largest change in our scores. Lighthouse is the lab test built into Chrome, and it counts a JavaScript module that finished downloading before the largest paint as blocking it, however late the module runs. Moving the app's code behind the first paint took our mobile Lighthouse performance score from 89 to 97 in October 2026. It then reached 98, then 100, as each part of it went in.
+
+### 4. Inline only the CSS the page uses
+
+Critical CSS is the set of rules a page needs for its first paint. Every page's stylesheets are written into the HTML, cut down to the rules that match an element on that page. That includes both themes and every screen width. The full stylesheets load later, at low priority. That made every page's HTML 10 to 13 KB lighter after compression, and a blog post went from 51 KB to 39 KB. The first paint now needs only the HTML, with no stylesheet request in the way.
+
+### 5. Cut the fonts down and let them be optional
+
+Our two main web fonts are cut to the 117 characters the site uses. That leaves Inter at 24 KB and Syne at 19 KB, and both are preloaded. Since 24 October 2026 they load with `font-display: optional`. If a font has not arrived within about 100 milliseconds, the page keeps the fallback for that page view instead of swapping it in. The fallback fonts are resized to match the real ones, so a line wraps at the same place in both. With `swap`, a heading that re-wrapped when the real font landed became a new, later largest paint. Our live mobile scores then moved between 92 and 99 from run to run.
+
+### 6. Do not lay out what nobody can see yet
+
+We measured 70 to 95 milliseconds for the first layout of a long page on a desktop processor. Lighthouse slows the processor down further for its phone test. On phones, the prerender marks every block that starts more than 1,100 pixels down the page. Each one gets `content-visibility: auto`, which is a CSS property that lets the browser skip off-screen work, with its measured height. As a result, the browser skips laying it out until the reader scrolls near it. The app carries the same marks over when it takes over the page, so React's first render is not one long task either.
+
+### 7. Build the sitemap and Markdown copies from the same route list
+
+The route list is the single source for both jobs. It drives the snapshots and also writes the sitemaps, so a page cannot be in one and missing from the other. Each address gets a `lastmod` from the date its source file last changed in git, or for a post the date it was last really updated. We leave out `priority` and `changefreq`, which Google's [guide to building a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) says it ignores.
+
+Markdown is a plain text format that AI tools read easily. Since 21 October 2026 the same pass also saves a Markdown copy of each indexable page's main content, linked from the page's head. It also writes one file with the full text of our content pages. That is for AI tools and agents that read text rather than pages. If you are weighing whether to let AI crawlers in at all, our [study of which sites block AI crawlers](https://ndcompany.in/blogs/ai-crawler-blocking-study) shows what other sites decided.
+
+### 8. Lock the scripts down
+
+A Content-Security-Policy is the header that tells a browser which scripts may run. Static files on GitHub Pages cannot send their own security headers, so each page carries a strict policy in a `meta` tag. It lists a hash of each inline script and uses `strict-dynamic`, so only scripts those trusted ones add can run. This is part of the Best Practices score. It has a side effect, though. Any tool that injects its own script into the page is blocked and logs an error, and some of Cloudflare's optional features do that. So we keep those switched off.
+
+## Server-side rendering vs prerendering vs client-side rendering
+
+According to Google's page on [dynamic rendering on Google Search Central](https://developers.google.com/search/docs/crawling-indexing/javascript/dynamic-rendering), dynamic rendering is only a workaround. Google recommends server-side rendering, static rendering or hydration instead:
+
+> "Dynamic rendering is a workaround and not a recommended solution, because it creates additional complexities and resource requirements."
+>
+> Google Search Central, [Dynamic rendering as a workaround](https://developers.google.com/search/docs/crawling-indexing/javascript/dynamic-rendering).
+
+Here is how the main options compare for a React site.
+
+**Rendering options for a React site**
+
+| Option | What the crawler gets first | Good for | Cost |
+| --- | --- | --- | --- |
+| Client-side rendering only | An empty shell | Apps behind a login | Weak for search and AI tools |
+| Prerendering at build time (static rendering) | Full HTML per route | Marketing sites and blogs whose content changes when you deploy | A build step; pages are only as fresh as the last build |
+| Server-side rendering | Full HTML per request | Stores and pages with prices, stock or user-specific content | A server or edge functions to run and pay for |
+| Server or static rendering with hydration | Full HTML, then the app attaches to it | Most framework sites (Next.js, Nuxt, Gatsby) | The phone still downloads and runs the app's code |
+| Dynamic rendering | HTML for bots, an app for people | Nothing new: Google calls it a workaround | Two versions of every page to keep in step |
+
+If you are starting from scratch, a framework with static or server rendering built in saves you from writing a prerender script. If you already have a working client-rendered React app, as we did, a prerender step gets you most of the search benefit without a rewrite. The trade-off is a build step to maintain. Either way, the speed work in the steps above still applies, and it is the best practice we would follow on any framework.
+
+## How to check your own React site
+
+1. Fetch a page without JavaScript, with `curl` as above or with your browser's "view source". If the heading and main text are not there, crawlers that do not run JavaScript see an empty page.
+2. Check that the title, description, canonical and robots tag are in that same source, and that the canonical is the page's own address.
+3. Open an address that does not exist. It should answer with a 404 status, or at least carry a `noindex` tag.
+4. In Google Search Console, run URL Inspection on a few pages and compare the rendered HTML with what you expect.
+5. Run Lighthouse on a production build, not on the development server, and look at what the page loads before its largest paint.
+6. Check your Core Web Vitals field data for phones, which is what Google uses, rather than one lab test.
+
+Our free [on-page checker](https://ndcompany.in/tools/rankguru) is a tool that reads a page's HTML the way a crawler does and lists what is missing. For a full review, our [free SEO audit](https://ndcompany.in/blogs/free-seo-audit-how-it-works) covers the technical side and more.
+
+We build websites and web apps in React and other frameworks, prerendered or server-rendered depending on the job. See our [website design and development service](https://ndcompany.in/services/website-design-development) for new builds, or our [SEO service](https://ndcompany.in/services/seo-services) if you have a React site that is not being found.
+
+## Frequently asked questions
+
+### Is React bad for SEO?
+
+React is a JavaScript library, and it is not bad for SEO by itself. The problem is an empty HTML shell. Google renders JavaScript in a second pass, and a December 2024 Vercel study found that none of the major AI crawlers it measured ran JavaScript. Send real HTML for every public page and React ranks like any other site.
+
+### What is prerendering?
+
+Prerendering is running a client-side app at build time and saving each page as static HTML, as the web.dev guide to rendering describes. Our build saves every route of ndcompany.in this way in a real Chrome. Every crawler gets full text on the first fetch, and the page still scores 100 on Lighthouse in 2026.
+
+### Does Google run JavaScript?
+
+Yes. According to Google Search Central, Googlebot queues every page that answers with a 200 status for rendering, unless a robots tag tells it not to index the page. A headless Chromium then runs the JavaScript once Google has the resources. The wait is often a few seconds in 2026, but it can take longer.
+
+### Next.js vs a plain React app: which is better for SEO?
+
+Next.js renders pages on the server or at build time, so crawlers get HTML without extra work. A plain React app needs a prerender step to match it. Speed is a separate question: in October 2026, 37% of Next.js sites passed Core Web Vitals on phones worldwide, against 44% of React sites.
+
+### Do AI crawlers run JavaScript?
+
+Most do not. Vercel's December 2024 study found that none of the major AI crawlers it measured rendered JavaScript, including those of OpenAI, Anthropic and Perplexity. An AI tool that reads only the HTML of a client-rendered page gets an empty shell, so it has nothing to quote from that page.
+
+## Our methodology
+
+We pulled the framework figures from the HTTP Archive Technology Report API on 30 November 2026. The rows cover React, Next.js, Gatsby, Vue.js, Nuxt.js, Angular and all websites, worldwide and in the United States, for October 2026. The pass rate is the share of each technology's websites whose real Chrome visits on phones were good for LCP, INP and CLS. Our own site's figures come from Lighthouse runs on production builds of ndcompany.in, which we measured as we made each change.
+
+### Limitations of this data
+
+HTTP Archive counts a site in the October 2026 data under every technology it detects, so Next.js and Gatsby sites also count as React, and Nuxt sites as Vue. A site with one React widget counts as React too. The pass rates also reflect hosting and build quality, not the framework alone. Although our Lighthouse scores come from lab runs, real visitors' devices vary, which is why the field data above matters.
+
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
+- [AI search](https://ndcompany.in/tags/ai-search)
+
+## Share this post
+
+- [Share on X](https://twitter.com/intent/tweet?text=SEO%20for%20React%20and%20single-page%20apps%3A%20how%20our%20React%20site%20scores%20100&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps&via=NDCoofficial)
+- [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps)
+- [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps)
+- [Share on WhatsApp](https://wa.me/?text=SEO%20for%20React%20and%20single-page%20apps%3A%20how%20our%20React%20site%20scores%20100%20https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps&text=SEO%20for%20React%20and%20single-page%20apps%3A%20how%20our%20React%20site%20scores%20100)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps&title=SEO%20for%20React%20and%20single-page%20apps%3A%20how%20our%20React%20site%20scores%20100)
+- [Share on Threads](https://www.threads.net/intent/post?text=SEO%20for%20React%20and%20single-page%20apps%3A%20how%20our%20React%20site%20scores%20100%20https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps)
+- [Share on Bluesky](https://bsky.app/intent/compose?text=SEO%20for%20React%20and%20single-page%20apps%3A%20how%20our%20React%20site%20scores%20100%20https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps)
+- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Freact-seo-single-page-apps-16x9.png&description=SEO%20for%20React%20and%20single-page%20apps%3A%20how%20our%20React%20site%20scores%20100)
+- [Share by email](mailto:?subject=SEO%20for%20React%20and%20single-page%20apps%3A%20how%20our%20React%20site%20scores%20100&body=Is%20React%20bad%20for%20SEO%3F%20How%20our%20client-rendered%20React%20site%20sends%20crawlable%20HTML%20and%20scores%20100%20on%20Lighthouse%2C%20and%20what%20React%20sites%20score%20on%20phones.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Freact-seo-single-page-apps)
+
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
+[Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
+
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
+## Keep reading
+
+SEO
+
+Guide · 2 Dec 2026
+
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+
+Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+
+Read the guide
+
+SEO
+
+Guide · 26 Nov 2026
+
+### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+
+SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
+
+Read the guide
+
+SEO
+
+News · 17 Nov 2026
+
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+
+Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
+
+Read the post
+
+[More on SEO](https://ndcompany.in/blogs/topic/seo)
+
+## How we can help
+
+If you would rather have this handled for you, these are the services that cover it.
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
+## Have a question about your own business?
+
+Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
+
+[Get started](https://ndcompany.in/#contact)
+
+---
+
+[SEO](https://ndcompany.in/blogs/topic/seo) · Guide
+
 # Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do
 
 Source: https://ndcompany.in/blogs/shopify-ai-search
@@ -16920,7 +18188,21 @@ We are a brand and growth agency in Kolkata, India. We work with store owners in
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -16939,16 +18221,6 @@ News · 17 Nov 2026
 ### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
-
-SEO
-
-Insight · 14 Nov 2026
-
-### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-
-Only 3 in 100 small business websites that let Google in block an AI crawler, and two thirds of those blocks come from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
 
 Read the post
 
@@ -17180,6 +18452,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Websites
@@ -17391,6 +18667,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -17612,7 +18892,21 @@ Our [SEO service](https://ndcompany.in/services/seo-services) starts with an aud
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -17631,16 +18925,6 @@ News · 17 Nov 2026
 ### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
 Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
-
-SEO
-
-Insight · 14 Nov 2026
-
-### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-
-Only 3 in 100 small business websites that let Google in block an AI crawler, and two thirds of those blocks come from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
 
 Read the post
 
@@ -17910,6 +19194,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Websites
@@ -18128,6 +19416,10 @@ We do not set up companies or give legal or tax advice, so the licence and VAT s
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -18368,6 +19660,10 @@ We are a brand and growth agency in Kolkata, India, and we work with store owner
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Business
@@ -18560,6 +19856,10 @@ Our [digital marketing service](https://ndcompany.in/services/digital-marketing)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Marketing
@@ -18574,6 +19874,16 @@ Read the post
 
 SEO
 
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
+SEO
+
 Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
@@ -18581,16 +19891,6 @@ Guide · 2 Dec 2026
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
 
 Read the guide
-
-Websites
-
-Insight · 1 Dec 2026
-
-### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-
-Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
-
-Read the post
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 
@@ -18760,6 +20060,10 @@ We ask clients to own every account, store, profile and domain, and we work thro
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -19060,6 +20364,10 @@ We are a brand and growth agency in Barrackpore, Kolkata, and we build Android a
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Business
@@ -19344,6 +20652,10 @@ Yes, through Instagram, a WhatsApp catalogue or a marketplace. A free website ad
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -19701,7 +21013,21 @@ We are an agency based in India that works with clients abroad. If you want a se
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -19722,16 +21048,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-Insight · 14 Nov 2026
-
-### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-
-Only 3 in 100 small business websites that let Google in block an AI crawler, and two thirds of those blocks come from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -19981,7 +21297,21 @@ We are a brand and growth agency in Kolkata, India, working with clients in the 
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -20002,16 +21332,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -20610,6 +21930,10 @@ We still answer every real enquiry on Fiverr, through Fiverr, and most buyers ar
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Business
@@ -20870,6 +22194,10 @@ We are a brand and growth agency in Kolkata, India, working with clients in the 
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Websites
@@ -21123,7 +22451,21 @@ The SEO work is the same as our own [SEO services](https://ndcompany.in/services
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -21144,16 +22486,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -21392,6 +22724,10 @@ For agencies that resell our work under their own name, our [white label](https:
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -21632,6 +22968,10 @@ We design posts and ad creatives, edit reels, run ads and manage social media fo
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Marketing
@@ -21646,6 +22986,16 @@ Read the guide
 
 SEO
 
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
+SEO
+
 Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
@@ -21653,16 +23003,6 @@ Guide · 2 Dec 2026
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
 
 Read the guide
-
-Websites
-
-Insight · 1 Dec 2026
-
-### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-
-Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
-
-Read the post
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 
@@ -21893,6 +23233,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -22126,6 +23470,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -22405,6 +23753,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Branding
@@ -22650,7 +24002,21 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -22671,16 +24037,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -22834,6 +24190,10 @@ If an email from quatgio.com, or one like it, has reached you, compare it with t
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -23058,6 +24418,10 @@ We build bilingual Arabic and English websites for businesses in Dubai and acros
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -23331,6 +24695,10 @@ If you already have a logo, open the files and check them against the list above
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Branding
@@ -23574,6 +24942,10 @@ Rules change, so check Google's and Apple's pages again before you rely on any d
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Business
@@ -23661,7 +25033,7 @@ Updated 6 November 2026
 
 12 min read
 
-![Illustration of a computer monitor showing a pricing page with three plans](https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg)
+![Illustration of a computer monitor showing a pricing page with three plans](https://ndcompany.in/assets/small-business-website-cost--1sb6m_1.svg)
 
 The SEO price in India is usually a monthly charge: a retainer costs a median of ₹25,000 across published packages, and ₹15,000 at the cheapest tier of the agencies that publish prices. On 29 October 2026 we read the websites of 108 Indian agencies, and 15 of them showed monthly SEO prices in rupees, 37 packages in all. The cheapest package was ₹5,000 a month and the dearest ₹2,00,000, with the middle half between ₹15,000 and ₹45,000. Almost all of it is sold by the month: 37 of the 38 SEO prices we recorded were monthly. Our own SEO packages start at ₹7,999 a month.
 
@@ -23834,7 +25206,21 @@ We are an agency, so here are our own published prices for businesses in India, 
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -23855,16 +25241,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -24078,7 +25454,21 @@ If you'd like a second pair of eyes on any of this, our [SEO services](https://n
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -24099,16 +25489,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -24312,7 +25692,21 @@ None of this needs a large budget. It needs someone at the institution who keeps
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -24333,16 +25727,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -24562,6 +25946,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -24814,6 +26202,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -25120,6 +26512,10 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Business
@@ -25377,7 +26773,21 @@ If you would rather have someone else run it, our [SEO services](https://ndcompa
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -25398,16 +26808,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -25597,6 +26997,10 @@ If you want a figure for your own site, our [pricing page](https://ndcompany.in/
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Websites
@@ -25682,7 +27086,7 @@ Published 25 October 2026
 
 6 min read
 
-![Illustration of a computer screen showing a pricing page with three plan cards](https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg)
+![Illustration of a computer screen showing a pricing page with three plan cards](https://ndcompany.in/assets/small-business-website-cost--1sb6m_1.svg)
 
 A small business website costs a one-off build plus yearly running costs. With us the build starts at $149 for a landing page or small brochure site, $299 for a multi-page business site on WordPress or another CMS, and $449 for an online store or web application. After that you pay for the domain (about $11 to $23 a year for a .com), hosting (about $10 to $14 a month once the introductory price ends), email if you want it, and card fees of roughly 2.9% plus 30 cents on each online sale.
 
@@ -25824,6 +27228,10 @@ Agencies that want to resell our work under their own name can see our [white la
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -26098,7 +27506,21 @@ If you want to check a single page right now, our free [RankGuru on-page checker
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -26119,16 +27541,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -26483,7 +27895,21 @@ We are an agency based in India that works with small businesses and agencies in
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -26504,16 +27930,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -26890,6 +28306,10 @@ N&D Co. is a brand and growth agency based in India. We build websites for clien
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Websites
@@ -27210,6 +28630,10 @@ We are an agency based in India and we work with clients abroad, including in th
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -27580,6 +29004,10 @@ We are a brand and growth agency based in India, working with clients in the [Un
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
 
@@ -28048,7 +29476,21 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
 
 SEO
 
@@ -28069,16 +29511,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -28406,6 +29838,10 @@ We are an agency based in India and we work with clients in the US, the UK, the 
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
 ## Keep reading
 
 Branding
@@ -28685,9 +30121,9 @@ Website: [https://ndcompany.in](https://ndcompany.in/)
 # Privacy policy
 
 Source: https://ndcompany.in/privacy
-Updated: 2026-11-24
+Updated: 2026-12-01
 
-Effective date: 23 October 2026 · Last updated: 24 November 2026
+Effective date: 23 October 2026 · Last updated: 1 December 2026
 
 This privacy policy explains what personal data N&D Co. ("we", "our", "us") collects through https://ndcompany.in, including our free tools at ndcompany.in/tools, and when you hire us, and how we use, keep and share it, and your rights over it. N&D Co. is based in Barrackpore, Kolkata, West Bengal, India, and is responsible for the personal data described here.
 
@@ -28695,11 +30131,13 @@ This privacy policy explains what personal data N&D Co. ("we", "our", "us") coll
 
 We get the personal information you choose to give us, plus, if you allow it, information about how you use this website.
 
-This website has no sign-up or accounts. If you write to us through the contact form on our homepage, we receive your first and last name, your email address, your phone number if you give it, the service you are interested in and your project description, with the date and time you sent it and the page you sent it from. If you allowed analytics cookies, it also tells us what led you to it: the first page you opened on our site in that visit, the website that linked you to it, and the last button you clicked before the form. We do not record your IP address or details of your device with it.
+This website has no accounts. If you write to us through the contact form on our homepage, we receive your first and last name, your email address, your phone number if you give it, the service you are interested in and your project description, with the date and time you sent it and the page you sent it from. If you allowed analytics cookies, it also tells us what led you to it: the first page you opened on our site in that visit, the website that linked you to it, and the last button you clicked before the form. We do not record your IP address or details of your device with it.
 
 If you ask for a free SEO audit with the Free SEO Audit button, we receive your name, your email address, your website's address and the language you would like the audit in, with the date and time you sent it and the page you sent it from and, if you allowed analytics cookies, what led you to it, as for the contact form. We keep these requests in a database of their own, apart from contact form messages, and use them to carry out your audit, send you the report with our offer and reply to you. The form also records that you confirmed you own or manage the website, whether you ticked the box for tips and offers, and which version of this policy it linked to.
 
-To keep automated spam out, both forms use Cloudflare Turnstile. It loads only when you start filling in a form, checks in the background that a person is using it and does not read what you type. Section 6 says what it processes.
+If you sign up for our monthly newsletter, we receive your email address, with the date and time you signed up, the page you signed up on, the words you agreed to and which version of this policy the form linked to. We then email you a link, and record when you press it to confirm. We keep these sign-ups in a database of their own.
+
+To keep automated spam out, these forms use Cloudflare Turnstile. It loads only when you start filling in a form, checks in the background that a person is using it and does not read what you type. Section 6 says what it processes.
 
 When you email us, call us or message us on social media, we receive what you send, which can include your:
 
@@ -28734,7 +30172,8 @@ We use the information we collect to:
 - Respond to your inquiries
 - Carry out the free SEO audits you ask for, and send you the report with our offer and up to two follow-ups about it
 - Send occasional SEO tips and offers to people who ask for them
-- Keep spam and automated abuse out of our contact and SEO audit forms
+- Send our monthly newsletter to people who sign up for it and confirm
+- Keep spam and automated abuse out of our contact, SEO audit and newsletter forms
 - Communicate about project details and updates
 - Deliver the work you hire us for, and invoice and keep records of it
 - Ask clients, once their project is done, to review us on Trustpilot (see section 6)
@@ -28747,13 +30186,15 @@ If you are in the European Economic Area (EEA), these are the legal bases we rel
 
 ## 3. Email marketing and newsletters
 
-The email with a free SEO audit report includes an offer for our services, and we may follow up about it twice: the audit form says so before you send it. Apart from that, we send marketing emails only to people who have opted in, for example by ticking the box for tips and offers on the audit form. We will send them using Mailchimp or a self-hosted email tool, and we will name the tool in this policy before the first one goes out. Every email has an unsubscribe link, and once you unsubscribe we stop. Like any consent you give us, you can withdraw it at any time (see section 8).
+The email with a free SEO audit report includes an offer for our services, and we may follow up about it twice: the audit form says so before you send it. Apart from that, we send marketing emails only to people who have opted in, for example by ticking the box for tips and offers on the audit form. We will send those tips and offers using Mailchimp or a self-hosted email tool, and we will name the tool in this policy before the first one goes out. Every email has an unsubscribe link, and once you unsubscribe we stop. Like any consent you give us, you can withdraw it at any time (see section 8).
+
+Our monthly newsletter carries our latest study, our new guides and free tools, and a short note about our services. We send it only to people who sign up on our website and then confirm from the email we send them. We send it ourselves, through Resend, from our own ndcompany.in address. It has no tracking pixels and no tracked links, so we do not know whether you open it or what you click. Every issue has a link that unsubscribes you with one click, and your email app may show its own unsubscribe button, which does the same.
 
 ## 4. Cookies and tracking technologies
 
 Without your consent, our website sets no cookies; with it, Google Analytics and Microsoft Clarity set their cookies on ndcompany.in, as below. Your browser's storage keeps your cookie choice, your light or dark theme, the currency you pick for prices and, for the open tab, how far down each page you were. If you tick "Remember my business details" in our invoice generator, it also keeps those details, and if a page's code fails to load, the tab keeps a note so the page reloads only once. To choose a currency before you pick one, the page reads your device's time zone in your browser. None of this is sent to us.
 
-If you start filling in our contact form or our SEO audit form, Cloudflare Turnstile runs in a small frame of its own and keeps one item, cf.turnstile.u, in that frame's storage in your browser. It sets no cookies. The form cannot be protected from spam without it, so we treat it as essential and it does not wait for your consent, but nothing of it loads until you use a form.
+If you start filling in our contact form, our SEO audit form or our newsletter form, Cloudflare Turnstile runs in a small frame of its own and keeps one item, cf.turnstile.u, in that frame's storage in your browser. It sets no cookies. The form cannot be protected from spam without it, so we treat it as essential and it does not wait for your consent, but nothing of it loads until you use a form.
 
 Offline access is off until you switch it on in our cookie box (Accept switches it on too). While it is on, our service worker, a small script your browser runs for this site, keeps copies in your browser's Cache Storage: our offline page and its images, our homepage, the site's icons and web app manifest, each page you open and the site files those pages use (scripts, styles, fonts and images, never videos). Pages you have opened then work without a connection and load faster later. The service worker refreshes these copies from ndcompany.in while you are online and sends nothing to us or to anyone else. If you switch offline access off, or never switch it on, we register no service worker, and the next page you open removes any service worker and saved copies left from an earlier visit, including ones from our old website.
 
@@ -28809,11 +30250,11 @@ Runs PostHog for us, only if you allow analytics cookies, on its US Cloud in the
 
 Every request to ndcompany.in passes through Cloudflare, which delivers the website, keeps it on HTTPS and protects it from attacks, and so processes your IP address and the details of each request. If a page fails to load, your browser may also send Cloudflare a short network error report. See the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 
-If you use our contact form or our SEO audit form, Cloudflare also runs Turnstile, which uses your IP address and your browser's TLS fingerprint and user agent to tell people from bots, as the [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) explains, and it stores the messages and audit requests sent through them for us in two databases (Cloudflare D1).
+If you use our contact, SEO audit or newsletter form, Cloudflare also runs Turnstile, which uses your IP address and your browser's TLS fingerprint and user agent to tell people from bots, as the [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) explains, and it stores the messages, audit requests and newsletter sign-ups sent through them for us in three databases (Cloudflare D1).
 
 ### Resend
 
-Emails us each message and audit request sent through our forms, from our own ndcompany.in address. See the [Resend Privacy Policy](https://resend.com/legal/privacy-policy).
+Emails us each message and audit request sent through our forms, and sends our newsletter and the email that confirms a sign-up, from our own ndcompany.in address. See the [Resend Privacy Policy](https://resend.com/legal/privacy-policy).
 
 ### Sentry
 
@@ -28868,6 +30309,8 @@ We also keep a copy of the visits PostHog records in our own internal analytics 
 
 Messages sent through our contact form, and free SEO audit requests, are deleted from our databases automatically 24 months after they arrive, unless you became our client, in which case they stay with your project records. Our database provider can restore deleted data for up to 30 days, after which it is gone. We email ourselves a backup of each form's entries each month and keep only the latest one, so a deleted entry leaves our backups within a month. We delete the copies in our email inbox and our own business systems on the same schedule. Our Cloudflare database keeps a free SEO audit request in full until 30 days after it is sent, fails or is cancelled, and then only its number, dates and status; our audit tool keeps the request and its report for the 24 months. When the tool deletes a request, it destroys the request's key, which also makes its encrypted backups unreadable; the keys themselves are backed up apart, encrypted with a passphrase only we hold, and a destroyed key leaves those backups within 30 days. If you unsubscribe, our Cloudflare database and the tool keep a coded fingerprint of your email address, which cannot be turned back into the address, for as long as we send emails, so that we never send you our offers again. The tool's security logs record sign-ins, administrator actions and errors, without report contents or full email addresses, and are kept for one year.
 
+If you sign up for our newsletter and do not confirm within 7 days, we delete your address. Once you confirm, we keep it until you unsubscribe. When you unsubscribe, we delete your address from the list and keep only a coded fingerprint of it, which cannot be turned back into the address, as the record that you opted out. If you sign up again and confirm, we delete the fingerprint.
+
 Sentry deletes error reports 30 days after it receives them.
 
 Copies saved for offline access stay in your browser until you switch offline access off, clear this site's data or we replace them with a new version.
@@ -28910,7 +30353,7 @@ To use any of these rights, email us from the address you used with us, or tell 
 
 ## 9. Children's privacy
 
-Our website and services are not intended for users under the age of 18. Our website and services are meant for adults. If you are under 18, please do not allow analytics or marketing cookies or send us your details; ask a parent or guardian to contact us instead. Our free SEO audit is only for businesses and adults aged 18 or over. If we find that we hold a child's personal data without a parent's verifiable consent, we delete it.
+Our website and services are not intended for users under the age of 18. Our website and services are meant for adults. If you are under 18, please do not allow analytics or marketing cookies or send us your details; ask a parent or guardian to contact us instead. Our free SEO audit is only for businesses and adults aged 18 or over, and our newsletter only for adults aged 18 or over. If we find that we hold a child's personal data without a parent's verifiable consent, we delete it.
 
 **Child protection:** If you believe we may have collected data from a child, please contact us immediately.
 
@@ -28978,9 +30421,9 @@ To help us understand, sort, look into and resolve grievances, we may use AI-ass
 # Cookies policy
 
 Source: https://ndcompany.in/cookies-policy
-Updated: 2026-11-15
+Updated: 2026-12-01
 
-Effective date: 23 October 2026 · Last updated: 15 November 2026
+Effective date: 23 October 2026 · Last updated: 1 December 2026
 
 This policy lists the cookies and other browser storage that https://ndcompany.in uses, what each one does and how long it lasts. A few small items are always on. Google Analytics, Microsoft Clarity, PostHog and offline copies of our pages wait until you allow them in our cookie box. Our free tools at ndcompany.in/tools are part of the site and follow the same rules.
 
@@ -29157,7 +30600,7 @@ With offline access off, or never turned on, our main website runs no service wo
 
 ## 3. Third-party cookies and services
 
-Two third parties set cookies through our website. Google does, through Google Analytics and Google's advertising features only after you allow them in our cookie box. Microsoft does, through Microsoft Clarity, only after you allow analytics cookies. PostHog, which also waits for analytics cookies, sets its own on ndcompany.in, as listed above. Until then, our website, free tools included, loads nothing from other websites: its fonts, images and videos are served with the site itself. There are two exceptions, both described below: RankGuru, which asks each website you name for its page, and Cloudflare Turnstile, which our contact and SEO audit forms and our book a call page load when you start using them.
+Two third parties set cookies through our website. Google does, through Google Analytics and Google's advertising features only after you allow them in our cookie box. Microsoft does, through Microsoft Clarity, only after you allow analytics cookies. PostHog, which also waits for analytics cookies, sets its own on ndcompany.in, as listed above. Until then, our website, free tools included, loads nothing from other websites: its fonts, images and videos are served with the site itself. There are two exceptions, both described below: RankGuru, which asks each website you name for its page, and Cloudflare Turnstile, which our contact, SEO audit and newsletter forms and our book a call page load when you start using them.
 
 **Google's own explanation:** [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
@@ -29166,7 +30609,7 @@ Two third parties set cookies through our website. Google does, through Google A
 Other services that receive information when you use our website:
 
 - **Cloudflare** delivers this website and protects it, so it processes your IP address. It sets no cookies on our site. Its responses ask your browser to report a page that fails to load (Network Error Logging), and your browser keeps that request for up to seven days. See the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
-- **Cloudflare Turnstile** protects our contact and SEO audit forms and our book a call page from bots. It loads from challenges.cloudflare.com, in a frame of its own, only when you start filling in a form. It sets no cookies and keeps one item, cf.turnstile.u, in that frame's local storage until you clear your browser's data. It uses your IP address and your browser's TLS fingerprint and user agent to tell people from bots, and does not read what you type. The form cannot be protected without it, so we treat it as essential and it does not wait for your consent. See the [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/).
+- **Cloudflare Turnstile** protects our contact, SEO audit and newsletter forms and our book a call page from bots. It loads from challenges.cloudflare.com, in a frame of its own, only when you start filling in a form. It sets no cookies and keeps one item, cf.turnstile.u, in that frame's local storage until you clear your browser's data. It uses your IP address and your browser's TLS fingerprint and user agent to tell people from bots, and does not read what you type. The form cannot be protected without it, so we treat it as essential and it does not wait for your consent. See the [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/).
 - **Google Calendar** holds the calls booked on our [book a call page](https://ndcompany.in/book-a-call). The page loads nothing from Google: it asks our own server for the free times when you select Show available times, and when you book, our server adds the call to our Google Calendar with your name, email address and the time you picked, and Google emails you the invitation with the Google Meet link. Nothing from Google runs on our page and it sets no cookies there. See the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Sentry** receives a report when a page of this website breaks with an error, through our own address on Cloudflare. The code that sends it loads only after an error, from this website, and sets no cookies and stores nothing in your browser. Because a report has little or no effect on your privacy and helps us keep the website working, we send it without asking for consent. Our [privacy policy](https://ndcompany.in/privacy) says what a report holds. See the [Sentry Privacy Policy](https://sentry.io/privacy/).
 - **GitHub** hosts this website on GitHub Pages, behind Cloudflare, and logs visitors' IP addresses for security. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
@@ -29364,15 +30807,15 @@ Website: [https://ndcompany.in](https://ndcompany.in/)
 # Security policy
 
 Source: https://ndcompany.in/security-policy
-Updated: 2026-10-28
+Updated: 2026-12-01
 
-Effective date: 23 October 2026 · Last updated: 28 October 2026
+Effective date: 23 October 2026 · Last updated: 1 December 2026
 
 This is a public summary of our security practices. It explains how our website works, what runs only with your consent, how we handle client data and how to report a security problem. It leaves out credentials and other details that could help an attacker.
 
 ## 1. How our website works
 
-This website is static: we build each page as a file in advance, GitHub Pages hosts the files, and Cloudflare sits in front of it. The site does not run on a server of ours, and it has no accounts or logins. Its only databases hold the messages sent through our contact form and the requests sent through our free SEO audit form.
+This website is static: we build each page as a file in advance, GitHub Pages hosts the files, and Cloudflare sits in front of it. The site does not run on a server of ours, and it has no accounts or logins. Its only databases hold the messages sent through our contact form, the requests sent through our free SEO audit form and the newsletter sign-ups.
 
 Cloudflare serves every page over HTTPS, with TLS 1.2 or later, so what passes between your browser and the site is encrypted in transit. It redirects a request for the plain http:// address to https:// and tells browsers to use only HTTPS for our site from then on (HSTS). Its responses also stop other websites from showing our pages inside theirs, keep our pages in a browsing context of their own and stop browsers from guessing a file's type. Every page also carries a Content Security Policy that lets only our own scripts run, and the ones they load.
 
@@ -29380,7 +30823,9 @@ The contact form on our homepage sends your message over HTTPS to our own addres
 
 The free SEO audit form works the same way, through a Worker of its own with the same checks and the same limit on requests, and saves each request in a separate database. Requests are deleted 24 months after they arrive, unless you became our client. The audit tool that prepares the reports runs on a server we rent from Oracle Cloud in Mumbai, India: it stores each request and report encrypted with a key of its own, keeps encrypted backups that its storage providers cannot read, and keeps security logs for a year.
 
-Our fonts, scripts, styles, images and videos all load from ndcompany.in. Until you give consent, our pages load nothing from any other service, except Cloudflare Turnstile once you start filling in the contact form or the SEO audit form, and Google Analytics, Microsoft Clarity and PostHog stay off.
+The newsletter form works the same way too, through a Worker and a database of its own. It saves only your email address and what you agreed to, and nobody is on the list until they confirm from the email it sends. Our newsletter emails carry no tracking pixels or tracked links, and each one has a link that unsubscribes with one click.
+
+Our fonts, scripts, styles, images and videos all load from ndcompany.in. Until you give consent, our pages load nothing from any other service, except Cloudflare Turnstile once you start filling in the contact, SEO audit or newsletter form, and Google Analytics, Microsoft Clarity and PostHog stay off.
 
 Our free tools at ndcompany.in/tools are pages of this website and work the same way. They handle what you enter or add inside your browser and do not send it to us. RankGuru asks each website you name for its page straight from your browser.
 
@@ -29593,9 +31038,9 @@ You came from one of our profiles. Here is where to go next.
 
 ## Latest from the blog
 
+- [SEO for React and single-page apps: how our React site scores 100: 4 Dec 2026](https://ndcompany.in/blogs/react-seo-single-page-apps)
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do: 2 Dec 2026](https://ndcompany.in/blogs/shopify-ai-search)
 - [How secure are Dutch websites? What 13,827 .nl homepages show: 1 Dec 2026](https://ndcompany.in/blogs/dutch-website-security)
-- [Outsourcing content writing to India: what 21 agency websites tell a buyer: 27 Nov 2026](https://ndcompany.in/blogs/outsource-content-writing-india)
 
 [All posts](https://ndcompany.in/blogs)
 

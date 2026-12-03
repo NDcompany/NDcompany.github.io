@@ -161,6 +161,33 @@ Logos, posters and promotions for restaurants, cafes, cloud kitchens and bars.
 
 [Everything tagged Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 
+## Technical SEO
+
+9 posts
+
+Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
+
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  2 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  1 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  30 Nov 2026
+- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+  14 Nov 2026
+- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+  6 Nov 2026
+- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+  30 Oct 2026
+- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+  14 Nov 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  17 Nov 2026
+
+[Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
+
 ## Website planning
 
 9 posts
@@ -188,31 +215,6 @@ Decisions to settle before anyone designs or builds your site: its one job, its 
 
 [Everything tagged Website planning](https://ndcompany.in/tags/website-planning)
 
-## Technical SEO
-
-8 posts
-
-Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
-
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  2 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  1 Dec 2026
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  30 Nov 2026
-- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-  14 Nov 2026
-- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  6 Nov 2026
-- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
-  30 Oct 2026
-- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  14 Nov 2026
-- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  17 Nov 2026
-
-[Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
-
 ## Brand guidelines
 
 4 posts, 2 projects
@@ -234,6 +236,27 @@ Brand style guides that others can follow without asking you: logo rules, colour
   Branding
 
 [Everything tagged Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
+
+## Core Web Vitals
+
+6 posts
+
+How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages.
+
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
+- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+  30 Oct 2026
+- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+  14 Nov 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  17 Nov 2026
+- [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
+  17 Nov 2026
+- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
+  17 Nov 2026
+
+[Everything tagged Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 ## Google Search Console
 
@@ -277,25 +300,6 @@ Social media posts, ad creatives and posters for dishes, offers, events and memb
   Design
 
 [Everything tagged Social media creatives](https://ndcompany.in/tags/social-media-creatives)
-
-## Core Web Vitals
-
-5 posts
-
-How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages.
-
-- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
-  30 Oct 2026
-- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  14 Nov 2026
-- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  17 Nov 2026
-- [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
-  17 Nov 2026
-- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
-  17 Nov 2026
-
-[Everything tagged Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 ## Local SEO
 
@@ -357,10 +361,12 @@ WCAG in plain words: contrast ratios for text, alt text, labelled form fields an
 
 ## AI search
 
-3 posts
+4 posts
 
 How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
 
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
   2 Dec 2026
 - [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
@@ -650,14 +656,14 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 5,
-            "name": "Website planning",
-            "url": "https://ndcompany.in/tags/website-planning"
+            "name": "Technical SEO",
+            "url": "https://ndcompany.in/tags/technical-seo"
           },
           {
             "@type": "ListItem",
             "position": 6,
-            "name": "Technical SEO",
-            "url": "https://ndcompany.in/tags/technical-seo"
+            "name": "Website planning",
+            "url": "https://ndcompany.in/tags/website-planning"
           },
           {
             "@type": "ListItem",
@@ -668,20 +674,20 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 8,
+            "name": "Core Web Vitals",
+            "url": "https://ndcompany.in/tags/core-web-vitals"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
             "name": "Google Search Console",
             "url": "https://ndcompany.in/tags/google-search-console"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Social media creatives",
             "url": "https://ndcompany.in/tags/social-media-creatives"
-          },
-          {
-            "@type": "ListItem",
-            "position": 10,
-            "name": "Core Web Vitals",
-            "url": "https://ndcompany.in/tags/core-web-vitals"
           },
           {
             "@type": "ListItem",

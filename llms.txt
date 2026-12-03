@@ -33,6 +33,7 @@ Every page below is also available as Markdown: add .md to its address (https://
 ## Blogs
 
 - [Blogs](https://ndcompany.in/blogs): Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps): Is React bad for SEO? How our client-rendered React site sends crawlable HTML and scores 100 on Lighthouse, and what React sites score on phones.
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search): What Shopify already does for AI search, why llms.txt redirects stopped working, how products reach ChatGPT and Gemini, and how to check your visibility.
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security): We read 13,827 .nl homepages in 2026: 91% use HTTPS, but 56% send no security headers and two thirds of Dutch WordPress sites send none. What to fix first.
 - [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india): We read Indian content agency websites: 4 of 21 publish a price, 2 name their English, none offers a sample. What to ask and put in writing first.
@@ -116,11 +117,15 @@ Every page below is also available as Markdown: add .md to its address (https://
 
 ## Free tools
 
-- [Free tools](https://ndcompany.in/tools): Free tools from N&D Co. that run in your browser: RankGuru checks a page for on-page SEO, plus a website cost calculator, invoices and image to PDF.
+- [Free tools](https://ndcompany.in/tools): Free tools that run in your browser: an on-page SEO checker, AI crawler checker, restaurant schema, palette contrast, style guides, invoices and more.
 - [Website cost calculator](https://ndcompany.in/tools/website-cost-calculator): Answer a few questions about the website or online store you need and see which of our plans it fits, its starting price in your currency and what it includes.
 - [RankGuru](https://ndcompany.in/tools/rankguru): Checks a web page's title, description, headings, links, images and structured data, and compares its words with up to three competitor pages.
 - [Invoice generator](https://ndcompany.in/tools/invoice-generator): Makes an invoice, proforma invoice or quote with GST or other taxes, discounts and a UPI QR code, with a live preview, then prints it or saves it as a PDF.
 - [Image to PDF](https://ndcompany.in/tools/image-to-pdf): Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on A4, Letter or image-sized pages. Your images never leave your device.
+- [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator): Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+- [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker): Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+- [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker): Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+- [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator): Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
 
 ## Tags
 
@@ -130,12 +135,12 @@ Subjects shared by the blogs and the projects; each tag page lists both.
 - [Logos](https://ndcompany.in/tags/logos): The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print.
 - [Website costs](https://ndcompany.in/tags/website-costs): What a website costs to build and run: design and development, domains, hosting, store platforms, payment fees and tax, with the published prices behind each figure.
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding): Logos, posters and promotions for restaurants, cafes, cloud kitchens and bars.
-- [Website planning](https://ndcompany.in/tags/website-planning): Decisions to settle before anyone designs or builds your site: its one job, its pages, the content you supply, the platform and a written brief.
 - [Technical SEO](https://ndcompany.in/tags/technical-seo): Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
+- [Website planning](https://ndcompany.in/tags/website-planning): Decisions to settle before anyone designs or builds your site: its one job, its pages, the content you supply, the platform and a written brief.
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines): Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
+- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals): How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages.
 - [Google Search Console](https://ndcompany.in/tags/google-search-console): Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work.
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives): Social media posts, ad creatives and posters for dishes, offers, events and memberships.
-- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals): How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages.
 - [Local SEO](https://ndcompany.in/tags/local-seo): Showing up when people nearby search for what you sell, and the relevance, distance and prominence that Google weighs when it ranks local results.
 - [SEO audits](https://ndcompany.in/tags/seo-audits): What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility): WCAG in plain words: contrast ratios for text, alt text, labelled form fields and tap targets, and how to write them into a website brief or a style guide.

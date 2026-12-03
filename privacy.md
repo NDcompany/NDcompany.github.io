@@ -4,13 +4,13 @@ description: "What our contact and SEO audit forms collect, what we keep when yo
 url: "https://ndcompany.in/privacy"
 type: "WebPage"
 published: "2026-10-23"
-modified: "2026-11-24"
+modified: "2026-12-01"
 image: "https://ndcompany.in/assets/share/privacy.png"
 ---
 
 # Privacy policy
 
-Effective date: 23 October 2026 · Last updated: 24 November 2026
+Effective date: 23 October 2026 · Last updated: 1 December 2026
 
 This privacy policy explains what personal data N&D Co. ("we", "our", "us") collects through https://ndcompany.in, including our free tools at ndcompany.in/tools, and when you hire us, and how we use, keep and share it, and your rights over it. N&D Co. is based in Barrackpore, Kolkata, West Bengal, India, and is responsible for the personal data described here.
 
@@ -18,11 +18,13 @@ This privacy policy explains what personal data N&D Co. ("we", "our", "us") coll
 
 We get the personal information you choose to give us, plus, if you allow it, information about how you use this website.
 
-This website has no sign-up or accounts. If you write to us through the contact form on our homepage, we receive your first and last name, your email address, your phone number if you give it, the service you are interested in and your project description, with the date and time you sent it and the page you sent it from. If you allowed analytics cookies, it also tells us what led you to it: the first page you opened on our site in that visit, the website that linked you to it, and the last button you clicked before the form. We do not record your IP address or details of your device with it.
+This website has no accounts. If you write to us through the contact form on our homepage, we receive your first and last name, your email address, your phone number if you give it, the service you are interested in and your project description, with the date and time you sent it and the page you sent it from. If you allowed analytics cookies, it also tells us what led you to it: the first page you opened on our site in that visit, the website that linked you to it, and the last button you clicked before the form. We do not record your IP address or details of your device with it.
 
 If you ask for a free SEO audit with the Free SEO Audit button, we receive your name, your email address, your website's address and the language you would like the audit in, with the date and time you sent it and the page you sent it from and, if you allowed analytics cookies, what led you to it, as for the contact form. We keep these requests in a database of their own, apart from contact form messages, and use them to carry out your audit, send you the report with our offer and reply to you. The form also records that you confirmed you own or manage the website, whether you ticked the box for tips and offers, and which version of this policy it linked to.
 
-To keep automated spam out, both forms use Cloudflare Turnstile. It loads only when you start filling in a form, checks in the background that a person is using it and does not read what you type. Section 6 says what it processes.
+If you sign up for our monthly newsletter, we receive your email address, with the date and time you signed up, the page you signed up on, the words you agreed to and which version of this policy the form linked to. We then email you a link, and record when you press it to confirm. We keep these sign-ups in a database of their own.
+
+To keep automated spam out, these forms use Cloudflare Turnstile. It loads only when you start filling in a form, checks in the background that a person is using it and does not read what you type. Section 6 says what it processes.
 
 When you email us, call us or message us on social media, we receive what you send, which can include your:
 
@@ -57,7 +59,8 @@ We use the information we collect to:
 - Respond to your inquiries
 - Carry out the free SEO audits you ask for, and send you the report with our offer and up to two follow-ups about it
 - Send occasional SEO tips and offers to people who ask for them
-- Keep spam and automated abuse out of our contact and SEO audit forms
+- Send our monthly newsletter to people who sign up for it and confirm
+- Keep spam and automated abuse out of our contact, SEO audit and newsletter forms
 - Communicate about project details and updates
 - Deliver the work you hire us for, and invoice and keep records of it
 - Ask clients, once their project is done, to review us on Trustpilot (see section 6)
@@ -70,13 +73,15 @@ If you are in the European Economic Area (EEA), these are the legal bases we rel
 
 ## 3. Email marketing and newsletters
 
-The email with a free SEO audit report includes an offer for our services, and we may follow up about it twice: the audit form says so before you send it. Apart from that, we send marketing emails only to people who have opted in, for example by ticking the box for tips and offers on the audit form. We will send them using Mailchimp or a self-hosted email tool, and we will name the tool in this policy before the first one goes out. Every email has an unsubscribe link, and once you unsubscribe we stop. Like any consent you give us, you can withdraw it at any time (see section 8).
+The email with a free SEO audit report includes an offer for our services, and we may follow up about it twice: the audit form says so before you send it. Apart from that, we send marketing emails only to people who have opted in, for example by ticking the box for tips and offers on the audit form. We will send those tips and offers using Mailchimp or a self-hosted email tool, and we will name the tool in this policy before the first one goes out. Every email has an unsubscribe link, and once you unsubscribe we stop. Like any consent you give us, you can withdraw it at any time (see section 8).
+
+Our monthly newsletter carries our latest study, our new guides and free tools, and a short note about our services. We send it only to people who sign up on our website and then confirm from the email we send them. We send it ourselves, through Resend, from our own ndcompany.in address. It has no tracking pixels and no tracked links, so we do not know whether you open it or what you click. Every issue has a link that unsubscribes you with one click, and your email app may show its own unsubscribe button, which does the same.
 
 ## 4. Cookies and tracking technologies
 
 Without your consent, our website sets no cookies; with it, Google Analytics and Microsoft Clarity set their cookies on ndcompany.in, as below. Your browser's storage keeps your cookie choice, your light or dark theme, the currency you pick for prices and, for the open tab, how far down each page you were. If you tick "Remember my business details" in our invoice generator, it also keeps those details, and if a page's code fails to load, the tab keeps a note so the page reloads only once. To choose a currency before you pick one, the page reads your device's time zone in your browser. None of this is sent to us.
 
-If you start filling in our contact form or our SEO audit form, Cloudflare Turnstile runs in a small frame of its own and keeps one item, cf.turnstile.u, in that frame's storage in your browser. It sets no cookies. The form cannot be protected from spam without it, so we treat it as essential and it does not wait for your consent, but nothing of it loads until you use a form.
+If you start filling in our contact form, our SEO audit form or our newsletter form, Cloudflare Turnstile runs in a small frame of its own and keeps one item, cf.turnstile.u, in that frame's storage in your browser. It sets no cookies. The form cannot be protected from spam without it, so we treat it as essential and it does not wait for your consent, but nothing of it loads until you use a form.
 
 Offline access is off until you switch it on in our cookie box (Accept switches it on too). While it is on, our service worker, a small script your browser runs for this site, keeps copies in your browser's Cache Storage: our offline page and its images, our homepage, the site's icons and web app manifest, each page you open and the site files those pages use (scripts, styles, fonts and images, never videos). Pages you have opened then work without a connection and load faster later. The service worker refreshes these copies from ndcompany.in while you are online and sends nothing to us or to anyone else. If you switch offline access off, or never switch it on, we register no service worker, and the next page you open removes any service worker and saved copies left from an earlier visit, including ones from our old website.
 
@@ -132,11 +137,11 @@ Runs PostHog for us, only if you allow analytics cookies, on its US Cloud in the
 
 Every request to ndcompany.in passes through Cloudflare, which delivers the website, keeps it on HTTPS and protects it from attacks, and so processes your IP address and the details of each request. If a page fails to load, your browser may also send Cloudflare a short network error report. See the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 
-If you use our contact form or our SEO audit form, Cloudflare also runs Turnstile, which uses your IP address and your browser's TLS fingerprint and user agent to tell people from bots, as the [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) explains, and it stores the messages and audit requests sent through them for us in two databases (Cloudflare D1).
+If you use our contact, SEO audit or newsletter form, Cloudflare also runs Turnstile, which uses your IP address and your browser's TLS fingerprint and user agent to tell people from bots, as the [Turnstile Privacy Addendum](https://www.cloudflare.com/turnstile-privacy-policy/) explains, and it stores the messages, audit requests and newsletter sign-ups sent through them for us in three databases (Cloudflare D1).
 
 ### Resend
 
-Emails us each message and audit request sent through our forms, from our own ndcompany.in address. See the [Resend Privacy Policy](https://resend.com/legal/privacy-policy).
+Emails us each message and audit request sent through our forms, and sends our newsletter and the email that confirms a sign-up, from our own ndcompany.in address. See the [Resend Privacy Policy](https://resend.com/legal/privacy-policy).
 
 ### Sentry
 
@@ -191,6 +196,8 @@ We also keep a copy of the visits PostHog records in our own internal analytics 
 
 Messages sent through our contact form, and free SEO audit requests, are deleted from our databases automatically 24 months after they arrive, unless you became our client, in which case they stay with your project records. Our database provider can restore deleted data for up to 30 days, after which it is gone. We email ourselves a backup of each form's entries each month and keep only the latest one, so a deleted entry leaves our backups within a month. We delete the copies in our email inbox and our own business systems on the same schedule. Our Cloudflare database keeps a free SEO audit request in full until 30 days after it is sent, fails or is cancelled, and then only its number, dates and status; our audit tool keeps the request and its report for the 24 months. When the tool deletes a request, it destroys the request's key, which also makes its encrypted backups unreadable; the keys themselves are backed up apart, encrypted with a passphrase only we hold, and a destroyed key leaves those backups within 30 days. If you unsubscribe, our Cloudflare database and the tool keep a coded fingerprint of your email address, which cannot be turned back into the address, for as long as we send emails, so that we never send you our offers again. The tool's security logs record sign-ins, administrator actions and errors, without report contents or full email addresses, and are kept for one year.
 
+If you sign up for our newsletter and do not confirm within 7 days, we delete your address. Once you confirm, we keep it until you unsubscribe. When you unsubscribe, we delete your address from the list and keep only a coded fingerprint of it, which cannot be turned back into the address, as the record that you opted out. If you sign up again and confirm, we delete the fingerprint.
+
 Sentry deletes error reports 30 days after it receives them.
 
 Copies saved for offline access stay in your browser until you switch offline access off, clear this site's data or we replace them with a new version.
@@ -233,7 +240,7 @@ To use any of these rights, email us from the address you used with us, or tell 
 
 ## 9. Children's privacy
 
-Our website and services are not intended for users under the age of 18. Our website and services are meant for adults. If you are under 18, please do not allow analytics or marketing cookies or send us your details; ask a parent or guardian to contact us instead. Our free SEO audit is only for businesses and adults aged 18 or over. If we find that we hold a child's personal data without a parent's verifiable consent, we delete it.
+Our website and services are not intended for users under the age of 18. Our website and services are meant for adults. If you are under 18, please do not allow analytics or marketing cookies or send us your details; ask a parent or guardian to contact us instead. Our free SEO audit is only for businesses and adults aged 18 or over, and our newsletter only for adults aged 18 or over. If we find that we hold a child's personal data without a parent's verifiable consent, we delete it.
 
 **Child protection:** If you believe we may have collected data from a child, please contact us immediately.
 
@@ -321,7 +328,7 @@ To help us understand, sort, look into and resolve grievances, we may use AI-ass
       },
       "inLanguage": "en-IN",
       "datePublished": "2026-10-23",
-      "dateModified": "2026-11-24",
+      "dateModified": "2026-12-01",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/privacy.png",

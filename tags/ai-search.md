@@ -24,6 +24,16 @@ For a shop, products reach ChatGPT, Gemini and Copilot mostly through Shopify it
 
 SEO
 
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
+SEO
+
 Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
@@ -54,6 +64,8 @@ Read the guide
 
 ## Recently updated
 
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
   2 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
@@ -62,8 +74,6 @@ Read the guide
   30 Nov 2026
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
   30 Nov 2026
-- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  30 Nov 2026
 
 ## Trending tags
 
@@ -71,18 +81,34 @@ Read the guide
 - [Logos](https://ndcompany.in/tags/logos)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
-- [Website planning](https://ndcompany.in/tags/website-planning)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Website planning](https://ndcompany.in/tags/website-planning)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
+- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
-- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 [All tags](https://ndcompany.in/tags)
+
+## Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Rather hand it over?
 
 If you would rather have the work done for you, these are the services that cover it.
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
 
 ![Google logo](https://ndcompany.in/assets/brands/google.svg)
 
@@ -105,18 +131,6 @@ Learn more
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
-
-Learn more
-
-![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
-
-![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
-
-![React logo](https://ndcompany.in/assets/brands/react.svg)
-
-### [Website Design & Development](https://ndcompany.in/services/website-design-development)
-
-Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
@@ -151,18 +165,24 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "SEO for React and single-page apps: how our React site scores 100",
+            "url": "https://ndcompany.in/blogs/react-seo-single-page-apps"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do",
             "url": "https://ndcompany.in/blogs/shopify-ai-search"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           }

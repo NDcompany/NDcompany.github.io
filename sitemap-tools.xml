@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: the free tools hub and every tool (5 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: the free tools hub and every tool (9 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/tools</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/website-cost-calculator</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-24</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/rankguru</loc>
@@ -15,10 +15,26 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tools/invoice-generator</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-10-25</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/image-to-pdf</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-10-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/restaurant-schema-generator</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/color-palette-contrast-checker</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/ai-crawler-checker</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/brand-style-guide-generator</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>

@@ -1,6 +1,6 @@
 ---
-title: "Free tools: SEO checker, website cost, invoices | N&D Co."
-description: "Free tools from N&D Co. that run in your browser: RankGuru checks a page for on-page SEO, plus a website cost calculator, invoices and image to PDF."
+title: "Free SEO, branding and business tools | N&D Co."
+description: "Free tools that run in your browser: an on-page SEO checker, AI crawler checker, restaurant schema, palette contrast, style guides, invoices and more."
 url: "https://ndcompany.in/tools"
 type: "CollectionPage"
 image: "https://ndcompany.in/assets/share/tools.png"
@@ -8,9 +8,9 @@ image: "https://ndcompany.in/assets/share/tools.png"
 
 Free tools
 
-# Free tools for everyday business jobs
+# Free tools for your website, brand and business
 
-Check a web page for on-page SEO, estimate what a website costs, make an invoice or turn a set of images into one PDF. The tools are free, need no account and run in your browser.
+Check a page for on-page SEO, see which AI crawlers your robots.txt lets in, write schema markup for a restaurant, test your brand colors for contrast, make a one-page style guide, estimate what a website costs, make an invoice or turn images into one PDF. The tools are free, need no account and run in your browser.
 
 [See the tools](https://ndcompany.in/tools#tools-all)
 
@@ -42,9 +42,33 @@ Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on
 
 Open the tool
 
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
 ## What happens to your data
 
-Each tool works inside your browser. The invoice generator and the image to PDF converter never send what you enter or add anywhere, and the PDF is made on your device.
+Each tool works inside your browser. Apart from RankGuru, none of them sends what you enter, paste or add anywhere: schema code, contrast results, style guides, invoices and PDFs are all made on your device.
 
 RankGuru asks each site you name for its page, straight from your browser, and checks it there. We never see the addresses you check or the results.
 
@@ -82,6 +106,22 @@ Press Save as PDF. Your browser's print window opens: choose Save as PDF (or Mic
 
 No. The converter works in any current browser on a phone, tablet or computer, with no sign-up, no download and no app to install.
 
+**What is restaurant schema?**
+
+Code in JSON-LD format that describes a restaurant with the Restaurant type from schema.org: its name, address, hours, cuisine, price range and menu. Search engines read it. Visitors never see it.
+
+**What is a good contrast ratio for text?**
+
+At least 4.5:1 for normal text and 3:1 for large text, the WCAG 2.2 level AA minimums. Black on white is 21:1.
+
+**How do I check if my site blocks AI crawlers?**
+
+Open yourdomain.com/robots.txt, copy the file and paste it into the checker. It lists every AI crawler it knows, whether the file lets it read the page you name and which rule decided it.
+
+**What is a brand style guide?**
+
+A document that tells anyone making things for your business how to use your logo, colors, fonts and voice, so your website, posts, print and signs look and sound like the same brand.
+
 ## Want it done for you?
 
 Our team handles SEO, websites, design and marketing for businesses in India and abroad. Tell us what you need.
@@ -98,8 +138,8 @@ Our team handles SEO, websites, design and marketing for businesses in India and
       "@type": "CollectionPage",
       "@id": "https://ndcompany.in/tools#webpage",
       "url": "https://ndcompany.in/tools",
-      "name": "Free tools: SEO checker, website cost, invoices | N&D Co.",
-      "description": "Free tools from N&D Co. that run in your browser: RankGuru checks a page for on-page SEO, plus a website cost calculator, invoices and image to PDF.",
+      "name": "Free SEO, branding and business tools | N&D Co.",
+      "description": "Free tools that run in your browser: an on-page SEO checker, AI crawler checker, restaurant schema, palette contrast, style guides, invoices and more.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -137,6 +177,30 @@ Our team handles SEO, websites, design and marketing for businesses in India and
             "position": 4,
             "name": "Image to PDF",
             "url": "https://ndcompany.in/tools/image-to-pdf"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Restaurant schema generator",
+            "url": "https://ndcompany.in/tools/restaurant-schema-generator"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Color palette contrast checker",
+            "url": "https://ndcompany.in/tools/color-palette-contrast-checker"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "AI crawler checker",
+            "url": "https://ndcompany.in/tools/ai-crawler-checker"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "name": "Brand style guide maker",
+            "url": "https://ndcompany.in/tools/brand-style-guide-generator"
           }
         ]
       },
