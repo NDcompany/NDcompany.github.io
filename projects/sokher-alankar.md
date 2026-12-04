@@ -311,6 +311,16 @@ Guides from our blogs on the same kind of work.
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -328,16 +338,6 @@ Guide · 2 Dec 2026
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
 
 Read the guide
-
-Websites
-
-Insight · 1 Dec 2026
-
-### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-
-Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
-
-Read the post
 
 ## More projects
 

@@ -16,6 +16,16 @@ Getting a business found in Google search, from the technical basics that keep a
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -140,7 +150,7 @@ Guide · 23 Oct 2026
 
 ### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
 
-Twelve checks, in order, to find out if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
 Read the guide
 
@@ -156,16 +166,16 @@ Read the guide
 
 ## Recently updated
 
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
   4 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  2 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  1 Dec 2026
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  30 Nov 2026
-- [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
-  30 Nov 2026
+- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+  4 Dec 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  4 Dec 2026
+- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
+  4 Dec 2026
 
 ## Trending tags
 
@@ -257,84 +267,90 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to find broken links on your website, free, with no page limit",
+            "url": "https://ndcompany.in/blogs/find-broken-links"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "SEO for React and single-page apps: how our React site scores 100",
             "url": "https://ndcompany.in/blogs/react-seo-single-page-apps"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do",
             "url": "https://ndcompany.in/blogs/shopify-ai-search"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How long does SEO take? What Google says, and our own first weeks",
             "url": "https://ndcompany.in/blogs/how-long-does-seo-take"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Google's November 2026 core update is complete: what to do now",
             "url": "https://ndcompany.in/blogs/google-core-update-november-2026"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "White label SEO explained: how agencies resell SEO safely",
             "url": "https://ndcompany.in/blogs/white-label-seo-explained"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "How to choose an SEO agency in India: what 37 agency websites show",
             "url": "https://ndcompany.in/blogs/choose-seo-agency-india"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "How much does SEO cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/seo-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "How do schools and colleges do SEO?",
             "url": "https://ndcompany.in/blogs/seo-for-educational-institutions"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "How to run a local SEO audit: a checklist for small businesses",
             "url": "https://ndcompany.in/blogs/local-seo-audit"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "Technical SEO checklist for small business websites",
             "url": "https://ndcompany.in/blogs/technical-seo-checklist"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "name": "Google Business Profile guide: setup, cost, suspensions and removal",
             "url": "https://ndcompany.in/blogs/google-business-profile-guide"
           }

@@ -16,6 +16,16 @@ What we learn building brands, websites and campaigns for businesses across Indi
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -110,7 +120,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -390,7 +400,7 @@ Guide · 23 Oct 2026
 
 ### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
 
-Twelve checks, in order, to find out if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
 Read the guide
 
@@ -420,7 +430,7 @@ Guide · 23 Oct 2026
 
 ### [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
 
-October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
+The Core Web Vitals are the three measures of how fast, responsive and stable a page feels. October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
 
 Read the guide
 
@@ -446,16 +456,16 @@ Read the guide
 
 ## Recently updated
 
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
   4 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  2 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  1 Dec 2026
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  30 Nov 2026
-- [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
-  30 Nov 2026
+- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+  4 Dec 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  4 Dec 2026
+- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
+  4 Dec 2026
 
 ## Trending tags
 
@@ -588,6 +598,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       "blogPost": [
         {
           "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/find-broken-links#article",
+          "headline": "How to find broken links on your website, free, with no page limit",
+          "description": "How to find broken links on your website free, with no page limit: a full crawl of our own site, what it found, and the false alarms to ignore.",
+          "image": "https://ndcompany.in/assets/blog/find-broken-links-16x9.png",
+          "url": "https://ndcompany.in/blogs/find-broken-links",
+          "datePublished": "2026-12-05T00:00:00+05:30",
+          "dateModified": "2026-12-05T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
+        {
+          "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/react-seo-single-page-apps#article",
           "headline": "SEO for React and single-page apps: how our React site scores 100",
           "description": "Is React bad for SEO? How our client-rendered React site sends crawlable HTML and scores 100 on Lighthouse, and what React sites score on phones.",
@@ -711,7 +734,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/agency-access-guide-16x9.png",
           "url": "https://ndcompany.in/blogs/agency-access-guide",
           "datePublished": "2026-11-25T00:00:00+05:30",
-          "dateModified": "2026-11-25T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -1075,7 +1098,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/technical-seo-checklist-16x9.png",
           "url": "https://ndcompany.in/blogs/technical-seo-checklist",
           "datePublished": "2026-10-23T00:00:00+05:30",
-          "dateModified": "2026-11-17T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -1114,7 +1137,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/core-web-vitals-explained-16x9.png",
           "url": "https://ndcompany.in/blogs/core-web-vitals-explained",
           "datePublished": "2026-10-23T00:00:00+05:30",
-          "dateModified": "2026-11-17T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -1127,7 +1150,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/google-business-profile-guide-16x9.png",
           "url": "https://ndcompany.in/blogs/google-business-profile-guide",
           "datePublished": "2026-10-23T00:00:00+05:30",
-          "dateModified": "2026-11-30T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }

@@ -1,6 +1,6 @@
 ---
 title: "SEO audits: posts and guides | N&D Co."
-description: "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 5 posts from N&D Co."
+description: "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 6 posts from N&D Co."
 url: "https://ndcompany.in/tags/seo-audits"
 type: "CollectionPage"
 image: "https://ndcompany.in/assets/share/tag-seo-audits.png"
@@ -21,6 +21,16 @@ Paid one-off audits are rarely priced in India: on the 108 agency websites we re
 A local business needs a different audit: the Business Profile, matching details across directories, reviews and local links, with a dated baseline before anything changes and a repeat every three months ([the local SEO audit checklist](https://ndcompany.in/blogs/local-seo-audit)).
 
 ## Latest posts
+
+SEO
+
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
 
 SEO
 
@@ -74,16 +84,16 @@ Read the guide
 
 ## Recently updated
 
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
   4 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  2 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  1 Dec 2026
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  30 Nov 2026
-- [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
-  30 Nov 2026
+- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+  4 Dec 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  4 Dec 2026
+- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
+  4 Dec 2026
 
 ## Trending tags
 
@@ -120,18 +130,6 @@ A technical audit, keyword research, on-page fixes, content and link building, w
 
 Learn more
 
-![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
-
-![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
-
-![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
-
-### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
-
-Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
-
-Learn more
-
 ![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
 
 ![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
@@ -141,6 +139,18 @@ Learn more
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
+
+### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
+
+Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
 
 Learn more
 
@@ -161,7 +171,7 @@ Send a few lines about your business and what you want to fix or build. We will 
       "@id": "https://ndcompany.in/tags/seo-audits#webpage",
       "url": "https://ndcompany.in/tags/seo-audits",
       "name": "SEO audits: posts and guides | N&D Co.",
-      "description": "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 5 posts from N&D Co.",
+      "description": "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 6 posts from N&D Co.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -175,30 +185,36 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to find broken links on your website, free, with no page limit",
+            "url": "https://ndcompany.in/blogs/find-broken-links"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Google's November 2026 core update is complete: what to do now",
             "url": "https://ndcompany.in/blogs/google-core-update-november-2026"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "White label SEO explained: how agencies resell SEO safely",
             "url": "https://ndcompany.in/blogs/white-label-seo-explained"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How much does SEO cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/seo-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How to run a local SEO audit: a checklist for small businesses",
             "url": "https://ndcompany.in/blogs/local-seo-audit"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           }

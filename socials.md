@@ -28,9 +28,9 @@ You came from one of our profiles. Here is where to go next.
 
 ## Latest from the blog
 
+- [How to find broken links on your website, free, with no page limit: 5 Dec 2026](https://ndcompany.in/blogs/find-broken-links)
 - [SEO for React and single-page apps: how our React site scores 100: 4 Dec 2026](https://ndcompany.in/blogs/react-seo-single-page-apps)
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do: 2 Dec 2026](https://ndcompany.in/blogs/shopify-ai-search)
-- [How secure are Dutch websites? What 13,827 .nl homepages show: 1 Dec 2026](https://ndcompany.in/blogs/dutch-website-security)
 
 [All posts](https://ndcompany.in/blogs)
 

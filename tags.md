@@ -27,7 +27,7 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 - [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
   25 Nov 2026
 - [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  25 Nov 2026
+  4 Dec 2026
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
   30 Nov 2026
 - [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
@@ -59,7 +59,7 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
   17 Nov 2026
 - [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
-  30 Nov 2026
+  4 Dec 2026
 
 [Everything tagged Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 
@@ -163,10 +163,12 @@ Logos, posters and promotions for restaurants, cafes, cloud kitchens and bars.
 
 ## Technical SEO
 
-9 posts
+10 posts
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
   4 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
@@ -184,7 +186,7 @@ Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings 
 - [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
   14 Nov 2026
 - [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  17 Nov 2026
+  4 Dec 2026
 
 [Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
 
@@ -274,11 +276,11 @@ How Google measures loading, response to taps and clicks, and layout shifts on r
 - [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
   14 Nov 2026
 - [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  17 Nov 2026
+  4 Dec 2026
 - [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
   17 Nov 2026
 - [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
-  17 Nov 2026
+  4 Dec 2026
 
 [Everything tagged Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
@@ -297,11 +299,32 @@ Setting up Google's free Search Console with the business as owner, then reading
 - [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
   6 Nov 2026
 - [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  17 Nov 2026
+  4 Dec 2026
 - [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
-  17 Nov 2026
+  4 Dec 2026
 
 [Everything tagged Google Search Console](https://ndcompany.in/tags/google-search-console)
+
+## SEO audits
+
+6 posts
+
+What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
+
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  30 Nov 2026
+- [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
+  11 Nov 2026
+- [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
+  6 Nov 2026
+- [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
+  28 Oct 2026
+- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+  14 Nov 2026
+
+[Everything tagged SEO audits](https://ndcompany.in/tags/seo-audits)
 
 ## Local SEO
 
@@ -316,31 +339,12 @@ Showing up when people nearby search for what you sell, and the relevance, dista
 - [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
   28 Oct 2026
 - [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
-  30 Nov 2026
+  4 Dec 2026
 
 - [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
   Software
 
 [Everything tagged Local SEO](https://ndcompany.in/tags/local-seo)
-
-## SEO audits
-
-5 posts
-
-What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
-
-- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  30 Nov 2026
-- [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
-  11 Nov 2026
-- [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
-  6 Nov 2026
-- [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
-  28 Oct 2026
-- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  14 Nov 2026
-
-[Everything tagged SEO audits](https://ndcompany.in/tags/seo-audits)
 
 ## Web accessibility
 
@@ -389,7 +393,7 @@ Claiming, verifying and keeping your free Google listing accurate on Search and 
 - [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
   28 Oct 2026
 - [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
-  30 Nov 2026
+  4 Dec 2026
 
 [Everything tagged Google Business Profile](https://ndcompany.in/tags/google-business-profile)
 
@@ -433,7 +437,7 @@ Hacked sites, phishing pages planted on real domains, scam emails aimed at busin
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
   1 Dec 2026
 - [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  25 Nov 2026
+  4 Dec 2026
 - [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
   5 Nov 2026
 
@@ -493,7 +497,7 @@ Asking customers for reviews, replying to them and reporting the ones that break
 - [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
   30 Oct 2026
 - [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
-  30 Nov 2026
+  4 Dec 2026
 
 ## Payment fraud
 
@@ -699,14 +703,14 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 11,
-            "name": "Local SEO",
-            "url": "https://ndcompany.in/tags/local-seo"
+            "name": "SEO audits",
+            "url": "https://ndcompany.in/tags/seo-audits"
           },
           {
             "@type": "ListItem",
             "position": 12,
-            "name": "SEO audits",
-            "url": "https://ndcompany.in/tags/seo-audits"
+            "name": "Local SEO",
+            "url": "https://ndcompany.in/tags/local-seo"
           },
           {
             "@type": "ListItem",

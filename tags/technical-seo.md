@@ -24,6 +24,16 @@ AI search adds crawlers, not new rules. Google says a page must be indexed and e
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -108,22 +118,22 @@ Guide · 23 Oct 2026
 
 ### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
 
-Twelve checks, in order, to find out if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
 Read the guide
 
 ## Recently updated
 
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
   4 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  2 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  1 Dec 2026
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  30 Nov 2026
-- [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
-  30 Nov 2026
+- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+  4 Dec 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  4 Dec 2026
+- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
+  4 Dec 2026
 
 ## Trending tags
 
@@ -148,18 +158,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 If you would rather have the work done for you, these are the services that cover it.
 
-![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
-
-![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
-
-![React logo](https://ndcompany.in/assets/brands/react.svg)
-
-### [Website Design & Development](https://ndcompany.in/services/website-design-development)
-
-Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
-
-Learn more
-
 ![Google logo](https://ndcompany.in/assets/brands/google.svg)
 
 ![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
@@ -169,6 +167,18 @@ Learn more
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
@@ -215,54 +225,60 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to find broken links on your website, free, with no page limit",
+            "url": "https://ndcompany.in/blogs/find-broken-links"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "SEO for React and single-page apps: how our React site scores 100",
             "url": "https://ndcompany.in/blogs/react-seo-single-page-apps"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do",
             "url": "https://ndcompany.in/blogs/shopify-ai-search"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How long does SEO take? What Google says, and our own first weeks",
             "url": "https://ndcompany.in/blogs/how-long-does-seo-take"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Technical SEO checklist for small business websites",
             "url": "https://ndcompany.in/blogs/technical-seo-checklist"
           }

@@ -6,8 +6,21 @@
 <atom:link href="https://ndcompany.in/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Insights, quick tips and plain guides from N&amp;D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.</description>
 <language>en-in</language>
-<lastBuildDate>Thu, 03 Dec 2026 18:30:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 18:30:00 GMT</lastBuildDate>
 <image><url>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</url><title>N&amp;D Co. Blogs</title><link>https://ndcompany.in/blogs</link></image>
+<item>
+<title>How to find broken links on your website, free, with no page limit</title>
+<link>https://ndcompany.in/blogs/find-broken-links</link>
+<guid isPermaLink="true">https://ndcompany.in/blogs/find-broken-links</guid>
+<pubDate>Fri, 04 Dec 2026 18:30:00 GMT</pubDate>
+<dc:creator>Nakshatra Ranjan Saha</dc:creator>
+<category>SEO</category>
+<category>Technical SEO</category>
+<category>SEO audits</category>
+<description>How to find broken links on your website free, with no page limit: a full crawl of our own site, what it found, and the false alarms to ignore.</description>
+<enclosure url="https://ndcompany.in/assets/pins/find-broken-links.jpg" length="83396" type="image/jpeg"/>
+<media:content url="https://ndcompany.in/assets/pins/find-broken-links.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+</item>
 <item>
 <title>SEO for React and single-page apps: how our React site scores 100</title>
 <link>https://ndcompany.in/blogs/react-seo-single-page-apps</link>
@@ -517,7 +530,7 @@
 <category>Google Search Console</category>
 <category>Core Web Vitals</category>
 <description>A 12-step technical SEO checklist for small business sites: Search Console, robots.txt, sitemaps, HTTPS, Core Web Vitals, AI crawlers and Bing.</description>
-<enclosure url="https://ndcompany.in/assets/pins/technical-seo-checklist.jpg" length="81774" type="image/jpeg"/>
+<enclosure url="https://ndcompany.in/assets/pins/technical-seo-checklist.jpg" length="72028" type="image/jpeg"/>
 <media:content url="https://ndcompany.in/assets/pins/technical-seo-checklist.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
 </item>
 <item>
@@ -560,7 +573,7 @@
 <category>Core Web Vitals</category>
 <category>Google Search Console</category>
 <description>What LCP, INP and CLS measure, Google's thresholds, how websites score on phones in the US, UK and worldwide in October 2026, and how to check yours.</description>
-<enclosure url="https://ndcompany.in/assets/pins/core-web-vitals-explained.jpg" length="81873" type="image/jpeg"/>
+<enclosure url="https://ndcompany.in/assets/pins/core-web-vitals-explained.jpg" length="73139" type="image/jpeg"/>
 <media:content url="https://ndcompany.in/assets/pins/core-web-vitals-explained.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
 </item>
 <item>
@@ -575,7 +588,7 @@
 <category>Online reviews</category>
 <category>Working with an agency</category>
 <description>Is Google Business Profile free? Set up, verify, manage owners, appeal a suspension or remove a profile, and what 76,158 websites show about Maps links.</description>
-<enclosure url="https://ndcompany.in/assets/pins/google-business-profile-guide.jpg" length="92625" type="image/jpeg"/>
+<enclosure url="https://ndcompany.in/assets/pins/google-business-profile-guide.jpg" length="84831" type="image/jpeg"/>
 <media:content url="https://ndcompany.in/assets/pins/google-business-profile-guide.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
 </item>
 <item>

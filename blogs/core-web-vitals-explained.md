@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/core-web-vitals-explained"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-23T00:00:00+05:30"
-modified: "2026-11-17T00:00:00+05:30"
+modified: "2026-12-04T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/core-web-vitals-explained-16x9.png"
 ---
 
@@ -13,17 +13,17 @@ image: "https://ndcompany.in/assets/blog/core-web-vitals-explained-16x9.png"
 
 # Core Web Vitals explained for business owners
 
-October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
+The Core Web Vitals are the three measures of how fast, responsive and stable a page feels. October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 23 October 2026
 
-Updated 17 November 2026
+Updated 4 December 2026
 
-17 min read
+19 min read
 
-![Illustration of a phone showing a page speed gauge](https://ndcompany.in/assets/core-web-vitals-explained-B9Mr-v4B.svg)
+![Illustration of a phone showing a page speed gauge](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='140'%20y='200'%20width='420'%20height='500'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='350'%20cy='400'%20r='105'%20fill='none'%20stroke='%23e6e6e6'%20stroke-width='34'/%3e%3ccircle%20cx='350'%20cy='400'%20r='105'%20fill='none'%20stroke='%23333446'%20stroke-width='34'%20stroke-linecap='round'%20stroke-dasharray='541%20660'%20transform='rotate(-90%20350%20400)'/%3e%3cpath%20d='M316%20420l24-60%2018%2034%2020-24%2024%2050z'%20fill='%23333446'/%3e%3crect%20x='200'%20y='560'%20width='300'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='250'%20y='600'%20width='200'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3crect%20x='590'%20y='200'%20width='420'%20height='500'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='800'%20cy='400'%20r='105'%20fill='none'%20stroke='%23e6e6e6'%20stroke-width='34'/%3e%3ccircle%20cx='800'%20cy='400'%20r='105'%20fill='none'%20stroke='%23333446'%20stroke-width='34'%20stroke-linecap='round'%20stroke-dasharray='462%20660'%20transform='rotate(-90%20800%20400)'/%3e%3cpath%20d='M786%20350v70l-22-14M786%20420l30%2026'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3ccircle%20cx='822'%20cy='385'%20r='14'%20fill='%23333446'/%3e%3crect%20x='650'%20y='560'%20width='300'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='700'%20y='600'%20width='200'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3crect%20x='1040'%20y='200'%20width='420'%20height='500'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='1250'%20cy='400'%20r='105'%20fill='none'%20stroke='%23e6e6e6'%20stroke-width='34'/%3e%3ccircle%20cx='1250'%20cy='400'%20r='105'%20fill='none'%20stroke='%23e76f51'%20stroke-width='34'%20stroke-linecap='round'%20stroke-dasharray='297%20660'%20transform='rotate(-90%201250%20400)'/%3e%3crect%20x='1210'%20y='362'%20width='80'%20height='30'%20rx='8'%20fill='%23e76f51'/%3e%3crect%20x='1226'%20y='402'%20width='80'%20height='30'%20rx='8'%20fill='%23333446'/%3e%3crect%20x='1100'%20y='560'%20width='300'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='1150'%20y='600'%20width='200'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3c/svg%3e)
 
 Core Web Vitals are three measurements Google takes from real visits to a website. Largest Contentful Paint (LCP) is how long the main content takes to appear, Interaction to Next Paint (INP) is how quickly the page responds to a tap, click or key press, and Cumulative Layout Shift (CLS) is how much the layout jumps unexpectedly during a visit. A page passes when [each of the three is good for at least 75% of visits](https://web.dev/articles/vitals), with phones and computers judged separately. Many sites still fall short on phones: in October 2026, [53% of the websites in Google's Chrome data passed worldwide](https://httparchive.org/reports/techreport/tech?tech=ALL&geo=ALL&rank=ALL), 64% in the United States and 68% in the United Kingdom.
 
@@ -57,7 +57,7 @@ INP [replaced First Input Delay (FID) as a Core Web Vital on 12 March 2024](http
 
 ## How Google decides whether a page passes
 
-Google judges each metric at the 75th percentile of visits, [separately for phones and desktop computers](https://web.dev/articles/vitals). LCP is good when at least 75% of visits see the main content within 2.5 seconds, and INP and CLS are tested the same way. PageSpeed Insights says a page passes when [all three are good, or when LCP and CLS are good and there is too little data for INP](https://developers.google.com/speed/docs/insights/v5/about). It looks at the previous 28 days of visits.
+Google judges each metric at the 75th percentile of visits, [separately for phones and desktop computers](https://web.dev/articles/vitals). LCP is good when at least 75% of visits see the main content within 2.5 seconds, and INP and CLS are tested the same way. According to PageSpeed Insights, a page passes when [all three are good, or when LCP and CLS are good and there is too little data for INP](https://developers.google.com/speed/docs/insights/v5/about). It looks at the previous 28 days of visits.
 
 The data comes from the Chrome User Experience Report (CrUX): Chrome on desktop and Android, from users who have turned on usage reporting. It [leaves out Chrome on iPhone, Android apps that open pages in a WebView and other Chromium browsers such as Microsoft Edge](https://developer.chrome.com/docs/crux/methodology). So the figures describe your Android and desktop Chrome visitors, which may not be a typical sample of your customers.
 
@@ -67,16 +67,26 @@ Search Console also [combines visits from all locations](https://support.google.
 
 ## Does Core Web Vitals affect Google rankings?
 
-Yes, a little, and Google is careful about how much. Its page experience documentation says ["Core Web Vitals are used by our ranking systems"](https://developers.google.com/search/docs/appearance/page-experience), and also says:
+Yes, a little, and Google is careful about how much. According to its [page experience documentation](https://developers.google.com/search/docs/appearance/page-experience), Core Web Vitals are part of ranking, with a limit:
+
+> "Core Web Vitals are used by our ranking systems. We recommend site owners achieve good Core Web Vitals for success with Search and to ensure a great user experience generally."
+>
+> Google Search Central, [Understanding page experience in Google Search results](https://developers.google.com/search/docs/appearance/page-experience)
+
+The same page also says:
 
 - There is ["no single signal"](https://developers.google.com/search/docs/appearance/page-experience) for page experience. Google's guidance asks you to look at many aspects, including HTTPS, how the page displays on phones and intrusive interstitials.
 - Good results in Search Console or a third-party tool [do not guarantee](https://developers.google.com/search/docs/appearance/page-experience) that a page ranks at the top.
 - Google always seeks the most relevant content, ["even if the page experience is sub-par"](https://developers.google.com/search/docs/appearance/page-experience). Where many helpful pages compete for the same search, a great page experience ["can contribute to success in Search"](https://developers.google.com/search/docs/appearance/page-experience).
 - Its core ranking systems ["generally evaluate content on a page-specific basis"](https://developers.google.com/search/docs/appearance/page-experience), so a slow page does not automatically drag down the rest of the site.
 
+> "Google Search always seeks to show the most relevant content, even if the page experience is sub-par. But for many queries, there is lots of helpful content available. Having a great page experience can contribute to success in Search, in such cases."
+>
+> Google Search Central, [Understanding page experience in Google Search results](https://developers.google.com/search/docs/appearance/page-experience)
+
 Search Central's Core Web Vitals page [highly recommends](https://developers.google.com/search/docs/appearance/core-web-vitals) good results for success in Search and says nothing about how large the effect is. Nobody outside Google can give you a number, so be wary of any agency that does.
 
-On sales, two companies published results on web.dev. The bus booking site redBus reported [a 7% overall increase in sales](https://web.dev/case-studies/redbus-inp) after improving INP. The Economic Times cut INP nearly fourfold from over 1,000 milliseconds, while also moving to Next.js, and reported [a 50% decrease in bounce rate and a 43% rise in pageviews on topic pages](https://web.dev/case-studies/economic-times-inp). These are the companies' own figures from several changes made at once, so do not read them as a forecast for your site.
+On sales, two companies published results on web.dev. The bus booking site redBus reported [a 7% overall increase in sales](https://web.dev/case-studies/redbus-inp) after improving INP. The Economic Times moved to Next.js, cut INP nearly fourfold from over 1,000 milliseconds, and reported [a 50% decrease in bounce rate and a 43% rise in pageviews on topic pages](https://web.dev/case-studies/economic-times-inp). These are the companies' own figures from several changes made at once, so do not read them as a forecast for your site.
 
 Our reading: fix Core Web Vitals because they describe what your visitors go through, and count any ranking gain as a bonus. Faster loading will not lift a page that does not answer the search, which is why our [SEO services](https://ndcompany.in/services/seo-services) work on content and speed together.
 
@@ -121,9 +131,9 @@ Source: the same report's [Core Web Vitals and TTFB views](https://httparchive.o
 | Australia | 52% | 57% | 162,293 |
 | United Arab Emirates | 38% | 49% | 69,637 |
 
-The pattern is the same everywhere: phones pass less often than desktop computers, and visitors in the United Arab Emirates and Australia get fewer passing sites than visitors in the US, UK or Netherlands. In the UAE only 48% of websites had good LCP on phones and 24% good server response. The data does not say why, so we will not guess. It does show that a site that passes for your customers in London may not pass for customers in Dubai.
+The pattern is the same everywhere: phones pass less often than desktop computers, and visitors in the United Arab Emirates and Australia get fewer passing sites than visitors in the US, UK or Netherlands. In the UAE only 48% of websites had good LCP on phones and 24% good server response, in the same October 2026 data. The data does not say why, so we will not guess. It does show that a site that passes for your customers in London may not pass for customers in Dubai.
 
-On desktop, response to clicks is almost never the problem (97% of websites worldwide had good INP) and layout shift is: only 75% had good CLS, against 83% on phones. If you test only on a laptop, expect different failures from the ones your phone visitors see.
+On desktop, response to clicks is almost never the problem ([97% of websites worldwide had good INP](https://httparchive.org/reports/techreport/tech?tech=ALL&geo=ALL&rank=ALL)) and layout shift is: only 75% had good CLS, against 83% on phones. If you test only on a laptop, expect different failures from the ones your phone visitors see.
 
 INP is the metric to watch. Across all the websites in CrUX it slipped for several months, and in its notes on the August 2026 data Google's CrUX team called the continued regression ["a cause for concern"](https://developer.chrome.com/docs/crux/release-notes).
 
@@ -134,15 +144,21 @@ INP is the metric to watch. Across all the websites in CrUX it slipped for sever
 3. Open the [Core Web Vitals report](https://support.google.com/webmasters/answer/9205520?hl=en) in Google Search Console, one of [the tools we use](https://ndcompany.in/tools-we-use). Verify the site from an account the business owns, not your developer's (our checklist covers [setting up Search Console](https://ndcompany.in/blogs/technical-seo-checklist)). Fix groups marked Poor first; a group is pages with a similar experience, so one fix can move many pages. Once the fix is live, start tracking it in the report, and Search Console [monitors the issue for 28 days](https://support.google.com/webmasters/answer/9205520?hl=en).
 4. Write down the date, the three field numbers and the element that counts as LCP, which [the lab report shows](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint), so you can tell later whether the work changed anything.
 
-Our free [RankGuru on-page checker](https://ndcompany.in/tools/rankguru) covers the page's titles, headings and text, not its speed, so use it beside PageSpeed Insights, not instead of it.
+The screenshots below walk through those steps on this guide's own address, with numbered marks on the parts to look at. Our free [RankGuru on-page checker](https://ndcompany.in/tools/rankguru) covers the page's titles, headings and text, not its speed, so use it beside PageSpeed Insights, not instead of it.
 
-*PageSpeed Insights on this guide, 28 October 2026. The site is new, so the real-visitor section says No Data and only the lab test shows. A lab score of 100 does not mean real visits pass. A detail; open it for the full page.*
+*Steps 1 and 2 on this guide, 3 December 2026. Paste the address and press Analyze (1), and stay on the Mobile tab (2). The real-visitor row (3) still says No Data, so only the lab scores (4) show. A lab score of 100 does not mean real visits pass.*
 
-*The same site in Search Console's Core Web Vitals report: not enough visits yet for Google to judge it, so the lab test and a real phone are what we have to go on. A detail; open it for the full page.*
+*Step 4: write down the date (4) and the numbers. The lab test measures LCP (1) and CLS (2), and Total Blocking Time (3) stands in for INP, which needs real visitors.*
+
+*Step 3 in our own Search Console, 3 December 2026. Each device type has its own card (1). Ours still says there is not enough usage data (2), so the lab test and a real phone are what we have to go on.*
 
 ### What the PageSpeed score means
 
 The 0 to 100 number in the lab section blends five lab measurements. Lighthouse's documentation lists the weights for Lighthouse 10 as [Total Blocking Time 30%, LCP 25%, CLS 25%, First Contentful Paint 10% and Speed Index 10%](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring). Total Blocking Time [is a proxy for INP](https://web.dev/articles/vitals), because nobody taps during a lab test. The score does not decide whether a page passes. PageSpeed Insights calls 90 or more good, but warns that good lab data ["does not necessarily mean real-user experiences will also be good"](https://developers.google.com/speed/docs/insights/v5/about). Lighthouse's documentation calls a perfect 100 ["extremely challenging to achieve and not expected"](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring), and Google Search Central says chasing one just for SEO ["may not be the best use of your time"](https://developers.google.com/search/docs/appearance/page-experience).
+
+### Field data vs lab data: which one counts?
+
+Field data counts. According to [PageSpeed Insights' own documentation](https://developers.google.com/speed/docs/insights/v5/about), the report shows both kinds. Field data is what real Chrome visitors experienced, and it decides whether the page passes. Lab data is one simulated load, useful for finding the cause of a problem and for testing a fix before it goes live.
 
 ## Why is my website slow to load? It is rarely the image file
 
@@ -155,7 +171,7 @@ Where the time goes on websites with slow loading
 | Category | Value (ms) |
 | --- | --- |
 | Server response (TTFB) | 2,270 |
-| Wait before the main image starts loading | 1,290 |
+| Image load delay | 1,290 |
 | Main image download | 350 |
 | Drawing it on screen | 360 |
 
@@ -225,8 +241,8 @@ Websites passing Core Web Vitals on phones, by platform
 | Drupal | 65 | 77 | 75 |
 | All websites | 53 | 64 | 68 |
 | WordPress | 49 | 63 | 67 |
-| WooCommerce (on WordPress) | 41 | 55 | 58 |
-| Next.js (custom builds) | 37 | 53 | 52 |
+| WooCommerce | 41 | 55 | 58 |
+| Next.js | 37 | 53 | 52 |
 
 *Websites on phones, October 2026. Smaller platforms move several points from month to month: worldwide the report counts 2,513,839 WordPress sites against 56,474 on Webflow, and in the UK 3,792 Webflow sites. Results also reflect hosting, themes, plugins and build quality. Source: [HTTP Archive Technology Report (Chrome UX Report data), October 2026](https://httparchive.org/reports/techreport/tech?tech=ALL,WordPress,Shopify,Wix,Squarespace,Webflow,WooCommerce,Drupal,Next.js&geo=ALL&rank=ALL).*
 
@@ -259,6 +275,36 @@ Watch out
 
 You may read articles claiming that Google cut the good LCP threshold to 2 seconds, added new Core Web Vitals or marks down a whole domain when a quarter of its pages are slow. Google's documentation says none of this. Search Central's Core Web Vitals page still gives [2.5 seconds, 200 milliseconds and 0.1](https://developers.google.com/search/docs/appearance/core-web-vitals). The web.dev guide says stable metrics ["won't change more than once per year"](https://web.dev/articles/vitals). Google's status dashboard lists a [November 2026 core update that began on 10 November 2026](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history), so a ranking move this month has many possible causes. If someone quotes a new speed rule or blames speed for a drop, ask for the Google page that states it.
 
+## Questions people ask
+
+### What are good Core Web Vitals scores?
+
+Search Console calls a page good when Largest Contentful Paint is 2.5 seconds or less, Interaction to Next Paint is 200 milliseconds or less and Cumulative Layout Shift is 0.1 or less. Google judges each at the 75th percentile of real visits.
+
+### Do I need a perfect PageSpeed Insights score?
+
+No. The 0 to 100 number comes from a lab test and does not decide whether a page passes. What counts is the field data, from real visitors, so fix what fails there first.
+
+### Why does PageSpeed Insights show no real-user data for my page?
+
+Google has too few Chrome visits to the page and the site in its data, or the page is not publicly discoverable, for example because it is set to noindex. Use the lab test and a real phone until traffic grows.
+
+### How long does it take to see a fix in Search Console?
+
+Once you start tracking the fix in Search Console, it monitors the issue for 28 days. When that ends, compare the new field numbers with the ones you wrote down before you made the change.
+
+### Can I improve Core Web Vitals myself?
+
+Often yes, for the cheap fixes: resize the hero image, give images dimensions, remove unused scripts and widgets, and stop banners pushing content down. Slow server response or a heavy theme usually needs your host or developer.
+
+## Our methodology
+
+This guide is built from Google's and web.dev's own documentation and from HTTP Archive's October 2026 Core Web Vitals data for phones in the US, the UK and worldwide. Each claim links to the page it came from. The numbered screenshots show our own PageSpeed Insights and Search Console results for this guide's address on 3 December 2026, with numbered marks added.
+
+### Limitations of this data
+
+Chrome User Experience Report data leaves out Chrome on iPhone, Android apps that open pages in a WebView and browsers such as Microsoft Edge, so it describes Android and desktop Chrome visitors only. HTTP Archive covers sites it crawls, not every site, and the case studies on sales are the companies' own figures from several changes made at once. Treat both as context, not a forecast for your site.
+
 ## Where to start this month
 
 1. Measure with PageSpeed Insights, Search Console and a mid-range phone on mobile data, and write the numbers down.
@@ -266,7 +312,7 @@ You may read articles claiming that Google cut the good LCP threshold to 2 secon
 3. If server response is slow, look at hosting and a CDN before paying for anything else.
 4. Start tracking the fix in Search Console as soon as it is live. It then monitors the issue for 28 days; when that ends, compare the field numbers with the ones you wrote down.
 
-PageSpeed Insights also reports accessibility. In our [study of 385 US small business homepages](https://ndcompany.in/blogs/small-business-website-accessibility-study), 87% had a serious or critical accessibility failure, so it is worth reading that part of the report too.
+PageSpeed Insights also reports accessibility, so it is worth reading that part of the report too.
 
 ## How we work with clients abroad
 
@@ -398,7 +444,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-23T00:00:00+05:30",
-      "dateModified": "2026-11-17T00:00:00+05:30",
+      "dateModified": "2026-12-04T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -426,7 +472,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "Core Web Vitals, Google Search Console",
       "genre": "Guide",
-      "wordCount": 3630,
+      "wordCount": 4173,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

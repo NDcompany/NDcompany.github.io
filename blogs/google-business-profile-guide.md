@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/google-business-profile-guide"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-23T00:00:00+05:30"
-modified: "2026-11-30T00:00:00+05:30"
+modified: "2026-12-04T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/google-business-profile-guide-16x9.png"
 ---
 
@@ -19,11 +19,11 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO
 
 Published 23 October 2026
 
-Updated 30 November 2026
+Updated 4 December 2026
 
 27 min read
 
-![Illustration of a person searching a map for a location pin](https://ndcompany.in/assets/google-business-profile-guide-DvpvNTFY.svg)
+![Illustration of a street map with a red location pin beside a phone showing a business listing with star ratings](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='140'%20y='150'%20width='820'%20height='600'%20rx='28'%20fill='%23f2f2f2'/%3e%3cg%20stroke='%23ccc'%20stroke-width='34'%20fill='none'%3e%3cpath%20d='M140%20330h820M140%20560h820M360%20150v600M720%20150v600'/%3e%3cpath%20d='M156%20734l550-570'%20stroke-width='22'/%3e%3c/g%3e%3crect%20x='420'%20y='380'%20width='230'%20height='130'%20rx='16'%20fill='%23d6d6e3'/%3e%3crect%20x='780'%20y='210'%20width='140'%20height='80'%20rx='14'%20fill='%23d6d6e3'/%3e%3crect%20x='190'%20y='600'%20width='120'%20height='110'%20rx='14'%20fill='%23d6d6e3'/%3e%3cpath%20d='M540%20470c-70-80-105-140-105-190a105%20105%200%200%201%20210%200c0%2050-35%20110-105%20190z'%20fill='%23ea4335'/%3e%3ccircle%20cx='540'%20cy='280'%20r='40'%20fill='%23ffffff'/%3e%3cellipse%20cx='540'%20cy='478'%20rx='44'%20ry='12'%20fill='%23cacaca'/%3e%3crect%20x='1060'%20y='110'%20width='400'%20height='690'%20rx='46'%20fill='%233f3d56'/%3e%3crect%20x='1084'%20y='150'%20width='352'%20height='610'%20rx='26'%20fill='%23ffffff'/%3e%3crect%20x='1084'%20y='150'%20width='352'%20height='200'%20rx='26'%20fill='%23e6e6e6'/%3e%3cpath%20d='M1084%20300l90-80%2070%2060%2060-50%20132%20110v10h-352z'%20fill='%23d0cde1'/%3e%3crect%20x='1114'%20y='380'%20width='250'%20height='26'%20rx='13'%20fill='%23333446'/%3e%3cg%20fill='%23f5b301'%3e%3cpath%20d='M1130%20432l9%2019%2021%203-15%2014%204%2021-19-10-19%2010%204-21-15-14%2021-3z'/%3e%3cpath%20d='M1180%20432l9%2019%2021%203-15%2014%204%2021-19-10-19%2010%204-21-15-14%2021-3z'/%3e%3cpath%20d='M1230%20432l9%2019%2021%203-15%2014%204%2021-19-10-19%2010%204-21-15-14%2021-3z'/%3e%3cpath%20d='M1280%20432l9%2019%2021%203-15%2014%204%2021-19-10-19%2010%204-21-15-14%2021-3z'/%3e%3c/g%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='1114'%20y='520'%20width='290'%20height='14'%20rx='7'/%3e%3crect%20x='1114'%20y='548'%20width='240'%20height='14'%20rx='7'/%3e%3c/g%3e%3cg%20fill='%23333446'%3e%3crect%20x='1114'%20y='600'%20width='88'%20height='88'%20rx='44'/%3e%3crect%20x='1216'%20y='600'%20width='88'%20height='88'%20rx='44'/%3e%3crect%20x='1318'%20y='600'%20width='88'%20height='88'%20rx='44'/%3e%3c/g%3e%3cpath%20d='M1140%20644h36M1158%20626v36'%20stroke='%23ffffff'%20stroke-width='10'%20stroke-linecap='round'/%3e%3ccircle%20cx='1260'%20cy='644'%20r='18'%20fill='none'%20stroke='%23ffffff'%20stroke-width='10'/%3e%3cpath%20d='M1344%20632l18%2018%2022-26'%20fill='none'%20stroke='%23ffffff'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e)
 
 A Google Business Profile is the free listing that shows your business on Google Search and Maps. It includes your hours, phone number, photos and reviews. Google says you can [add or claim your business at no charge](https://support.google.com/business/answer/2911778?hl=en). To set one up, search Maps for your business. Claim the listing or add a new one. Verify it with a method Google offers, and fill in every field accurately. To keep it current, answer reviews and suggested edits every few days. Read the Performance report once a month. Google renamed it from Google My Business in [November 2021](https://blog.google/products/ads-commerce/connect-local-holiday-shoppers/).
 
@@ -40,7 +40,7 @@ Key takeaways
 
 ## Why the profile matters
 
-According to Google, local results are [mainly based on relevance, distance, and popularity](https://support.google.com/business/answer/7091?hl=en). Relevance is how well a profile matches what someone searches for. Distance is how far you are from the searcher. Prominence is how well known a business is. You cannot change the distance. The same page says there is [no way to request or pay for a better local ranking](https://support.google.com/business/answer/7091?hl=en). So the work is in the parts you do control: accurate details, the right category, and reviews you earned. We cover how to check all of that across the web in our [local SEO audit checklist](https://ndcompany.in/blogs/local-seo-audit).
+According to Google, local results are [mainly based on relevance, distance, and popularity](https://support.google.com/business/answer/7091?hl=en). Relevance is how well a profile matches what someone searches for. Distance is how far you are from the searcher. Prominence is how well known a business is. You cannot change the distance. The same page says there is [no way to request or pay for a better local ranking](https://support.google.com/business/answer/7091?hl=en). So the work is in the parts you do control: accurate details, the right category, and reviews you earned.
 
 > There's no way to request or pay for a better local ranking on Google.
 >
@@ -64,7 +64,7 @@ These are the choices that decide who controls the profile, whether it shows an 
 
 ### Who will own the profile
 
-The owner is the Google Account that controls the profile. So create or claim it from an account that belongs to the business, not to an employee or an agency. A profile can have several owners but [only one primary owner](https://support.google.com/business/answer/3403100?hl=en). Managers have nearly the same access. They cannot add or remove users, or remove the profile. New owners and managers must wait 7 days before they can manage some features. That includes taking over as primary owner. To hand the profile to someone else, the primary owner first [adds them as an owner or manager](https://support.google.com/business/answer/3403100?hl=en). Then they transfer primary ownership. Until that is done, the primary owner cannot remove themselves. Google can also [revoke ownership](https://support.google.com/business/answer/13763036?hl=en) if you have not signed in to your account recently. Our [guide to agency access](https://ndcompany.in/blogs/agency-access-guide) covers the right role to give on each platform.
+The owner is the Google Account that controls the profile. So create or claim it from an account that belongs to the business, not to an employee or an agency. A profile can have several owners but [only one primary owner](https://support.google.com/business/answer/3403100?hl=en). Managers have nearly the same access. They cannot add or remove users, or remove the profile. New owners and managers must wait 7 days before they can manage some features. That includes taking over as primary owner. To hand the profile to someone else, the primary owner first [adds them as an owner or manager](https://support.google.com/business/answer/3403100?hl=en). Then they transfer primary ownership. Until that is done, the primary owner cannot remove themselves. Google can also [revoke ownership](https://support.google.com/business/answer/13763036?hl=en) if you have not signed in to your account recently.
 
 ### Eligibility: storefront vs service area, or both
 
@@ -114,7 +114,7 @@ These fields are what customers see on Search and Maps, so fill in each one belo
 
 Categories are the labels that tell Google what the business is. Choose a specific primary category. Google's example is [Nail salon instead of Salon](https://support.google.com/business/answer/7249669?hl=en). If the exact one is missing, you pick a general one, because you cannot create your own. Add others only for distinct departments or services, [up to 9 more](https://support.google.com/business/answer/3039617?hl=en). Use the test in Google's [guidelines](https://support.google.com/business/answer/3038177?hl=en): a category should complete "This business IS a", not "This business HAS a". Categories [affect your local ranking](https://support.google.com/business/answer/7249669?hl=en). Changing one may mean you are asked to verify again.
 
-*Our own profile's name and category: the business's real name with nothing added, and one specific primary category.*
+*Business information, About tab, from our own profile. The tabs (1) hold every field in this section. One specific primary category (2), a few more only for real services (3), and a plain description (4) that says what we do and where.*
 
 ### Address and map pin
 
@@ -122,7 +122,9 @@ The address is the official street address of the business. Google does not acce
 
 ### Hours and holiday closures
 
-Regular hours are the times customers can visit or reach you, so provide those. Google says some businesses should not list hours at all. That includes hotels, schools and businesses that operate only by appointment. [Special hours](https://support.google.com/business/answer/6303076?hl=en) are the hours for changes or closures of up to 6 days in a row. Mark the business temporarily closed for 7 or more days in a row. Special hours show only when the profile is set to "Open with main hours".
+Regular hours are the times customers can visit or reach you, so provide those. Google says some businesses should not list hours at all. That includes hotels, schools and businesses that operate only by appointment. [Special hours](https://support.google.com/business/answer/6303076?hl=en) are the hours for changes or closures of up to 6 days in a row. Mark the business temporarily closed for 7 or more days in a row. Special hours show only when the profile is set to "Open with main hours". The screenshots in this section come from our own profile.
+
+*The Hours tab of our own profile. Regular hours (1) are the times customers can reach us, and Special hours (2) is where holiday closures go. We have not set any special hours at the time of writing.*
 
 ### Description, services and products
 
@@ -130,7 +132,7 @@ The description is limited to [750 characters](https://support.google.com/busine
 
 ### Photos and videos
 
-Photos and videos are where you show the shopfront, the inside and your work. Add a logo and real photos of each. According to Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en), JPG and PNG files from 10 KB to 5 MB are accepted. The guidelines recommend 720 by 720 pixels. Videos can run up to 30 seconds and 75 MB, at 720p or better. Uploads show only after you verify the profile, and they can take 24 to 48 hours. Keep the logo consistent with your signage; a [brand style guide](https://ndcompany.in/blogs/brand-style-guide) helps.
+Photos and videos are where you show the shopfront, the inside and your work. Add a logo and real photos of each. According to Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en), JPG and PNG files from 10 KB to 5 MB are accepted. The guidelines recommend 720 by 720 pixels. Videos can run up to 30 seconds and 75 MB, at 720p or better. Uploads show only after you verify the profile, and they can take 24 to 48 hours. Keep the logo consistent with your signage; a [brand style guide](https://ndcompany.in/blogs/brand-style-guide) helps. A [logo and a brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity) are not the same job, and [graphic design](https://ndcompany.in/services/graphic-design) covers the images.
 
 ### Website, chat and social links
 
@@ -140,7 +142,7 @@ The website link is the field that sends people from the profile to your site. L
 https://www.example.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing
 ```
 
-People who tap the link on a phone need a page that loads quickly. Our [Core Web Vitals guide](https://ndcompany.in/blogs/core-web-vitals-explained) explains how Google measures that. No website yet? See our [website design and development](https://ndcompany.in/services/website-design-development) service.
+People who tap the link on a phone need a page that loads quickly. Our [Core Web Vitals guide](https://ndcompany.in/blogs/core-web-vitals-explained) explains how Google measures that. No website yet? Start with our [guide to planning a business website](https://ndcompany.in/blogs/plan-a-business-website), or see our [website design and development](https://ndcompany.in/services/website-design-development) service.
 
 Chat options are [available for select regions](https://support.google.com/business/answer/15013580?hl=en) only. Where you have them, pick WhatsApp or text. If you add both, Google shows only the text option. You can add [one social link per platform](https://support.google.com/business/answer/3039617?hl=en). Use accounts the business owns, even when an agency handles your [social media management](https://ndcompany.in/services/social-media-management).
 
@@ -260,9 +262,9 @@ In our sample, Australian domains linked their place on Google most often, and G
 
 The structured data was often thin. Of the 9,632 homepages with LocalBusiness data, 92.9% gave an address and 75.9% a phone number. Only 35.0% gave opening hours, and 28.4% map coordinates. Google's [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) requires the address. It asks for coordinates with at least 5 decimal places, the hours and a phone number with its country code. 5.9% also marked up a star rating or reviews. For local businesses, Google's review snippet rules [only accept these from sites that review other businesses](https://developers.google.com/search/docs/appearance/structured-data/review-snippet), not from a business about itself.
 
-So put the Maps link and the review link on your website, where customers look for your address. If you add LocalBusiness data, make its name, address, phone and hours match the profile. Our [local SEO audit checklist](https://ndcompany.in/blogs/local-seo-audit) covers checking that consistency across the web. The figures by platform and country are in our [data file (CSV)](https://ndcompany.in/assets/data/google-business-website-signals-2026.csv).
+So put the Maps link and the review link on your website, where customers look for your address. If you add LocalBusiness data, make its name, address, phone and hours match the profile. The figures by platform and country are in our [data file (CSV)](https://ndcompany.in/assets/data/google-business-website-signals-2026.csv).
 
-### Our methodology
+## Our methodology
 
 The homepages come from our study of one in 40 registered domains in Common Crawl's December 2025 crawl. We read them again with our own crawler. Our analysis counted links and iframes in the HTML and JSON-LD structured data. We did not request anything from Google. We tested the counts by re-reading 20 of the sites on 30 November. We found they matched the page on 18 of the 19 that answered. The 19th had a Maps address inside a configuration line, not a link, which we rightly left out.
 
@@ -291,7 +293,7 @@ If you hire help, Google's [third-party policies](https://support.google.com/bus
 3. Will you ask before replying to reviews? Google requires explicit approval.
 4. Can I leave easily? Within 7 business days of your notice, the provider must let you disassociate its Google Account from your profile.
 
-Walk away from anyone who guarantees top placement on Google or pretends to be Google through robocalls. The same goes for anyone who threatens that you will lose your profile if you do not sign up, or who keeps a profile hostage for money. Google's policies prohibit all four. Our [free SEO audit](https://ndcompany.in/free-seo-audit) is one way to see how a provider works before you hand over any access. And [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) explains why nobody can promise a date.
+Walk away from anyone who guarantees top placement on Google or pretends to be Google through robocalls. The same goes for anyone who threatens that you will lose your profile if you do not sign up, or who keeps a profile hostage for money. Google's policies prohibit all four. Our [free SEO audit](https://ndcompany.in/free-seo-audit) is one way to see how a provider works before you hand over any access. Nobody can promise a date either.
 
 ### Calls that claim to be from Google
 
@@ -371,7 +373,7 @@ This is the order we would follow for a business with no profile yet.
 5. Fill in hours, description, services, photos and a tagged website link, then print a review QR code for the counter.
 6. Copy the same details to Bing Places and Apple Business Connect.
 
-In practice, step 1 takes one search, so start there today. We are an agency based in India and work with clients in the [USA](https://ndcompany.in/locations/usa) and other countries. Found a listing you cannot get into, or two listings for one business? [Send us the Maps link](https://ndcompany.in/#contact) and we will tell you what we would do.
+In practice, step 1 takes one search, so start there today. We are an agency based in India and work with clients in [India](https://ndcompany.in/locations/india), the [USA](https://ndcompany.in/locations/usa) and other countries. Found a listing you cannot get into, or two listings for one business? [Send us the Maps link](https://ndcompany.in/#contact) and we will tell you what we would do.
 
 How to cite this study
 
@@ -411,6 +413,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -426,16 +438,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -507,7 +509,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-23T00:00:00+05:30",
-      "dateModified": "2026-11-30T00:00:00+05:30",
+      "dateModified": "2026-12-04T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -535,7 +537,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Google Business Profile, Local SEO, Online reviews, Working with an agency",
       "genre": "Guide",
-      "wordCount": 5852,
+      "wordCount": 5842,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

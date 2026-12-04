@@ -1,6 +1,6 @@
 # N&D Co.
 
-> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (139 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
+> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (140 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
 
 # We build brands that convert
 
@@ -712,6 +712,16 @@ Guides on the work behind Website Design & Development.
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -729,16 +739,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
-
-Read the guide
 
 ## Ready to start?
 
@@ -1039,6 +1039,16 @@ Guides on the work behind SEO Services.
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -1054,16 +1064,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-Business
-
-Guide · 27 Nov 2026
-
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
 
 Read the guide
 
@@ -3013,7 +3013,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -12261,7 +12261,7 @@ Team
 # Nakshatra Ranjan Saha
 
 Source: https://ndcompany.in/team/nakshatra-ranjan-saha
-Updated: 2026-12-04
+Updated: 2026-12-05
 
 - CEO
 - Founder
@@ -12291,6 +12291,16 @@ Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+SEO
+
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
 
 SEO
 
@@ -12388,7 +12398,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -12668,7 +12678,7 @@ Guide · 23 Oct 2026
 
 ### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
 
-Twelve checks, in order, to find out if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
 Read the guide
 
@@ -12698,7 +12708,7 @@ Guide · 23 Oct 2026
 
 ### [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
 
-October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
+The Core Web Vitals are the three measures of how fast, responsive and stable a page feels. October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
 
 Read the guide
 
@@ -13021,6 +13031,16 @@ Guides from our blogs on the same kind of work.
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -13038,16 +13058,6 @@ Guide · 2 Dec 2026
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
 
 Read the guide
-
-Websites
-
-Insight · 1 Dec 2026
-
-### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-
-Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
-
-Read the post
 
 ## More projects
 
@@ -13398,6 +13408,16 @@ Guides from our blogs on the same kind of work.
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -13415,16 +13435,6 @@ Guide · 2 Dec 2026
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
 
 Read the guide
-
-Websites
-
-Insight · 1 Dec 2026
-
-### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-
-Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
-
-Read the post
 
 ## More projects
 
@@ -15387,7 +15397,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -15551,7 +15561,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -15698,7 +15708,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -17934,6 +17944,282 @@ Our [software development](https://ndcompany.in/services/software-development) s
 
 [SEO](https://ndcompany.in/blogs/topic/seo) · Guide
 
+# How to find broken links on your website, free, with no page limit
+
+Source: https://ndcompany.in/blogs/find-broken-links
+Updated: 2026-12-05
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+
+Published 5 December 2026
+
+12 min read
+
+![Illustration of a browser window with one link highlighted in coral, its line ending in a broken chain, beside four result cards marked with a green tick, a coral cross, an amber hourglass and a dark shield, and a magnifying glass](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='110'%20y='140'%20width='560'%20height='620'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='130'%20y='160'%20width='520'%20height='580'%20rx='12'%20fill='%23ffffff'/%3e%3cg%20fill='%23cccccc'%3e%3ccircle%20cx='166'%20cy='194'%20r='10'/%3e%3ccircle%20cx='200'%20cy='194'%20r='10'/%3e%3ccircle%20cx='234'%20cy='194'%20r='10'/%3e%3c/g%3e%3crect%20x='180'%20y='250'%20width='300'%20height='26'%20rx='13'%20fill='%233f3d56'/%3e%3cg%20fill='%23e6e6e6'%3e%3crect%20x='180'%20y='310'%20width='420'%20height='16'%20rx='8'/%3e%3crect%20x='180'%20y='346'%20width='380'%20height='16'%20rx='8'/%3e%3crect%20x='180'%20y='474'%20width='400'%20height='16'%20rx='8'/%3e%3crect%20x='180'%20y='510'%20width='340'%20height='16'%20rx='8'/%3e%3crect%20x='180'%20y='638'%20width='380'%20height='16'%20rx='8'/%3e%3c/g%3e%3cg%20fill='%23333446'%3e%3crect%20x='180'%20y='400'%20width='190'%20height='20'%20rx='10'/%3e%3crect%20x='180'%20y='564'%20width='160'%20height='20'%20rx='10'/%3e%3c/g%3e%3crect%20x='390'%20y='400'%20width='170'%20height='20'%20rx='10'%20fill='%23e76f51'/%3e%3cg%20fill='none'%20stroke-linecap='round'%20stroke-width='8'%3e%3cpath%20d='M560%20410c120%200%20170-150%20290-150'%20stroke='%23333446'/%3e%3cpath%20d='M560%20410c110%200%20160%2040%20250%2060'%20stroke='%23e76f51'%20stroke-dasharray='4%2018'/%3e%3cpath%20d='M340%20574c200%200%20300%2060%20510%2060'%20stroke='%23333446'/%3e%3cpath%20d='M560%20410c140%200%20200%20220%20290%20220'%20stroke='%23ccc'%20stroke-dasharray='2%2016'/%3e%3c/g%3e%3cg%20transform='translate(830%20400)%20rotate(-30)'%3e%3crect%20x='-90'%20y='-28'%20width='96'%20height='56'%20rx='28'%20fill='none'%20stroke='%233f3d56'%20stroke-width='14'/%3e%3crect%20x='40'%20y='-28'%20width='96'%20height='56'%20rx='28'%20fill='none'%20stroke='%233f3d56'%20stroke-width='14'/%3e%3c/g%3e%3cpath%20d='M880%20360l20-20M900%20390h26M870%20330v-26'%20stroke='%23e76f51'%20stroke-width='7'%20stroke-linecap='round'/%3e%3cg%20fill='%23f2f2f2'%20stroke='%23d6d6e3'%20stroke-width='3'%3e%3crect%20x='1000'%20y='150'%20width='440'%20height='110'%20rx='16'/%3e%3crect%20x='1000'%20y='290'%20width='440'%20height='110'%20rx='16'/%3e%3crect%20x='1000'%20y='430'%20width='440'%20height='110'%20rx='16'/%3e%3crect%20x='1000'%20y='570'%20width='440'%20height='110'%20rx='16'/%3e%3c/g%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='1040'%20y='190'%20width='220'%20height='16'%20rx='8'/%3e%3crect%20x='1040'%20y='222'%20width='150'%20height='12'%20rx='6'/%3e%3crect%20x='1040'%20y='330'%20width='240'%20height='16'%20rx='8'/%3e%3crect%20x='1040'%20y='362'%20width='170'%20height='12'%20rx='6'/%3e%3crect%20x='1040'%20y='470'%20width='200'%20height='16'%20rx='8'/%3e%3crect%20x='1040'%20y='502'%20width='140'%20height='12'%20rx='6'/%3e%3crect%20x='1040'%20y='610'%20width='230'%20height='16'%20rx='8'/%3e%3crect%20x='1040'%20y='642'%20width='160'%20height='12'%20rx='6'/%3e%3c/g%3e%3ccircle%20cx='1370'%20cy='205'%20r='34'%20fill='%232a9d8f'/%3e%3cpath%20d='M1352%20205l13%2013%2024-26'%20stroke='%23ffffff'%20stroke-width='8'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3ccircle%20cx='1370'%20cy='345'%20r='34'%20fill='%23e76f51'/%3e%3cpath%20d='M1356%20331l28%2028M1384%20331l-28%2028'%20stroke='%23ffffff'%20stroke-width='8'%20stroke-linecap='round'/%3e%3ccircle%20cx='1370'%20cy='485'%20r='34'%20fill='%23e9c46a'/%3e%3cpath%20d='M1354%20465h32l-32%2040h32z'%20stroke='%23ffffff'%20stroke-width='6'%20fill='none'%20stroke-linejoin='round'/%3e%3cpath%20d='M1370%20594l30%2012v22c0%2018-13%2030-30%2038-17-8-30-20-30-38v-22z'%20fill='%233f3d56'/%3e%3cpath%20d='M1358%20627l9%209%2016-18'%20stroke='%23ffffff'%20stroke-width='5'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3ccircle%20cx='1240'%20cy='770'%20r='56'%20fill='none'%20stroke='%233f3d56'%20stroke-width='14'/%3e%3cpath%20d='M1280%20810l60%2060'%20stroke='%233f3d56'%20stroke-width='18'%20stroke-linecap='round'/%3e%3c/svg%3e)
+
+To find broken links on your website for free, with no page limit, crawl the whole site with a free crawler that follows every link, then recheck each error by hand before you fix anything. A broken link is a link whose target answers with an error, such as 404, or does not answer at all. We crawled our own site, ndcompany.in, on 1 December 2026 with ShoutingToad, our free open-source crawler. It checked 2,082 addresses in under nine minutes and flagged 35 external links. Only 1 of them was really broken.
+
+Key takeaways
+
+- A full crawl of our 183-page site checked 649 internal and 1,433 external addresses in 516 seconds. Every internal address answered 200.
+- 35 external addresses looked broken. After a second check by hand, 1 was a real 404. The other 34 were bot checks, rate limits, connection errors and certificate problems.
+- Some servers answer a HEAD request with 404 when the page works. We saw it on three Google support pages on 1 December 2026, so confirm every error with a GET.
+- A 429 means "slow down", and a 403 with a `cf-mitigated` header is a bot challenge. Neither one is a dead link.
+
+This guide is for site owners and small teams who want every broken link found, not just the first 100 or 500 that free online checkers usually stop at. It covers the method, what a real crawl of our own site found, and how to tell a broken link from a false alarm. If you want the wider list of technical checks first, our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers crawling, indexing and sitemaps.
+
+## What counts as a broken link
+
+A broken link is any link on your pages whose target cannot be loaded. The target can be another page on your own site (an internal link), a page on another site (an external link), or a file such as an image, stylesheet or PDF. Internal links matter most, because you control both ends and visitors expect them to work. According to [Google Search Central's page on HTTP status codes](https://developers.google.com/search/docs/crawling-indexing/http-network-errors), Google's crawlers treat a 404 or 410 as a sign that the content does not exist, so a link to one leads nowhere for people and search engines alike.
+
+**What each answer means for a link check**
+
+| Answer | Meaning | Broken? |
+| --- | --- | --- |
+| 200 | The page loaded | No |
+| 301, 302, 307, 308 | A redirect to another address | No, but update the link if it points to an old address |
+| 404, 410 | Not found, or gone for good | Yes |
+| 5xx | A server error | Maybe; check again later |
+| 429 | Too many requests | No: the checker was too fast |
+| 403 | Forbidden | Often a bot check; open it in a browser |
+| No answer | DNS, connection, timeout or certificate failure | Maybe; check again from a browser |
+
+## How to find broken links on your website, step by step
+
+We use this method on our own site and on client sites. Our crawl of 183 pages took under nine minutes, plus the time to recheck and fix what it found.
+
+1. Check Google Search Console first. Its Page indexing report lists addresses on your site that Google found answering 404, which often come from old links.
+2. Crawl the whole site with a crawler that follows every internal link, checks every external link and image, and has no page cap. ShoutingToad is free and runs on Windows, macOS and Linux.
+3. Sort the results into internal and external, then by status code.
+4. Fix every internal 404 first: change the link, or add a 301 redirect from the old address.
+5. Recheck every external error with a GET request or a normal browser before you touch it, because many are false alarms.
+6. Crawl again after the fixes to confirm the count is zero.
+
+With ShoutingToad, step 2 is one command. The desktop app does the same with a Start button and an Issues panel. The default cap is 100,000 addresses, and `--max-urls` raises it, so a free crawl is limited only by your computer's memory and your patience. In practice, set `--threads` low and add `--delay` on a small or shared server so the crawl never slows your site for visitors.
+
+```bash
+shouting-toad crawl https://ndcompany.in/ --out crawl1 --threads 4 --delay 200 --no-ai-bots
+
+Crawled 2082 URLs in 516.2s (4 URLs/s). Health score: 84/100
+1 issues, 22 warnings, 20 opportunities (474 checks run)
+```
+
+## What we found on our own site
+
+The crawl took 516 seconds with 4 threads and a 200 millisecond delay between requests. It found 649 addresses on ndcompany.in itself, including 183 HTML pages and 431 images, and every one answered 200. We found no internal broken links and no internal redirects. That is what we expected, because our build stops if a page links to an address the site does not have. On a site without such a check, internal 404s are usually the first thing to look for.
+
+*The top of ShoutingToad's HTML report for our crawl: 649 internal addresses, all answering 200.*
+
+The crawl also checked 1,433 external addresses, the pages our posts cite and the profiles we link. Of those, 1,059 answered 200 straight away and 334 redirected first, which is normal for external sites. The report flagged 35 that answered with an error or not at all, linked from 19 of our pages. Because it lists each finding with its count, the external ones are easy to pick out.
+
+*The findings list, most important first. The external 403s, no-response errors, the one 404 and the one server error are the 35 links we rechecked by hand.*
+
+We then checked each of the 35 again on 1 December 2026, one GET request each with curl, and opened the stubborn ones in headless Chrome. Only one was really broken: a launch directory's listing page for our free [on-page checker](https://ndcompany.in/tools/rankguru), which now answers 404 to every request. The rest fell into the groups in this table, and the next section explains each cause.
+
+**The 35 flagged external links, after a second check on 1 December 2026**
+
+| What the crawler saw | Count | What the second check showed |
+| --- | --- | --- |
+| 403 Forbidden | 22 | 7 loaded with a plain GET; 15 block automated requests (9 of them with Akamai's server header) |
+| No answer: connection error | 8 | All 8 loaded on their own (4 Google support pages, 3 restaurant listings, 1 app) |
+| No answer: certificate error | 3 | Government sites whose certificate chain the crawler could not verify; one opened in Chrome |
+| 999 (not a real status) | 1 | LinkedIn's answer to automated requests; the profile exists |
+| 404 Not Found | 1 | Really broken |
+| Total | 35 | 1 broken, 34 false alarms |
+
+## False alarms: links that look broken but are not
+
+A false alarm is a link a checker reports as broken when a person in a browser would see the page. On our site, false alarms outnumbered real broken links by 34 to 1. They come from five causes. We have met most of them in our studies, which have checked tens of thousands of sites with ShoutingToad since November 2026.
+
+### HEAD vs GET: a 404 that is not a 404
+
+A link checker usually sends a HEAD request first, which asks for the headers without the page, because it is faster. The HTTP standard says HEAD should behave like GET, and it even names link checking as the reason HEAD exists. According to [RFC 9110, the HTTP Semantics standard](https://www.rfc-editor.org/rfc/rfc9110.html#name-head):
+
+> "HEAD is used to obtain metadata about the selected representation without transferring its representation data, often for the sake of testing hypertext links or finding recent modifications."
+>
+> IETF, RFC 9110, [HTTP Semantics, section 9.3.2 HEAD](https://www.rfc-editor.org/rfc/rfc9110.html#name-head).
+
+Not every server follows it. On 1 December 2026 we sent a HEAD and then a GET to three Google support pages. Each one answered HEAD with 404 and GET with 200 or a redirect. A checker that trusts HEAD would report all three as broken. ShoutingToad 1.0 confirms every HEAD error with a GET before it calls a link broken, and so should any checker you use.
+
+```bash
+curl -s -o /dev/null -I -w "%{http_code}" https://support.google.com/business/answer/7091
+404
+curl -s -o /dev/null -w "%{http_code}" https://support.google.com/business/answer/7091
+200
+```
+
+### 429 and rate limits
+
+A 429 means the server thinks you are sending too many requests and wants you to wait. It says nothing about whether the page exists. According to [RFC 6585, which defines status 429](https://www.rfc-editor.org/rfc/rfc6585#section-4), the answer may carry a Retry-After header that says how long to wait. Google treats it the same way for its own crawler:
+
+> "Google's crawlers treat the 429 status code as a signal that the server is overloaded, and it's considered a server error."
+>
+> Google Search Central, [How HTTP status codes, and network and DNS errors affect Google Search](https://developers.google.com/search/docs/crawling-indexing/http-network-errors).
+
+For example, a Shopify store we audited in November 2026 answered 429 with `Retry-After: 60` to 49 of its 2,508 addresses, even at one request every 2.5 seconds. ShoutingToad 1.0 never counts a 429 as broken. It waits and retries twice, but it caps the wait at 30 seconds, so a few addresses on a strict server can still end the crawl at 429. Recheck those later, one at a time. Our own crawl met a gentler version of the same thing: four Google support pages dropped the connection with an HTTP/2 error that named "excessive load", and all four answered 200 when we fetched them again alone.
+
+### Bot checks: 403s from Cloudflare, Akamai and others
+
+Many large sites put a bot check in front of their pages, and a crawler is a bot. Cloudflare's challenge page answers with a 403 and a header that says so. According to [Cloudflare's documentation on detecting a challenge page](https://developers.cloudflare.com/cloudflare-challenges/challenge-types/challenge-pages/detect-response/), the response carries `cf-mitigated: challenge`. ShoutingToad 1.0 lists that 403 but never counts it as a broken link. Other services give no such sign. In our crawl, nine 403s came from servers that send Akamai's server header, including six pages of the US Federal Trade Commission. A plain GET got a 404 from the same FTC pages, though we read one of them normally the same day. In other words, a bot check can even answer 404. Open any 403 in your own browser before you remove the link, and never try to get past the check with a faked browser.
+
+### Connection errors and certificates
+
+Eleven of our flagged links got no answer at all. Eight were connection errors that cleared on a second try. Three were Indian government sites whose security certificate the crawler could not verify, because the server did not send the full certificate chain. Even so, one of the three opened normally in Chrome. These are worth a second look, but they are rarely dead links.
+
+### Odd status codes
+
+Some sites invent their own answers. LinkedIn answered our crawler with 999, which is not a status in the HTTP standard, and the profile behind it exists. TikTok's advertising site answered 451, "Unavailable For Legal Reasons", to our requests from India, so the same link may work in another country. Four European Union law pages also answered 202 to the crawler, and the one we rechecked answered 200 to a plain request. Treat any code you do not recognise as "check by hand".
+
+## Internal vs external broken links
+
+The main difference is who can fix them. An internal broken link is your own mistake, and you fix it in minutes: correct the link, or redirect the old address with a 301. An external one depends on someone else's site, which may move a page, close down or block bots for a day. Specifically, fix internal 404s at once, and recheck external errors before you change anything. For an external page that has really gone, link to its new address, a replacement source or an archived copy, or remove the link.
+
+## How to fix each kind of broken link
+
+**How to fix each kind of broken link**
+
+| What you found | What to do |
+| --- | --- |
+| Internal link to a 404 | Correct the link. If the page moved, also add a 301 from the old address. |
+| Internal link to a redirect | Point the link at the final address, so visitors skip a hop. |
+| Missing image or file | Restore the file, or change the address in the page. |
+| External 404 or 410 | Find the new address, use another source, or remove the link. |
+| External 403, 429, 999 or no answer | Open it in a browser first. Leave it if it loads. |
+
+After the fixes, crawl again and compare the two runs, because a fix can break something else. If you would rather we did it, our [SEO service](https://ndcompany.in/services/seo-services) includes a full crawl and a fix list, and our [free SEO audit](https://ndcompany.in/blogs/free-seo-audit-how-it-works) shows what we check first. For a whole site rebuilt with working links from the start, see our [website design and development service](https://ndcompany.in/services/website-design-development).
+
+ShoutingToad is free and open source under the AGPL-3.0 licence, and its [project page](https://ndcompany.in/open-source/shoutingtoad) has the downloads, the 474 checks it runs and the source code. You can run the same crawl on your own site with the command above.
+
+## Questions people ask
+
+### How do I find broken links on my website for free?
+
+Use Google Search Console's Page indexing report for 404s Google already knows, then crawl the whole site with a free crawler such as ShoutingToad. Its default cap is 100,000 addresses, which you can raise, and it checked our 2,082 addresses in 516 seconds on 1 December 2026.
+
+### Are broken links bad for SEO?
+
+They waste a visitor's click and a crawler's request. Google Search Central says it does not process newly found 404 pages, so a broken internal link leads search engines nowhere. Fix internal ones first; a few broken external links matter less.
+
+### Why does my link checker report links that work?
+
+Usually because the other site blocked the checker, not the reader. In our crawl, 34 of 35 flagged external links were false alarms: bot checks answering 403, rate limits, connection errors, certificate problems and a 999 from LinkedIn. Open each one in a browser before you change it.
+
+### Why does a link show 404 in a checker but open in my browser?
+
+The checker probably sent a HEAD request, and some servers answer HEAD with 404 even when the page exists. Three Google support pages did this on 1 December 2026. A good checker confirms every error with a GET, which is what a browser sends.
+
+### How often should I check for broken links?
+
+After every redesign or site move, and every few months otherwise, more often on a site that links out a lot. Our own build blocks internal broken links on every deploy, and we recheck external links with a full crawl, which took under nine minutes for 2,082 addresses.
+
+## Our methodology
+
+We built ShoutingToad 1.0.0 from its source code and crawled ndcompany.in on 1 December 2026 from a Windows PC in India, with 4 threads, a 200 millisecond delay and the default settings otherwise, including external link checks. We took the counts from its `internal.csv` and `issue_urls.csv` exports. We then rechecked each of the 35 flagged external addresses the same day with one GET request each in curl, and opened the ones that still failed in headless Chrome. The HEAD and GET test used three Google support pages. The 429 figures come from a ShoutingToad crawl of a Shopify store in November 2026.
+
+### Limitations of this data
+
+One crawl of one site on one day is a small sample, and our site has no internal broken links by design, so it shows the external side better than the internal one. A site that blocks a crawler may also block it differently tomorrow, from another country or at another speed. However, every count above comes from a real crawl and a real recheck, and anyone can repeat the crawl with the same command.
+
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [SEO audits](https://ndcompany.in/tags/seo-audits)
+
+## Share this post
+
+- [Share on X](https://twitter.com/intent/tweet?text=How%20to%20find%20broken%20links%20on%20your%20website%2C%20free%2C%20with%20no%20page%20limit&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links&via=NDCoofficial)
+- [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links)
+- [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links)
+- [Share on WhatsApp](https://wa.me/?text=How%20to%20find%20broken%20links%20on%20your%20website%2C%20free%2C%20with%20no%20page%20limit%20https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links&text=How%20to%20find%20broken%20links%20on%20your%20website%2C%20free%2C%20with%20no%20page%20limit)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links&title=How%20to%20find%20broken%20links%20on%20your%20website%2C%20free%2C%20with%20no%20page%20limit)
+- [Share on Threads](https://www.threads.net/intent/post?text=How%20to%20find%20broken%20links%20on%20your%20website%2C%20free%2C%20with%20no%20page%20limit%20https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links)
+- [Share on Bluesky](https://bsky.app/intent/compose?text=How%20to%20find%20broken%20links%20on%20your%20website%2C%20free%2C%20with%20no%20page%20limit%20https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links)
+- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Ffind-broken-links-16x9.png&description=How%20to%20find%20broken%20links%20on%20your%20website%2C%20free%2C%20with%20no%20page%20limit)
+- [Share by email](mailto:?subject=How%20to%20find%20broken%20links%20on%20your%20website%2C%20free%2C%20with%20no%20page%20limit&body=How%20to%20find%20broken%20links%20on%20your%20website%20free%2C%20with%20no%20page%20limit%3A%20a%20full%20crawl%20of%20our%20own%20site%2C%20what%20it%20found%2C%20and%20the%20false%20alarms%20to%20ignore.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Ffind-broken-links)
+
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
+[Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
+
+CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
+## Keep reading
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
+SEO
+
+Guide · 2 Dec 2026
+
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+
+Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+
+Read the guide
+
+SEO
+
+Guide · 26 Nov 2026
+
+### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+
+SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
+
+Read the guide
+
+[More on SEO](https://ndcompany.in/blogs/topic/seo)
+
+## How we can help
+
+If you would rather have this handled for you, these are the services that cover it.
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+## Have a question about your own business?
+
+Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
+
+[Get started](https://ndcompany.in/#contact)
+
+---
+
+[SEO](https://ndcompany.in/blogs/topic/seo) · Guide
+
 # SEO for React and single-page apps: how our React site scores 100
 
 Source: https://ndcompany.in/blogs/react-seo-single-page-apps
@@ -18171,6 +18457,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
@@ -18188,16 +18484,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -18461,6 +18747,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -18478,16 +18774,6 @@ Guide · 26 Nov 2026
 SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -18965,7 +19251,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -19165,6 +19451,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -19182,16 +19478,6 @@ Guide · 2 Dec 2026
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
 
 Read the guide
-
-SEO
-
-News · 17 Nov 2026
-
-### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -19714,7 +20000,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -19957,7 +20243,7 @@ Guide · 25 Nov 2026
 
 ### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -20139,21 +20425,21 @@ Read the post
 
 SEO
 
-Guide · 4 Dec 2026
+Guide · 5 Dec 2026
 
-### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
 
-Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
 
 Read the guide
 
 SEO
 
-Guide · 2 Dec 2026
+Guide · 4 Dec 2026
 
-### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 
@@ -20200,15 +20486,17 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # How much access should you give a developer, SEO or ads agency?
 
 Source: https://ndcompany.in/blogs/agency-access-guide
-Updated: 2026-11-25
+Updated: 2026-12-04
 
-Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 25 November 2026
 
-9 min read
+Updated 4 December 2026
+
+12 min read
 
 ![Illustration of a list of four users, the top one marked as owner with a crown, each with a bar of access levels and a switch, the last switched off, beside a padlock and a key](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cg%20transform='translate(-80%200)'%3e%3cpath%20d='M180%20812c-6-90%2010-160%2040-210%206%2070-8%20150-30%20210z'%20fill='%23333446'/%3e%3cpath%20d='M196%20812c22-70%2060-112%20108-130-30%2052-58%2098-96%20130z'%20fill='%233f3d56'/%3e%3cpath%20d='M168%20812c-30-60-70-92-120-104%2026%2046%2062%2082%20108%20104z'%20fill='%23d6d6e3'/%3e%3c/g%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='200'%20y='170'%20width='780'%20height='560'%20rx='32'%20fill='%23090814'/%3e%3crect%20x='216'%20y='186'%20width='748'%20height='528'%20rx='20'%20fill='%23ffffff'/%3e%3crect%20x='256'%20y='222'%20width='260'%20height='22'%20rx='11'%20fill='%23333446'/%3e%3crect%20x='256'%20y='258'%20width='170'%20height='14'%20rx='7'%20fill='%23dfdfe0'/%3e%3crect%20x='244'%20y='296'%20width='692'%20height='88'%20rx='18'%20fill='%23333446'/%3e%3cg%20fill='%23f2f2f2'%3e%3crect%20x='244'%20y='398'%20width='692'%20height='88'%20rx='18'/%3e%3crect%20x='244'%20y='500'%20width='692'%20height='88'%20rx='18'/%3e%3crect%20x='244'%20y='602'%20width='692'%20height='88'%20rx='18'/%3e%3c/g%3e%3ccircle%20cx='300'%20cy='340'%20r='28'%20fill='%23ffffff'/%3e%3cpath%20d='M284%20350v-22l10%209%206-14%206%2014%2010-9v22z'%20fill='%2314b8a6'/%3e%3cg%20fill='%233f3d56'%3e%3ccircle%20cx='300'%20cy='442'%20r='28'/%3e%3ccircle%20cx='300'%20cy='544'%20r='28'/%3e%3ccircle%20cx='300'%20cy='646'%20r='28'/%3e%3crect%20x='350'%20y='424'%20width='190'%20height='16'%20rx='8'/%3e%3crect%20x='350'%20y='526'%20width='190'%20height='16'%20rx='8'/%3e%3crect%20x='350'%20y='628'%20width='190'%20height='16'%20rx='8'/%3e%3c/g%3e%3crect%20x='350'%20y='322'%20width='190'%20height='16'%20rx='8'%20fill='%23ffffff'/%3e%3crect%20x='350'%20y='348'%20width='120'%20height='12'%20rx='6'%20fill='%23d6d6e3'/%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='350'%20y='450'%20width='120'%20height='12'%20rx='6'/%3e%3crect%20x='350'%20y='552'%20width='120'%20height='12'%20rx='6'/%3e%3crect%20x='350'%20y='654'%20width='120'%20height='12'%20rx='6'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%3e%3crect%20x='600'%20y='347'%20width='24'%20height='16'%20rx='4'/%3e%3crect%20x='634'%20y='337'%20width='24'%20height='26'%20rx='4'/%3e%3crect%20x='668'%20y='327'%20width='24'%20height='36'%20rx='4'/%3e%3crect%20x='702'%20y='317'%20width='24'%20height='46'%20rx='4'/%3e%3c/g%3e%3cg%20fill='%2314b8a6'%3e%3crect%20x='600'%20y='449'%20width='24'%20height='16'%20rx='4'/%3e%3crect%20x='634'%20y='439'%20width='24'%20height='26'%20rx='4'/%3e%3crect%20x='600'%20y='551'%20width='24'%20height='16'%20rx='4'/%3e%3c/g%3e%3cg%20fill='%23d6d6e3'%3e%3crect%20x='668'%20y='429'%20width='24'%20height='36'%20rx='4'/%3e%3crect%20x='702'%20y='419'%20width='24'%20height='46'%20rx='4'/%3e%3crect%20x='634'%20y='541'%20width='24'%20height='26'%20rx='4'/%3e%3crect%20x='668'%20y='531'%20width='24'%20height='36'%20rx='4'/%3e%3crect%20x='702'%20y='521'%20width='24'%20height='46'%20rx='4'/%3e%3crect%20x='600'%20y='653'%20width='24'%20height='16'%20rx='4'/%3e%3crect%20x='634'%20y='643'%20width='24'%20height='26'%20rx='4'/%3e%3crect%20x='668'%20y='633'%20width='24'%20height='36'%20rx='4'/%3e%3crect%20x='702'%20y='623'%20width='24'%20height='46'%20rx='4'/%3e%3c/g%3e%3cg%20fill='%2314b8a6'%3e%3crect%20x='800'%20y='318'%20width='96'%20height='44'%20rx='22'/%3e%3crect%20x='800'%20y='420'%20width='96'%20height='44'%20rx='22'/%3e%3crect%20x='800'%20y='522'%20width='96'%20height='44'%20rx='22'/%3e%3c/g%3e%3crect%20x='800'%20y='624'%20width='96'%20height='44'%20rx='22'%20fill='%23cccccc'/%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='874'%20cy='340'%20r='16'/%3e%3ccircle%20cx='874'%20cy='442'%20r='16'/%3e%3ccircle%20cx='874'%20cy='544'%20r='16'/%3e%3ccircle%20cx='822'%20cy='646'%20r='16'/%3e%3c/g%3e%3cpath%20d='M1205%20480v-80a95%2095%200%200%201%20190%200v80h-36v-80a59%2059%200%200%200-118%200v80z'%20fill='%233f3d56'/%3e%3crect%20x='1160'%20y='470'%20width='280'%20height='240'%20rx='30'%20fill='%23333446'/%3e%3ccircle%20cx='1300'%20cy='565'%20r='26'%20fill='%23ffffff'/%3e%3crect%20x='1289'%20y='575'%20width='22'%20height='60'%20rx='8'%20fill='%23ffffff'/%3e%3ccircle%20cx='1180'%20cy='772'%20r='38'%20fill='%2314b8a6'/%3e%3ccircle%20cx='1180'%20cy='772'%20r='15'%20fill='%23ffffff'/%3e%3cg%20fill='%2314b8a6'%3e%3crect%20x='1212'%20y='762'%20width='230'%20height='20'%20rx='6'/%3e%3crect%20x='1384'%20y='776'%20width='20'%20height='26'%20rx='3'/%3e%3crect%20x='1416'%20y='776'%20width='20'%20height='36'%20rx='3'/%3e%3c/g%3e%3c/svg%3e)
 
@@ -20231,7 +20519,13 @@ Key takeaways
 4. **A second admin you trust.** If the only admin leaves or loses their phone, you can be locked out of your own account.
 5. **A list of who has access.** Write down who you added where. When the work ends you remove each one, and you can check the list against the platform's own user list.
 
-Google's page on hiring an SEO puts the reason plainly: "you are responsible for the actions of any companies you hire" ([Google's "Do you need an SEO?" page](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). Our guide to [NDAs and ownership when you outsource](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership) covers the contract side; this one covers the logins.
+The account is yours, so what an agency does in it is your responsibility too. According to [Google's "Do you need an SEO?" page](https://developers.google.com/search/docs/fundamentals/do-i-need-seo), the site owner carries the risk of whatever a hired SEO does:
+
+> "... you are responsible for the actions of any companies you hire, so it's best to be sure you know exactly how they intend to "help" you."
+>
+> Google Search Central, [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+
+Our guide to [NDAs and ownership when you outsource](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership) covers the contract side; this one covers the logins.
 
 ## Which role should you give, platform by platform?
 
@@ -20262,11 +20556,19 @@ WordPress has five roles on a single site. An Administrator "has access to all t
 
 When you delete a user, WordPress asks what to do with their posts: delete them or "Attribute all posts and links to" another user. Choose another user, or you lose the content ([WordPress documentation: the Users screen](https://wordpress.org/documentation/article/users-screen/)). Our guide to [hiring a WordPress developer](https://ndcompany.in/blogs/hire-wordpress-developer-india) covers the rest of a WordPress project.
 
-The domain matters most of all, because your website and email depend on it. ICANN, which oversees domain names, tells registrants: "You will assume sole responsibility for the registration and use of your domain name" ([ICANN: registrant benefits and responsibilities](https://www.icann.org/resources/pages/benefits-2013-09-16-en/)). Register it in your business's name, in your own registrar account. If a developer registered it for you, ask for it to be moved to your account. To move a domain between registrars you need its transfer code, which ICANN says the registrar must give you "within five (5) calendar days of your request", and a change to the registrant's name, organisation or email usually locks transfers to another registrar for 60 days ([ICANN registrant FAQ](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en)).
+The domain matters most of all, because your website and email depend on it. ICANN is the body that oversees domain names, and according to [ICANN's page on registrants' benefits and responsibilities](https://www.icann.org/resources/pages/benefits-2013-09-16-en/), the domain is the registrant's to answer for:
+
+> "You will assume sole responsibility for the registration and use of your domain name."
+>
+> ICANN, [Registrants' Benefits and Responsibilities](https://www.icann.org/resources/pages/benefits-2013-09-16-en/)
+
+Register it in your business's name, in your own registrar account. If a developer registered it for you, ask for it to be moved to your account. To move a domain between registrars you need its transfer code, which ICANN says the registrar must give you "within five (5) calendar days of your request", and a change to the registrant's name, organisation or email usually locks transfers to another registrar for 60 days ([ICANN registrant FAQ](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en)).
 
 ## Google Search Console
 
-Search Console has owners, full users and restricted users. A full user sees all the data and can take some actions but cannot add users; a restricted user has view rights on most data ([Search Console help: permissions](https://support.google.com/webmasters/answer/7687615)). Google's advice for a new SEO is to "only grant read access to Search Console (at this stage, don't grant them write access)."
+Search Console has owners, full users and restricted users. A full user sees all the data and can take some actions but cannot add users; a restricted user has view rights on most data ([Search Console help: permissions](https://support.google.com/webmasters/answer/7687615)). Google's advice for a new SEO is to "only grant read access to Search Console (at this stage, don't grant them write access)." The screenshots in this guide come from our own accounts, with emails blurred.
+
+*Settings, then Users and permissions. Add user (1) opens the form where you pick the person's role. Full (2) is the level for most agency work, and the Owner rows (3) are the ones to keep for yourself. Names and emails are blurred or ours.*
 
 Removing an owner takes two steps. Remove them as a user, then delete every verification token they placed on your site, such as an HTML file or a DNS record. If a token stays, they can verify themselves as an owner again. An owner you do not recognise can be a sign that the site was hacked.
 
@@ -20274,21 +20576,23 @@ Removing an owner takes two steps. Remove them as a user, then delete every veri
 
 GA4 roles, from most access to least, are Administrator ("Full control of Analytics"), Editor ("Full control of settings at the property level"), Marketer, Analyst and Viewer. Each includes the permissions of the role below it, and you can hide cost or revenue figures from a user ([Analytics help: roles and data restrictions](https://support.google.com/analytics/answer/9305587)). An agency reporting on traffic needs Viewer or Analyst; one setting up events or audiences needs Marketer or Editor. Roles given at the account level carry down to every property, so give access at the property level when you can. GA4 will not let the last Administrator delete themselves, which is one more reason to keep a second admin ([Analytics help: add, edit and delete users](https://support.google.com/analytics/answer/9305788)).
 
+*Admin, then Account access management. The plus button (1) adds a user, the Roles and data restrictions column (2) shows each person's level, and the Administrator rows (3) are the ones to keep to yourself. The Google Ads rows at the top are links from our own Ads account, not people.*
+
 ## Google Business Profile
 
 A profile has one primary owner, other owners and managers. Owners have full control; managers can do almost everything except add or remove users or remove the profile ([Business Profile help: owners and managers](https://support.google.com/business/answer/3403100)). Give an agency manager access.
 
 Google's rules for agencies back you up here. They must "make the business owner the owner of the profile", must not claim a profile without the owner's express consent ("Verbal consent isn't sufficient"), and when you give notice they have 7 business days to let you remove their account from your profile ([Google's policies for third parties managing Business Profiles](https://support.google.com/business/answer/7353941)). If an agency holds primary ownership of your profile, ask for it back; Google's ownership guidelines say representatives must "always transfer Business Profile ownership to the business owner immediately upon request." Our [Google Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide) covers setting the profile up.
 
-## Google Ads
+## Google Ads: user access vs a manager account link
 
-Google Ads has five access levels: Email-only, Billing, Read-only, Standard and Admin. Standard can edit campaigns and billing but cannot manage users or links; Admin can do everything, including unlinking manager accounts ([Google Ads help: access levels](https://support.google.com/google-ads/answer/9978556)). Most agencies ask to link their manager account to yours instead. That is normal, and Google says "The client account still owns its data and has the ability to remove ownership access by unlinking" ([Google Ads help: manager account ownership](https://support.google.com/google-ads/answer/7456532)).
+Google Ads has five access levels: Email-only, Billing, Read-only, Standard and Admin. Standard can edit campaigns and billing but cannot manage users or links; Admin can do everything, including unlinking manager accounts ([Google Ads help: access levels](https://support.google.com/google-ads/answer/9978556)). Most agencies ask to link their manager account to yours instead. That is normal. The main difference is that a link gives the whole agency access through its own account, and you still keep control: according to [Google Ads help on manager account ownership](https://support.google.com/google-ads/answer/7456532), "The client account still owns its data and has the ability to remove ownership access by unlinking".
 
 Two things to watch. The account should be yours: Google's advice to advertisers using an agency is that "The third party agency must set up a separate Ads account for you" ([Google Ads: working with a third party](https://support.google.com/adspolicy/answer/9457109)). And if the agency's manager account pays your invoices, move billing to your own payment method before you unlink it, or your ads can stop.
 
 ## Meta: Facebook and Instagram ads
 
-In Meta's business portfolio (Business Suite), an agency should be added as a partner from its own business portfolio, not given your personal login. You choose which assets it can work on, such as your Page or ad account, and whether it gets full control or partial access to each. Removing the partner under Settings, Partners takes back the assets you shared. Meta's help pages load as an app and change often, so check the current steps in the [Meta Business Help Centre's page on partners](https://www.facebook.com/business/help/1717412048538897) before you start.
+In Meta's business portfolio (Business Suite), an agency should be added as a partner from its own business portfolio, not given your personal login. You choose which assets it can work on, such as your Page or ad account, and whether it gets full control or partial access to each. Removing the partner under Settings, Partners takes back the assets you shared. Meta's help pages load as an app and change often, so check the current steps for adding a partner in Meta's Business Help Centre before you start.
 
 ## How do you take access back when the work ends?
 
@@ -20298,11 +20602,41 @@ In Meta's business portfolio (Business Suite), an agency should be added as a pa
 4. If you ever shared a password, change it, and turn on two-step verification.
 5. Check that your domain, hosting and email accounts are in your name.
 
-Unwanted access requests are worth a second look too. Shopify asks store owners to confirm unexpected collaborator requests, and our case studies of a [Fiverr fake order scam](https://ndcompany.in/blogs/fiverr-fake-order-scam) and the [Quatgio scam email](https://ndcompany.in/blogs/quatgio-scam-email) show how fake clients and fake suppliers approach small agencies and businesses.
+Access requests you did not expect are worth a second look too. Shopify asks store owners to confirm unexpected collaborator requests, and our case studies of a [Fiverr fake order scam](https://ndcompany.in/blogs/fiverr-fake-order-scam) and the [Quatgio scam email](https://ndcompany.in/blogs/quatgio-scam-email) show how fake clients and fake suppliers approach small agencies and businesses.
 
 ## How we work with your accounts
 
 We ask clients to own every account, store, profile and domain, and we work through the roles above: a collaborator account on Shopify, a user role in WordPress and Google's tools, and partner access on Meta. When a project ends we hand over what your quote names and you remove our access. If you are choosing an agency abroad, our guide to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india) and our study of [37 Indian SEO agencies](https://ndcompany.in/blogs/choose-seo-agency-india), which found only 1 that says plainly the client stays the super admin of its Google properties, are good next reads.
+
+## Questions people ask
+
+### Should I give my agency my password?
+
+No. Every platform in this guide lets you add a person by their own email address with a role of its own. A shared password cannot be taken back without changing it everywhere, and you cannot see who did what. Google's policy for Business Profile agencies also says "Do not share passwords with your clients."
+
+### What access does an SEO agency need?
+
+For an audit, read access is enough. Google's advice is to "only grant read access to Search Console" at first. In Google Analytics 4, a Viewer or Analyst role covers reports. Raise access, for example to a full user or an Editor role, only when the work needs changes.
+
+### Can a Shopify collaborator take over my store?
+
+Not through the collaborator account. Shopify says you "can't transfer store or organization ownership to a collaborator", and only the store owner can manage Shopify Payments or deactivate the store. Collaborators also lose access on their own after 90 days without a login.
+
+### Who should own the Google Ads account?
+
+You should. Google's advice to advertisers using an agency is that the agency must set up a separate Ads account for you. The agency then links its manager account to yours. You can unlink it at any time, after you move billing to your own payment method.
+
+### How do I remove an agency from Search Console?
+
+Remove the person as a user, then delete every verification token they placed on your site, such as an HTML file or a DNS record. If a token stays, they can verify themselves as an owner again. An owner you do not recognise can be a sign of a hacked site.
+
+## Our methodology
+
+This guide is a reading of each platform's own help pages, not a survey. We read the Shopify, WordPress, ICANN, Search Console, Google Analytics, Business Profile, Google Ads and Meta pages linked above on 15 November 2026. Every role in the table and every quotation comes from those pages. We checked the two longer quotations word for word against their pages again on 1 December 2026. The advice on what to give an agency is also how we work on client accounts in practice, as the section above describes.
+
+### Limitations of this guide
+
+Platforms rename roles and move menus often, so the exact labels may differ by the time you read this. Meta's help pages, in particular, load as an app and change without notice. However, the rules behind them (your own login, the lowest role, an owner you control) have stayed the same across every platform we read. This guide also covers only 8 platforms. Your email host, payment gateway or booking tool may need the same check, although their roles will have other names. It is not legal advice; a contract with your agency covers the rest, as our guide to ownership when you outsource explains.
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Website security](https://ndcompany.in/tags/website-security)
@@ -21286,6 +21620,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -21301,16 +21645,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -21570,6 +21904,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -21585,16 +21929,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -22724,6 +23058,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -22739,16 +23083,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -23251,21 +23585,21 @@ Read the guide
 
 SEO
 
-Guide · 4 Dec 2026
+Guide · 5 Dec 2026
 
-### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
 
-Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
 
 Read the guide
 
 SEO
 
-Guide · 2 Dec 2026
+Guide · 4 Dec 2026
 
-### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 
@@ -24275,6 +24609,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -24290,16 +24634,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -25479,6 +25813,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -25494,16 +25838,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -25727,6 +26061,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -25742,16 +26086,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -25965,6 +26299,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -25980,16 +26324,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -27046,6 +27380,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -27061,16 +27405,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -27779,6 +28113,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -27794,16 +28138,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -27850,19 +28184,19 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Technical SEO checklist for small business websites
 
 Source: https://ndcompany.in/blogs/technical-seo-checklist
-Updated: 2026-11-17
+Updated: 2026-12-04
 
-Twelve checks, in order, to find out if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 23 October 2026
 
-Updated 17 November 2026
+Updated 4 December 2026
 
-15 min read
+18 min read
 
-![Illustration of a person holding a large magnifying glass over a web page](https://ndcompany.in/assets/technical-seo-checklist-BmZvsEHc.svg)
+![Illustration of a person holding a large magnifying glass over a web page](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='340'%20y='110'%20width='920'%20height='640'%20rx='24'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M340%20134a24%2024%200%200%201%2024-24h872a24%2024%200%200%201%2024%2024v56H340z'%20fill='%23333446'/%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='390'%20cy='150'%20r='12'/%3e%3ccircle%20cx='430'%20cy='150'%20r='12'/%3e%3ccircle%20cx='470'%20cy='150'%20r='12'/%3e%3c/g%3e%3crect%20x='420'%20y='190'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M434%20218l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='520'%20y='198'%20width='420'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='520'%20y='224'%20width='252'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='420'%20y='290'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M434%20318l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='520'%20y='298'%20width='360'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='520'%20y='324'%20width='216'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='420'%20y='390'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M434%20418l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='520'%20y='398'%20width='480'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='520'%20y='424'%20width='288'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='420'%20y='490'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M436%20506l24%2024M460%20506l-24%2024'%20stroke='%23e76f51'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='520'%20y='498'%20width='300'%20height='18'%20rx='9'%20fill='%23e76f51'/%3e%3crect%20x='520'%20y='524'%20width='180'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='420'%20y='590'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M434%20618l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='520'%20y='598'%20width='400'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='520'%20y='624'%20width='240'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3ccircle%20cx='1170'%20cy='560'%20r='130'%20fill='%23ffffff'%20fill-opacity='.6'%20stroke='%23333446'%20stroke-width='22'/%3e%3cpath%20d='M1262%20652l150%20150'%20stroke='%23333446'%20stroke-width='40'%20stroke-linecap='round'/%3e%3c/svg%3e)
 
 A technical SEO checklist for a small business website covers the checks that decide whether Google can find, read, index and show your pages: Search Console access, indexing, robots.txt, the sitemap, one address per page, HTTPS, phones, speed, JavaScript, errors and redirects, structured data, and page titles. Work through it in that order, because the later checks only matter once the early ones pass. Run the full list at launch or after a rebuild, then check the main Search Console reports once a month.
 
@@ -27878,9 +28212,13 @@ Key takeaways
 
 Google's [Search Essentials](https://developers.google.com/search/docs/essentials/technical) set three technical requirements for indexing: Googlebot isn't blocked, the page returns an HTTP 200 status code, and it has indexable content. Meeting them does not guarantee indexing. Every check below protects those three or helps Google pick and show the right page.
 
-You can usually skip crawl budget. Google wrote its [crawl budget guide](https://developers.google.com/crawling/docs/crawl-budget) for sites with about a million pages that change weekly, sites with 10,000 or more pages that change daily, and sites where Search Console lists many URLs as discovered but not indexed. If your pages are crawled the day you publish them, the guide says you don't need to read it.
+You can usually skip crawl budget. Google wrote its [crawl budget guide](https://developers.google.com/crawling/docs/crawl-budget) for sites with about a million pages that change weekly, sites with 10,000 or more pages that change daily, and sites where Search Console lists many URLs as discovered but not indexed. According to that guide, a site whose pages are crawled the day they are published can skip it:
 
-Some basics are often missing, though. HTTP Archive's [2025 Web Almanac](https://almanac.httparchive.org/en/2025/seo) found a title on 98.5% of mobile pages but a canonical tag on only 67% and a meta description on 67.2%, and structured data on half of home pages.
+> "If your site doesn't have a large number of pages that change rapidly, or if your pages seem to be crawled the same day that they are published, you don't need to read this guide."
+>
+> Google Search Central, [Large site owner's guide to managing your crawl budget](https://developers.google.com/crawling/docs/crawl-budget)
+
+Some basics are often missing, though. According to HTTP Archive's [2025 Web Almanac](https://almanac.httparchive.org/en/2025/seo), a title was on 98.5% of mobile pages, but a canonical tag on only 67% and a meta description on 67.2%, and structured data on half of home pages.
 
 How often the technical basics are in place, mobile pages, 2025
 
@@ -27924,21 +28262,37 @@ Search Console is [free](https://support.google.com/webmasters/answer/9128668), 
 
 A property needs at least one verified owner, and if all of them are removed, the [other users lose access](https://support.google.com/webmasters/answer/7687615) after a grace period. If your freelancer or agency is the only verified owner, your access depends on them. Verify ownership from a Google account the business controls, then add your freelancer or agency as a Full user under Settings, Users and permissions. The business should [own its domain name and accounts](https://ndcompany.in/blogs/plan-a-business-website) for the same reason.
 
+In Search Console, open Settings. Point 1 below should read "You are a verified owner", and point 2 opens the list of people who can see the property.
+
+*Settings in our own property, 3 December 2026. 1 is Ownership verification, 2 is Users and permissions. The names beside it are blurred.*
+
+On Users and permissions, the Add user button (1) is where you give your freelancer or agency access, with the Full permission. The Permission column (2) shows who is an Owner: our account is marked Verified because it proved ownership, and the founder's is an Owner added by it. Keep the Owner role for accounts the business controls.
+
+*Users and permissions in our own property, 3 December 2026. We did not press Add user. The email addresses and one service account's name are blurred.*
+
 ## 2. Check that Google has indexed your important pages
 
 The [Page indexing report](https://support.google.com/webmasters/answer/7440203) lists the reasons pages are not indexed, such as noindex tags, redirects and duplicates. Google says not to expect every URL to be indexed, so duplicates there are normal, but important pages should not be on the list. After a fix, click Validate fix. Validation typically takes up to about two weeks, and sometimes much longer.
 
-*The reasons table in our own Page indexing report, 28 October 2026, a few days after the new site launched. Open any row to see the addresses it covers and decide whether it needs a fix. A detail; open it for the full page.*
+*The reasons table in our own Page indexing report, 3 December 2026. 1 is the table, 2 shows whether a validation was started and how it ended, 3 counts the addresses. Open a row to see which addresses it covers and whether it needs a fix.*
 
 For one page, the [URL Inspection tool](https://support.google.com/webmasters/answer/9012289) shows whether it is indexed, which canonical Google chose and, in a live test, how Google sees it now. You can request indexing there, but a request guarantees nothing and there is a daily limit. Google says indexing typically takes a day or so, and can take up to a week or two. A site: search is no way to count indexed pages, because the [site: operator](https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site) doesn't necessarily return every indexed URL.
 
-*URL Inspection for this checklist, 28 October 2026: on Google, indexed, served over HTTPS and with valid breadcrumbs. A detail; open it for the full page.*
+*URL Inspection for this checklist, 3 December 2026. Paste an address into the search bar at the top of Search Console to open this screen. 1 is the verdict, 2 is Request indexing (we did not press it), 3 opens the indexing details.*
 
 On WordPress, check Settings, Reading. The "Discourage search engines" box [adds a noindex,nofollow tag](https://wordpress.org/documentation/article/settings-reading-screen/) to your pages and [turns off the built-in sitemaps](https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/). Untick it when the site goes live.
 
 ## 3. Read your robots.txt file
 
-Open yoursite.com/robots.txt in a browser. The file is [mainly there to stop crawlers overloading your site](https://developers.google.com/search/docs/crawling-indexing/robots/intro), and it does not keep pages out of Google: a disallowed page can still be indexed if other sites link to it. To keep a page out, use noindex, which [only works](https://developers.google.com/search/docs/crawling-indexing/block-indexing) if robots.txt lets Google fetch the page.
+Open yoursite.com/robots.txt in a browser. According to [Google's introduction to robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro), the file has a narrow job:
+
+> "A robots.txt file tells search engine crawlers which URLs the crawler can access on your site. This is used mainly to avoid overloading your site with requests; it is not a mechanism for keeping a web page out of Google."
+>
+> Google Search Central, [Introduction to robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro)
+
+### robots.txt vs noindex: which one keeps a page out of Google?
+
+Use noindex. A page blocked in robots.txt can still be indexed if other sites link to it, and Google's [noindex rule only works](https://developers.google.com/search/docs/crawling-indexing/block-indexing) if robots.txt lets Google fetch the page and see the tag. So block crawling with robots.txt, and block indexing with noindex, but never both on the same page.
 
 A missing file is fine: Google treats a 4xx response (other than 429) as [no crawl restrictions](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec). A server error is worse, because Google stops crawling for the first 12 hours, then uses the last good copy for up to 30 days. Most small sites need no more than this:
 
@@ -27961,9 +28315,9 @@ Sitemap: https://www.example.com/sitemap.xml
 
 ### Decide what AI crawlers may fetch
 
-You don't need llms.txt or special AI markup for Google: its [guide to AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says Google Search ignores such files, and that having one will neither harm nor help your visibility. [Google-Extended](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers) controls whether Gemini models may use your content, and it does not affect inclusion in Google Search. [OpenAI](https://developers.openai.com/api/docs/bots) treats its crawlers as separate settings: disallowing GPTBot asks it not to use your content for training, while a site that blocks OAI-SearchBot is not shown in ChatGPT search answers. So block training crawlers if you want to, but check you are not blocking the search ones by accident.
+You don't need llms.txt or special AI markup for Google: its [guide to AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says Google Search ignores such files, and that having one will neither harm nor help your visibility. [Google-Extended](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers) controls whether Gemini models may use your content, and it does not affect inclusion in Google Search. [OpenAI](https://developers.openai.com/api/docs/bots) treats its crawlers as separate settings: disallowing GPTBot asks it not to use your content for training, and a site that blocks OAI-SearchBot is not shown in ChatGPT search answers. So block training crawlers if you want to, but check you are not blocking the search ones by accident.
 
-Few small businesses have done either. We read the robots.txt of 4,564 small business sites in ten countries: of the 4,482 that let Google in, 3.4% blocked an AI crawler, and two thirds of those blocks came from a Cloudflare setting rather than a decision. The numbers are in our [AI crawler study](https://ndcompany.in/blogs/ai-crawler-blocking-study), and our guide to [optimizing content for LLMs](https://ndcompany.in/blogs/optimize-content-for-llms) covers each crawler and the content side. To see what each AI crawler actually gets back, including blocks by a firewall rather than robots.txt, crawl your site with [ShoutingToad, our free and open-source SEO spider](https://ndcompany.in/open-source/shoutingtoad). For a wider view, the 2025 Web Almanac found 4.2% of mobile sites naming GPTBot in robots.txt and 2.1% with a valid llms.txt file.
+Few small businesses have done either. We read the robots.txt of 4,564 small business sites in ten countries: of the 4,482 that let Google in, 3.4% blocked an AI crawler, and two thirds of those blocks came from a Cloudflare setting rather than a decision. To see what each AI crawler actually gets back, including blocks by a firewall rather than robots.txt, crawl your site with [ShoutingToad, our free and open-source SEO spider](https://ndcompany.in/open-source/shoutingtoad). For a wider view, the 2025 Web Almanac found 4.2% of mobile sites naming GPTBot in robots.txt and 2.1% with a valid llms.txt file.
 
 How many sites address AI crawlers, mobile sites, 2025
 
@@ -27976,7 +28330,7 @@ How many sites address AI crawlers, mobile sites, 2025
 | Names ClaudeBot | 3.4 |
 | Names Google-Extended | 3 |
 | Names PerplexityBot | 2.7 |
-| Has a valid llms.txt file | 2.1 |
+| Valid llms.txt file | 2.1 |
 
 *Share of mobile sites in HTTP Archive's 2025 crawl. A crawler counts when robots.txt names it at all, to allow it or to block it. The first bar, sites whose robots.txt request succeeded, is there for scale. Source: [HTTP Archive, Web Almanac 2025, SEO chapter](https://almanac.httparchive.org/en/2025/seo).*
 
@@ -27986,13 +28340,17 @@ A sitemap lists the pages you want Google to find. A site of about 500 pages or 
 
 - List only the canonical URLs you want in search results, as full addresses.
 - Keep `lastmod` accurate, because Google uses it only when it is consistently and verifiably right. Google ignores `priority` and `changefreq`.
-- Submit the sitemap in the Sitemaps report and add a Sitemap line to robots.txt, as above.
+- Submit the sitemap in the Sitemaps report and add a Sitemap line to robots.txt, as above. The screenshot below marks where each part sits.
 
-*Part of our own Sitemaps report: one sitemap per kind of page, each read by Google with status Success. A detail; open it for the full page.*
+*Our own Sitemaps report, 3 December 2026. Type the sitemap's address in the field (1) and press Submit (2); we did not, because ours is already listed. The Status column (3) should say Success once Google has read it.*
 
 ### Do not forget Bing
 
 Google is not the only engine that reads your sitemap. Bing's webmaster blog says a sitemap's [lastmod must be the date the page last changed](https://blogs.bing.com/webmaster/february-2023/The-Importance-of-Setting-the-lastmod-Tag-in-Your-Sitemap), the same rule Google applies, so one accurate sitemap serves both. Bing also supports [IndexNow](https://www.bing.com/indexnow/getstarted): you host a key file on your site and send a list of changed URLs, and it tells the engines that support it. The [IndexNow site](https://www.indexnow.org/) lists Microsoft Bing, Naver, Seznam.cz, Yandex and Yep as participants, and Google is not one of them. Many CMS plugins can send the pings for you.
+
+Bing has its own Webmaster Tools. In Sitemaps, Submit sitemap (1) adds yours, the Sitemaps with errors tile (2) should read 0, and the Status column (3) should say Success.
+
+*Our own Sitemaps page in Bing Webmaster Tools, 3 December 2026. We did not press Submit sitemap, because ours are already listed.*
 
 ## 5. Give every page one address
 
@@ -28129,13 +28487,43 @@ Whoever you hire, us included, ask these before work starts and get the answers 
 
 Google's [guide to hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) lists questions to ask, among them whether they follow the Google Search Essentials and what results they expect, in what timeframe. It says no one can guarantee a #1 ranking, and warns against claims of a "special relationship" with Google or a "priority submit".
 
+## Questions people ask
+
+### How often should I run a technical SEO checklist?
+
+Run the whole list at launch and after any rebuild or platform change. After that, check the main Search Console reports once a month: Pages, Sitemaps and Core Web Vitals. Most months nothing needs fixing, and the check takes a few minutes.
+
+### Does robots.txt keep a page out of Google?
+
+No. It stops crawling, not indexing, and a blocked page can still appear in results if other sites link to it. Add a noindex tag to a page Google can crawl, or put the page behind a password.
+
+### Do I need an XML sitemap?
+
+A small, well linked site can be found without one, but a sitemap is cheap to add and tells Google which addresses you want indexed. Submit it in Search Console, list only pages that return 200, and keep it current.
+
+### Do I need an llms.txt file for Google?
+
+No. Google's guide to AI features in Search says Google Search ignores such files, and that having one will neither help nor harm your visibility. Other AI crawlers have their own rules, so decide those in robots.txt.
+
+### Can I do these checks myself, or do I need a developer?
+
+You can do the first six yourself: ownership, indexing, robots.txt, the sitemap, one address per page and HTTPS. Speed, JavaScript, redirects and structured data usually need a developer, and the questions above tell you what to ask for.
+
+## Our methodology
+
+This checklist comes from Google's own documentation and from HTTP Archive's 2025 Web Almanac and October 2026 Core Web Vitals data. Each step links to the page it comes from. The screenshots show our own Search Console and Bing Webmaster Tools accounts for ndcompany.in, with emails and names blurred or ours.
+
+### Limitations of this guide
+
+Google and Bing rename reports and move menus often, so labels may differ when you read this. The HTTP Archive figures describe sites it crawls, which skew toward popular sites, so a small local site may score differently. This guide is a starting point for small business sites, not an audit, and it is not a guarantee that any page will be indexed or ranked.
+
 ## Where to start
 
-This week, make the business a verified owner in Search Console, run your home page through URL Inspection to confirm it is indexed and the live test finds no noindex, and submit your sitemap. Then give it time. Google's [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) suggests waiting a few weeks to assess the effect of changes, [Page indexing validation](https://support.google.com/webmasters/answer/7440203) typically takes up to about two weeks, and the [Core Web Vitals report](https://support.google.com/webmasters/answer/9205520) tracks a fix for 28 days. Our guide to [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) sets out a realistic timeline, and if your business serves a local area, run the [local SEO audit](https://ndcompany.in/blogs/local-seo-audit) next.
+This week, make the business a verified owner in Search Console, run your home page through URL Inspection to confirm it is indexed and the live test finds no noindex, and submit your sitemap. Then give it time. Google's [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) suggests waiting a few weeks to assess the effect of changes, [Page indexing validation](https://support.google.com/webmasters/answer/7440203) typically takes up to about two weeks, and the [Core Web Vitals report](https://support.google.com/webmasters/answer/9205520) tracks a fix for 28 days.
 
 ## How we work
 
-We are an agency based in India that works with small businesses and agencies in the US, the UK, the Netherlands, the UAE and Australia. For a first look, paste your address into our free [RankGuru on-page checker](https://ndcompany.in/tools/rankguru), or ask for a [free SEO audit](https://ndcompany.in/free-seo-audit), which covers many of the checks above, and read [how it works](https://ndcompany.in/blogs/free-seo-audit-how-it-works) first. If you want us to fix what the audit finds, that is our [SEO services](https://ndcompany.in/services/seo-services) work, and [agencies can resell it under their own name](https://ndcompany.in/white-label/seo). Quotes are set in writing before work starts, and we do not promise rankings. More guides are on our [SEO topic page](https://ndcompany.in/blogs/topic/seo).
+We are an agency based in India that works with small businesses and agencies in the US, the UK, the Netherlands, the UAE and Australia. For a first look, paste your address into our free [RankGuru on-page checker](https://ndcompany.in/tools/rankguru), or ask for a [free SEO audit](https://ndcompany.in/free-seo-audit), which covers many of the checks above. If you want us to fix what the audit finds, that is our [SEO services](https://ndcompany.in/services/seo-services) work, and [agencies can resell it under their own name](https://ndcompany.in/white-label/seo). Quotes are set in writing before work starts, and we do not promise rankings. More guides are on our [SEO topic page](https://ndcompany.in/blogs/topic/seo).
 
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
@@ -28168,6 +28556,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -28183,16 +28581,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -28987,19 +29375,19 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Core Web Vitals explained for business owners
 
 Source: https://ndcompany.in/blogs/core-web-vitals-explained
-Updated: 2026-11-17
+Updated: 2026-12-04
 
-October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
+The Core Web Vitals are the three measures of how fast, responsive and stable a page feels. October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 23 October 2026
 
-Updated 17 November 2026
+Updated 4 December 2026
 
-17 min read
+19 min read
 
-![Illustration of a phone showing a page speed gauge](https://ndcompany.in/assets/core-web-vitals-explained-B9Mr-v4B.svg)
+![Illustration of a phone showing a page speed gauge](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='140'%20y='200'%20width='420'%20height='500'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='350'%20cy='400'%20r='105'%20fill='none'%20stroke='%23e6e6e6'%20stroke-width='34'/%3e%3ccircle%20cx='350'%20cy='400'%20r='105'%20fill='none'%20stroke='%23333446'%20stroke-width='34'%20stroke-linecap='round'%20stroke-dasharray='541%20660'%20transform='rotate(-90%20350%20400)'/%3e%3cpath%20d='M316%20420l24-60%2018%2034%2020-24%2024%2050z'%20fill='%23333446'/%3e%3crect%20x='200'%20y='560'%20width='300'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='250'%20y='600'%20width='200'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3crect%20x='590'%20y='200'%20width='420'%20height='500'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='800'%20cy='400'%20r='105'%20fill='none'%20stroke='%23e6e6e6'%20stroke-width='34'/%3e%3ccircle%20cx='800'%20cy='400'%20r='105'%20fill='none'%20stroke='%23333446'%20stroke-width='34'%20stroke-linecap='round'%20stroke-dasharray='462%20660'%20transform='rotate(-90%20800%20400)'/%3e%3cpath%20d='M786%20350v70l-22-14M786%20420l30%2026'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3ccircle%20cx='822'%20cy='385'%20r='14'%20fill='%23333446'/%3e%3crect%20x='650'%20y='560'%20width='300'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='700'%20y='600'%20width='200'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3crect%20x='1040'%20y='200'%20width='420'%20height='500'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='1250'%20cy='400'%20r='105'%20fill='none'%20stroke='%23e6e6e6'%20stroke-width='34'/%3e%3ccircle%20cx='1250'%20cy='400'%20r='105'%20fill='none'%20stroke='%23e76f51'%20stroke-width='34'%20stroke-linecap='round'%20stroke-dasharray='297%20660'%20transform='rotate(-90%201250%20400)'/%3e%3crect%20x='1210'%20y='362'%20width='80'%20height='30'%20rx='8'%20fill='%23e76f51'/%3e%3crect%20x='1226'%20y='402'%20width='80'%20height='30'%20rx='8'%20fill='%23333446'/%3e%3crect%20x='1100'%20y='560'%20width='300'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='1150'%20y='600'%20width='200'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3c/svg%3e)
 
 Core Web Vitals are three measurements Google takes from real visits to a website. Largest Contentful Paint (LCP) is how long the main content takes to appear, Interaction to Next Paint (INP) is how quickly the page responds to a tap, click or key press, and Cumulative Layout Shift (CLS) is how much the layout jumps unexpectedly during a visit. A page passes when [each of the three is good for at least 75% of visits](https://web.dev/articles/vitals), with phones and computers judged separately. Many sites still fall short on phones: in October 2026, [53% of the websites in Google's Chrome data passed worldwide](https://httparchive.org/reports/techreport/tech?tech=ALL&geo=ALL&rank=ALL), 64% in the United States and 68% in the United Kingdom.
 
@@ -29033,7 +29421,7 @@ INP [replaced First Input Delay (FID) as a Core Web Vital on 12 March 2024](http
 
 ## How Google decides whether a page passes
 
-Google judges each metric at the 75th percentile of visits, [separately for phones and desktop computers](https://web.dev/articles/vitals). LCP is good when at least 75% of visits see the main content within 2.5 seconds, and INP and CLS are tested the same way. PageSpeed Insights says a page passes when [all three are good, or when LCP and CLS are good and there is too little data for INP](https://developers.google.com/speed/docs/insights/v5/about). It looks at the previous 28 days of visits.
+Google judges each metric at the 75th percentile of visits, [separately for phones and desktop computers](https://web.dev/articles/vitals). LCP is good when at least 75% of visits see the main content within 2.5 seconds, and INP and CLS are tested the same way. According to PageSpeed Insights, a page passes when [all three are good, or when LCP and CLS are good and there is too little data for INP](https://developers.google.com/speed/docs/insights/v5/about). It looks at the previous 28 days of visits.
 
 The data comes from the Chrome User Experience Report (CrUX): Chrome on desktop and Android, from users who have turned on usage reporting. It [leaves out Chrome on iPhone, Android apps that open pages in a WebView and other Chromium browsers such as Microsoft Edge](https://developer.chrome.com/docs/crux/methodology). So the figures describe your Android and desktop Chrome visitors, which may not be a typical sample of your customers.
 
@@ -29043,16 +29431,26 @@ Search Console also [combines visits from all locations](https://support.google.
 
 ## Does Core Web Vitals affect Google rankings?
 
-Yes, a little, and Google is careful about how much. Its page experience documentation says ["Core Web Vitals are used by our ranking systems"](https://developers.google.com/search/docs/appearance/page-experience), and also says:
+Yes, a little, and Google is careful about how much. According to its [page experience documentation](https://developers.google.com/search/docs/appearance/page-experience), Core Web Vitals are part of ranking, with a limit:
+
+> "Core Web Vitals are used by our ranking systems. We recommend site owners achieve good Core Web Vitals for success with Search and to ensure a great user experience generally."
+>
+> Google Search Central, [Understanding page experience in Google Search results](https://developers.google.com/search/docs/appearance/page-experience)
+
+The same page also says:
 
 - There is ["no single signal"](https://developers.google.com/search/docs/appearance/page-experience) for page experience. Google's guidance asks you to look at many aspects, including HTTPS, how the page displays on phones and intrusive interstitials.
 - Good results in Search Console or a third-party tool [do not guarantee](https://developers.google.com/search/docs/appearance/page-experience) that a page ranks at the top.
 - Google always seeks the most relevant content, ["even if the page experience is sub-par"](https://developers.google.com/search/docs/appearance/page-experience). Where many helpful pages compete for the same search, a great page experience ["can contribute to success in Search"](https://developers.google.com/search/docs/appearance/page-experience).
 - Its core ranking systems ["generally evaluate content on a page-specific basis"](https://developers.google.com/search/docs/appearance/page-experience), so a slow page does not automatically drag down the rest of the site.
 
+> "Google Search always seeks to show the most relevant content, even if the page experience is sub-par. But for many queries, there is lots of helpful content available. Having a great page experience can contribute to success in Search, in such cases."
+>
+> Google Search Central, [Understanding page experience in Google Search results](https://developers.google.com/search/docs/appearance/page-experience)
+
 Search Central's Core Web Vitals page [highly recommends](https://developers.google.com/search/docs/appearance/core-web-vitals) good results for success in Search and says nothing about how large the effect is. Nobody outside Google can give you a number, so be wary of any agency that does.
 
-On sales, two companies published results on web.dev. The bus booking site redBus reported [a 7% overall increase in sales](https://web.dev/case-studies/redbus-inp) after improving INP. The Economic Times cut INP nearly fourfold from over 1,000 milliseconds, while also moving to Next.js, and reported [a 50% decrease in bounce rate and a 43% rise in pageviews on topic pages](https://web.dev/case-studies/economic-times-inp). These are the companies' own figures from several changes made at once, so do not read them as a forecast for your site.
+On sales, two companies published results on web.dev. The bus booking site redBus reported [a 7% overall increase in sales](https://web.dev/case-studies/redbus-inp) after improving INP. The Economic Times moved to Next.js, cut INP nearly fourfold from over 1,000 milliseconds, and reported [a 50% decrease in bounce rate and a 43% rise in pageviews on topic pages](https://web.dev/case-studies/economic-times-inp). These are the companies' own figures from several changes made at once, so do not read them as a forecast for your site.
 
 Our reading: fix Core Web Vitals because they describe what your visitors go through, and count any ranking gain as a bonus. Faster loading will not lift a page that does not answer the search, which is why our [SEO services](https://ndcompany.in/services/seo-services) work on content and speed together.
 
@@ -29097,9 +29495,9 @@ Source: the same report's [Core Web Vitals and TTFB views](https://httparchive.o
 | Australia | 52% | 57% | 162,293 |
 | United Arab Emirates | 38% | 49% | 69,637 |
 
-The pattern is the same everywhere: phones pass less often than desktop computers, and visitors in the United Arab Emirates and Australia get fewer passing sites than visitors in the US, UK or Netherlands. In the UAE only 48% of websites had good LCP on phones and 24% good server response. The data does not say why, so we will not guess. It does show that a site that passes for your customers in London may not pass for customers in Dubai.
+The pattern is the same everywhere: phones pass less often than desktop computers, and visitors in the United Arab Emirates and Australia get fewer passing sites than visitors in the US, UK or Netherlands. In the UAE only 48% of websites had good LCP on phones and 24% good server response, in the same October 2026 data. The data does not say why, so we will not guess. It does show that a site that passes for your customers in London may not pass for customers in Dubai.
 
-On desktop, response to clicks is almost never the problem (97% of websites worldwide had good INP) and layout shift is: only 75% had good CLS, against 83% on phones. If you test only on a laptop, expect different failures from the ones your phone visitors see.
+On desktop, response to clicks is almost never the problem ([97% of websites worldwide had good INP](https://httparchive.org/reports/techreport/tech?tech=ALL&geo=ALL&rank=ALL)) and layout shift is: only 75% had good CLS, against 83% on phones. If you test only on a laptop, expect different failures from the ones your phone visitors see.
 
 INP is the metric to watch. Across all the websites in CrUX it slipped for several months, and in its notes on the August 2026 data Google's CrUX team called the continued regression ["a cause for concern"](https://developer.chrome.com/docs/crux/release-notes).
 
@@ -29110,15 +29508,21 @@ INP is the metric to watch. Across all the websites in CrUX it slipped for sever
 3. Open the [Core Web Vitals report](https://support.google.com/webmasters/answer/9205520?hl=en) in Google Search Console, one of [the tools we use](https://ndcompany.in/tools-we-use). Verify the site from an account the business owns, not your developer's (our checklist covers [setting up Search Console](https://ndcompany.in/blogs/technical-seo-checklist)). Fix groups marked Poor first; a group is pages with a similar experience, so one fix can move many pages. Once the fix is live, start tracking it in the report, and Search Console [monitors the issue for 28 days](https://support.google.com/webmasters/answer/9205520?hl=en).
 4. Write down the date, the three field numbers and the element that counts as LCP, which [the lab report shows](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint), so you can tell later whether the work changed anything.
 
-Our free [RankGuru on-page checker](https://ndcompany.in/tools/rankguru) covers the page's titles, headings and text, not its speed, so use it beside PageSpeed Insights, not instead of it.
+The screenshots below walk through those steps on this guide's own address, with numbered marks on the parts to look at. Our free [RankGuru on-page checker](https://ndcompany.in/tools/rankguru) covers the page's titles, headings and text, not its speed, so use it beside PageSpeed Insights, not instead of it.
 
-*PageSpeed Insights on this guide, 28 October 2026. The site is new, so the real-visitor section says No Data and only the lab test shows. A lab score of 100 does not mean real visits pass. A detail; open it for the full page.*
+*Steps 1 and 2 on this guide, 3 December 2026. Paste the address and press Analyze (1), and stay on the Mobile tab (2). The real-visitor row (3) still says No Data, so only the lab scores (4) show. A lab score of 100 does not mean real visits pass.*
 
-*The same site in Search Console's Core Web Vitals report: not enough visits yet for Google to judge it, so the lab test and a real phone are what we have to go on. A detail; open it for the full page.*
+*Step 4: write down the date (4) and the numbers. The lab test measures LCP (1) and CLS (2), and Total Blocking Time (3) stands in for INP, which needs real visitors.*
+
+*Step 3 in our own Search Console, 3 December 2026. Each device type has its own card (1). Ours still says there is not enough usage data (2), so the lab test and a real phone are what we have to go on.*
 
 ### What the PageSpeed score means
 
 The 0 to 100 number in the lab section blends five lab measurements. Lighthouse's documentation lists the weights for Lighthouse 10 as [Total Blocking Time 30%, LCP 25%, CLS 25%, First Contentful Paint 10% and Speed Index 10%](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring). Total Blocking Time [is a proxy for INP](https://web.dev/articles/vitals), because nobody taps during a lab test. The score does not decide whether a page passes. PageSpeed Insights calls 90 or more good, but warns that good lab data ["does not necessarily mean real-user experiences will also be good"](https://developers.google.com/speed/docs/insights/v5/about). Lighthouse's documentation calls a perfect 100 ["extremely challenging to achieve and not expected"](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring), and Google Search Central says chasing one just for SEO ["may not be the best use of your time"](https://developers.google.com/search/docs/appearance/page-experience).
+
+### Field data vs lab data: which one counts?
+
+Field data counts. According to [PageSpeed Insights' own documentation](https://developers.google.com/speed/docs/insights/v5/about), the report shows both kinds. Field data is what real Chrome visitors experienced, and it decides whether the page passes. Lab data is one simulated load, useful for finding the cause of a problem and for testing a fix before it goes live.
 
 ## Why is my website slow to load? It is rarely the image file
 
@@ -29131,7 +29535,7 @@ Where the time goes on websites with slow loading
 | Category | Value (ms) |
 | --- | --- |
 | Server response (TTFB) | 2,270 |
-| Wait before the main image starts loading | 1,290 |
+| Image load delay | 1,290 |
 | Main image download | 350 |
 | Drawing it on screen | 360 |
 
@@ -29201,8 +29605,8 @@ Websites passing Core Web Vitals on phones, by platform
 | Drupal | 65 | 77 | 75 |
 | All websites | 53 | 64 | 68 |
 | WordPress | 49 | 63 | 67 |
-| WooCommerce (on WordPress) | 41 | 55 | 58 |
-| Next.js (custom builds) | 37 | 53 | 52 |
+| WooCommerce | 41 | 55 | 58 |
+| Next.js | 37 | 53 | 52 |
 
 *Websites on phones, October 2026. Smaller platforms move several points from month to month: worldwide the report counts 2,513,839 WordPress sites against 56,474 on Webflow, and in the UK 3,792 Webflow sites. Results also reflect hosting, themes, plugins and build quality. Source: [HTTP Archive Technology Report (Chrome UX Report data), October 2026](https://httparchive.org/reports/techreport/tech?tech=ALL,WordPress,Shopify,Wix,Squarespace,Webflow,WooCommerce,Drupal,Next.js&geo=ALL&rank=ALL).*
 
@@ -29235,6 +29639,36 @@ Watch out
 
 You may read articles claiming that Google cut the good LCP threshold to 2 seconds, added new Core Web Vitals or marks down a whole domain when a quarter of its pages are slow. Google's documentation says none of this. Search Central's Core Web Vitals page still gives [2.5 seconds, 200 milliseconds and 0.1](https://developers.google.com/search/docs/appearance/core-web-vitals). The web.dev guide says stable metrics ["won't change more than once per year"](https://web.dev/articles/vitals). Google's status dashboard lists a [November 2026 core update that began on 10 November 2026](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history), so a ranking move this month has many possible causes. If someone quotes a new speed rule or blames speed for a drop, ask for the Google page that states it.
 
+## Questions people ask
+
+### What are good Core Web Vitals scores?
+
+Search Console calls a page good when Largest Contentful Paint is 2.5 seconds or less, Interaction to Next Paint is 200 milliseconds or less and Cumulative Layout Shift is 0.1 or less. Google judges each at the 75th percentile of real visits.
+
+### Do I need a perfect PageSpeed Insights score?
+
+No. The 0 to 100 number comes from a lab test and does not decide whether a page passes. What counts is the field data, from real visitors, so fix what fails there first.
+
+### Why does PageSpeed Insights show no real-user data for my page?
+
+Google has too few Chrome visits to the page and the site in its data, or the page is not publicly discoverable, for example because it is set to noindex. Use the lab test and a real phone until traffic grows.
+
+### How long does it take to see a fix in Search Console?
+
+Once you start tracking the fix in Search Console, it monitors the issue for 28 days. When that ends, compare the new field numbers with the ones you wrote down before you made the change.
+
+### Can I improve Core Web Vitals myself?
+
+Often yes, for the cheap fixes: resize the hero image, give images dimensions, remove unused scripts and widgets, and stop banners pushing content down. Slow server response or a heavy theme usually needs your host or developer.
+
+## Our methodology
+
+This guide is built from Google's and web.dev's own documentation and from HTTP Archive's October 2026 Core Web Vitals data for phones in the US, the UK and worldwide. Each claim links to the page it came from. The numbered screenshots show our own PageSpeed Insights and Search Console results for this guide's address on 3 December 2026, with numbered marks added.
+
+### Limitations of this data
+
+Chrome User Experience Report data leaves out Chrome on iPhone, Android apps that open pages in a WebView and browsers such as Microsoft Edge, so it describes Android and desktop Chrome visitors only. HTTP Archive covers sites it crawls, not every site, and the case studies on sales are the companies' own figures from several changes made at once. Treat both as context, not a forecast for your site.
+
 ## Where to start this month
 
 1. Measure with PageSpeed Insights, Search Console and a mid-range phone on mobile data, and write the numbers down.
@@ -29242,7 +29676,7 @@ You may read articles claiming that Google cut the good LCP threshold to 2 secon
 3. If server response is slow, look at hosting and a CDN before paying for anything else.
 4. Start tracking the fix in Search Console as soon as it is live. It then monitors the issue for 28 days; when that ends, compare the field numbers with the ones you wrote down.
 
-PageSpeed Insights also reports accessibility. In our [study of 385 US small business homepages](https://ndcompany.in/blogs/small-business-website-accessibility-study), 87% had a serious or critical accessibility failure, so it is worth reading that part of the report too.
+PageSpeed Insights also reports accessibility, so it is worth reading that part of the report too.
 
 ## How we work with clients abroad
 
@@ -29349,7 +29783,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Google Business Profile guide: setup, cost, suspensions and removal
 
 Source: https://ndcompany.in/blogs/google-business-profile-guide
-Updated: 2026-11-30
+Updated: 2026-12-04
 
 A Google Business Profile is the free listing behind your place on Google Search and Maps. Setup, verification, owners and managers, reviews within Google's rules, suspensions, removal, the IDs and API, and our check of 76,158 websites.
 
@@ -29357,11 +29791,11 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO
 
 Published 23 October 2026
 
-Updated 30 November 2026
+Updated 4 December 2026
 
 27 min read
 
-![Illustration of a person searching a map for a location pin](https://ndcompany.in/assets/google-business-profile-guide-DvpvNTFY.svg)
+![Illustration of a street map with a red location pin beside a phone showing a business listing with star ratings](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='140'%20y='150'%20width='820'%20height='600'%20rx='28'%20fill='%23f2f2f2'/%3e%3cg%20stroke='%23ccc'%20stroke-width='34'%20fill='none'%3e%3cpath%20d='M140%20330h820M140%20560h820M360%20150v600M720%20150v600'/%3e%3cpath%20d='M156%20734l550-570'%20stroke-width='22'/%3e%3c/g%3e%3crect%20x='420'%20y='380'%20width='230'%20height='130'%20rx='16'%20fill='%23d6d6e3'/%3e%3crect%20x='780'%20y='210'%20width='140'%20height='80'%20rx='14'%20fill='%23d6d6e3'/%3e%3crect%20x='190'%20y='600'%20width='120'%20height='110'%20rx='14'%20fill='%23d6d6e3'/%3e%3cpath%20d='M540%20470c-70-80-105-140-105-190a105%20105%200%200%201%20210%200c0%2050-35%20110-105%20190z'%20fill='%23ea4335'/%3e%3ccircle%20cx='540'%20cy='280'%20r='40'%20fill='%23ffffff'/%3e%3cellipse%20cx='540'%20cy='478'%20rx='44'%20ry='12'%20fill='%23cacaca'/%3e%3crect%20x='1060'%20y='110'%20width='400'%20height='690'%20rx='46'%20fill='%233f3d56'/%3e%3crect%20x='1084'%20y='150'%20width='352'%20height='610'%20rx='26'%20fill='%23ffffff'/%3e%3crect%20x='1084'%20y='150'%20width='352'%20height='200'%20rx='26'%20fill='%23e6e6e6'/%3e%3cpath%20d='M1084%20300l90-80%2070%2060%2060-50%20132%20110v10h-352z'%20fill='%23d0cde1'/%3e%3crect%20x='1114'%20y='380'%20width='250'%20height='26'%20rx='13'%20fill='%23333446'/%3e%3cg%20fill='%23f5b301'%3e%3cpath%20d='M1130%20432l9%2019%2021%203-15%2014%204%2021-19-10-19%2010%204-21-15-14%2021-3z'/%3e%3cpath%20d='M1180%20432l9%2019%2021%203-15%2014%204%2021-19-10-19%2010%204-21-15-14%2021-3z'/%3e%3cpath%20d='M1230%20432l9%2019%2021%203-15%2014%204%2021-19-10-19%2010%204-21-15-14%2021-3z'/%3e%3cpath%20d='M1280%20432l9%2019%2021%203-15%2014%204%2021-19-10-19%2010%204-21-15-14%2021-3z'/%3e%3c/g%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='1114'%20y='520'%20width='290'%20height='14'%20rx='7'/%3e%3crect%20x='1114'%20y='548'%20width='240'%20height='14'%20rx='7'/%3e%3c/g%3e%3cg%20fill='%23333446'%3e%3crect%20x='1114'%20y='600'%20width='88'%20height='88'%20rx='44'/%3e%3crect%20x='1216'%20y='600'%20width='88'%20height='88'%20rx='44'/%3e%3crect%20x='1318'%20y='600'%20width='88'%20height='88'%20rx='44'/%3e%3c/g%3e%3cpath%20d='M1140%20644h36M1158%20626v36'%20stroke='%23ffffff'%20stroke-width='10'%20stroke-linecap='round'/%3e%3ccircle%20cx='1260'%20cy='644'%20r='18'%20fill='none'%20stroke='%23ffffff'%20stroke-width='10'/%3e%3cpath%20d='M1344%20632l18%2018%2022-26'%20fill='none'%20stroke='%23ffffff'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e)
 
 A Google Business Profile is the free listing that shows your business on Google Search and Maps. It includes your hours, phone number, photos and reviews. Google says you can [add or claim your business at no charge](https://support.google.com/business/answer/2911778?hl=en). To set one up, search Maps for your business. Claim the listing or add a new one. Verify it with a method Google offers, and fill in every field accurately. To keep it current, answer reviews and suggested edits every few days. Read the Performance report once a month. Google renamed it from Google My Business in [November 2021](https://blog.google/products/ads-commerce/connect-local-holiday-shoppers/).
 
@@ -29378,7 +29812,7 @@ Key takeaways
 
 ## Why the profile matters
 
-According to Google, local results are [mainly based on relevance, distance, and popularity](https://support.google.com/business/answer/7091?hl=en). Relevance is how well a profile matches what someone searches for. Distance is how far you are from the searcher. Prominence is how well known a business is. You cannot change the distance. The same page says there is [no way to request or pay for a better local ranking](https://support.google.com/business/answer/7091?hl=en). So the work is in the parts you do control: accurate details, the right category, and reviews you earned. We cover how to check all of that across the web in our [local SEO audit checklist](https://ndcompany.in/blogs/local-seo-audit).
+According to Google, local results are [mainly based on relevance, distance, and popularity](https://support.google.com/business/answer/7091?hl=en). Relevance is how well a profile matches what someone searches for. Distance is how far you are from the searcher. Prominence is how well known a business is. You cannot change the distance. The same page says there is [no way to request or pay for a better local ranking](https://support.google.com/business/answer/7091?hl=en). So the work is in the parts you do control: accurate details, the right category, and reviews you earned.
 
 > There's no way to request or pay for a better local ranking on Google.
 >
@@ -29402,7 +29836,7 @@ These are the choices that decide who controls the profile, whether it shows an 
 
 ### Who will own the profile
 
-The owner is the Google Account that controls the profile. So create or claim it from an account that belongs to the business, not to an employee or an agency. A profile can have several owners but [only one primary owner](https://support.google.com/business/answer/3403100?hl=en). Managers have nearly the same access. They cannot add or remove users, or remove the profile. New owners and managers must wait 7 days before they can manage some features. That includes taking over as primary owner. To hand the profile to someone else, the primary owner first [adds them as an owner or manager](https://support.google.com/business/answer/3403100?hl=en). Then they transfer primary ownership. Until that is done, the primary owner cannot remove themselves. Google can also [revoke ownership](https://support.google.com/business/answer/13763036?hl=en) if you have not signed in to your account recently. Our [guide to agency access](https://ndcompany.in/blogs/agency-access-guide) covers the right role to give on each platform.
+The owner is the Google Account that controls the profile. So create or claim it from an account that belongs to the business, not to an employee or an agency. A profile can have several owners but [only one primary owner](https://support.google.com/business/answer/3403100?hl=en). Managers have nearly the same access. They cannot add or remove users, or remove the profile. New owners and managers must wait 7 days before they can manage some features. That includes taking over as primary owner. To hand the profile to someone else, the primary owner first [adds them as an owner or manager](https://support.google.com/business/answer/3403100?hl=en). Then they transfer primary ownership. Until that is done, the primary owner cannot remove themselves. Google can also [revoke ownership](https://support.google.com/business/answer/13763036?hl=en) if you have not signed in to your account recently.
 
 ### Eligibility: storefront vs service area, or both
 
@@ -29452,7 +29886,7 @@ These fields are what customers see on Search and Maps, so fill in each one belo
 
 Categories are the labels that tell Google what the business is. Choose a specific primary category. Google's example is [Nail salon instead of Salon](https://support.google.com/business/answer/7249669?hl=en). If the exact one is missing, you pick a general one, because you cannot create your own. Add others only for distinct departments or services, [up to 9 more](https://support.google.com/business/answer/3039617?hl=en). Use the test in Google's [guidelines](https://support.google.com/business/answer/3038177?hl=en): a category should complete "This business IS a", not "This business HAS a". Categories [affect your local ranking](https://support.google.com/business/answer/7249669?hl=en). Changing one may mean you are asked to verify again.
 
-*Our own profile's name and category: the business's real name with nothing added, and one specific primary category.*
+*Business information, About tab, from our own profile. The tabs (1) hold every field in this section. One specific primary category (2), a few more only for real services (3), and a plain description (4) that says what we do and where.*
 
 ### Address and map pin
 
@@ -29460,7 +29894,9 @@ The address is the official street address of the business. Google does not acce
 
 ### Hours and holiday closures
 
-Regular hours are the times customers can visit or reach you, so provide those. Google says some businesses should not list hours at all. That includes hotels, schools and businesses that operate only by appointment. [Special hours](https://support.google.com/business/answer/6303076?hl=en) are the hours for changes or closures of up to 6 days in a row. Mark the business temporarily closed for 7 or more days in a row. Special hours show only when the profile is set to "Open with main hours".
+Regular hours are the times customers can visit or reach you, so provide those. Google says some businesses should not list hours at all. That includes hotels, schools and businesses that operate only by appointment. [Special hours](https://support.google.com/business/answer/6303076?hl=en) are the hours for changes or closures of up to 6 days in a row. Mark the business temporarily closed for 7 or more days in a row. Special hours show only when the profile is set to "Open with main hours". The screenshots in this section come from our own profile.
+
+*The Hours tab of our own profile. Regular hours (1) are the times customers can reach us, and Special hours (2) is where holiday closures go. We have not set any special hours at the time of writing.*
 
 ### Description, services and products
 
@@ -29468,7 +29904,7 @@ The description is limited to [750 characters](https://support.google.com/busine
 
 ### Photos and videos
 
-Photos and videos are where you show the shopfront, the inside and your work. Add a logo and real photos of each. According to Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en), JPG and PNG files from 10 KB to 5 MB are accepted. The guidelines recommend 720 by 720 pixels. Videos can run up to 30 seconds and 75 MB, at 720p or better. Uploads show only after you verify the profile, and they can take 24 to 48 hours. Keep the logo consistent with your signage; a [brand style guide](https://ndcompany.in/blogs/brand-style-guide) helps.
+Photos and videos are where you show the shopfront, the inside and your work. Add a logo and real photos of each. According to Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en), JPG and PNG files from 10 KB to 5 MB are accepted. The guidelines recommend 720 by 720 pixels. Videos can run up to 30 seconds and 75 MB, at 720p or better. Uploads show only after you verify the profile, and they can take 24 to 48 hours. Keep the logo consistent with your signage; a [brand style guide](https://ndcompany.in/blogs/brand-style-guide) helps. A [logo and a brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity) are not the same job, and [graphic design](https://ndcompany.in/services/graphic-design) covers the images.
 
 ### Website, chat and social links
 
@@ -29478,7 +29914,7 @@ The website link is the field that sends people from the profile to your site. L
 https://www.example.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing
 ```
 
-People who tap the link on a phone need a page that loads quickly. Our [Core Web Vitals guide](https://ndcompany.in/blogs/core-web-vitals-explained) explains how Google measures that. No website yet? See our [website design and development](https://ndcompany.in/services/website-design-development) service.
+People who tap the link on a phone need a page that loads quickly. Our [Core Web Vitals guide](https://ndcompany.in/blogs/core-web-vitals-explained) explains how Google measures that. No website yet? Start with our [guide to planning a business website](https://ndcompany.in/blogs/plan-a-business-website), or see our [website design and development](https://ndcompany.in/services/website-design-development) service.
 
 Chat options are [available for select regions](https://support.google.com/business/answer/15013580?hl=en) only. Where you have them, pick WhatsApp or text. If you add both, Google shows only the text option. You can add [one social link per platform](https://support.google.com/business/answer/3039617?hl=en). Use accounts the business owns, even when an agency handles your [social media management](https://ndcompany.in/services/social-media-management).
 
@@ -29598,9 +30034,9 @@ In our sample, Australian domains linked their place on Google most often, and G
 
 The structured data was often thin. Of the 9,632 homepages with LocalBusiness data, 92.9% gave an address and 75.9% a phone number. Only 35.0% gave opening hours, and 28.4% map coordinates. Google's [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) requires the address. It asks for coordinates with at least 5 decimal places, the hours and a phone number with its country code. 5.9% also marked up a star rating or reviews. For local businesses, Google's review snippet rules [only accept these from sites that review other businesses](https://developers.google.com/search/docs/appearance/structured-data/review-snippet), not from a business about itself.
 
-So put the Maps link and the review link on your website, where customers look for your address. If you add LocalBusiness data, make its name, address, phone and hours match the profile. Our [local SEO audit checklist](https://ndcompany.in/blogs/local-seo-audit) covers checking that consistency across the web. The figures by platform and country are in our [data file (CSV)](https://ndcompany.in/assets/data/google-business-website-signals-2026.csv).
+So put the Maps link and the review link on your website, where customers look for your address. If you add LocalBusiness data, make its name, address, phone and hours match the profile. The figures by platform and country are in our [data file (CSV)](https://ndcompany.in/assets/data/google-business-website-signals-2026.csv).
 
-### Our methodology
+## Our methodology
 
 The homepages come from our study of one in 40 registered domains in Common Crawl's December 2025 crawl. We read them again with our own crawler. Our analysis counted links and iframes in the HTML and JSON-LD structured data. We did not request anything from Google. We tested the counts by re-reading 20 of the sites on 30 November. We found they matched the page on 18 of the 19 that answered. The 19th had a Maps address inside a configuration line, not a link, which we rightly left out.
 
@@ -29629,7 +30065,7 @@ If you hire help, Google's [third-party policies](https://support.google.com/bus
 3. Will you ask before replying to reviews? Google requires explicit approval.
 4. Can I leave easily? Within 7 business days of your notice, the provider must let you disassociate its Google Account from your profile.
 
-Walk away from anyone who guarantees top placement on Google or pretends to be Google through robocalls. The same goes for anyone who threatens that you will lose your profile if you do not sign up, or who keeps a profile hostage for money. Google's policies prohibit all four. Our [free SEO audit](https://ndcompany.in/free-seo-audit) is one way to see how a provider works before you hand over any access. And [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) explains why nobody can promise a date.
+Walk away from anyone who guarantees top placement on Google or pretends to be Google through robocalls. The same goes for anyone who threatens that you will lose your profile if you do not sign up, or who keeps a profile hostage for money. Google's policies prohibit all four. Our [free SEO audit](https://ndcompany.in/free-seo-audit) is one way to see how a provider works before you hand over any access. Nobody can promise a date either.
 
 ### Calls that claim to be from Google
 
@@ -29709,7 +30145,7 @@ This is the order we would follow for a business with no profile yet.
 5. Fill in hours, description, services, photos and a tagged website link, then print a review QR code for the counter.
 6. Copy the same details to Bing Places and Apple Business Connect.
 
-In practice, step 1 takes one search, so start there today. We are an agency based in India and work with clients in the [USA](https://ndcompany.in/locations/usa) and other countries. Found a listing you cannot get into, or two listings for one business? [Send us the Maps link](https://ndcompany.in/#contact) and we will tell you what we would do.
+In practice, step 1 takes one search, so start there today. We are an agency based in India and work with clients in [India](https://ndcompany.in/locations/india), the [USA](https://ndcompany.in/locations/usa) and other countries. Found a listing you cannot get into, or two listings for one business? [Send us the Maps link](https://ndcompany.in/#contact) and we will tell you what we would do.
 
 How to cite this study
 
@@ -29749,6 +30185,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -29764,16 +30210,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -31303,9 +31739,9 @@ You came from one of our profiles. Here is where to go next.
 
 ## Latest from the blog
 
+- [How to find broken links on your website, free, with no page limit: 5 Dec 2026](https://ndcompany.in/blogs/find-broken-links)
 - [SEO for React and single-page apps: how our React site scores 100: 4 Dec 2026](https://ndcompany.in/blogs/react-seo-single-page-apps)
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do: 2 Dec 2026](https://ndcompany.in/blogs/shopify-ai-search)
-- [How secure are Dutch websites? What 13,827 .nl homepages show: 1 Dec 2026](https://ndcompany.in/blogs/dutch-website-security)
 
 [All posts](https://ndcompany.in/blogs)
 

@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/technical-seo-checklist"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-23T00:00:00+05:30"
-modified: "2026-11-17T00:00:00+05:30"
+modified: "2026-12-04T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/technical-seo-checklist-16x9.png"
 ---
 
@@ -13,17 +13,17 @@ image: "https://ndcompany.in/assets/blog/technical-seo-checklist-16x9.png"
 
 # Technical SEO checklist for small business websites
 
-Twelve checks, in order, to find out if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 23 October 2026
 
-Updated 17 November 2026
+Updated 4 December 2026
 
-15 min read
+18 min read
 
-![Illustration of a person holding a large magnifying glass over a web page](https://ndcompany.in/assets/technical-seo-checklist-BmZvsEHc.svg)
+![Illustration of a person holding a large magnifying glass over a web page](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='340'%20y='110'%20width='920'%20height='640'%20rx='24'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M340%20134a24%2024%200%200%201%2024-24h872a24%2024%200%200%201%2024%2024v56H340z'%20fill='%23333446'/%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='390'%20cy='150'%20r='12'/%3e%3ccircle%20cx='430'%20cy='150'%20r='12'/%3e%3ccircle%20cx='470'%20cy='150'%20r='12'/%3e%3c/g%3e%3crect%20x='420'%20y='190'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M434%20218l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='520'%20y='198'%20width='420'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='520'%20y='224'%20width='252'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='420'%20y='290'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M434%20318l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='520'%20y='298'%20width='360'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='520'%20y='324'%20width='216'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='420'%20y='390'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M434%20418l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='520'%20y='398'%20width='480'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='520'%20y='424'%20width='288'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='420'%20y='490'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M436%20506l24%2024M460%20506l-24%2024'%20stroke='%23e76f51'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='520'%20y='498'%20width='300'%20height='18'%20rx='9'%20fill='%23e76f51'/%3e%3crect%20x='520'%20y='524'%20width='180'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='420'%20y='590'%20width='56'%20height='56'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M434%20618l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='520'%20y='598'%20width='400'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='520'%20y='624'%20width='240'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3ccircle%20cx='1170'%20cy='560'%20r='130'%20fill='%23ffffff'%20fill-opacity='.6'%20stroke='%23333446'%20stroke-width='22'/%3e%3cpath%20d='M1262%20652l150%20150'%20stroke='%23333446'%20stroke-width='40'%20stroke-linecap='round'/%3e%3c/svg%3e)
 
 A technical SEO checklist for a small business website covers the checks that decide whether Google can find, read, index and show your pages: Search Console access, indexing, robots.txt, the sitemap, one address per page, HTTPS, phones, speed, JavaScript, errors and redirects, structured data, and page titles. Work through it in that order, because the later checks only matter once the early ones pass. Run the full list at launch or after a rebuild, then check the main Search Console reports once a month.
 
@@ -39,9 +39,13 @@ Key takeaways
 
 Google's [Search Essentials](https://developers.google.com/search/docs/essentials/technical) set three technical requirements for indexing: Googlebot isn't blocked, the page returns an HTTP 200 status code, and it has indexable content. Meeting them does not guarantee indexing. Every check below protects those three or helps Google pick and show the right page.
 
-You can usually skip crawl budget. Google wrote its [crawl budget guide](https://developers.google.com/crawling/docs/crawl-budget) for sites with about a million pages that change weekly, sites with 10,000 or more pages that change daily, and sites where Search Console lists many URLs as discovered but not indexed. If your pages are crawled the day you publish them, the guide says you don't need to read it.
+You can usually skip crawl budget. Google wrote its [crawl budget guide](https://developers.google.com/crawling/docs/crawl-budget) for sites with about a million pages that change weekly, sites with 10,000 or more pages that change daily, and sites where Search Console lists many URLs as discovered but not indexed. According to that guide, a site whose pages are crawled the day they are published can skip it:
 
-Some basics are often missing, though. HTTP Archive's [2025 Web Almanac](https://almanac.httparchive.org/en/2025/seo) found a title on 98.5% of mobile pages but a canonical tag on only 67% and a meta description on 67.2%, and structured data on half of home pages.
+> "If your site doesn't have a large number of pages that change rapidly, or if your pages seem to be crawled the same day that they are published, you don't need to read this guide."
+>
+> Google Search Central, [Large site owner's guide to managing your crawl budget](https://developers.google.com/crawling/docs/crawl-budget)
+
+Some basics are often missing, though. According to HTTP Archive's [2025 Web Almanac](https://almanac.httparchive.org/en/2025/seo), a title was on 98.5% of mobile pages, but a canonical tag on only 67% and a meta description on 67.2%, and structured data on half of home pages.
 
 How often the technical basics are in place, mobile pages, 2025
 
@@ -85,21 +89,37 @@ Search Console is [free](https://support.google.com/webmasters/answer/9128668), 
 
 A property needs at least one verified owner, and if all of them are removed, the [other users lose access](https://support.google.com/webmasters/answer/7687615) after a grace period. If your freelancer or agency is the only verified owner, your access depends on them. Verify ownership from a Google account the business controls, then add your freelancer or agency as a Full user under Settings, Users and permissions. The business should [own its domain name and accounts](https://ndcompany.in/blogs/plan-a-business-website) for the same reason.
 
+In Search Console, open Settings. Point 1 below should read "You are a verified owner", and point 2 opens the list of people who can see the property.
+
+*Settings in our own property, 3 December 2026. 1 is Ownership verification, 2 is Users and permissions. The names beside it are blurred.*
+
+On Users and permissions, the Add user button (1) is where you give your freelancer or agency access, with the Full permission. The Permission column (2) shows who is an Owner: our account is marked Verified because it proved ownership, and the founder's is an Owner added by it. Keep the Owner role for accounts the business controls.
+
+*Users and permissions in our own property, 3 December 2026. We did not press Add user. The email addresses and one service account's name are blurred.*
+
 ## 2. Check that Google has indexed your important pages
 
 The [Page indexing report](https://support.google.com/webmasters/answer/7440203) lists the reasons pages are not indexed, such as noindex tags, redirects and duplicates. Google says not to expect every URL to be indexed, so duplicates there are normal, but important pages should not be on the list. After a fix, click Validate fix. Validation typically takes up to about two weeks, and sometimes much longer.
 
-*The reasons table in our own Page indexing report, 28 October 2026, a few days after the new site launched. Open any row to see the addresses it covers and decide whether it needs a fix. A detail; open it for the full page.*
+*The reasons table in our own Page indexing report, 3 December 2026. 1 is the table, 2 shows whether a validation was started and how it ended, 3 counts the addresses. Open a row to see which addresses it covers and whether it needs a fix.*
 
 For one page, the [URL Inspection tool](https://support.google.com/webmasters/answer/9012289) shows whether it is indexed, which canonical Google chose and, in a live test, how Google sees it now. You can request indexing there, but a request guarantees nothing and there is a daily limit. Google says indexing typically takes a day or so, and can take up to a week or two. A site: search is no way to count indexed pages, because the [site: operator](https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site) doesn't necessarily return every indexed URL.
 
-*URL Inspection for this checklist, 28 October 2026: on Google, indexed, served over HTTPS and with valid breadcrumbs. A detail; open it for the full page.*
+*URL Inspection for this checklist, 3 December 2026. Paste an address into the search bar at the top of Search Console to open this screen. 1 is the verdict, 2 is Request indexing (we did not press it), 3 opens the indexing details.*
 
 On WordPress, check Settings, Reading. The "Discourage search engines" box [adds a noindex,nofollow tag](https://wordpress.org/documentation/article/settings-reading-screen/) to your pages and [turns off the built-in sitemaps](https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/). Untick it when the site goes live.
 
 ## 3. Read your robots.txt file
 
-Open yoursite.com/robots.txt in a browser. The file is [mainly there to stop crawlers overloading your site](https://developers.google.com/search/docs/crawling-indexing/robots/intro), and it does not keep pages out of Google: a disallowed page can still be indexed if other sites link to it. To keep a page out, use noindex, which [only works](https://developers.google.com/search/docs/crawling-indexing/block-indexing) if robots.txt lets Google fetch the page.
+Open yoursite.com/robots.txt in a browser. According to [Google's introduction to robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro), the file has a narrow job:
+
+> "A robots.txt file tells search engine crawlers which URLs the crawler can access on your site. This is used mainly to avoid overloading your site with requests; it is not a mechanism for keeping a web page out of Google."
+>
+> Google Search Central, [Introduction to robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro)
+
+### robots.txt vs noindex: which one keeps a page out of Google?
+
+Use noindex. A page blocked in robots.txt can still be indexed if other sites link to it, and Google's [noindex rule only works](https://developers.google.com/search/docs/crawling-indexing/block-indexing) if robots.txt lets Google fetch the page and see the tag. So block crawling with robots.txt, and block indexing with noindex, but never both on the same page.
 
 A missing file is fine: Google treats a 4xx response (other than 429) as [no crawl restrictions](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec). A server error is worse, because Google stops crawling for the first 12 hours, then uses the last good copy for up to 30 days. Most small sites need no more than this:
 
@@ -122,9 +142,9 @@ Sitemap: https://www.example.com/sitemap.xml
 
 ### Decide what AI crawlers may fetch
 
-You don't need llms.txt or special AI markup for Google: its [guide to AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says Google Search ignores such files, and that having one will neither harm nor help your visibility. [Google-Extended](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers) controls whether Gemini models may use your content, and it does not affect inclusion in Google Search. [OpenAI](https://developers.openai.com/api/docs/bots) treats its crawlers as separate settings: disallowing GPTBot asks it not to use your content for training, while a site that blocks OAI-SearchBot is not shown in ChatGPT search answers. So block training crawlers if you want to, but check you are not blocking the search ones by accident.
+You don't need llms.txt or special AI markup for Google: its [guide to AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says Google Search ignores such files, and that having one will neither harm nor help your visibility. [Google-Extended](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers) controls whether Gemini models may use your content, and it does not affect inclusion in Google Search. [OpenAI](https://developers.openai.com/api/docs/bots) treats its crawlers as separate settings: disallowing GPTBot asks it not to use your content for training, and a site that blocks OAI-SearchBot is not shown in ChatGPT search answers. So block training crawlers if you want to, but check you are not blocking the search ones by accident.
 
-Few small businesses have done either. We read the robots.txt of 4,564 small business sites in ten countries: of the 4,482 that let Google in, 3.4% blocked an AI crawler, and two thirds of those blocks came from a Cloudflare setting rather than a decision. The numbers are in our [AI crawler study](https://ndcompany.in/blogs/ai-crawler-blocking-study), and our guide to [optimizing content for LLMs](https://ndcompany.in/blogs/optimize-content-for-llms) covers each crawler and the content side. To see what each AI crawler actually gets back, including blocks by a firewall rather than robots.txt, crawl your site with [ShoutingToad, our free and open-source SEO spider](https://ndcompany.in/open-source/shoutingtoad). For a wider view, the 2025 Web Almanac found 4.2% of mobile sites naming GPTBot in robots.txt and 2.1% with a valid llms.txt file.
+Few small businesses have done either. We read the robots.txt of 4,564 small business sites in ten countries: of the 4,482 that let Google in, 3.4% blocked an AI crawler, and two thirds of those blocks came from a Cloudflare setting rather than a decision. To see what each AI crawler actually gets back, including blocks by a firewall rather than robots.txt, crawl your site with [ShoutingToad, our free and open-source SEO spider](https://ndcompany.in/open-source/shoutingtoad). For a wider view, the 2025 Web Almanac found 4.2% of mobile sites naming GPTBot in robots.txt and 2.1% with a valid llms.txt file.
 
 How many sites address AI crawlers, mobile sites, 2025
 
@@ -137,7 +157,7 @@ How many sites address AI crawlers, mobile sites, 2025
 | Names ClaudeBot | 3.4 |
 | Names Google-Extended | 3 |
 | Names PerplexityBot | 2.7 |
-| Has a valid llms.txt file | 2.1 |
+| Valid llms.txt file | 2.1 |
 
 *Share of mobile sites in HTTP Archive's 2025 crawl. A crawler counts when robots.txt names it at all, to allow it or to block it. The first bar, sites whose robots.txt request succeeded, is there for scale. Source: [HTTP Archive, Web Almanac 2025, SEO chapter](https://almanac.httparchive.org/en/2025/seo).*
 
@@ -147,13 +167,17 @@ A sitemap lists the pages you want Google to find. A site of about 500 pages or 
 
 - List only the canonical URLs you want in search results, as full addresses.
 - Keep `lastmod` accurate, because Google uses it only when it is consistently and verifiably right. Google ignores `priority` and `changefreq`.
-- Submit the sitemap in the Sitemaps report and add a Sitemap line to robots.txt, as above.
+- Submit the sitemap in the Sitemaps report and add a Sitemap line to robots.txt, as above. The screenshot below marks where each part sits.
 
-*Part of our own Sitemaps report: one sitemap per kind of page, each read by Google with status Success. A detail; open it for the full page.*
+*Our own Sitemaps report, 3 December 2026. Type the sitemap's address in the field (1) and press Submit (2); we did not, because ours is already listed. The Status column (3) should say Success once Google has read it.*
 
 ### Do not forget Bing
 
 Google is not the only engine that reads your sitemap. Bing's webmaster blog says a sitemap's [lastmod must be the date the page last changed](https://blogs.bing.com/webmaster/february-2023/The-Importance-of-Setting-the-lastmod-Tag-in-Your-Sitemap), the same rule Google applies, so one accurate sitemap serves both. Bing also supports [IndexNow](https://www.bing.com/indexnow/getstarted): you host a key file on your site and send a list of changed URLs, and it tells the engines that support it. The [IndexNow site](https://www.indexnow.org/) lists Microsoft Bing, Naver, Seznam.cz, Yandex and Yep as participants, and Google is not one of them. Many CMS plugins can send the pings for you.
+
+Bing has its own Webmaster Tools. In Sitemaps, Submit sitemap (1) adds yours, the Sitemaps with errors tile (2) should read 0, and the Status column (3) should say Success.
+
+*Our own Sitemaps page in Bing Webmaster Tools, 3 December 2026. We did not press Submit sitemap, because ours are already listed.*
 
 ## 5. Give every page one address
 
@@ -290,13 +314,43 @@ Whoever you hire, us included, ask these before work starts and get the answers 
 
 Google's [guide to hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) lists questions to ask, among them whether they follow the Google Search Essentials and what results they expect, in what timeframe. It says no one can guarantee a #1 ranking, and warns against claims of a "special relationship" with Google or a "priority submit".
 
+## Questions people ask
+
+### How often should I run a technical SEO checklist?
+
+Run the whole list at launch and after any rebuild or platform change. After that, check the main Search Console reports once a month: Pages, Sitemaps and Core Web Vitals. Most months nothing needs fixing, and the check takes a few minutes.
+
+### Does robots.txt keep a page out of Google?
+
+No. It stops crawling, not indexing, and a blocked page can still appear in results if other sites link to it. Add a noindex tag to a page Google can crawl, or put the page behind a password.
+
+### Do I need an XML sitemap?
+
+A small, well linked site can be found without one, but a sitemap is cheap to add and tells Google which addresses you want indexed. Submit it in Search Console, list only pages that return 200, and keep it current.
+
+### Do I need an llms.txt file for Google?
+
+No. Google's guide to AI features in Search says Google Search ignores such files, and that having one will neither help nor harm your visibility. Other AI crawlers have their own rules, so decide those in robots.txt.
+
+### Can I do these checks myself, or do I need a developer?
+
+You can do the first six yourself: ownership, indexing, robots.txt, the sitemap, one address per page and HTTPS. Speed, JavaScript, redirects and structured data usually need a developer, and the questions above tell you what to ask for.
+
+## Our methodology
+
+This checklist comes from Google's own documentation and from HTTP Archive's 2025 Web Almanac and October 2026 Core Web Vitals data. Each step links to the page it comes from. The screenshots show our own Search Console and Bing Webmaster Tools accounts for ndcompany.in, with emails and names blurred or ours.
+
+### Limitations of this guide
+
+Google and Bing rename reports and move menus often, so labels may differ when you read this. The HTTP Archive figures describe sites it crawls, which skew toward popular sites, so a small local site may score differently. This guide is a starting point for small business sites, not an audit, and it is not a guarantee that any page will be indexed or ranked.
+
 ## Where to start
 
-This week, make the business a verified owner in Search Console, run your home page through URL Inspection to confirm it is indexed and the live test finds no noindex, and submit your sitemap. Then give it time. Google's [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) suggests waiting a few weeks to assess the effect of changes, [Page indexing validation](https://support.google.com/webmasters/answer/7440203) typically takes up to about two weeks, and the [Core Web Vitals report](https://support.google.com/webmasters/answer/9205520) tracks a fix for 28 days. Our guide to [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) sets out a realistic timeline, and if your business serves a local area, run the [local SEO audit](https://ndcompany.in/blogs/local-seo-audit) next.
+This week, make the business a verified owner in Search Console, run your home page through URL Inspection to confirm it is indexed and the live test finds no noindex, and submit your sitemap. Then give it time. Google's [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) suggests waiting a few weeks to assess the effect of changes, [Page indexing validation](https://support.google.com/webmasters/answer/7440203) typically takes up to about two weeks, and the [Core Web Vitals report](https://support.google.com/webmasters/answer/9205520) tracks a fix for 28 days.
 
 ## How we work
 
-We are an agency based in India that works with small businesses and agencies in the US, the UK, the Netherlands, the UAE and Australia. For a first look, paste your address into our free [RankGuru on-page checker](https://ndcompany.in/tools/rankguru), or ask for a [free SEO audit](https://ndcompany.in/free-seo-audit), which covers many of the checks above, and read [how it works](https://ndcompany.in/blogs/free-seo-audit-how-it-works) first. If you want us to fix what the audit finds, that is our [SEO services](https://ndcompany.in/services/seo-services) work, and [agencies can resell it under their own name](https://ndcompany.in/white-label/seo). Quotes are set in writing before work starts, and we do not promise rankings. More guides are on our [SEO topic page](https://ndcompany.in/blogs/topic/seo).
+We are an agency based in India that works with small businesses and agencies in the US, the UK, the Netherlands, the UAE and Australia. For a first look, paste your address into our free [RankGuru on-page checker](https://ndcompany.in/tools/rankguru), or ask for a [free SEO audit](https://ndcompany.in/free-seo-audit), which covers many of the checks above. If you want us to fix what the audit finds, that is our [SEO services](https://ndcompany.in/services/seo-services) work, and [agencies can resell it under their own name](https://ndcompany.in/white-label/seo). Quotes are set in writing before work starts, and we do not promise rankings. More guides are on our [SEO topic page](https://ndcompany.in/blogs/topic/seo).
 
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
@@ -329,6 +383,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
 Guide · 4 Dec 2026
 
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
@@ -344,16 +408,6 @@ Guide · 2 Dec 2026
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
 Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
-
-Read the guide
-
-SEO
-
-Guide · 26 Nov 2026
-
-### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
 
 Read the guide
 
@@ -425,7 +479,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-23T00:00:00+05:30",
-      "dateModified": "2026-11-17T00:00:00+05:30",
+      "dateModified": "2026-12-04T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -453,7 +507,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Technical SEO, Google Search Console, Core Web Vitals",
       "genre": "Guide",
-      "wordCount": 3408,
+      "wordCount": 3960,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

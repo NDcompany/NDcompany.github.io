@@ -5,9 +5,22 @@
 <link href="https://ndcompany.in/blogs" rel="alternate" type="text/html"/>
 <link href="https://ndcompany.in/atom.xml" rel="self" type="application/atom+xml"/>
 <id>https://ndcompany.in/blogs</id>
-<updated>2026-12-04T00:00:00+05:30</updated>
+<updated>2026-12-05T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <icon>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</icon>
+<entry>
+<title>How to find broken links on your website, free, with no page limit</title>
+<link href="https://ndcompany.in/blogs/find-broken-links" rel="alternate" type="text/html"/>
+<media:content url="https://ndcompany.in/assets/blog/find-broken-links-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
+<id>https://ndcompany.in/blogs/find-broken-links</id>
+<published>2026-12-05T00:00:00+05:30</published>
+<updated>2026-12-05T00:00:00+05:30</updated>
+<author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
+<category term="seo" label="SEO" scheme="https://ndcompany.in/blogs/topic/"/>
+<category term="technical-seo" label="Technical SEO" scheme="https://ndcompany.in/tags/"/>
+<category term="seo-audits" label="SEO audits" scheme="https://ndcompany.in/tags/"/>
+<summary>How to find broken links on your website free, with no page limit: a full crawl of our own site, what it found, and the false alarms to ignore.</summary>
+</entry>
 <entry>
 <title>SEO for React and single-page apps: how our React site scores 100</title>
 <link href="https://ndcompany.in/blogs/react-seo-single-page-apps" rel="alternate" type="text/html"/>
@@ -134,7 +147,7 @@
 <media:content url="https://ndcompany.in/assets/blog/agency-access-guide-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
 <id>https://ndcompany.in/blogs/agency-access-guide</id>
 <published>2026-11-25T00:00:00+05:30</published>
-<updated>2026-11-25T00:00:00+05:30</updated>
+<updated>2026-12-04T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <category term="business" label="Business" scheme="https://ndcompany.in/blogs/topic/"/>
 <category term="working-with-an-agency" label="Working with an agency" scheme="https://ndcompany.in/tags/"/>
@@ -512,7 +525,7 @@
 <media:content url="https://ndcompany.in/assets/blog/technical-seo-checklist-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
 <id>https://ndcompany.in/blogs/technical-seo-checklist</id>
 <published>2026-10-23T00:00:00+05:30</published>
-<updated>2026-11-17T00:00:00+05:30</updated>
+<updated>2026-12-04T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <category term="seo" label="SEO" scheme="https://ndcompany.in/blogs/topic/"/>
 <category term="technical-seo" label="Technical SEO" scheme="https://ndcompany.in/tags/"/>
@@ -556,7 +569,7 @@
 <media:content url="https://ndcompany.in/assets/blog/core-web-vitals-explained-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
 <id>https://ndcompany.in/blogs/core-web-vitals-explained</id>
 <published>2026-10-23T00:00:00+05:30</published>
-<updated>2026-11-17T00:00:00+05:30</updated>
+<updated>2026-12-04T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <category term="websites" label="Websites" scheme="https://ndcompany.in/blogs/topic/"/>
 <category term="core-web-vitals" label="Core Web Vitals" scheme="https://ndcompany.in/tags/"/>
@@ -569,7 +582,7 @@
 <media:content url="https://ndcompany.in/assets/blog/google-business-profile-guide-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
 <id>https://ndcompany.in/blogs/google-business-profile-guide</id>
 <published>2026-10-23T00:00:00+05:30</published>
-<updated>2026-11-30T00:00:00+05:30</updated>
+<updated>2026-12-04T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <category term="seo" label="SEO" scheme="https://ndcompany.in/blogs/topic/"/>
 <category term="google-business-profile" label="Google Business Profile" scheme="https://ndcompany.in/tags/"/>
