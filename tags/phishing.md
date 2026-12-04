@@ -3,6 +3,7 @@ title: "Phishing: posts and guides | N&D Co."
 description: "Fake sign-in pages, fake orders and fake client briefs built to take passwords or card details, how to spot them and where to report them."
 url: "https://ndcompany.in/tags/phishing"
 type: "CollectionPage"
+modified: "2026-11-25"
 image: "https://ndcompany.in/assets/share/tag-phishing.png"
 ---
 
@@ -11,6 +12,8 @@ Tag
 # Phishing
 
 Fake sign-in pages, fake orders and fake client briefs built to take passwords or card details, how to spot them and where to report them.
+
+Updated 25 November 2026
 
 ## Latest posts
 
@@ -169,7 +172,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tag-phishing.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-11-25"
     },
     {
       "@type": "Blog",

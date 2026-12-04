@@ -3,6 +3,7 @@ title: "MailGrab: open-source email scraper in Python | N&D Co."
 description: "MailGrab, by Nakshatra Ranjan Saha, is a free, open-source Python tool that crawls a website for email addresses, checks robots.txt and runs as an MCP server."
 url: "https://ndcompany.in/open-source/mailgrab"
 type: "SoftwareSourceCode"
+modified: "2026-11-30"
 image: "https://ndcompany.in/assets/open-source/mailgrab-16x9.png"
 ---
 
@@ -13,6 +14,8 @@ Open source · Python
 # MailGrab: an open-source email extractor in Python
 
 A crawler for checking which email addresses your own websites publish, and on which pages. It checks robots.txt by default and also runs as an MCP server.
+
+Updated 30 November 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** Python
@@ -441,7 +444,8 @@ Our [software development](https://ndcompany.in/services/software-development) s
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/mailgrab#code"
-      }
+      },
+      "dateModified": "2026-11-30"
     },
     {
       "@type": "SoftwareSourceCode",

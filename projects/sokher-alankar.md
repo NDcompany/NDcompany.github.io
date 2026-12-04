@@ -3,6 +3,7 @@ title: "Sokher Alankar case study: free store with WhatsApp orders"
 description: "How we built a ₹0 a month store on Blogger for a solo jewellery maker: 42 products, WhatsApp orders by product code, a brand identity and 25 guides."
 url: "https://ndcompany.in/projects/sokher-alankar"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/sokher-alankar-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Websites · Sokher Alankar
 # Sokher Alankar: a jewellery store on Blogger that costs nothing to run
 
 A brand identity and a free online store on Blogger for Sokher Alankar, handmade Bengali jewellery by one maker: 42 products, orders on WhatsApp by product code, ₹0 a month to run.
+
+Updated 4 December 2026
 
 - **Client:** Sokher Alankar
 - **Place:** Bengal, India
@@ -261,7 +264,7 @@ Sokher Alankar in their own words, from a public Google review.
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -406,7 +409,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/sokher-alankar#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

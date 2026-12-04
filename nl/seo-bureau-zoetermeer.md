@@ -3,6 +3,7 @@ title: "SEO-bureau Zoetermeer: SEO vanaf € 199 per maand | N&D Co."
 description: "SEO voor bedrijven in Zoetermeer: lokale SEO naast de concurrentie uit Den Haag en Rotterdam, linkbuilding zonder gekochte links, vanaf € 199 per maand."
 url: "https://ndcompany.in/nl/seo-bureau-zoetermeer"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-seo-bureau-zoetermeer.png"
 ---
 
@@ -11,6 +12,8 @@ SEO voor Zoetermeer
 # SEO-bureau voor bedrijven in Zoetermeer
 
 Zoetermeer hoort bij de Metropoolregio Rotterdam Den Haag, dus in Google sta je vaak naast bedrijven uit die twee grote steden. Wij doen de SEO voor bedrijven in Zoetermeer zonder kantoor in de stad: we werken op afstand vanuit Kolkata, India. Je krijgt een audit, werk aan je site en je vermeldingen, linkbuilding zonder gekochte links en elke maand een rapport.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -267,7 +270,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-seo-bureau-zoetermeer.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

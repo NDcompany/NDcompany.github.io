@@ -3,6 +3,7 @@ title: "ShoutingToad SEO Spider: free, open-source SEO crawler"
 description: "A free, open-source SEO spider for Windows, macOS and Linux. Crawl your site, audit it against 474 checks and export client-ready reports. No account."
 url: "https://ndcompany.in/open-source/shoutingtoad"
 type: "SoftwareSourceCode"
+modified: "2026-11-24"
 image: "https://ndcompany.in/assets/open-source/shoutingtoad-16x9.png"
 ---
 
@@ -13,6 +14,8 @@ Open source · Rust
 # ShoutingToad SEO Spider: a free, open-source website crawler
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.
+
+Updated 24 November 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -360,7 +363,8 @@ Our [software development](https://ndcompany.in/services/software-development) s
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/shoutingtoad#code"
-      }
+      },
+      "dateModified": "2026-11-24"
     },
     {
       "@type": "SoftwareSourceCode",

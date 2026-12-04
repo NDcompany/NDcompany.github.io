@@ -3,6 +3,7 @@ title: "White Label App Development for Agencies | N&D Co."
 description: "White label mobile app development for agencies: Android and iOS apps built to your brief, published in your client's accounts, unbranded. USD prices."
 url: "https://ndcompany.in/white-label/app-development"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/white-label-app-development.png"
 ---
 
@@ -11,6 +12,8 @@ White label app development
 # White label mobile app development for agencies
 
 We design and build Android and iOS apps for your clients under your agency's name, from one React Native codebase, and publish them in your client's own Google Play and App Store accounts. Nothing in the app or the code names us, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -206,7 +209,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "url": "https://ndcompany.in/assets/share/white-label-app-development.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

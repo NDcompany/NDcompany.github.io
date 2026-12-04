@@ -3,6 +3,7 @@ title: "Bar offer creative for Dream Bar, Barrackpore | N&D Co."
 description: "We designed the Pio Bhai offer creative for Dream Bar, a bar and restaurant in Barrackpore, Kolkata: a square graphic with a 30% off stamp and weekend hours."
 url: "https://ndcompany.in/projects/dream-bar"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/dream-bar-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Design · Dream Bar
 # Pio Bhai offer creative for Dream Bar, a bar and restaurant in Barrackpore, Kolkata
 
 An offer creative for Dream Bar, a bar and restaurant in Barrackpore, Kolkata, for its Pio Bhai weekend promotion.
+
+Updated 4 December 2026
 
 - **Client:** Dream Bar
 - **Place:** Kolkata
@@ -142,7 +145,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/dream-bar#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

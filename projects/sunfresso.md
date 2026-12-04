@@ -3,6 +3,7 @@ title: "Sunfresso coffee shop logo design, Kolkata | N&D Co."
 description: "Logo design for Sunfresso, a coffee shop in Kolkata: a steaming cup on a saucer under a thin arc, the name in heavy rounded capitals, all in one brown."
 url: "https://ndcompany.in/projects/sunfresso"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/sunfresso-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Branding · Sunfresso
 # Logo design for Sunfresso, a coffee shop in Kolkata
 
 A logo for Sunfresso, a coffee shop in Kolkata: a steaming cup under an arc, above the name and the words Coffee Shop.
+
+Updated 4 December 2026
 
 - **Client:** Sunfresso
 - **Place:** Kolkata
@@ -142,7 +145,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/sunfresso#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

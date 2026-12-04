@@ -3,6 +3,7 @@ title: "Website vernieuwen vanaf € 349 | N&D Co."
 description: "Je website laten vernieuwen: een nieuw ontwerp vanaf € 349, een vernieuwde zakelijke website met CMS voor € 699, of een webapp vanaf € 1.499."
 url: "https://ndcompany.in/nl/website-vernieuwen"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-website-vernieuwen.png"
 ---
 
@@ -11,6 +12,8 @@ Website vernieuwen
 # Website vernieuwen: een nieuw ontwerp voor je bestaande site
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We vernieuwen websites voor bedrijven in Nederland, volledig op afstand: een nieuw ontwerp en een nieuwe site, met je bestaande inhoud als startpunt.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -242,7 +245,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-website-vernieuwen.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

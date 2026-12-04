@@ -16,6 +16,8 @@ Team
 
 Developer at N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
+Updated 21 November 2026
+
 ![Ayaz Ahmad, Developer at N&D Co.](https://ndcompany.in/assets/images/team/ayaz-ahmad.webp)
 
 ## About

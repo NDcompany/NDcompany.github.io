@@ -3,6 +3,7 @@ title: "Sea Seven Fish seafood logo and brand identity | N&D Co."
 description: "Brand identity for Sea Seven Fish, a seafood brand from Northeast India: 18 logo concepts, the chosen Mountains & Waters mark, colours, fonts and guidelines."
 url: "https://ndcompany.in/projects/sea-seven-fish"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/sea-seven-fish-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Branding · Sea Seven Fish
 # Sea Seven Fish case study: a seafood brand identity from Northeast India
 
 A brand identity for Sea Seven Fish, a seafood wholesaler from Northeast India: 18 logo concepts, a fish with a fin of mountain peaks, a blue palette, a seal and business cards.
+
+Updated 4 December 2026
 
 - **Client:** Sea Seven Fish
 - **Place:** Northeast India
@@ -265,7 +268,7 @@ Sea Seven Fish in their own words, from a public Google review.
 
 Google review
 
-"Highly recommend 😊"
+> "Highly recommend 😊"
 
 Sagar Ghorai
 
@@ -406,7 +409,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/sea-seven-fish#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

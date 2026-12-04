@@ -17,6 +17,8 @@ Team
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
+Updated 5 December 2026
+
 ![Nakshatra Ranjan Saha, CEO & Founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
 ## About

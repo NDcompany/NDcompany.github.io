@@ -3,6 +3,7 @@ title: "Restaurant Marketing & Branding Agency in India | N&D Co."
 description: "Restaurant marketing and branding: logos, social media posts and reels, ads, menus and websites for restaurants, cafes, bars and cloud kitchens."
 url: "https://ndcompany.in/restaurant-marketing"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/restaurant-marketing.png"
 ---
 
@@ -11,6 +12,8 @@ For restaurants, cafes, bars and cloud kitchens
 # Restaurant marketing and branding agency
 
 We design logos and brand identities, run social media and ads, and make offer creatives, menus and websites for food businesses: restaurants, cafes, bars, cloud kitchens and food brands, from Kolkata to Jaipur and Bhopal.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -146,7 +149,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -156,7 +159,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -256,7 +259,8 @@ Tell us about your restaurant and what you need, and we will reply with question
         "url": "https://ndcompany.in/assets/share/restaurant-marketing.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

@@ -3,6 +3,7 @@ title: "White Label Logo, Branding & Graphic Design | N&D Co."
 description: "White label design for agencies: logos, brand identities, guidelines and graphics, unbranded, with editable files and your NDA signed. USD prices."
 url: "https://ndcompany.in/white-label/design"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/white-label-design.png"
 ---
 
@@ -11,6 +12,8 @@ White label design
 # White label logo, branding and graphic design for agencies
 
 We design logos, brand identities and marketing graphics for your clients under your agency's name. The files carry no credit to us, they stay editable, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -240,7 +243,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "url": "https://ndcompany.in/assets/share/white-label-design.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

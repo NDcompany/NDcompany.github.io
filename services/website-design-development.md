@@ -3,6 +3,7 @@ title: "Website Design & Development Company in Kolkata | N&D Co."
 description: "Website design and development in Kolkata: custom business sites, e-commerce stores, WordPress and web apps, for clients in India and worldwide."
 url: "https://ndcompany.in/services/website-design-development"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/website-design-development.png"
 ---
 
@@ -12,13 +13,17 @@ Web design and development
 
 We design and build custom websites for businesses that need a site to bring in leads, sell products or explain what they do. Each project covers design, development, content placement, mobile testing and launch, with a 7-day support window after handover.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=website-design-development#contact)
 
 [See pricing](https://ndcompany.in/services/website-design-development#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Website Design & Development?
 
-Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.
+Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. Google uses the mobile version of a site for indexing and ranking, as the [Google Search Central mobile-first indexing guide](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) explains, and the [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) covers the page titles, headings and image alt text we handle during the build. Our [Gharonix case study](https://ndcompany.in/projects/gharonix) shows a web application we designed and built.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -188,7 +193,7 @@ The site goes live on your domain. For seven days after delivery we fix minor co
 
 **How much does a website cost in Kolkata?**
 
-It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. A 50% upfront payment starts the project and the balance is due before final delivery.
+It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to build a website?**
 
@@ -290,7 +295,7 @@ Public reviews from clients whose work with us included website design & develop
 
 Google review
 
-"they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+> "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
 
 Mumtaj Ahmad
 
@@ -298,7 +303,7 @@ Mumtaj Ahmad
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -355,7 +360,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/website-design-development#service",
       "name": "Website Design & Development",
       "serviceType": "Website Design & Development",
-      "description": "Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.",
+      "description": "Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. Google uses the mobile version of a site for indexing and ranking, as the Google Search Central mobile-first indexing guide explains, and the Google SEO starter guide covers the page titles, headings and image alt text we handle during the build. Our Gharonix case study shows a web application we designed and built.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -363,6 +368,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -412,7 +421,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/website-design-development.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

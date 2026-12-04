@@ -3,6 +3,7 @@ title: "Business insights for owners and founders | N&D Co."
 description: "Business insights from N&D Co. for owners and founders: working with agencies and freelancers, budgeting for marketing, choosing tools and lessons learned."
 url: "https://ndcompany.in/blogs/topic/business"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/topic-business.png"
 ---
 
@@ -11,6 +12,8 @@ Topic
 # Business insights
 
 Notes on running and growing a business: working with agencies and freelancers, budgeting for marketing, choosing tools, and the lessons we pick up along the way.
+
+Updated 4 December 2026
 
 ## Latest posts
 
@@ -281,7 +284,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/topic-business.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "Blog",

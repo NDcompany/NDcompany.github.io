@@ -3,6 +3,7 @@ title: "Wafflery's: waffle shop marketing in Kolkata | N&D Co."
 description: "Marketing and design for Wafflery's, a waffle shop in Bhowanipore, Kolkata: the square chocolate waffle creative we designed and the shop's review of our work."
 url: "https://ndcompany.in/projects/wafflerys"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/wafflerys-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Marketing · Wafflery's
 # Wafflery's: marketing and design for a Kolkata waffle shop
 
 Marketing and graphic design for Wafflery's, a growing food venture in Kolkata.
+
+Updated 4 December 2026
 
 - **Client:** Wafflery's
 - **Place:** Kolkata
@@ -69,7 +72,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -176,7 +179,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/wafflerys#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

@@ -3,6 +3,7 @@ title: "Google Business Profile: posts and guides | N&D Co."
 description: "Claiming, verifying and keeping your free Google listing accurate on Search and Maps, from categories and hours to suspensions and appeals."
 url: "https://ndcompany.in/tags/google-business-profile"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/tag-google-business-profile.png"
 ---
 
@@ -11,6 +12,8 @@ Tag
 # Google Business Profile
 
 Claiming, verifying and keeping your free Google listing accurate on Search and Maps, from categories and hours to suspensions and appeals.
+
+Updated 4 December 2026
 
 ## Google Business Profile rules worth knowing
 
@@ -177,7 +180,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tag-google-business-profile.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "Blog",

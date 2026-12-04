@@ -3,6 +3,7 @@ title: "Video projects by N&D Co., Kolkata"
 description: "Reels and other video edits for brands. 3 projects by N&D Co. in Kolkata, each with what we made."
 url: "https://ndcompany.in/projects/category/video"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/category-video.png"
 ---
 
@@ -11,6 +12,8 @@ Projects
 # Video projects
 
 Reels and other video edits for brands.
+
+Updated 4 December 2026
 
 ## Video projects
 
@@ -104,7 +107,8 @@ Send a few lines about what you need and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/category-video.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "BreadcrumbList",

@@ -3,6 +3,7 @@ title: "Website laten maken voor aannemers vanaf € 349 | N&D Co."
 description: "Website laten maken voor je aannemersbedrijf: projectfoto's, werkgebied en een aanvraagformulier, vanaf € 349, of € 699 met CMS en een jaar hosting."
 url: "https://ndcompany.in/nl/aannemer-website-laten-maken"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-aannemer-website-laten-maken.png"
 ---
 
@@ -11,6 +12,8 @@ Website voor aannemers
 # Website laten maken voor aannemers en bouwbedrijven
 
 Wij bouwen websites voor aannemers en bouwbedrijven in Nederland, volledig op afstand vanuit Kolkata, India: met je projecten, je werkgebied en een aanvraagformulier, zodat een klant die jou op zijn telefoon vindt meteen ziet wat je doet en waar.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -278,7 +281,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-aannemer-website-laten-maken.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

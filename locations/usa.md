@@ -3,6 +3,7 @@ title: "Outsource Web Development to India from the US | N&D Co."
 description: "Outsource web development, e-commerce, SEO and design to N&D Co. in Kolkata, India: prices in US dollars, overnight turnaround, and white label for agencies."
 url: "https://ndcompany.in/locations/usa"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/locations-usa.png"
 ---
 
@@ -12,13 +13,15 @@ Outsourcing for US businesses and agencies
 
 We are a brand and growth agency in Kolkata, India, working with US businesses and agencies fully remotely: custom websites, e-commerce stores, brand identities, SEO and marketing. Prices are set in US dollars for the US market, every project is quoted in writing before work starts, and the work moves while your office sleeps.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/#contact)
 
 [See all services](https://ndcompany.in/services)
 
 ## Working with us from the USA
 
-The timezone gap works in your favour. Our working day, Mon to Sat 9:00 AM to 6:00 PM IST, runs while the US is offline, so feedback you send at the end of your day reaches us at the start of ours, in time for your next morning. For calls, we keep part of our evening free during US morning hours.
+The timezone gap works in your favour. Our working day, Mon to Sat 9:00 AM to 6:00 PM IST, runs while the US is offline, so feedback you send at the end of your day reaches us at the start of ours, in time for your next morning. For calls, our founder takes US East Coast calls Monday to Friday, 6:30 to 8:30 PM IST, which is 8:00 to 10:00 AM in New York in winter and 9:00 to 11:00 AM in summer.
 
 ## How the remote work works
 
@@ -28,7 +31,7 @@ Feedback you send at the end of your day reaches us at the start of ours, so rev
 
 ### Calls in your morning
 
-We keep part of our evening in India free for calls during US morning hours, so standing calls are easy to schedule.
+Our founder takes US East Coast calls Monday to Friday, 6:30 to 8:30 PM IST: 8:00 to 10:00 AM in New York in winter, 9:00 to 11:00 AM in summer. You can pick a slot on our booking page.
 
 ### Priced and billed in US dollars
 
@@ -59,6 +62,14 @@ Audits, on-page work, content, local SEO and monthly reports under your agency's
 ### [White label web development](https://ndcompany.in/white-label/web-development)
 
 WordPress, Shopify, WooCommerce and custom sites built to your brief, unbranded.
+
+### [What we found checking US small business sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
+
+We ran an accessibility check on the homepages of 385 small business websites in Austin, Denver, Portland, Atlanta and Columbus on 6 November 2026: 335 of them (87%) failed at least one serious or critical rule at WCAG level A or AA. Automated checks find only part of the problems, so the real count is higher.
+
+### [Do US small business sites block AI crawlers?](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+
+In our study of 554 US small business websites, 3.5% of the ones that let Google in blocked an AI crawler, and 23.6% had an llms.txt file.
 
 ## What we can build for you
 
@@ -156,29 +167,29 @@ Yes. Agencies can resell any of our services under their own name: we sign the a
 
 **Can an SEO agency in India do SEO for a US business?**
 
-Yes. Google ranks pages for the searcher, wherever the people who worked on them sit. We run SEO for US businesses from Kolkata: an audit first, then keyword research, on-page fixes, content and a monthly report, month to month on a scope set in writing and billed in US dollars. We do not promise rankings, because Google controls them.
+Yes. Google ranks pages for the searcher, wherever the people who worked on them sit. We run SEO for US businesses from Kolkata: an audit first, then keyword research, on-page fixes, content and a monthly report, month to month on a scope set in writing and billed in US dollars. We do not promise rankings, because Google controls them. [Google's guide to multi-regional sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites).
 
 **What should we check before hiring an Indian SEO company?**
 
-Ask for the scope in writing: what gets done each month and what the report shows. Keep your Search Console, Analytics and website accounts in your own name and give the agency access, so you keep them if the work ends. Be wary of guaranteed rankings or a fixed number of links a month. And ask who does the work and when they are reachable in your hours.
+Ask for the scope in writing: what gets done each month and what the report shows. Keep your Search Console, Analytics and website accounts in your own name and give the agency access, so you keep them if the work ends. Be wary of guaranteed rankings or a fixed number of links a month. And ask who does the work and when they are reachable in your hours. [Google's tips for hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo).
 
 **How do we work across the time difference?**
 
-India is 9.5 to 13.5 hours ahead of the US depending on your coast. In practice that means we do the work while you are offline: briefs and feedback from your afternoon are handled during our next working day and are ready by your morning. For calls, we keep part of our evening free during your morning hours.
+India is 9.5 to 13.5 hours ahead of the US depending on your coast. In practice that means we do the work while you are offline: briefs and feedback from your afternoon are handled during our next working day and are ready by your morning. For calls, our founder takes East Coast calls Monday to Friday, 6:30 to 8:30 PM IST, which is 8:00 to 10:00 AM in New York in winter and 9:00 to 11:00 AM in summer. West Coast mornings fall outside those hours. [NIST's daylight saving time rules](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst).
 
 **How do we pay from the US?**
 
-In US dollars, by PayPal, through Wise or by bank transfer, whichever suits you. Half the quoted price is paid upfront to start the project, and the rest before final delivery.
+In US dollars, by PayPal, through Wise or by bank transfer, whichever suits you. Half the quoted price is paid upfront to start the project, as our terms of service set out, and the rest before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **Who owns the website or brand after the project?**
 
-You do. Once the final payment clears, ownership of the final deliverables named in your quote passes to you, with the rights agreed there in writing.
+You do. Once the final payment clears, ownership of the final deliverables named in your quote passes to you, with the rights agreed there in writing. [See the terms of service](https://ndcompany.in/terms).
 
 [Browse all questions, for every service](https://ndcompany.in/faq)
 
 ## We also work with businesses in
 
-[Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
+[UK](https://ndcompany.in/locations/uk) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
 
@@ -233,7 +244,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/locations-usa.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

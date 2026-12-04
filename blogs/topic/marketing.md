@@ -3,6 +3,7 @@ title: "Marketing tips and insights for businesses | N&D Co."
 description: "Marketing tips and insights from N&D Co. for small and growing businesses: digital marketing, social media and content, what to try and what to measure."
 url: "https://ndcompany.in/blogs/topic/marketing"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/topic-marketing.png"
 ---
 
@@ -11,6 +12,8 @@ Topic
 # Marketing tips and insights
 
 Digital marketing, social media and content for small and growing businesses: what to try, what to measure and what to skip.
+
+Updated 4 December 2026
 
 ## Latest posts
 
@@ -153,7 +156,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/topic-marketing.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "Blog",

@@ -3,6 +3,7 @@ title: "White Label Web Development for Agencies | N&D Co."
 description: "White label web development for agencies: WordPress, Shopify, WooCommerce and custom sites built to your brief, unbranded, your NDA signed, USD prices."
 url: "https://ndcompany.in/white-label/web-development"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/white-label-web-development.png"
 ---
 
@@ -11,6 +12,8 @@ White label web development
 # White label web development and design for agencies
 
 We design and build websites and online stores for your clients under your agency's name, on WordPress, Shopify, WooCommerce or custom code. No credit in the footer or the code, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -212,7 +215,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "url": "https://ndcompany.in/assets/share/white-label-web-development.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

@@ -3,6 +3,7 @@ title: "SEO-specialist Roosendaal vanaf € 199 per maand | N&D Co."
 description: "SEO voor bedrijven in Roosendaal met klanten aan beide kanten van de grens: audit, on-page SEO, Nederlandse content en een maandrapport, vanaf € 199 per maand."
 url: "https://ndcompany.in/nl/seo-roosendaal"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-seo-roosendaal.png"
 ---
 
@@ -11,6 +12,8 @@ SEO voor Roosendaal
 # SEO voor bedrijven in Roosendaal
 
 Roosendaal grenst aan België, en wie in Essen of Antwerpen zoekt, krijgt in Google andere resultaten dan iemand in Roosendaal. Wij doen SEO voor bedrijven in Roosendaal zonder kantoor in de stad: we werken op afstand vanuit Kolkata, India, met een audit, vast werk per maand, teksten in het Nederlands en een maandrapport.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -267,7 +270,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-seo-roosendaal.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

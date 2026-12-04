@@ -3,6 +3,7 @@ title: "Herroepingsrecht en modelformulier | N&D Co."
 description: "Herroepingsrecht voor consumenten bij N&D Co.: 14 dagen bedenktijd na het sluiten van de overeenkomst, hoe je herroept en het modelformulier voor herroeping."
 url: "https://ndcompany.in/nl/herroepingsrecht"
 type: "WebPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/withdrawal.png"
 ---
 
@@ -11,6 +12,8 @@ Voor consumenten
 # Herroepingsrecht voor consumenten
 
 Sluit je als consument in de Europese Unie een overeenkomst op afstand met ons, dan heb je het recht die overeenkomst binnen 14 dagen te herroepen. Hieronder staan de instructies en het modelformulier uit de Europese richtlijn consumentenrechten. Zakelijke klanten hebben dit recht niet.
+
+Bijgewerkt op 5 december 2026
 
 ## Herroepingsrecht
 
@@ -70,7 +73,8 @@ Bron: [Richtlijn 2011/83/EU betreffende consumentenrechten, bijlage I (EUR-Lex)]
         "url": "https://ndcompany.in/assets/share/withdrawal.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

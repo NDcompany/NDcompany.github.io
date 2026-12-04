@@ -3,6 +3,7 @@ title: "Mobile App Development Company in India | N&D Co."
 description: "Android and iOS apps built in India for businesses in the US, UK, Europe and the UAE: one codebase, store submission included, a written quote first."
 url: "https://ndcompany.in/services/mobile-app-development"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/mobile-app-development.png"
 ---
 
@@ -12,13 +13,17 @@ Android and iOS apps for clients worldwide
 
 We build Android and iOS apps for businesses in the US, the UK, Europe, the UAE and India, working remotely from India. One codebase serves both stores, we submit the app to Google Play and the App Store in your own accounts, and you see working builds on your phone as we go. Scope, timeline and price are set in writing before work starts.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=mobile-app-development#contact)
 
 [See pricing](https://ndcompany.in/services/mobile-app-development#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Mobile App Development?
 
-Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development company in India, based in Barrackpore, Kolkata, and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is [CHERNOBYL](https://ndcompany.in/open-source/chernobyl), our founder's open-source Android app for approving AI coding agents, built with React Native and Expo.
+Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development company in India, based in Barrackpore, Kolkata, and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is [CHERNOBYL](https://ndcompany.in/open-source/chernobyl), our founder's open-source Android app for approving AI coding agents, built with React Native and Expo. Expo documents how [EAS Submit](https://docs.expo.dev/submit/introduction/) uploads a finished build to Google Play and App Store Connect. The stores set the rules for what they accept: see Apple's [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) and Google's [target API level requirements](https://developer.android.com/google/play/requirements/target-sdk). Our guide to [what Google Play and the App Store require from a business app](https://ndcompany.in/blogs/play-store-app-store-requirements) sets out the same checks.
 
 ## What changes for your business
 
@@ -202,7 +207,7 @@ The balance is due before final delivery. Bug fixes are free for the first month
 
 **How much does it cost to build a mobile app in India?**
 
-A Starter app is our smallest tier: Android and iOS from one codebase, up to 8 screens, login and a Firebase backend, with no admin panel. The pricing section on this page shows each tier's starting price. Every quote is set in writing before work starts, and most projects start with a 50% advance. The tiers on this page are starting points.
+A Starter app is our smallest tier: Android and iOS from one codebase, up to 8 screens, login and a Firebase backend, with no admin panel. The pricing section on this page shows each tier's starting price. Every quote is set in writing before work starts, and projects usually start with a 50% advance, as our terms of service set out. The tiers on this page are starting points. [See the terms of service](https://ndcompany.in/terms).
 
 **Do you build apps for clients in the US, UK and Europe?**
 
@@ -351,7 +356,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/mobile-app-development#service",
       "name": "Mobile App Development",
       "serviceType": "Mobile App Development",
-      "description": "Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development company in India, based in Barrackpore, Kolkata, and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is CHERNOBYL, our founder's open-source Android app for approving AI coding agents, built with React Native and Expo.",
+      "description": "Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development company in India, based in Barrackpore, Kolkata, and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is CHERNOBYL, our founder's open-source Android app for approving AI coding agents, built with React Native and Expo. Expo documents how EAS Submit uploads a finished build to Google Play and App Store Connect. The stores set the rules for what they accept: see Apple's App Review Guidelines and Google's target API level requirements. Our guide to what Google Play and the App Store require from a business app sets out the same checks.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -359,6 +364,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -405,7 +414,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/mobile-app-development.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

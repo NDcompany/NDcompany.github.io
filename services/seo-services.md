@@ -3,6 +3,7 @@ title: "SEO Company in Kolkata: SEO Services & Packages | N&D Co."
 description: "SEO company in Kolkata for businesses in India and worldwide: technical, on-page and local SEO with a monthly report and a written quote before work starts."
 url: "https://ndcompany.in/services/seo-services"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/seo-services.png"
 ---
 
@@ -12,13 +13,17 @@ Search engine optimization
 
 We are an SEO agency in Kolkata doing technical, on-page and off-page SEO for businesses that want more visitors from Google search rather than from paid ads alone. The work runs monthly: fixing crawl and speed problems, writing and improving pages for the searches your customers make, and reporting what changed.
 
+Updated 5 December 2026
+
 [Request an audit](https://ndcompany.in/?service=seo-services#contact)
 
 [See pricing](https://ndcompany.in/services/seo-services#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata SEO page](https://ndcompany.in/locations/india/west-bengal/kolkata/seo). Agency? See [white label SEO](https://ndcompany.in/white-label/seo).
+
 ## What are SEO Services?
 
-SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.
+SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The [Google Search Central guide to hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says no one can guarantee a number one ranking, which is why we report on what moved and promise no position. The [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) and the [Google Business Profile help page on local ranking](https://support.google.com/business/answer/7091?hl=en) cover the on-page and local listing work, and our post on [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) sets out what Google says and what we saw in our own first weeks.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -189,7 +194,7 @@ At the end of each month you get the work log, ranking and traffic data, and the
 
 **How much do SEO services cost per month?**
 
-Pricing depends on the size of the site, how competitive your market is, and how much content needs writing. After the audit we quote a fixed monthly fee, set in writing before any work starts. As with all our projects, a 50% upfront payment starts the engagement and billing is fixed-price or hourly.
+Pricing depends on the size of the site, how competitive your market is, and how much content needs writing. After the audit we quote a fixed monthly fee, set in writing before any work starts. Projects usually start with a 50% advance, as our terms of service set out, and a monthly service such as this one is billed for each month. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does SEO take to show results?**
 
@@ -340,7 +345,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/seo-services#service",
       "name": "SEO Services",
       "serviceType": "SEO Services",
-      "description": "SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.",
+      "description": "SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The Google Search Central guide to hiring an SEO says no one can guarantee a number one ranking, which is why we report on what moved and promise no position. The Google SEO starter guide and the Google Business Profile help page on local ranking cover the on-page and local listing work, and our post on how long SEO takes sets out what Google says and what we saw in our own first weeks.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -348,6 +353,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -397,7 +406,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/seo-services.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

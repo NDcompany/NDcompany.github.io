@@ -3,6 +3,7 @@ title: "Affidavit generator software: a desktop app case study"
 description: "How we built a Windows app that writes three affidavits from one form for an advocate's office: from 3 or 4 clients a day to 20 to 30, and 150 on its busiest."
 url: "https://ndcompany.in/projects/affidavit-generator-software"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/affidavit-generator-software-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Software · Axn Sony
 # Affidavit Generator: from 3 or 4 clients a day to 20 to 30 at an advocate's office
 
 A Windows app for Axn Sony, an advocate with Bangali Oikya Manch: one form writes all three affidavits an applicant needs. His office went from 3 or 4 clients a day to 20 to 30.
+
+Updated 4 December 2026
 
 - **Client:** Axn Sony
 - **Service:** [Software Development](https://ndcompany.in/services/software-development)
@@ -167,7 +170,7 @@ Axn Sony in their own words, from a public Google review.
 
 Google review
 
-"Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
+> "Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
 
 Axn Sony
 
@@ -304,7 +307,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/affidavit-generator-software#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

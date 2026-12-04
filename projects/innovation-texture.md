@@ -3,6 +3,7 @@ title: "Innovation Texture brand identity case study | N&D Co."
 description: "Logo and brand identity for Innovation Texture, a Vadodara wall texture maker: a rising sun formed from I and T, a bulb, buildings, five palettes and lockups."
 url: "https://ndcompany.in/projects/innovation-texture"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/innovation-texture-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Branding · Innovation Texture
 # Innovation Texture case study: a brand identity for a wall texture maker
 
 A logo and brand identity for Innovation Texture, a wall texture maker in Vadodara: a rising sun that forms the letters I and T, five palettes, lockups and mockups.
+
+Updated 4 December 2026
 
 - **Client:** Innovation Texture
 - **Place:** Vadodara, Gujarat
@@ -302,7 +305,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/innovation-texture#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

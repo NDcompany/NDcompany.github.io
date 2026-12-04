@@ -3,6 +3,7 @@ title: "Gharonix case study: a Lucknow property portal web app"
 description: "How we built Gharonix, a property portal for Lucknow: listings, a live map, listing checks and UP stamp duty tools. It now logs 4,500 to 5,300 leads a month."
 url: "https://ndcompany.in/projects/gharonix"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/gharonix-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Software · Gharonix
 # Gharonix: a property marketplace built for Lucknow
 
 A property marketplace for Lucknow: listings checked before they go live, 62 locality pages, a live map, buyer tools and an admin console. Gharonix counts 4,500 to 5,300 leads a month.
+
+Updated 4 December 2026
 
 - **Client:** Gharonix
 - **Place:** Lucknow, Uttar Pradesh
@@ -188,7 +191,7 @@ Gharonix in their own words, from a public Google review.
 
 Google review
 
-"they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+> "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
 
 Mumtaj Ahmad
 
@@ -329,7 +332,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/gharonix#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

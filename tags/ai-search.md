@@ -3,6 +3,7 @@ title: "AI search: posts and guides | N&D Co."
 description: "How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change."
 url: "https://ndcompany.in/tags/ai-search"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/tag-ai-search.png"
 ---
 
@@ -11,6 +12,8 @@ Tag
 # AI search
 
 How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
+
+Updated 4 December 2026
 
 ## AI search in short: what sites block and what reaches the answers
 
@@ -193,7 +196,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tag-ai-search.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "Blog",

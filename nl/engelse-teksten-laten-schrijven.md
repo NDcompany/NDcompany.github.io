@@ -3,6 +3,7 @@ title: "Engelse teksten laten schrijven vanaf € 189 | N&D Co."
 description: "Engelse teksten laten schrijven voor je website en blog: 4 Engelse SEO-artikelen per maand vanaf € 189, in Brits of Amerikaans Engels, met bronnen."
 url: "https://ndcompany.in/nl/engelse-teksten-laten-schrijven"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-engelse-teksten-laten-schrijven.png"
 ---
 
@@ -11,6 +12,8 @@ Engelse teksten laten schrijven
 # Engelse teksten laten schrijven voor je website en blog
 
 Verkoop je ook buiten Nederland? Wij schrijven Engelse teksten voor Nederlandse bedrijven: blogartikelen, websiteteksten, landingspagina's en productbeschrijvingen, in Brits of Amerikaans Engels. We werken op afstand vanuit Kolkata, India, en al ons werk is in het Engels.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -246,7 +249,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-engelse-teksten-laten-schrijven.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

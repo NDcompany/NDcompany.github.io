@@ -3,6 +3,7 @@ title: "Core Web Vitals: posts and guides | N&D Co."
 description: "How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages."
 url: "https://ndcompany.in/tags/core-web-vitals"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/tag-core-web-vitals.png"
 ---
 
@@ -11,6 +12,8 @@ Tag
 # Core Web Vitals
 
 How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages.
+
+Updated 4 December 2026
 
 ## Core Web Vitals in short
 
@@ -225,7 +228,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tag-core-web-vitals.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "Blog",

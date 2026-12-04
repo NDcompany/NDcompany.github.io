@@ -3,6 +3,7 @@ title: "Shopify & E-commerce Website Development, Kolkata | N&D Co."
 description: "A Shopify development company in India, based in Kolkata: Shopify, WooCommerce or custom stores with payment gateways, for sellers in India and worldwide."
 url: "https://ndcompany.in/services/ecommerce-solutions"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/ecommerce-solutions.png"
 ---
 
@@ -12,13 +13,17 @@ Online store development
 
 We build online stores that take orders, payments and shipping details without manual work: catalog, checkout, payment gateway and order management set up and tested before launch. The store runs on Shopify, WooCommerce or a custom build, chosen for your catalog size and how you fulfill orders.
 
+Updated 5 December 2026
+
 [Plan your store](https://ndcompany.in/?service=ecommerce-solutions#contact)
 
 [See pricing](https://ndcompany.in/services/ecommerce-solutions#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What are E-commerce Solutions?
 
-E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Razorpay or another Indian gateway), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is based in Barrackpore, Kolkata, and works remotely with sellers worldwide.
+E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Razorpay or another Indian gateway), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is based in Barrackpore, Kolkata, and works remotely with sellers worldwide. The Google Search Central page on [product structured data](https://developers.google.com/search/docs/appearance/structured-data/product) describes the markup behind the product schema we add, and each gateway is set up from the provider documentation, such as [Stripe payments](https://docs.stripe.com/payments) or [Razorpay payments](https://razorpay.com/docs/payments/). Our guide to a [free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders) shows how a small store can run.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -186,7 +191,7 @@ A 7-day post-delivery support window for corrections, then optional maintenance 
 
 **How much does an e-commerce website cost?**
 
-It depends on the platform, catalog size and integrations, so we quote each store after a discovery call, fixed-price or hourly, and confirm the quote in writing before work begins. A 50% upfront payment starts the project and the balance is due before launch. Platform subscriptions, domain, hosting and payment gateway fees are paid by you directly to those providers and are not part of our quote.
+It depends on the platform, catalog size and integrations, so we quote each store after a discovery call, fixed-price or hourly, and confirm the quote in writing before work begins. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before launch. Platform subscriptions, domain, hosting and payment gateway fees are paid by you directly to those providers and are not part of our quote. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to build an online store?**
 
@@ -307,7 +312,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/ecommerce-solutions#service",
       "name": "E-commerce Solutions",
       "serviceType": "E-commerce Solutions",
-      "description": "E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Razorpay or another Indian gateway), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is based in Barrackpore, Kolkata, and works remotely with sellers worldwide.",
+      "description": "E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Razorpay or another Indian gateway), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is based in Barrackpore, Kolkata, and works remotely with sellers worldwide. The Google Search Central page on product structured data describes the markup behind the product schema we add, and each gateway is set up from the provider documentation, such as Stripe payments or Razorpay payments. Our guide to a free online store that takes orders on WhatsApp shows how a small store can run.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -315,6 +320,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -364,7 +373,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/ecommerce-solutions.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

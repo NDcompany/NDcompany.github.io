@@ -3,6 +3,7 @@ title: "Website Development & SEO Cost in India: Our Prices | N&D Co."
 description: "What our services cost: the starting price of every plan for websites, SEO, online stores, logos and more, what each includes and how quotes work."
 url: "https://ndcompany.in/pricing"
 type: "WebPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/pricing.png"
 ---
 
@@ -10,7 +11,9 @@ Pricing
 
 # Prices for websites, SEO, branding and marketing
 
-Starting prices for every service we offer, in Indian rupees for clients in India, UAE dirhams for clients in the UAE and US dollars everywhere else. Each one links to its service page with the full list of what is included, and your final price is set in a written quote before work starts.
+N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India. Starting prices for every service we offer are listed below, in Indian rupees for clients in India, UAE dirhams for clients in the UAE, British pounds for clients in the UK and US dollars everywhere else. Each one links to its service page with the full list of what is included, and your final price is set in a written quote before work starts.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -26,7 +29,7 @@ Your quote names the deliverables, the price and its currency. One-off projects 
 
 ### Half up front for most projects
 
-Most projects start with a 50% advance, and the balance is due before final delivery.
+According to our terms of service, most projects start with a 50% advance, and the balance is due before final delivery.
 
 ### No GST added
 
@@ -278,7 +281,8 @@ Tell us what you need, and we will reply with questions or a written quote.
         "url": "https://ndcompany.in/assets/share/pricing.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "OfferCatalog",

@@ -3,6 +3,7 @@ title: "Graphic Design Services & Brochure Design, Kolkata | N&D Co."
 description: "Graphic design services from a Kolkata agency: brochures, social media posts, posters, business cards and packaging, print-ready, for businesses worldwide."
 url: "https://ndcompany.in/services/graphic-design"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/graphic-design.png"
 ---
 
@@ -12,13 +13,17 @@ Print and digital design
 
 We are a graphic design agency in Kolkata. We design the graphics a business puts in front of people every day: social media posts, posters, business cards, brochures, ad creatives and packaging. Every piece is built on your brand assets and delivered as print-ready and editable files you keep.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=graphic-design#contact)
 
 [See pricing](https://ndcompany.in/services/graphic-design#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Graphic Design?
 
-Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide.
+Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. Ad platforms publish their own size and file rules, such as the [Google Ads uploaded display ad specifications](https://support.google.com/google-ads/answer/1722096?hl=en) and the [Meta image ad guide](https://www.facebook.com/business/ads-guide/image), and we deliver ad creatives to them. Our [food social media posts and ad creatives](https://ndcompany.in/projects/food-poster-series) show a set of this work.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -172,7 +177,7 @@ After the balance is paid we deliver print-ready PDFs, web-ready PNG or JPG file
 
 **How much does graphic design cost?**
 
-We quote each project as a fixed price based on the number of pieces, their sizes and the revision rounds included. The price is agreed before work starts and does not move unless you add scope. Payment is 50% upfront, with the balance due before the final files are released.
+We quote each project as a fixed price based on the number of pieces, their sizes and the revision rounds included. The price is agreed before work starts and does not move unless you add scope. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before the final files are released. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does a graphic design project take?**
 
@@ -286,7 +291,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -333,7 +338,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/graphic-design#service",
       "name": "Graphic Design",
       "serviceType": "Graphic Design",
-      "description": "Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide.",
+      "description": "Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. Ad platforms publish their own size and file rules, such as the Google Ads uploaded display ad specifications and the Meta image ad guide, and we deliver ad creatives to them. Our food social media posts and ad creatives show a set of this work.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -341,6 +346,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -390,7 +399,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/graphic-design.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

@@ -3,6 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -11,6 +12,8 @@ Blogs and projects
 # Tags
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
+
+Updated 5 December 2026
 
 ## Working with an agency
 
@@ -857,7 +860,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tags.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

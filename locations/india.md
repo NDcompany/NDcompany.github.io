@@ -3,6 +3,7 @@ title: "Web Design & Digital Marketing Agency in India | N&D Co."
 description: "Brand and growth agency in Kolkata serving businesses across India, from West Bengal to the Seven Sisters: websites, e-commerce, SEO, branding and marketing."
 url: "https://ndcompany.in/locations/india"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/locations-india.png"
 ---
 
@@ -11,6 +12,8 @@ From Kolkata, across India
 # A brand and growth agency serving businesses across India
 
 We are based in Barrackpore, Kolkata, and work with businesses all over India remotely: brand identities, websites, e-commerce stores, custom software, SEO and marketing. Every project starts with a written quote and ends with you owning the final deliverables.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -51,6 +54,10 @@ A logo and brand identity for a wall texture maker in Gujarat: a rising sun that
 ### Kebabiyana
 
 "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+
+### [West Bengal and Kolkata](https://ndcompany.in/locations/india/west-bengal)
+
+Our home state: the state page, the Kolkata page and a Kolkata SEO page, with what Kolkata agencies charge and what Kolkata websites are missing, from our own checks.
 
 ### A real estate business
 
@@ -148,7 +155,7 @@ No. We are based in Barrackpore, Kolkata, and most of our work is delivered remo
 
 **How do payments work within India?**
 
-UPI, bank transfer or Razorpay, whichever suits you. Every project is quoted fixed-price or hourly in writing before work starts; a 50% upfront payment starts the project and the balance is due before final delivery.
+UPI, bank transfer or Razorpay, whichever suits you. Every project is quoted fixed-price or hourly in writing before work starts; a 50% upfront payment, as our terms of service set out, starts the project and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **Can we meet in person?**
 
@@ -158,7 +165,7 @@ We work remotely over calls and email during our office hours, Mon to Sat, 9:00 
 
 ## We also work with businesses in
 
-[USA](https://ndcompany.in/locations/usa) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh)
+[USA](https://ndcompany.in/locations/usa) · [UK](https://ndcompany.in/locations/uk) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
 
@@ -213,7 +220,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/locations-india.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

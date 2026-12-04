@@ -3,6 +3,7 @@ title: "Digital Marketing Company in Kolkata | N&D Co."
 description: "Digital marketing company in Kolkata: Google and Meta ads, email campaigns and a monthly performance report, for businesses across India and worldwide."
 url: "https://ndcompany.in/services/digital-marketing"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/digital-marketing.png"
 ---
 
@@ -12,13 +13,17 @@ Paid media and reporting
 
 We plan and run paid campaigns on Google Ads and Meta, write and send email campaigns, and report every month on what the spend produced. The service is for businesses across India and worldwide that want one team handling ads, email, tracking and reporting instead of separate vendors.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=digital-marketing#contact)
 
 [See pricing](https://ndcompany.in/services/digital-marketing#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Digital Marketing & Performance Marketing?
 
-Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform.
+Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform. Google explains [conversion measurement in Google Ads](https://support.google.com/google-ads/answer/1722022?hl=en), and Meta documents the [Meta Pixel](https://developers.facebook.com/docs/meta-pixel) that records website actions for its ads. See our [marketing and design work for a Kolkata food venture](https://ndcompany.in/projects/wafflerys) for campaigns we have run.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -179,7 +184,7 @@ At the end of every month you receive the report and a short call to walk throug
 
 **How much does digital marketing cost?**
 
-We charge a monthly retainer for managing your campaigns, fixed in a written quote before work starts. Ad spend is separate: you pay Google or Meta directly from your own account, so you always see exactly what the platform charged. A 50% upfront payment begins the engagement and the balance is due as set out in the agreement. We accept UPI, bank transfer, Razorpay and PayPal.
+We charge a monthly retainer for managing your campaigns, fixed in a written quote before work starts. Ad spend is separate: you pay Google or Meta directly from your own account, so you always see exactly what the platform charged. Projects usually start with a 50% advance, as our terms of service set out, and a monthly service such as this one is billed for each month. We accept UPI, bank transfer, Razorpay and PayPal. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to see results from paid ads?**
 
@@ -293,7 +298,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -350,7 +355,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/digital-marketing#service",
       "name": "Digital Marketing & Performance Marketing",
       "serviceType": "Digital Marketing & Performance Marketing",
-      "description": "Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform.",
+      "description": "Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform. Google explains conversion measurement in Google Ads, and Meta documents the Meta Pixel that records website actions for its ads. See our marketing and design work for a Kolkata food venture for campaigns we have run.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -358,6 +363,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -407,7 +416,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/digital-marketing.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

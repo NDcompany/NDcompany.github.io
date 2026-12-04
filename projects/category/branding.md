@@ -3,6 +3,7 @@ title: "Branding projects by N&D Co., Kolkata"
 description: "Logos and brand identities for new and growing businesses: a seafood wholesaler, a wall texture maker, food brands, a pub, a hair salon and a coffee shop."
 url: "https://ndcompany.in/projects/category/branding"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/category-branding.png"
 ---
 
@@ -11,6 +12,8 @@ Projects
 # Branding projects
 
 Logos and brand identities for new and growing businesses: a seafood wholesaler, a wall texture maker, food brands, a pub, a hair salon and a coffee shop.
+
+Updated 4 December 2026
 
 ## Branding projects
 
@@ -216,7 +219,8 @@ Send a few lines about what you need and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/category-branding.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "BreadcrumbList",

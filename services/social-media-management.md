@@ -3,6 +3,7 @@ title: "Social Media Marketing Agency in Kolkata | N&D Co."
 description: "Social media management and content creation by N&D Co., Kolkata: content calendars, post design, scheduling, replies and reports for businesses in India and abroad."
 url: "https://ndcompany.in/services/social-media-management"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/social-media-management.png"
 ---
 
@@ -12,13 +13,17 @@ Planning and posting
 
 We plan your content calendar, design and write the posts, publish them on schedule and reply to comments and messages, so your pages stay active without you doing it at night. The service is for businesses across India and worldwide that want a consistent presence on Instagram, Facebook and LinkedIn.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=social-media-management#contact)
 
 [See pricing](https://ndcompany.in/services/social-media-management#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Social Media Management?
 
-Social Media Management at N&D Co. is a monthly service that plans, creates, publishes and monitors a business's social media content. It includes a content calendar, post copy and graphics, short video edits for reels, scheduled publishing, replies to comments and direct messages, and a monthly report on reach and engagement. It is for business owners and marketing teams that do not have time to run their own pages. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely.
+Social Media Management at N&D Co. is a monthly service that plans, creates, publishes and monitors a business's social media content. It includes a content calendar, post copy and graphics, short video edits for reels, scheduled publishing, replies to comments and direct messages, and a monthly report on reach and engagement. It is for business owners and marketing teams that do not have time to run their own pages. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Meta describes how to schedule posts and stories in [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite), and its [Instagram Platform insights documentation](https://developers.facebook.com/docs/instagram-platform/insights) lists the reach and engagement figures behind the monthly report. Our [Kebabiyana case study](https://ndcompany.in/projects/kebabiyana) covers the ads, design, reels and social media we ran for a restaurant.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -177,7 +182,7 @@ You receive the report, we discuss it on a short call, and the next calendar is 
 
 **How much does social media management cost per month?**
 
-We charge a fixed monthly retainer based on the number of platforms, how often you post and whether community management is included. The quote is confirmed in writing before we start, and a 50% upfront payment begins the engagement with the balance due as set out in the agreement. Any paid promotion of posts is billed by the platform to your own ad account, not through us.
+We charge a fixed monthly retainer based on the number of platforms, how often you post and whether community management is included. The quote is confirmed in writing before we start. Projects usually start with a 50% advance, as our terms of service set out, and a monthly service such as this one is billed for each month. Any paid promotion of posts is billed by the platform to your own ad account, not through us. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to grow followers on Instagram?**
 
@@ -271,7 +276,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -318,7 +323,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/social-media-management#service",
       "name": "Social Media Management",
       "serviceType": "Social Media Management",
-      "description": "Social Media Management at N&D Co. is a monthly service that plans, creates, publishes and monitors a business's social media content. It includes a content calendar, post copy and graphics, short video edits for reels, scheduled publishing, replies to comments and direct messages, and a monthly report on reach and engagement. It is for business owners and marketing teams that do not have time to run their own pages. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely.",
+      "description": "Social Media Management at N&D Co. is a monthly service that plans, creates, publishes and monitors a business's social media content. It includes a content calendar, post copy and graphics, short video edits for reels, scheduled publishing, replies to comments and direct messages, and a monthly report on reach and engagement. It is for business owners and marketing teams that do not have time to run their own pages. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Meta describes how to schedule posts and stories in Meta Business Suite, and its Instagram Platform insights documentation lists the reach and engagement figures behind the monthly report. Our Kebabiyana case study covers the ads, design, reels and social media we ran for a restaurant.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -326,6 +331,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -375,7 +384,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/social-media-management.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

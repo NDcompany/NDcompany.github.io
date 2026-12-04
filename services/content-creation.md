@@ -3,6 +3,7 @@ title: "SEO Copywriting Agency & Content Writing Services | N&D Co."
 description: "SEO copywriting and content writing: blog posts, website copy, landing pages and product descriptions in US or UK English, every claim sourced."
 url: "https://ndcompany.in/services/content-creation"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/content-creation.png"
 ---
 
@@ -12,13 +13,17 @@ SEO and social content
 
 We are a content marketing agency in Kolkata, India, writing for businesses in India and abroad. We write the blog posts, web pages, product descriptions and social captions your business needs each month, on a schedule agreed in advance. Every piece is researched, written to a keyword or campaign goal in US, UK or Indian English, edited and delivered ready to publish.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=content-creation#contact)
 
 [See pricing](https://ndcompany.in/services/content-creation#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Content Creation?
 
-Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is based in Barrackpore, Kolkata, and works with clients worldwide.
+Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is based in Barrackpore, Kolkata, and works with clients worldwide. Google asks for [people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), and its guide to [writing meta descriptions](https://developers.google.com/search/docs/appearance/snippet) is the basis for the meta text we deliver with each piece. Our [Sokher Alankar case study](https://ndcompany.in/projects/sokher-alankar) includes the product copy and 25 journal posts we wrote for a jewellery maker.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -221,7 +226,7 @@ You send notes in the document and we revise within the agreed rounds. Final fil
 
 **How much does content creation cost per month?**
 
-We quote a fixed monthly fee based on the number and type of pieces in your calendar. It is agreed before work starts and stays the same unless you change the volume. Payment follows our standard terms: 50% upfront, with the balance before final delivery.
+We quote a fixed monthly fee based on the number and type of pieces in your calendar. It is agreed before work starts and stays the same unless you change the volume. Projects usually start with a 50% advance, as our terms of service set out, and a monthly service such as this one is billed for each month. [See the terms of service](https://ndcompany.in/terms).
 
 **How quickly can you deliver a blog post or a landing page?**
 
@@ -380,7 +385,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/content-creation#service",
       "name": "Content Creation",
       "serviceType": "Content Creation",
-      "description": "Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is based in Barrackpore, Kolkata, and works with clients worldwide.",
+      "description": "Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is based in Barrackpore, Kolkata, and works with clients worldwide. Google asks for people-first content, and its guide to writing meta descriptions is the basis for the meta text we deliver with each piece. Our Sokher Alankar case study includes the product copy and 25 journal posts we wrote for a jewellery maker.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -388,6 +393,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -437,7 +446,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/content-creation.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

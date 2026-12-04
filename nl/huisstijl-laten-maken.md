@@ -3,6 +3,7 @@ title: "Huisstijl laten maken vanaf € 449 | N&D Co."
 description: "Huisstijl laten maken: logo, kleuren, lettertypen en een stijlgids vanaf € 449, met visitekaartjes, briefpapier en templates voor € 899, of maatwerk vanaf € 1.799."
 url: "https://ndcompany.in/nl/huisstijl-laten-maken"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-huisstijl-laten-maken.png"
 ---
 
@@ -11,6 +12,8 @@ Huisstijl laten maken
 # Huisstijl laten maken: logo, kleuren, lettertypen en regels
 
 Wij ontwerpen huisstijlen voor ondernemers in Nederland, op afstand vanuit Kolkata, India: een logo met kleuren, lettertypen en een huisstijlhandboek dat je team en je leveranciers kunnen volgen.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -246,7 +249,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-huisstijl-laten-maken.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

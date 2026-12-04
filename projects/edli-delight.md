@@ -3,6 +3,7 @@ title: "Edli Delight logo design, South Indian food chain | N&D Co."
 description: "Logo design for Edli Delight, a South Indian food chain: a heavy green edli wordmark, delight on a green bar, three stacked idlis and an open brushed ring."
 url: "https://ndcompany.in/projects/edli-delight"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/edli-delight-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Branding · Edli Delight
 # Logo design for Edli Delight, a South Indian food chain
 
 A modern logo for Edli Delight, a South Indian food chain: the name in green inside a brushed circle, beside a stack of idlis.
+
+Updated 4 December 2026
 
 - **Client:** Edli Delight
 - **Service:** [Logo Design](https://ndcompany.in/services/logo-design)
@@ -147,7 +150,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/edli-delight#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

@@ -1,10 +1,11 @@
 # N&D Co.
 
-> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (140 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
+> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (144 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
 
 # We build brands that convert
 
 Source: https://ndcompany.in/
+Updated: 2026-12-05
 
 N&D Co. is a brand and growth agency for businesses in the US, Europe and the UAE, working from Kolkata, India. We design brand identities, build websites and run SEO and marketing, all focused on
 
@@ -15,6 +16,8 @@ conversions, clients, sales and growth
 or [send us a message](https://ndcompany.in/#contact)
 
 5.0 on Google from 7 reviews. [Read them](https://ndcompany.in/#testimonials)
+
+Updated 5 December 2026
 
 ![Illustration of two people presenting a growth chart beside the N&D Co. logo on a large screen](https://ndcompany.in/assets/images/growth-trust.svg)
 
@@ -286,7 +289,7 @@ Worked with us? [Review us on Trustpilot](https://www.trustpilot.com/evaluate/nd
 
 Google review
 
-"they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+> "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
 
 Mumtaj Ahmad
 
@@ -294,7 +297,7 @@ Mumtaj Ahmad
 
 Google review
 
-"Highly recommend 😊"
+> "Highly recommend 😊"
 
 Sagar Ghorai
 
@@ -302,7 +305,7 @@ Sagar Ghorai
 
 Google review
 
-"Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
+> "Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
 
 Rajesh Ghosh
 
@@ -310,7 +313,7 @@ Rajesh Ghosh
 
 Freelancer review
 
-"Great job. Did what others couldn't do."
+> "Great job. Did what others couldn't do."
 
 Michael L.
 
@@ -318,7 +321,7 @@ Michael L.
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -326,7 +329,7 @@ Adrija Rivu
 
 Google review
 
-"Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
+> "Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
 
 Axn Sony
 
@@ -336,7 +339,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -344,7 +347,7 @@ Wafflery's
 
 Google review
 
-"Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
+> "Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
 
 Bivu
 
@@ -352,7 +355,7 @@ Bivu
 
 Google review
 
-"Really impressed how generously they made the full internal data management system. Great time to work with you guys"
+> "Really impressed how generously they made the full internal data management system. Great time to work with you guys"
 
 Bangali Oikya Manch
 
@@ -362,7 +365,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -392,7 +395,7 @@ All our designs are custom-made to match your brand and business needs, with no 
 
 **How does pricing work?**
 
-Projects are billed fixed-price or hourly, with a custom quote based on scope. A 50% upfront payment starts the project and the balance is due before final delivery. We accept UPI, bank transfer, Razorpay and PayPal, and clients abroad can also pay through Wise, with quotes and invoices in their own currency.
+Projects are billed fixed-price or hourly, with a custom quote based on scope. According to our terms of service, most projects start with a 50% upfront payment, and the balance is due before final delivery. We accept UPI, bank transfer, Razorpay and PayPal, and clients abroad can also pay through Wise, with quotes and invoices in their own currency.
 
 **Where are you based?**
 
@@ -411,16 +414,21 @@ Web design and development
 # Website design and development in Kolkata
 
 Source: https://ndcompany.in/services/website-design-development
+Updated: 2026-12-05
 
 We design and build custom websites for businesses that need a site to bring in leads, sell products or explain what they do. Each project covers design, development, content placement, mobile testing and launch, with a 7-day support window after handover.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=website-design-development#contact)
 
 [See pricing](https://ndcompany.in/services/website-design-development#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Website Design & Development?
 
-Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.
+Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. Google uses the mobile version of a site for indexing and ranking, as the [Google Search Central mobile-first indexing guide](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) explains, and the [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) covers the page titles, headings and image alt text we handle during the build. Our [Gharonix case study](https://ndcompany.in/projects/gharonix) shows a web application we designed and built.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -590,7 +598,7 @@ The site goes live on your domain. For seven days after delivery we fix minor co
 
 **How much does a website cost in Kolkata?**
 
-It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. A 50% upfront payment starts the project and the balance is due before final delivery.
+It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to build a website?**
 
@@ -692,7 +700,7 @@ Public reviews from clients whose work with us included website design & develop
 
 Google review
 
-"they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+> "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
 
 Mumtaj Ahmad
 
@@ -700,7 +708,7 @@ Mumtaj Ahmad
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -753,16 +761,21 @@ Search engine optimization
 # SEO services in Kolkata for businesses in India and worldwide
 
 Source: https://ndcompany.in/services/seo-services
+Updated: 2026-12-05
 
 We are an SEO agency in Kolkata doing technical, on-page and off-page SEO for businesses that want more visitors from Google search rather than from paid ads alone. The work runs monthly: fixing crawl and speed problems, writing and improving pages for the searches your customers make, and reporting what changed.
+
+Updated 5 December 2026
 
 [Request an audit](https://ndcompany.in/?service=seo-services#contact)
 
 [See pricing](https://ndcompany.in/services/seo-services#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata SEO page](https://ndcompany.in/locations/india/west-bengal/kolkata/seo). Agency? See [white label SEO](https://ndcompany.in/white-label/seo).
+
 ## What are SEO Services?
 
-SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.
+SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The [Google Search Central guide to hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says no one can guarantee a number one ranking, which is why we report on what moved and promise no position. The [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) and the [Google Business Profile help page on local ranking](https://support.google.com/business/answer/7091?hl=en) cover the on-page and local listing work, and our post on [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) sets out what Google says and what we saw in our own first weeks.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -933,7 +946,7 @@ At the end of each month you get the work log, ranking and traffic data, and the
 
 **How much do SEO services cost per month?**
 
-Pricing depends on the size of the site, how competitive your market is, and how much content needs writing. After the audit we quote a fixed monthly fee, set in writing before any work starts. As with all our projects, a 50% upfront payment starts the engagement and billing is fixed-price or hourly.
+Pricing depends on the size of the site, how competitive your market is, and how much content needs writing. After the audit we quote a fixed monthly fee, set in writing before any work starts. Projects usually start with a 50% advance, as our terms of service set out, and a monthly service such as this one is billed for each month. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does SEO take to show results?**
 
@@ -1080,16 +1093,21 @@ Brand identity and collateral
 # Full company branding for new businesses and rebrands
 
 Source: https://ndcompany.in/services/full-branding-solutions
+Updated: 2026-12-05
 
 We build complete brand systems for businesses that are starting out or replacing an identity that no longer fits. One project delivers the logo, color and type system, brand guidelines and the first set of marketing materials, so everything you print or post looks like it came from the same company.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=full-branding-solutions#contact)
 
 [See pricing](https://ndcompany.in/services/full-branding-solutions#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What are Full Branding Solutions?
 
-Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.
+Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The [W3C contrast guidance in WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) asks for a contrast ratio of at least 4.5:1 for normal text, which applies to a brand palette used on stationery, social templates and the web alike. Registering the finished logo as a trademark is a separate step, and [WIPO](https://www.wipo.int/trademarks/en/) explains what a trademark is. For an example of the work, see [our case study of the Sea Seven Fish brand identity](https://ndcompany.in/projects/sea-seven-fish), with its seal, business cards and mockups.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -1255,7 +1273,7 @@ Final files are delivered in organized folders with the guidelines PDF. A 7-day 
 
 **How much does full branding cost?**
 
-It depends on how many pieces are in scope: a logo and guidelines alone costs less than a package with stationery, social templates, print collateral and packaging. Every project is quoted fixed-price or hourly after a discovery call, and the quote is agreed before work starts. A 50% upfront payment starts the project, with the balance due before final files are released.
+It depends on how many pieces are in scope: a logo and guidelines alone costs less than a package with stationery, social templates, print collateral and packaging. Every project is quoted fixed-price or hourly after a discovery call, and the quote is agreed before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final files are released. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does a branding project take?**
 
@@ -1331,7 +1349,7 @@ Public reviews from clients whose work with us included full branding solutions.
 
 Google review
 
-"Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
+> "Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
 
 Rajesh Ghosh
 
@@ -1364,16 +1382,21 @@ Built around your workflow
 # Custom software and web application development in Kolkata
 
 Source: https://ndcompany.in/services/software-development
+Updated: 2026-12-05
 
 We design and build custom software: web applications, CRM systems, customer portals and internal tools that fit the way your business already works. Scope, timeline and price are set in writing before development starts, and ownership of the deliverables named in your quote passes to you once the final invoice is paid.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=software-development#contact)
 
 [See pricing](https://ndcompany.in/services/software-development#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Software Development?
 
-Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is based in Barrackpore, Kolkata, and works remotely with businesses worldwide.
+Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is based in Barrackpore, Kolkata, and works remotely with businesses worldwide. The [OWASP Top 10](https://owasp.org/www-project-top-ten/) is a standard awareness document on the most critical security risks to web applications, and the [OWASP Application Security Verification Standard](https://asvs.owasp.org/) provides a basis for testing the technical security controls of a web application. For an example of the work, see [our case study of the Bangali Oikya Manch case management platform](https://ndcompany.in/projects/bangali-oikya-manch).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -1543,7 +1566,7 @@ A 7-day post-delivery support window covers minor corrections and technical issu
 
 **How much does custom software development cost?**
 
-Every project is quoted individually after a discovery call, either fixed-price or hourly, and the quote is confirmed in writing before work starts. A 50% upfront payment starts the project and the balance is due before final delivery. The tiers on this page are starting points, not fixed packages.
+Every project is quoted individually after a discovery call, either fixed-price or hourly, and the quote is confirmed in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. The tiers on this page are starting points, not fixed packages. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to build custom software?**
 
@@ -1655,7 +1678,7 @@ Public reviews from clients whose work with us included software development.
 
 Google review
 
-"they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+> "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
 
 Mumtaj Ahmad
 
@@ -1663,7 +1686,7 @@ Mumtaj Ahmad
 
 Google review
 
-"Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
+> "Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
 
 Bivu
 
@@ -1671,7 +1694,7 @@ Bivu
 
 Google review
 
-"Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
+> "Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
 
 Axn Sony
 
@@ -1679,7 +1702,7 @@ Axn Sony
 
 Google review
 
-"Really impressed how generously they made the full internal data management system. Great time to work with you guys"
+> "Really impressed how generously they made the full internal data management system. Great time to work with you guys"
 
 Bangali Oikya Manch
 
@@ -1732,16 +1755,21 @@ Android and iOS apps for clients worldwide
 # Mobile app development company in India
 
 Source: https://ndcompany.in/services/mobile-app-development
+Updated: 2026-12-05
 
 We build Android and iOS apps for businesses in the US, the UK, Europe, the UAE and India, working remotely from India. One codebase serves both stores, we submit the app to Google Play and the App Store in your own accounts, and you see working builds on your phone as we go. Scope, timeline and price are set in writing before work starts.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=mobile-app-development#contact)
 
 [See pricing](https://ndcompany.in/services/mobile-app-development#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Mobile App Development?
 
-Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development company in India, based in Barrackpore, Kolkata, and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is [CHERNOBYL](https://ndcompany.in/open-source/chernobyl), our founder's open-source Android app for approving AI coding agents, built with React Native and Expo.
+Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development company in India, based in Barrackpore, Kolkata, and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is [CHERNOBYL](https://ndcompany.in/open-source/chernobyl), our founder's open-source Android app for approving AI coding agents, built with React Native and Expo. Expo documents how [EAS Submit](https://docs.expo.dev/submit/introduction/) uploads a finished build to Google Play and App Store Connect. The stores set the rules for what they accept: see Apple's [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) and Google's [target API level requirements](https://developer.android.com/google/play/requirements/target-sdk). Our guide to [what Google Play and the App Store require from a business app](https://ndcompany.in/blogs/play-store-app-store-requirements) sets out the same checks.
 
 ## What changes for your business
 
@@ -1925,7 +1953,7 @@ The balance is due before final delivery. Bug fixes are free for the first month
 
 **How much does it cost to build a mobile app in India?**
 
-A Starter app is our smallest tier: Android and iOS from one codebase, up to 8 screens, login and a Firebase backend, with no admin panel. The pricing section on this page shows each tier's starting price. Every quote is set in writing before work starts, and most projects start with a 50% advance. The tiers on this page are starting points.
+A Starter app is our smallest tier: Android and iOS from one codebase, up to 8 screens, login and a Firebase backend, with no admin panel. The pricing section on this page shows each tier's starting price. Every quote is set in writing before work starts, and projects usually start with a 50% advance, as our terms of service set out. The tiers on this page are starting points. [See the terms of service](https://ndcompany.in/terms).
 
 **Do you build apps for clients in the US, UK and Europe?**
 
@@ -2070,16 +2098,21 @@ Complete visual identity
 # Brand identity design for startups and small businesses
 
 Source: https://ndcompany.in/services/brand-identity-design
+Updated: 2026-12-05
 
 We design the visual system your business is recognized by: logo, color palette, typography, and the rules for using them together on everything from a business card to a website. You receive editable vector files and a guidelines document, so any designer or printer can reproduce the identity correctly.
+
+Updated 5 December 2026
 
 [Start your brand](https://ndcompany.in/?service=brand-identity-design#contact)
 
 [See pricing](https://ndcompany.in/services/brand-identity-design#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Brand Identity Design?
 
-Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is based in Barrackpore, Kolkata, and works remotely with clients worldwide.
+Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is based in Barrackpore, Kolkata, and works remotely with clients worldwide. A trademark, as [WIPO](https://www.wipo.int/trademarks/en/) defines it, is a sign that distinguishes the goods or services of one business from those of others, and a logo can be one. The [W3C contrast guidance in WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) asks for a contrast ratio of at least 4.5:1 for normal text, a useful test for any color palette. For an example of the work, see [our case study of the Innovation Texture brand identity](https://ndcompany.in/projects/innovation-texture).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -2244,7 +2277,7 @@ Files and guidelines are delivered on final payment. A 7-day post-delivery suppo
 
 **How much does brand identity design cost?**
 
-We quote each identity project individually, fixed-price or hourly, based on how many logo variations, applications and guideline pages the scope needs. A 50% upfront payment begins the project and the balance is due before we release the final files. The tiers below are starting points, not fixed packages.
+We quote each identity project individually, fixed-price or hourly, based on how many logo variations, applications and guideline pages the scope needs. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before we release the final files. The tiers below are starting points, not fixed packages. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does a brand identity project take?**
 
@@ -2356,7 +2389,7 @@ Public reviews from clients whose work with us included brand identity design.
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -2409,16 +2442,21 @@ Online store development
 # Shopify and e-commerce website development in Kolkata, for sellers across India and worldwide
 
 Source: https://ndcompany.in/services/ecommerce-solutions
+Updated: 2026-12-05
 
 We build online stores that take orders, payments and shipping details without manual work: catalog, checkout, payment gateway and order management set up and tested before launch. The store runs on Shopify, WooCommerce or a custom build, chosen for your catalog size and how you fulfill orders.
+
+Updated 5 December 2026
 
 [Plan your store](https://ndcompany.in/?service=ecommerce-solutions#contact)
 
 [See pricing](https://ndcompany.in/services/ecommerce-solutions#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What are E-commerce Solutions?
 
-E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Razorpay or another Indian gateway), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is based in Barrackpore, Kolkata, and works remotely with sellers worldwide.
+E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Razorpay or another Indian gateway), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is based in Barrackpore, Kolkata, and works remotely with sellers worldwide. The Google Search Central page on [product structured data](https://developers.google.com/search/docs/appearance/structured-data/product) describes the markup behind the product schema we add, and each gateway is set up from the provider documentation, such as [Stripe payments](https://docs.stripe.com/payments) or [Razorpay payments](https://razorpay.com/docs/payments/). Our guide to a [free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders) shows how a small store can run.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -2586,7 +2624,7 @@ A 7-day post-delivery support window for corrections, then optional maintenance 
 
 **How much does an e-commerce website cost?**
 
-It depends on the platform, catalog size and integrations, so we quote each store after a discovery call, fixed-price or hourly, and confirm the quote in writing before work begins. A 50% upfront payment starts the project and the balance is due before launch. Platform subscriptions, domain, hosting and payment gateway fees are paid by you directly to those providers and are not part of our quote.
+It depends on the platform, catalog size and integrations, so we quote each store after a discovery call, fixed-price or hourly, and confirm the quote in writing before work begins. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before launch. Platform subscriptions, domain, hosting and payment gateway fees are paid by you directly to those providers and are not part of our quote. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to build an online store?**
 
@@ -2703,16 +2741,21 @@ Paid media and reporting
 # Digital marketing and performance marketing in Kolkata
 
 Source: https://ndcompany.in/services/digital-marketing
+Updated: 2026-12-05
 
 We plan and run paid campaigns on Google Ads and Meta, write and send email campaigns, and report every month on what the spend produced. The service is for businesses across India and worldwide that want one team handling ads, email, tracking and reporting instead of separate vendors.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=digital-marketing#contact)
 
 [See pricing](https://ndcompany.in/services/digital-marketing#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Digital Marketing & Performance Marketing?
 
-Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform.
+Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform. Google explains [conversion measurement in Google Ads](https://support.google.com/google-ads/answer/1722022?hl=en), and Meta documents the [Meta Pixel](https://developers.facebook.com/docs/meta-pixel) that records website actions for its ads. See our [marketing and design work for a Kolkata food venture](https://ndcompany.in/projects/wafflerys) for campaigns we have run.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -2873,7 +2916,7 @@ At the end of every month you receive the report and a short call to walk throug
 
 **How much does digital marketing cost?**
 
-We charge a monthly retainer for managing your campaigns, fixed in a written quote before work starts. Ad spend is separate: you pay Google or Meta directly from your own account, so you always see exactly what the platform charged. A 50% upfront payment begins the engagement and the balance is due as set out in the agreement. We accept UPI, bank transfer, Razorpay and PayPal.
+We charge a monthly retainer for managing your campaigns, fixed in a written quote before work starts. Ad spend is separate: you pay Google or Meta directly from your own account, so you always see exactly what the platform charged. Projects usually start with a 50% advance, as our terms of service set out, and a monthly service such as this one is billed for each month. We accept UPI, bank transfer, Razorpay and PayPal. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to see results from paid ads?**
 
@@ -2987,7 +3030,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -3040,16 +3083,21 @@ Planning and posting
 # Social media marketing, management and content creation in Kolkata
 
 Source: https://ndcompany.in/services/social-media-management
+Updated: 2026-12-05
 
 We plan your content calendar, design and write the posts, publish them on schedule and reply to comments and messages, so your pages stay active without you doing it at night. The service is for businesses across India and worldwide that want a consistent presence on Instagram, Facebook and LinkedIn.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=social-media-management#contact)
 
 [See pricing](https://ndcompany.in/services/social-media-management#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Social Media Management?
 
-Social Media Management at N&D Co. is a monthly service that plans, creates, publishes and monitors a business's social media content. It includes a content calendar, post copy and graphics, short video edits for reels, scheduled publishing, replies to comments and direct messages, and a monthly report on reach and engagement. It is for business owners and marketing teams that do not have time to run their own pages. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely.
+Social Media Management at N&D Co. is a monthly service that plans, creates, publishes and monitors a business's social media content. It includes a content calendar, post copy and graphics, short video edits for reels, scheduled publishing, replies to comments and direct messages, and a monthly report on reach and engagement. It is for business owners and marketing teams that do not have time to run their own pages. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Meta describes how to schedule posts and stories in [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite), and its [Instagram Platform insights documentation](https://developers.facebook.com/docs/instagram-platform/insights) lists the reach and engagement figures behind the monthly report. Our [Kebabiyana case study](https://ndcompany.in/projects/kebabiyana) covers the ads, design, reels and social media we ran for a restaurant.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -3208,7 +3256,7 @@ You receive the report, we discuss it on a short call, and the next calendar is 
 
 **How much does social media management cost per month?**
 
-We charge a fixed monthly retainer based on the number of platforms, how often you post and whether community management is included. The quote is confirmed in writing before we start, and a 50% upfront payment begins the engagement with the balance due as set out in the agreement. Any paid promotion of posts is billed by the platform to your own ad account, not through us.
+We charge a fixed monthly retainer based on the number of platforms, how often you post and whether community management is included. The quote is confirmed in writing before we start. Projects usually start with a 50% advance, as our terms of service set out, and a monthly service such as this one is billed for each month. Any paid promotion of posts is billed by the platform to your own ad account, not through us. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to grow followers on Instagram?**
 
@@ -3302,7 +3350,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -3345,16 +3393,21 @@ Filming and post-production
 # Video production & editing in Kolkata
 
 Source: https://ndcompany.in/services/video-production-editing
+Updated: 2026-12-05
 
 We produce corporate videos, product demos and promotional films, and edit footage you already have into reels, short ads and explainers, with motion graphics for titles and product callouts. Every project is quoted as a fixed price before a camera is switched on.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=video-production-editing#contact)
 
 [See pricing](https://ndcompany.in/services/video-production-editing#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Video Production & Editing?
 
-Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is based in Barrackpore, Kolkata, West Bengal; on-location filming covers India, and editing-only projects are handled remotely for clients worldwide.
+Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is based in Barrackpore, Kolkata, West Bengal; on-location filming covers India, and editing-only projects are handled remotely for clients worldwide. The [video guide in Google Search Central](https://developers.google.com/search/docs/appearance/video) explains the metadata and thumbnail a video needs to appear in Google Search video features. If a video has speech, [WCAG success criterion 1.2.2](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html) asks for captions on prerecorded audio. For an example of the work, see [our Kebabiyana project](https://ndcompany.in/projects/kebabiyana), which includes reel editing.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -3515,7 +3568,7 @@ Final exports in every agreed format once the balance is paid, with a 7-day wind
 
 **How much does video production cost?**
 
-Every project is quoted as a fixed price after the brief, based on shoot days, crew, locations, video length, motion graphics and the number of deliverables. A 50% upfront payment confirms the booking and the balance is due before the final files are released. Editing-only projects, where you supply the footage, cost less than a shoot.
+Every project is quoted as a fixed price after the brief, based on shoot days, crew, locations, video length, motion graphics and the number of deliverables. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before the final files are released. Editing-only projects, where you supply the footage, cost less than a shoot. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to produce a video?**
 
@@ -3634,16 +3687,21 @@ Print and digital design
 # Graphic design services and brochure design in Kolkata
 
 Source: https://ndcompany.in/services/graphic-design
+Updated: 2026-12-05
 
 We are a graphic design agency in Kolkata. We design the graphics a business puts in front of people every day: social media posts, posters, business cards, brochures, ad creatives and packaging. Every piece is built on your brand assets and delivered as print-ready and editable files you keep.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=graphic-design#contact)
 
 [See pricing](https://ndcompany.in/services/graphic-design#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Graphic Design?
 
-Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide.
+Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. Ad platforms publish their own size and file rules, such as the [Google Ads uploaded display ad specifications](https://support.google.com/google-ads/answer/1722096?hl=en) and the [Meta image ad guide](https://www.facebook.com/business/ads-guide/image), and we deliver ad creatives to them. Our [food social media posts and ad creatives](https://ndcompany.in/projects/food-poster-series) show a set of this work.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -3797,7 +3855,7 @@ After the balance is paid we deliver print-ready PDFs, web-ready PNG or JPG file
 
 **How much does graphic design cost?**
 
-We quote each project as a fixed price based on the number of pieces, their sizes and the revision rounds included. The price is agreed before work starts and does not move unless you add scope. Payment is 50% upfront, with the balance due before the final files are released.
+We quote each project as a fixed price based on the number of pieces, their sizes and the revision rounds included. The price is agreed before work starts and does not move unless you add scope. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before the final files are released. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does a graphic design project take?**
 
@@ -3911,7 +3969,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -3954,16 +4012,21 @@ Custom logo design
 # Logo design in Kolkata for new and growing businesses
 
 Source: https://ndcompany.in/services/logo-design
+Updated: 2026-12-05
 
 We design logos from scratch for businesses starting out or replacing a mark that no longer fits. You receive a primary logo, alternate lockups, a color palette and editable vector files, and the rights to the final design once the project is paid in full.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=logo-design#contact)
 
 [See pricing](https://ndcompany.in/services/logo-design#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Logo Design?
 
-Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide.
+Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. SVG, one of the vector formats we deliver, is specified by the W3C in the [SVG 2 specification](https://www.w3.org/TR/SVG2/). A logo can also be registered as a trademark, which [WIPO](https://www.wipo.int/trademarks/en/) defines as a sign that distinguishes the goods or services of one business from those of others. For an example of the work, see [our case study of the Sea Seven Fish logo and brand identity](https://ndcompany.in/projects/sea-seven-fish).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -4120,7 +4183,7 @@ After the balance is paid, you receive every lockup in AI, EPS, SVG, PDF and PNG
 
 **How much does a custom logo design cost?**
 
-Each logo project is quoted as a fixed price before we start. The price depends on the number of concept directions, revision rounds and extras such as a usage guide or a social profile kit. We take 50% upfront and the balance before the final files are released.
+Each logo project is quoted as a fixed price before we start. The price depends on the number of concept directions, revision rounds and extras such as a usage guide or a social profile kit. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before the final files are released. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to design a logo?**
 
@@ -4232,7 +4295,7 @@ Public reviews from clients whose work with us included logo design.
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -4285,16 +4348,21 @@ SEO and social content
 # SEO copywriting and content writing services for websites and social media
 
 Source: https://ndcompany.in/services/content-creation
+Updated: 2026-12-05
 
 We are a content marketing agency in Kolkata, India, writing for businesses in India and abroad. We write the blog posts, web pages, product descriptions and social captions your business needs each month, on a schedule agreed in advance. Every piece is researched, written to a keyword or campaign goal in US, UK or Indian English, edited and delivered ready to publish.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/?service=content-creation#contact)
 
 [See pricing](https://ndcompany.in/services/content-creation#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Content Creation?
 
-Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is based in Barrackpore, Kolkata, and works with clients worldwide.
+Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is based in Barrackpore, Kolkata, and works with clients worldwide. Google asks for [people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), and its guide to [writing meta descriptions](https://developers.google.com/search/docs/appearance/snippet) is the basis for the meta text we deliver with each piece. Our [Sokher Alankar case study](https://ndcompany.in/projects/sokher-alankar) includes the product copy and 25 journal posts we wrote for a jewellery maker.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -4497,7 +4565,7 @@ You send notes in the document and we revise within the agreed rounds. Final fil
 
 **How much does content creation cost per month?**
 
-We quote a fixed monthly fee based on the number and type of pieces in your calendar. It is agreed before work starts and stays the same unless you change the volume. Payment follows our standard terms: 50% upfront, with the balance before final delivery.
+We quote a fixed monthly fee based on the number and type of pieces in your calendar. It is agreed before work starts and stays the same unless you change the volume. Projects usually start with a 50% advance, as our terms of service set out, and a monthly service such as this one is billed for each month. [See the terms of service](https://ndcompany.in/terms).
 
 **How quickly can you deliver a blog post or a landing page?**
 
@@ -4652,8 +4720,11 @@ Outsourcing for US businesses and agencies
 # Outsource web development, design and marketing to India
 
 Source: https://ndcompany.in/locations/usa
+Updated: 2026-12-05
 
 We are a brand and growth agency in Kolkata, India, working with US businesses and agencies fully remotely: custom websites, e-commerce stores, brand identities, SEO and marketing. Prices are set in US dollars for the US market, every project is quoted in writing before work starts, and the work moves while your office sleeps.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -4661,7 +4732,7 @@ We are a brand and growth agency in Kolkata, India, working with US businesses a
 
 ## Working with us from the USA
 
-The timezone gap works in your favour. Our working day, Mon to Sat 9:00 AM to 6:00 PM IST, runs while the US is offline, so feedback you send at the end of your day reaches us at the start of ours, in time for your next morning. For calls, we keep part of our evening free during US morning hours.
+The timezone gap works in your favour. Our working day, Mon to Sat 9:00 AM to 6:00 PM IST, runs while the US is offline, so feedback you send at the end of your day reaches us at the start of ours, in time for your next morning. For calls, our founder takes US East Coast calls Monday to Friday, 6:30 to 8:30 PM IST, which is 8:00 to 10:00 AM in New York in winter and 9:00 to 11:00 AM in summer.
 
 ## How the remote work works
 
@@ -4671,7 +4742,7 @@ Feedback you send at the end of your day reaches us at the start of ours, so rev
 
 ### Calls in your morning
 
-We keep part of our evening in India free for calls during US morning hours, so standing calls are easy to schedule.
+Our founder takes US East Coast calls Monday to Friday, 6:30 to 8:30 PM IST: 8:00 to 10:00 AM in New York in winter, 9:00 to 11:00 AM in summer. You can pick a slot on our booking page.
 
 ### Priced and billed in US dollars
 
@@ -4702,6 +4773,14 @@ Audits, on-page work, content, local SEO and monthly reports under your agency's
 ### [White label web development](https://ndcompany.in/white-label/web-development)
 
 WordPress, Shopify, WooCommerce and custom sites built to your brief, unbranded.
+
+### [What we found checking US small business sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
+
+We ran an accessibility check on the homepages of 385 small business websites in Austin, Denver, Portland, Atlanta and Columbus on 6 November 2026: 335 of them (87%) failed at least one serious or critical rule at WCAG level A or AA. Automated checks find only part of the problems, so the real count is higher.
+
+### [Do US small business sites block AI crawlers?](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+
+In our study of 554 US small business websites, 3.5% of the ones that let Google in blocked an AI crawler, and 23.6% had an llms.txt file.
 
 ## What we can build for you
 
@@ -4799,29 +4878,202 @@ Yes. Agencies can resell any of our services under their own name: we sign the a
 
 **Can an SEO agency in India do SEO for a US business?**
 
-Yes. Google ranks pages for the searcher, wherever the people who worked on them sit. We run SEO for US businesses from Kolkata: an audit first, then keyword research, on-page fixes, content and a monthly report, month to month on a scope set in writing and billed in US dollars. We do not promise rankings, because Google controls them.
+Yes. Google ranks pages for the searcher, wherever the people who worked on them sit. We run SEO for US businesses from Kolkata: an audit first, then keyword research, on-page fixes, content and a monthly report, month to month on a scope set in writing and billed in US dollars. We do not promise rankings, because Google controls them. [Google's guide to multi-regional sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites).
 
 **What should we check before hiring an Indian SEO company?**
 
-Ask for the scope in writing: what gets done each month and what the report shows. Keep your Search Console, Analytics and website accounts in your own name and give the agency access, so you keep them if the work ends. Be wary of guaranteed rankings or a fixed number of links a month. And ask who does the work and when they are reachable in your hours.
+Ask for the scope in writing: what gets done each month and what the report shows. Keep your Search Console, Analytics and website accounts in your own name and give the agency access, so you keep them if the work ends. Be wary of guaranteed rankings or a fixed number of links a month. And ask who does the work and when they are reachable in your hours. [Google's tips for hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo).
 
 **How do we work across the time difference?**
 
-India is 9.5 to 13.5 hours ahead of the US depending on your coast. In practice that means we do the work while you are offline: briefs and feedback from your afternoon are handled during our next working day and are ready by your morning. For calls, we keep part of our evening free during your morning hours.
+India is 9.5 to 13.5 hours ahead of the US depending on your coast. In practice that means we do the work while you are offline: briefs and feedback from your afternoon are handled during our next working day and are ready by your morning. For calls, our founder takes East Coast calls Monday to Friday, 6:30 to 8:30 PM IST, which is 8:00 to 10:00 AM in New York in winter and 9:00 to 11:00 AM in summer. West Coast mornings fall outside those hours. [NIST's daylight saving time rules](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst).
 
 **How do we pay from the US?**
 
-In US dollars, by PayPal, through Wise or by bank transfer, whichever suits you. Half the quoted price is paid upfront to start the project, and the rest before final delivery.
+In US dollars, by PayPal, through Wise or by bank transfer, whichever suits you. Half the quoted price is paid upfront to start the project, as our terms of service set out, and the rest before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **Who owns the website or brand after the project?**
 
-You do. Once the final payment clears, ownership of the final deliverables named in your quote passes to you, with the rights agreed there in writing.
+You do. Once the final payment clears, ownership of the final deliverables named in your quote passes to you, with the rights agreed there in writing. [See the terms of service](https://ndcompany.in/terms).
 
 [Browse all questions, for every service](https://ndcompany.in/faq)
 
 ## We also work with businesses in
 
-[Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
+[UK](https://ndcompany.in/locations/uk) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
+
+[Every country we work with, and how remote projects run](https://ndcompany.in/locations)
+
+## Ready to start?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+Serving UK businesses from India
+
+# Web design, SEO and marketing for UK businesses, done remotely from India
+
+Source: https://ndcompany.in/locations/uk
+Updated: 2026-12-05
+
+We are a brand and growth agency based in Kolkata, India, taking on projects for businesses and agencies in the UK fully remotely: websites, online stores, brand identities, SEO and marketing. Every project starts with a written quote, and our office day is live every UK morning.
+
+Updated 5 December 2026
+
+[Get a quote](https://ndcompany.in/#contact)
+
+[See all services](https://ndcompany.in/services)
+
+## Working with us from the UK
+
+India is four and a half hours ahead of the UK in summer and five and a half in winter, so our office day, 9:00 AM to 6:00 PM IST, runs from 3:30 AM to 12:30 PM GMT in winter and from 4:30 AM to 1:30 PM BST in summer. A UK client gets the whole morning and the start of the afternoon live: calls, reviews and same-day feedback fit inside your working day, and what you send at the end of your day is read when our next day starts, before yours.
+
+## How the remote work works
+
+### Live hours every UK morning
+
+Our office day covers UK mornings and early afternoons, Monday to Saturday, so most questions get an answer the same day.
+
+### A written quote, with the price and currency stated
+
+Every project is quoted in writing, fixed-price or hourly, before work starts. Starting prices show in British pounds to visitors in the UK, and the written quote confirms the final price, its currency, any taxes and any payment charges. You can pay by PayPal, through Wise or by bank transfer.
+
+### You own the final work
+
+Once the final payment clears, ownership of the final deliverables named in your quote passes to you.
+
+## Ways to work with us from the UK
+
+### [Outsource a project](https://ndcompany.in/pricing)
+
+A website, online store, brand identity or SEO for your own business. Starting prices are on our pricing page, and your written quote confirms the final price.
+
+### [White label for agencies](https://ndcompany.in/white-label)
+
+Resell any of our services under your agency's name, with your NDA signed, nothing carrying our name and no contact with your client.
+
+### [SEO from India](https://ndcompany.in/services/seo-services)
+
+An audit first, then keyword research, on-page fixes, content and a monthly report, on a scope set in writing.
+
+### [Do UK small business sites block AI crawlers?](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+
+In our study of 551 UK small business websites, 3.1% of the ones that let Google in blocked an AI crawler, against 3.4% across all ten countries, and 23.6% had an llms.txt file.
+
+## What we can build for you
+
+Every service is delivered remotely to businesses in the United Kingdom.
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
+### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
+
+Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
+
+Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+### [Full Branding Solutions](https://ndcompany.in/services/full-branding-solutions)
+
+A whole brand in one project: logo, colors and type, guidelines, stationery, social templates, print and packaging.
+
+Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
+
+### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
+
+Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
+
+Learn more
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
+
+### [Software Development](https://ndcompany.in/services/software-development)
+
+Custom web applications, CRMs and internal tools for the way your business runs.
+
+Learn more
+
+## Who you will work with
+
+N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India. One team plans and delivers your branding, website, SEO and marketing, so the parts fit each other, and you get one quote for all of it, set in writing before work starts. Read more [about us](https://ndcompany.in/about).
+
+## Frequently asked questions
+
+**Do you work with businesses in the UK?**
+
+Yes. We take on projects for UK businesses and agencies fully remotely from Kolkata, India. Our office day covers UK mornings and early afternoons, so calls and same-day feedback fit inside your working day.
+
+**How does the time difference with the UK work?**
+
+India is 4.5 hours ahead of the UK in summer and 5.5 hours ahead in winter. Our office hours, Monday to Saturday, 9:00 AM to 6:00 PM IST, are 3:30 AM to 12:30 PM GMT in winter and 4:30 AM to 1:30 PM BST in summer, so you have live hours every morning. [When the UK clocks change, on GOV.UK](https://www.gov.uk/when-do-the-clocks-change).
+
+**How do we pay from the UK?**
+
+By PayPal, through Wise or by bank transfer. Each project is quoted in writing before work starts, the quote says the final price and its currency, a 50% upfront payment, as our terms of service set out, starts the project and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
+
+**What do your services cost for UK businesses?**
+
+Starting prices on our service pages show in British pounds to visitors in the UK: a logo from £39, a brand identity from £129, a website from £119, an online store from £189 and monthly SEO from £99. Your project is quoted in writing before work starts, and the written quote confirms the final price, its currency, any taxes and any payment charges. [See every starting price](https://ndcompany.in/pricing).
+
+**Do you work with UK agencies white label?**
+
+Yes. Agencies can resell any of our services under their own name: we sign the agency's NDA, deliver unbranded files and reports, and never contact its client. Agency prices are on our white label page.
+
+**Can an SEO agency in India do SEO for a UK business?**
+
+Yes. Google ranks pages for the searcher, wherever the people who worked on them sit. We run SEO from Kolkata: an audit first, then keyword research, on-page fixes, content and a monthly report. We do not promise rankings, because Google controls them. [Google's tips for hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo).
+
+[Browse all questions, for every service](https://ndcompany.in/faq)
+
+## We also work with businesses in
+
+[USA](https://ndcompany.in/locations/usa) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
 
@@ -4838,8 +5090,11 @@ Serving the Netherlands from Kolkata
 # Web design and digital marketing for businesses in the Netherlands
 
 Source: https://ndcompany.in/locations/netherlands
+Updated: 2026-12-05
 
 We are a brand and growth agency based in Kolkata, India, working with businesses in the Netherlands fully remotely. Websites, webshops, brand identities, SEO and marketing, in English, with a written quote before any work starts.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5001,7 +5256,7 @@ India is 3.5 to 4.5 hours ahead depending on the season. Our office hours, Mon t
 
 **How do we pay from the Netherlands?**
 
-Our quotes and invoices are in euros, and you can pay by PayPal, through Wise or by bank transfer. The project starts on a 50% upfront payment; the balance is due before final delivery.
+Our quotes and invoices are in euros, and you can pay by PayPal, through Wise or by bank transfer. The project starts on a 50% upfront payment, as our terms of service set out; the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **Do you build webshops?**
 
@@ -5011,7 +5266,7 @@ Yes. E-commerce development is one of our core services: product catalog, cart, 
 
 ## We also work with businesses in
 
-[USA](https://ndcompany.in/locations/usa) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
+[USA](https://ndcompany.in/locations/usa) · [UK](https://ndcompany.in/locations/uk) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
 
@@ -5028,8 +5283,11 @@ Serving Dubai and the UAE from Kolkata
 # Web design and digital marketing for businesses in Dubai and the UAE
 
 Source: https://ndcompany.in/locations/uae
+Updated: 2026-12-05
 
 We are a brand and growth agency based in Kolkata, India, taking on projects for businesses in Dubai and across the UAE, fully remotely. Websites in Arabic and English, online stores, brand identities, SEO and marketing, with a written quote before any work starts.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5056,6 +5314,20 @@ Every project is quoted in writing, fixed-price or hourly, before work starts. Q
 ### From online store to brand system
 
 E-commerce builds, business websites, brand identities, SEO and marketing from one remote team.
+
+## What we have published for the UAE
+
+### [Arabic websites in Dubai](https://ndcompany.in/blogs/bilingual-websites-dubai)
+
+We read the websites of 40 Dubai agencies on 5 November 2026: 20 of the 37 we could read say they build Arabic sites, and only 7 have an Arabic version of their own.
+
+### [Online store payments in the UAE](https://ndcompany.in/blogs/uae-online-store-payments)
+
+The payment gateways and the trade licence questions a UAE online store has to answer before it can take cards.
+
+### [Do UAE small business sites block AI crawlers?](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+
+In our study of 219 UAE small business websites, 4.2% of the ones that let Google in blocked an AI crawler, against 3.4% across all ten countries, and 25.1% had an llms.txt file.
 
 ## What we can build for you
 
@@ -5145,11 +5417,11 @@ Yes. We take on projects for businesses in Dubai and across the UAE, fully remot
 
 **Do you build Arabic websites?**
 
-Yes. We build bilingual Arabic and English websites. The Arabic pages read right to left in an Arabic font, a language switch moves between the two, and each language has its own address, marked up so Google shows each searcher the version in their language.
+Yes. We build bilingual Arabic and English websites. The Arabic pages read right to left in an Arabic font, a language switch moves between the two, and each language has its own address, marked up so Google shows each searcher the version in their language. [The W3C on right-to-left text in HTML](https://www.w3.org/International/questions/qa-html-dir).
 
 **How do we pay from the UAE?**
 
-Our quotes and invoices are in dirhams or US dollars, whichever you prefer. You can pay by bank transfer or PayPal, or through Wise if you use it. The project starts on a 50% upfront payment, and the balance is due before final delivery.
+Our quotes and invoices are in dirhams or US dollars, whichever you prefer. You can pay by bank transfer or PayPal, or through Wise if you use it. The project starts on a 50% upfront payment, as our terms of service set out, and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **What do your services cost in the UAE?**
 
@@ -5163,7 +5435,7 @@ Among Dubai agencies that publish prices, the cheapest website package had a med
 
 ## We also work with businesses in
 
-[USA](https://ndcompany.in/locations/usa) · [Netherlands](https://ndcompany.in/locations/netherlands) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
+[USA](https://ndcompany.in/locations/usa) · [UK](https://ndcompany.in/locations/uk) · [Netherlands](https://ndcompany.in/locations/netherlands) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
 
@@ -5180,8 +5452,11 @@ Serving Bangladesh from Kolkata
 # Web design and digital marketing for businesses in Bangladesh
 
 Source: https://ndcompany.in/locations/bangladesh
+Updated: 2026-12-05
 
 We are a brand and growth agency in Kolkata, West Bengal, half an hour behind Dhaka and a shared language away. We design brand identities, build websites and e-commerce stores, and run SEO and marketing for businesses in Bangladesh, fully remotely.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5297,7 +5572,7 @@ Yes. We work with businesses in Bangladesh fully remotely from Kolkata, in Benga
 
 **How do we pay from Bangladesh?**
 
-By international bank transfer from your bank in Bangladesh. We quote and invoice in Bangladeshi taka, the quote is set in writing before work starts, and a 50% upfront payment starts the project, with the balance due before final delivery.
+By international bank transfer from your bank in Bangladesh. We quote and invoice in Bangladeshi taka, the quote is set in writing before work starts, and a 50% upfront payment, as our terms of service set out, starts the project, with the balance due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **Do you work in Bengali?**
 
@@ -5311,7 +5586,7 @@ Everything runs remotely over calls and email. Our hours are Mon to Sat, 9:00 AM
 
 ## We also work with businesses in
 
-[USA](https://ndcompany.in/locations/usa) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [India](https://ndcompany.in/locations/india)
+[USA](https://ndcompany.in/locations/usa) · [UK](https://ndcompany.in/locations/uk) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [India](https://ndcompany.in/locations/india)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
 
@@ -5328,8 +5603,11 @@ From Kolkata, across India
 # A brand and growth agency serving businesses across India
 
 Source: https://ndcompany.in/locations/india
+Updated: 2026-12-05
 
 We are based in Barrackpore, Kolkata, and work with businesses all over India remotely: brand identities, websites, e-commerce stores, custom software, SEO and marketing. Every project starts with a written quote and ends with you owning the final deliverables.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5370,6 +5648,10 @@ A logo and brand identity for a wall texture maker in Gujarat: a rising sun that
 ### Kebabiyana
 
 "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+
+### [West Bengal and Kolkata](https://ndcompany.in/locations/india/west-bengal)
+
+Our home state: the state page, the Kolkata page and a Kolkata SEO page, with what Kolkata agencies charge and what Kolkata websites are missing, from our own checks.
 
 ### A real estate business
 
@@ -5467,7 +5749,7 @@ No. We are based in Barrackpore, Kolkata, and most of our work is delivered remo
 
 **How do payments work within India?**
 
-UPI, bank transfer or Razorpay, whichever suits you. Every project is quoted fixed-price or hourly in writing before work starts; a 50% upfront payment starts the project and the balance is due before final delivery.
+UPI, bank transfer or Razorpay, whichever suits you. Every project is quoted fixed-price or hourly in writing before work starts; a 50% upfront payment, as our terms of service set out, starts the project and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **Can we meet in person?**
 
@@ -5477,9 +5759,373 @@ We work remotely over calls and email during our office hours, Mon to Sat, 9:00 
 
 ## We also work with businesses in
 
-[USA](https://ndcompany.in/locations/usa) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh)
+[USA](https://ndcompany.in/locations/usa) · [UK](https://ndcompany.in/locations/uk) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
+
+## Ready to start?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+From Barrackpore, across West Bengal
+
+# Web design and digital marketing for businesses in West Bengal
+
+Source: https://ndcompany.in/locations/india/west-bengal
+Updated: 2026-12-04
+
+We are a brand and growth agency based in Barrackpore, in the Kolkata area of West Bengal. We design brands, build websites and run SEO and marketing for businesses across the state, in Bengali or English, and every project starts with a written quote.
+
+Updated 5 December 2026
+
+[Get a quote](https://ndcompany.in/#contact)
+
+[See all services](https://ndcompany.in/services)
+
+## West Bengal in numbers
+
+West Bengal has 5,310,326 enterprises registered on the Udyam Registration Portal and the Udyam Assist Platform, the fourth most of any state, out of 78,302,882 in India. The count runs from 1 July 2020 to 28 February 2026 and comes from a [Press Information Bureau release of 30 March 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246892&reg=3&lang=1).
+
+- **Udyam and Udyam Assist registrations in West Bengal, to 28 February 2026:** 5.31 million
+- **place among Indian states by those registrations:** 4th
+- **of 901 Kolkata businesses on Google Maps list no website:** 52%
+
+A registration is not a website. When we checked 901 businesses listed on Google Maps in Kolkata on 30 October 2026, 471 of them (52%) listed no website, and the sites that worked had a median mobile speed score of 61. The results, by kind of business, are in [our Kolkata website study](https://ndcompany.in/blogs/kolkata-small-business-websites).
+
+## Work we have done in West Bengal
+
+- [Style & Co.](https://ndcompany.in/projects/style-and-co): a logo for a unisex hair salon in Salt Lake, Kolkata.
+- [Dream Bar](https://ndcompany.in/projects/dream-bar): an offer creative for a bar and restaurant in Barrackpore, for its Pio Bhai weekend promotion.
+- [Wafflery's](https://ndcompany.in/projects/wafflerys): marketing and graphic design for a growing food venture in Kolkata.
+- [Sunfresso](https://ndcompany.in/projects/sunfresso): a logo for a coffee shop in Kolkata.
+- [Bangali Oikya Manch](https://ndcompany.in/projects/bangali-oikya-manch): an applicant portal and case management system for a community service organisation in Madhyamgram.
+- [Sokher Alankar](https://ndcompany.in/projects/sokher-alankar): a brand identity and a free online store for a maker of handmade Bengali jewellery.
+
+## How a project runs for a West Bengal business
+
+- Language: we are a Bengali-speaking team based in West Bengal, so briefs, calls and feedback can happen in Bengali or English.
+- Quote: every project is quoted in writing, fixed-price or hourly, before work starts.
+- Payment: UPI, bank transfer or Razorpay. A 50% upfront payment, as our [terms of service](https://ndcompany.in/terms) set out, starts the project and the balance is due before final delivery.
+- Hours: Monday to Saturday, 9:00 AM to 6:00 PM IST, so calls and reviews fit inside your business day.
+- Ownership: once the final payment clears, ownership of the final deliverables named in your quote passes to you.
+
+Our home city has two pages of its own: the [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata) and a page on [SEO in Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata/seo), with what Kolkata agencies charge and what Kolkata websites are missing.
+
+## What we can build for you
+
+Every service is delivered remotely to businesses across West Bengal.
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
+### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
+
+Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
+
+Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![Canva logo](https://ndcompany.in/assets/brands/canva.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+### [Full Branding Solutions](https://ndcompany.in/services/full-branding-solutions)
+
+A whole brand in one project: logo, colors and type, guidelines, stationery, social templates, print and packaging.
+
+Learn more
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
+
+### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
+
+Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
+
+Learn more
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
+
+### [Software Development](https://ndcompany.in/services/software-development)
+
+Custom web applications, CRMs and internal tools for the way your business runs.
+
+Learn more
+
+## Frequently asked questions
+
+**Do you work with businesses across West Bengal?**
+
+Yes. We are based in Barrackpore, Kolkata, and deliver branding, websites, e-commerce, custom software, SEO and marketing remotely to businesses anywhere in the state, over calls and email.
+
+**Do you work in Bengali?**
+
+Yes. Briefs, calls and feedback can happen in Bengali or English, whichever you prefer.
+
+**How do payments work in West Bengal?**
+
+UPI, bank transfer or Razorpay, whichever suits you. A 50% upfront payment, as our terms of service set out, starts the project and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
+
+**How many businesses in West Bengal are registered as MSMEs?**
+
+The Press Information Bureau reported 5,310,326 enterprises in West Bengal registered on the Udyam Registration Portal and the Udyam Assist Platform from 1 July 2020 to 28 February 2026, the fourth most of any state.
+
+[Browse all questions, for every service](https://ndcompany.in/faq)
+
+## Around this page
+
+[India](https://ndcompany.in/locations/india) · [Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata) · [Every country we work with](https://ndcompany.in/locations)
+
+## Ready to start?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+Based in Barrackpore, Kolkata
+
+# Web design, SEO and digital marketing agency in Kolkata
+
+Source: https://ndcompany.in/locations/india/west-bengal/kolkata
+Updated: 2026-12-04
+
+We are a brand and growth agency in Barrackpore, Kolkata. We build websites and online stores, run SEO and ads, design logos and brands, make apps and software, and film and edit video, for Kolkata businesses and for clients abroad. Below is what we found checking Kolkata websites and agency prices.
+
+Updated 5 December 2026
+
+[Get a quote](https://ndcompany.in/#contact)
+
+[See all services](https://ndcompany.in/services)
+
+## What we found checking Kolkata websites
+
+On 30 October 2026 we took 901 businesses listed on Google Maps in Kolkata across 14 kinds of business, from restaurants and clinics to chartered accountants. 471 of them (52%) listed no website. Clinics (89%), boutiques (73%) and schools (71%) were the least likely to have one. Of the sites that worked, only 30% marked themselves up as a local business for Google, and the median mobile speed score was 61, with 13% scoring 90 or more. The full results are in [our Kolkata website study](https://ndcompany.in/blogs/kolkata-small-business-websites).
+
+If your Kolkata business has no website, or has one that does not load on a phone, a working site that says what you do and where already puts you ahead of half the businesses we looked at.
+
+## What Kolkata agencies publish as prices
+
+**Prices Kolkata agencies publish, 4 December 2026: the lowest package each agency lists, in rupees**
+
+| What | Agencies listing a price | Lowest | Median | Highest |
+| --- | --- | --- | --- | --- |
+| Website, one time | 11 | ₹2,599 | ₹7,990 | ₹25,000 |
+| Online store, one time | 10 | ₹10,000 | ₹16,999 | ₹50,000 |
+| SEO, per month | 11 | ₹399 | ₹6,999 | ₹25,000 |
+
+On 4 December 2026 we searched for web design, web development, SEO and digital marketing agencies in Kolkata, took the agency websites each search returned in order (skipping directories, lists and marketplaces, and agencies that do not say they are based in Kolkata) and read every price from the agency's own pages. That gave 42 agencies. We could read 39 of them, and 20 of those 39 published any price at all. A price on a page is not always what a client pays, and 11 agencies per row is a small sample, so read the medians as a rough guide.
+
+Our own starting prices are on the [website design](https://ndcompany.in/services/website-design-development#pricing), [e-commerce](https://ndcompany.in/services/ecommerce-solutions#pricing) and [SEO](https://ndcompany.in/services/seo-services#pricing) pages, in your currency, and your written quote confirms the final price before work starts.
+
+## What we do for Kolkata businesses
+
+### Website design and development in Kolkata
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch, and online stores on Shopify, WooCommerce or a custom build. See [website design and development](https://ndcompany.in/services/website-design-development) and [e-commerce solutions](https://ndcompany.in/services/ecommerce-solutions).
+
+### SEO in Kolkata
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month. Our [Kolkata SEO page](https://ndcompany.in/locations/india/west-bengal/kolkata/seo) has the price check and what the monthly work covers; the service itself is on the [SEO services](https://ndcompany.in/services/seo-services) page.
+
+### Digital marketing and social media in Kolkata
+
+Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results, and a monthly content calendar, designed posts, captions and replies for social media. See [digital marketing](https://ndcompany.in/services/digital-marketing) and [social media management](https://ndcompany.in/services/social-media-management).
+
+### App and software development in Kolkata
+
+Android and iOS apps built once and published on both stores, and custom web applications, CRMs and internal tools. See [mobile app development](https://ndcompany.in/services/mobile-app-development) and [software development](https://ndcompany.in/services/software-development).
+
+### Logo, brand identity and brochure design in Kolkata
+
+Logo concepts delivered as vector files with the colours and typefaces to use them, a full brand identity with a guidelines document, and brochures, posters, stationery and packaging, print-ready. See [logo design](https://ndcompany.in/services/logo-design), [brand identity design](https://ndcompany.in/services/brand-identity-design), [full branding](https://ndcompany.in/services/full-branding-solutions) and [graphic design](https://ndcompany.in/services/graphic-design).
+
+### Video production in Kolkata
+
+Filming happens in and around Kolkata: promotional, product and corporate videos and reels shot for you. We also edit footage you already have and make motion graphics and animation. See [video production and editing](https://ndcompany.in/services/video-production-editing).
+
+## Kolkata work we can show
+
+- [Style & Co.](https://ndcompany.in/projects/style-and-co): a logo for a unisex hair salon in Salt Lake, Kolkata.
+- [Dream Bar](https://ndcompany.in/projects/dream-bar): an offer creative for a bar and restaurant in Barrackpore, for its Pio Bhai weekend promotion.
+- [Wafflery's](https://ndcompany.in/projects/wafflerys): marketing and graphic design for a growing food venture in Kolkata.
+- [Sunfresso](https://ndcompany.in/projects/sunfresso): a logo for a coffee shop in Kolkata.
+
+## How to choose an agency in Kolkata
+
+- Ask for the scope in writing: what gets done each month or in the project, and what the report or handover shows. [Google guide to hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) lists the same questions to ask.
+- Keep your domain, Search Console, Analytics and website accounts in your own name, and give the agency access, so you keep them if the work ends.
+- Be wary of a guaranteed ranking or a fixed number of links a month. Google controls rankings, and its [own guide](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says no one can guarantee the top spot.
+- Ask who does the work and when they can be reached.
+
+Our [guide to choosing an SEO agency in India](https://ndcompany.in/blogs/choose-seo-agency-india) goes through each point.
+
+## Payment, hours and where we are
+
+We are in Barrackpore, Kolkata, and work Monday to Saturday, 9:00 AM to 6:00 PM IST. Within India you pay by UPI, bank transfer or Razorpay: a 50% upfront payment, as our [terms of service](https://ndcompany.in/terms) set out, starts the project and the balance is due before final delivery. Calls and reviews happen online, in Bengali or English. Our [West Bengal page](https://ndcompany.in/locations/india/west-bengal) covers the rest of the state.
+
+## Frequently asked questions
+
+**Where are you based in Kolkata?**
+
+In Barrackpore, in the Kolkata area. We work with businesses across Kolkata and the rest of West Bengal over calls and email, and with clients abroad.
+
+**How much does a website cost in Kolkata?**
+
+Among the 11 Kolkata agencies that listed a website price when we checked on 4 December 2026, the lowest package each listed ran from ₹2,599 to ₹25,000, with a median of ₹7,990. Our own starting prices are on the website design page in your currency, and the written quote confirms the final price before work starts.
+
+**Do you film videos in Kolkata?**
+
+Yes. We film in and around Kolkata, and we also edit footage you already have and make motion graphics and animation.
+
+**Do you only work with Kolkata businesses?**
+
+No. Most of our work is delivered remotely, so we work with businesses across India and with clients abroad. Calls, reviews and delivery all happen online.
+
+**Can I pay by UPI?**
+
+Yes. Within India you can pay by UPI, bank transfer or Razorpay, whichever suits you.
+
+[Browse all questions, for every service](https://ndcompany.in/faq)
+
+## Around this page
+
+[West Bengal](https://ndcompany.in/locations/india/west-bengal) · [SEO in Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata/seo) · [Every country we work with](https://ndcompany.in/locations)
+
+## Ready to start?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+SEO from Barrackpore, Kolkata
+
+# SEO company in Kolkata
+
+Source: https://ndcompany.in/locations/india/west-bengal/kolkata/seo
+Updated: 2026-12-04
+
+We are an SEO company in Barrackpore, Kolkata. Here is what Kolkata SEO agencies publish as monthly prices, what we found missing on Kolkata business websites, and what our own monthly SEO work covers.
+
+Updated 5 December 2026
+
+[Get a quote](https://ndcompany.in/#contact)
+
+[See all services](https://ndcompany.in/services)
+
+## What SEO costs in Kolkata
+
+On 4 December 2026 we read the prices published by Kolkata agencies on their own websites. 11 of them list a monthly SEO price. Taking the lowest monthly package each one shows, the median is ₹6,999 a month, the cheapest is ₹399 and the highest is ₹25,000.
+
+**Lowest monthly SEO package listed by each of 11 Kolkata agencies, 4 December 2026, in rupees**
+
+| Lowest monthly package | Agencies |
+| --- | --- |
+| Under ₹5,000 | 2 |
+| ₹5,000 to ₹7,999 | 5 |
+| ₹8,000 to ₹14,999 | 2 |
+| ₹15,000 and over | 2 |
+
+The entry packages that list their scope name 5 to 10 keywords and 5 to 10 pages to optimise, so a low monthly price buys a small job. The ₹399 figure is a subscription for technical checks, not an SEO retainer, and no other agency came near it.
+
+On 4 December 2026 we searched for web design, web development, SEO and digital marketing agencies in Kolkata, took the agency websites each search returned in order (skipping directories, lists and marketplaces, and agencies that do not say they are based in Kolkata) and read every price from the agency's own pages. That gave 42 agencies. We could read 39 of them, and 20 of those 39 published any price at all. A price on a page is not always what a client pays, and 11 agencies per row is a small sample, so read the medians as a rough guide.
+
+## What Kolkata business websites are missing
+
+In [our Kolkata website study](https://ndcompany.in/blogs/kolkata-small-business-websites) (901 Kolkata businesses on Google Maps, checked on 30 October 2026), 52% listed no website at all. Of the sites that worked, 32% had no meta description, only 30% were marked up as a local business for Google, and the median mobile speed score was 61, with only 13% at 90 or more.
+
+Those are the first things a [technical SEO audit](https://ndcompany.in/services/seo-services) looks at, and most are quick fixes. A business with no site has to build one before SEO has anything to work on.
+
+## What our monthly SEO covers
+
+- A technical SEO audit: crawl errors, broken links, redirect chains, slow templates and missing metadata, as a prioritised fix list.
+- Keyword research: the phrases your customers search, grouped by intent and mapped to pages.
+- On-page optimisation: titles, descriptions, headings, internal links, image text and schema markup, page by page, as set out in the [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide).
+- Content updates: new pages or rewritten sections for searches you do not yet rank for.
+- Local SEO: [Google Business Profile](https://support.google.com/business/answer/7091?hl=en) setup or cleanup and consistent name, address and phone details across directories.
+- Link building: outreach for relevant links and fixing or reclaiming links you already earned.
+- Analytics and Search Console connected and checked, and a monthly report with the work done, ranking and traffic movement and the plan for the next month.
+
+The monthly fee is fixed in writing after the audit and before work starts. Starting prices, in your currency, are on the [SEO services page](https://ndcompany.in/services/seo-services#pricing). If you are an agency and want this work under your own name, see [white label SEO](https://ndcompany.in/white-label/seo).
+
+## How to choose a Kolkata SEO company
+
+- Ask what gets done each month and what the monthly report shows, in writing.
+- Keep Search Console, Analytics and your website accounts in your own name, with the agency given access.
+- Be wary of guaranteed rankings or a fixed number of links a month.
+- Ask who does the work and when they are reachable.
+
+Our [guide to choosing an SEO agency in India](https://ndcompany.in/blogs/choose-seo-agency-india) and our post on a [local SEO audit](https://ndcompany.in/blogs/local-seo-audit) go into more detail. For the wider picture, see our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
+## Frequently asked questions
+
+**How much does SEO cost in Kolkata?**
+
+Among the 11 Kolkata agencies that listed a monthly SEO price when we checked on 4 December 2026, the lowest package each listed had a median of ₹6,999 a month, from ₹399 to ₹25,000. Our own starting prices are on the SEO services page in your currency, and the monthly fee is fixed in writing after the audit.
+
+**Do you do local SEO in Kolkata?**
+
+Yes. Local SEO covers Google Business Profile setup or cleanup, consistent name, address and phone details across directories, and location pages where they make sense.
+
+**Can you guarantee first-page rankings in Kolkata?**
+
+No. Google controls rankings, and an agency that guarantees a position is promising something it cannot deliver. We report each month on the work done and how rankings and traffic moved.
+
+**Do you only do SEO for Kolkata businesses?**
+
+No. We also run SEO for businesses elsewhere in India and abroad, remotely. Google ranks pages for the searcher, wherever the people who worked on them sit.
+
+**Where is your SEO team?**
+
+In Barrackpore, in the Kolkata area. Calls and reviews happen online during our hours, Monday to Saturday, 9:00 AM to 6:00 PM IST.
+
+[Browse all questions, for every service](https://ndcompany.in/faq)
+
+## Around this page
+
+[Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata) · [Every country we work with](https://ndcompany.in/locations)
 
 ## Ready to start?
 
@@ -5494,8 +6140,11 @@ Our stack
 # The tools and software we use
 
 Source: https://ndcompany.in/tools-we-use
+Updated: 2026-11-24
 
-This is what we work with every day, what each tool does in our process and which of our services it supports. Good tooling is a large part of how a small team handles branding, builds and marketing for clients in several countries.
+N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India. This is what we work with every day, what each tool does in our process and which of our services it supports. Good tooling is a large part of how a small team handles branding, builds and marketing for clients in several countries.
+
+Updated 24 November 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5784,8 +6433,11 @@ Send a few lines about your business and we will reply with questions or a quote
 # Book a free 15-minute call
 
 Source: https://ndcompany.in/book-a-call
+Updated: 2026-12-05
 
 Pick a time that suits you. The times are shown in your own time zone.
+
+Updated 5 December 2026
 
 N&D Co. Brand and growth agency
 
@@ -5821,8 +6473,11 @@ Email us at [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 0
 # About N&D Co.
 
 Source: https://ndcompany.in/about
+Updated: 2026-12-05
 
 A brand and growth agency working with businesses worldwide, from Barrackpore, Kolkata, West Bengal, India.
+
+Updated 5 December 2026
 
 ## Who we are
 
@@ -5837,7 +6492,7 @@ N&D Co. is a brand and growth agency in Barrackpore, Kolkata. We design brand id
 ## How a project runs
 
 1. A call about what you need, then a written quote with the scope, the price, its currency and the timeline.
-2. A 50% payment starts the work. You review designs and a staging version as we go, on your phone and your computer.
+2. A 50% payment, as our [terms of service](https://ndcompany.in/terms) set out, starts the work. You review designs and a staging version as we go, on your phone and your computer.
 3. The balance is due before final delivery. Ownership of the final deliverables named in your quote passes to you once it is paid, as our [terms](https://ndcompany.in/terms) say.
 
 Clients abroad are quoted and invoiced in their own currency and pay by PayPal, through Wise or by bank transfer, depending on the country. Our office day, 9:00 AM to 6:00 PM IST, overlaps with the working day in the UAE and Europe, and we keep part of our evening for calls in US mornings. We do not promise rankings, traffic or sales, because no one can; we promise the work in your quote and a report on what it did.
@@ -5902,8 +6557,11 @@ Pricing
 # Prices for websites, SEO, branding and marketing
 
 Source: https://ndcompany.in/pricing
+Updated: 2026-12-05
 
-Starting prices for every service we offer, in Indian rupees for clients in India, UAE dirhams for clients in the UAE and US dollars everywhere else. Each one links to its service page with the full list of what is included, and your final price is set in a written quote before work starts.
+N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India. Starting prices for every service we offer are listed below, in Indian rupees for clients in India, UAE dirhams for clients in the UAE, British pounds for clients in the UK and US dollars everywhere else. Each one links to its service page with the full list of what is included, and your final price is set in a written quote before work starts.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5919,7 +6577,7 @@ Your quote names the deliverables, the price and its currency. One-off projects 
 
 ### Half up front for most projects
 
-Most projects start with a 50% advance, and the balance is due before final delivery.
+According to our terms of service, most projects start with a 50% advance, and the balance is due before final delivery.
 
 ### No GST added
 
@@ -6148,8 +6806,11 @@ For restaurants, cafes, bars and cloud kitchens
 # Restaurant marketing and branding agency
 
 Source: https://ndcompany.in/restaurant-marketing
+Updated: 2026-12-05
 
 We design logos and brand identities, run social media and ads, and make offer creatives, menus and websites for food businesses: restaurants, cafes, bars, cloud kitchens and food brands, from Kolkata to Jaipur and Bhopal.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -6285,7 +6946,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -6295,7 +6956,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -6357,8 +7018,11 @@ For Shopify store owners
 # Shopify marketing agency in India: SEO, ads and store builds
 
 Source: https://ndcompany.in/shopify-marketing
+Updated: 2026-12-05
 
 We run SEO and Google and Meta ads for Shopify stores, and build or rebuild the store when it needs it. We work remotely from Kolkata with sellers in India and abroad, in English, with a written quote before anything starts.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -6402,7 +7066,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -6462,8 +7126,11 @@ Website laten maken
 # Website laten maken: maatwerk met heldere startprijzen
 
 Source: https://ndcompany.in/nl/website-laten-maken
+Updated: 2026-12-05
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We ontwerpen en bouwen maatwerkwebsites voor bedrijven in Nederland, volledig op afstand: van een landingspagina vanaf € 349 tot een webapplicatie op maat.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -6653,8 +7320,11 @@ Webshop laten maken
 # Webshop laten maken in Shopify of WooCommerce
 
 Source: https://ndcompany.in/nl/webshop-laten-maken
+Updated: 2026-12-05
 
 Wij bouwen webshops voor ondernemers in Nederland, volledig op afstand vanuit Kolkata, India: in Shopify of WooCommerce, of helemaal op maat. Je krijgt een schriftelijke offerte voordat we beginnen.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -6809,8 +7479,11 @@ Logo laten ontwerpen
 # Professioneel logo laten ontwerpen, met alle bestanden die je nodig hebt
 
 Source: https://ndcompany.in/nl/logo-laten-ontwerpen
+Updated: 2026-12-05
 
 Wij ontwerpen professionele logo's voor ondernemers in Nederland, op afstand vanuit Kolkata, India. Je krijgt vectorbestanden voor drukwerk en digitaal gebruik, en zodra je volledig hebt betaald, is het logo van jou.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -6982,8 +7655,11 @@ Huisstijl laten maken
 # Huisstijl laten maken: logo, kleuren, lettertypen en regels
 
 Source: https://ndcompany.in/nl/huisstijl-laten-maken
+Updated: 2026-12-05
 
 Wij ontwerpen huisstijlen voor ondernemers in Nederland, op afstand vanuit Kolkata, India: een logo met kleuren, lettertypen en een huisstijlhandboek dat je team en je leveranciers kunnen volgen.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7148,8 +7824,11 @@ Website vernieuwen
 # Website vernieuwen: een nieuw ontwerp voor je bestaande site
 
 Source: https://ndcompany.in/nl/website-vernieuwen
+Updated: 2026-12-05
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We vernieuwen websites voor bedrijven in Nederland, volledig op afstand: een nieuw ontwerp en een nieuwe site, met je bestaande inhoud als startpunt.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7310,8 +7989,11 @@ WordPress-maatwerk
 # WordPress-website op maat laten maken
 
 Source: https://ndcompany.in/nl/wordpress-website-laten-maken
+Updated: 2026-12-05
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We ontwerpen en bouwen WordPress-websites op maat voor bedrijven in Nederland, volledig op afstand: een eigen ontwerp, gebouwd in WordPress, zodat je zelf je pagina's en berichten beheert.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7476,8 +8158,11 @@ Maatwerk webdesign
 # Maatwerkwebsite laten maken zonder template
 
 Source: https://ndcompany.in/nl/maatwerk-website-laten-maken
+Updated: 2026-12-05
 
 Een maatwerkwebsite begint met een ontwerp vanaf nul, niet met een thema dat al bestaat. Zulke websites ontwerpen en bouwen wij, N&D Co., voor bedrijven in Nederland, volledig op afstand vanuit Kolkata, India: in WordPress als je de inhoud zelf wilt beheren, of direct in code als de site heel snel moet laden of iets moet kunnen wat geen plug-in biedt.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7667,8 +8352,11 @@ Dashboard laten maken
 # Dashboard op maat laten maken: je cijfers op één plek
 
 Source: https://ndcompany.in/nl/dashboard-laten-maken
+Updated: 2026-12-05
 
 Wij bouwen dashboards en interne tools op maat voor bedrijven in Nederland, op afstand vanuit Kolkata, India: een webapplicatie met eigen accounts die je spreadsheets en handmatig werk vervangt door overzichten die je team elke dag gebruikt.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7814,8 +8502,11 @@ Brandbook laten maken
 # Brandbook laten maken bij je bestaande logo
 
 Source: https://ndcompany.in/nl/brandbook-laten-maken
+Updated: 2026-12-05
 
 Heb je al een logo, maar gebruikt iedereen het anders? Wij maken een brandbook voor bedrijven in Nederland, op afstand vanuit Kolkata, India: de regels voor je logo, kleuren, lettertypen en tone of voice, zodat je team en je leveranciers je merk overal hetzelfde toepassen.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7963,8 +8654,11 @@ Software op maat
 # Software op maat laten maken
 
 Source: https://ndcompany.in/nl/software-op-maat-laten-maken
+Updated: 2026-12-05
 
 Wij bouwen software op maat voor bedrijven in Nederland, volledig op afstand vanuit Kolkata, India: interne tools, CRM- en bedrijfssystemen en portalen die je spreadsheets en losse programma's vervangen.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8112,8 +8806,11 @@ Social media video
 # Social media video laten maken: reels en korte video's
 
 Source: https://ndcompany.in/nl/social-media-video-laten-maken
+Updated: 2026-12-05
 
 Wij monteren reels en korte video's voor bedrijven in Nederland, op afstand vanuit Kolkata, India. Jij filmt met je telefoon volgens ons script en onze shotlist, of je levert bestaande beelden aan, en wij maken er video's van voor Instagram, TikTok, YouTube en LinkedIn.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8259,8 +8956,11 @@ Website voor aannemers
 # Website laten maken voor aannemers en bouwbedrijven
 
 Source: https://ndcompany.in/nl/aannemer-website-laten-maken
+Updated: 2026-12-05
 
 Wij bouwen websites voor aannemers en bouwbedrijven in Nederland, volledig op afstand vanuit Kolkata, India: met je projecten, je werkgebied en een aanvraagformulier, zodat een klant die jou op zijn telefoon vindt meteen ziet wat je doet en waar.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8457,8 +9157,11 @@ Webdesign voor Friesland
 # Website laten maken in Friesland
 
 Source: https://ndcompany.in/nl/website-laten-maken-friesland
+Updated: 2026-12-05
 
 We hebben geen kantoor in Friesland: we werken volledig op afstand vanuit Kolkata, India, voor bedrijven in heel Nederland, ook in Leeuwarden, Heerenveen en Sneek. Je krijgt een maatwerkwebsite met een eigen ontwerp, een schriftelijke offerte vooraf en startprijzen in euro.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8637,8 +9340,11 @@ Webdesign voor Zoetermeer
 # Website laten maken in Zoetermeer
 
 Source: https://ndcompany.in/nl/website-laten-maken-zoetermeer
+Updated: 2026-12-05
 
 We hebben geen kantoor in Zoetermeer: we werken volledig op afstand vanuit Kolkata, India, voor bedrijven in heel Nederland. Je krijgt een maatwerkwebsite met een eigen ontwerp, een schriftelijke offerte vooraf en startprijzen in euro.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8817,8 +9523,11 @@ SEO voor Zoetermeer
 # SEO-bureau voor bedrijven in Zoetermeer
 
 Source: https://ndcompany.in/nl/seo-bureau-zoetermeer
+Updated: 2026-12-05
 
 Zoetermeer hoort bij de Metropoolregio Rotterdam Den Haag, dus in Google sta je vaak naast bedrijven uit die twee grote steden. Wij doen de SEO voor bedrijven in Zoetermeer zonder kantoor in de stad: we werken op afstand vanuit Kolkata, India. Je krijgt een audit, werk aan je site en je vermeldingen, linkbuilding zonder gekochte links en elke maand een rapport.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9001,8 +9710,11 @@ SEO voor Nijmegen
 # SEO-bureau en SEO-specialist voor Nijmegen
 
 Source: https://ndcompany.in/nl/seo-bureau-nijmegen
+Updated: 2026-12-05
 
 Ruim een op de zes bedrijfsvestigingen in Nijmegen zit in de zorg, en bij zorgonderwerpen let Google extra op betrouwbaarheid. Wij doen SEO voor bedrijven in Nijmegen zonder kantoor in de stad, op afstand vanuit Kolkata, India. Je werkt met één vast team, van de audit tot het maandrapport, voor een vast bedrag per maand.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9193,8 +9905,11 @@ SEO voor Roosendaal
 # SEO voor bedrijven in Roosendaal
 
 Source: https://ndcompany.in/nl/seo-roosendaal
+Updated: 2026-12-05
 
 Roosendaal grenst aan België, en wie in Essen of Antwerpen zoekt, krijgt in Google andere resultaten dan iemand in Roosendaal. Wij doen SEO voor bedrijven in Roosendaal zonder kantoor in de stad: we werken op afstand vanuit Kolkata, India, met een audit, vast werk per maand, teksten in het Nederlands en een maandrapport.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9377,8 +10092,11 @@ Engelse teksten laten schrijven
 # Engelse teksten laten schrijven voor je website en blog
 
 Source: https://ndcompany.in/nl/engelse-teksten-laten-schrijven
+Updated: 2026-12-05
 
 Verkoop je ook buiten Nederland? Wij schrijven Engelse teksten voor Nederlandse bedrijven: blogartikelen, websiteteksten, landingspagina's en productbeschrijvingen, in Brits of Amerikaans Engels. We werken op afstand vanuit Kolkata, India, en al ons werk is in het Engels.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9540,8 +10258,11 @@ Voor consumenten
 # Herroepingsrecht voor consumenten
 
 Source: https://ndcompany.in/nl/herroepingsrecht
+Updated: 2026-12-05
 
 Sluit je als consument in de Europese Unie een overeenkomst op afstand met ons, dan heb je het recht die overeenkomst binnen 14 dagen te herroepen. Hieronder staan de instructies en het modelformulier uit de Europese richtlijn consumentenrechten. Zakelijke klanten hebben dit recht niet.
+
+Bijgewerkt op 5 december 2026
 
 ## Herroepingsrecht
 
@@ -9584,8 +10305,11 @@ White label for agencies
 # White label web development, SEO and design for agencies
 
 Source: https://ndcompany.in/white-label
+Updated: 2026-12-05
 
 We do the work and you sell it under your agency's name: websites, SEO, branding and design, mobile apps and software. Nothing we deliver carries our name, we sign your NDA before you share client details, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -9705,7 +10429,7 @@ No. While we work with you, and for 12 months after our last project for you, we
 
 **Do we pay you if our client pays us late?**
 
-Yes. Our agreement is with your agency, so you pay our invoices on the terms in your quote, usually a 50% advance and the balance before delivery, whether or not your client has paid you yet.
+Yes. Our agreement is with your agency, so you pay our invoices on the terms in your quote, usually a 50% advance (as our terms of service set out) and the balance before delivery, whether or not your client has paid you yet.
 
 **Who owns the work?**
 
@@ -9724,8 +10448,11 @@ White label SEO
 # White label SEO services for agencies
 
 Source: https://ndcompany.in/white-label/seo
+Updated: 2026-12-05
 
 We run SEO for your clients under your agency's name: the audit, on-page fixes, content, local SEO, link building and a monthly report that carries your branding or none. You keep the client, and we never contact them.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -9919,8 +10646,11 @@ White label PPC
 # PPC outsourcing for agencies: white label Google Ads and Meta ads management
 
 Source: https://ndcompany.in/white-label/google-ads
+Updated: 2026-12-05
 
 We run Google Ads and Meta ads campaigns for your clients under your agency's name: setup, conversion tracking, weekly optimization and a monthly report with your branding or none. Your client pays the platforms directly, and we never contact them.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -10059,8 +10789,11 @@ White label web development
 # White label web development and design for agencies
 
 Source: https://ndcompany.in/white-label/web-development
+Updated: 2026-12-05
 
 We design and build websites and online stores for your clients under your agency's name, on WordPress, Shopify, WooCommerce or custom code. No credit in the footer or the code, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -10192,8 +10925,11 @@ White label app development
 # White label mobile app development for agencies
 
 Source: https://ndcompany.in/white-label/app-development
+Updated: 2026-12-05
 
 We design and build Android and iOS apps for your clients under your agency's name, from one React Native codebase, and publish them in your client's own Google Play and App Store accounts. Nothing in the app or the code names us, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -10332,8 +11068,11 @@ White label design
 # White label logo, branding and graphic design for agencies
 
 Source: https://ndcompany.in/white-label/design
+Updated: 2026-12-05
 
 We design logos, brand identities and marketing graphics for your clients under your agency's name. The files carry no credit to us, they stay editable, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -10467,8 +11206,11 @@ White label WordPress
 # White label WordPress development for agencies, from India
 
 Source: https://ndcompany.in/white-label/wordpress
+Updated: 2026-12-05
 
 We build WordPress sites and WooCommerce stores for your clients under your agency's name, with the theme, plugins and editor roles set up. No credit in the footer, the code or the admin panel, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -10600,8 +11342,11 @@ White label Shopify
 # White label Shopify development and marketing for agencies, from India
 
 Source: https://ndcompany.in/white-label/shopify
+Updated: 2026-12-05
 
 We build Shopify stores for your clients under your agency's name, then run their SEO and ads if you want us to. No credit in the theme, the footer or the admin, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -10742,8 +11487,11 @@ White label content writing
 # White label content writing services for agencies
 
 Source: https://ndcompany.in/white-label/content-writing
+Updated: 2026-12-05
 
 We write blog posts, website copy, landing pages and product descriptions for your clients under your agency's name. Nothing we deliver names N&D Co., and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -12269,6 +13017,8 @@ Updated: 2026-12-05
 
 CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
+Updated 5 December 2026
+
 ![Nakshatra Ranjan Saha, CEO & Founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
 ## About
@@ -12754,6 +13504,8 @@ Updated: 2026-11-21
 
 Developer at N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
+Updated 21 November 2026
+
 ![Ayaz Ahmad, Developer at N&D Co.](https://ndcompany.in/assets/images/team/ayaz-ahmad.webp)
 
 ## About
@@ -12806,8 +13558,11 @@ Software · Gharonix
 # Gharonix: a property marketplace built for Lucknow
 
 Source: https://ndcompany.in/projects/gharonix
+Updated: 2026-12-04
 
 A property marketplace for Lucknow: listings checked before they go live, 62 locality pages, a live map, buyer tools and an admin console. Gharonix counts 4,500 to 5,300 leads a month.
+
+Updated 4 December 2026
 
 - **Client:** Gharonix
 - **Place:** Lucknow, Uttar Pradesh
@@ -12985,7 +13740,7 @@ Gharonix in their own words, from a public Google review.
 
 Google review
 
-"they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+> "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
 
 Mumtaj Ahmad
 
@@ -13106,8 +13861,11 @@ Websites · Sokher Alankar
 # Sokher Alankar: a jewellery store on Blogger that costs nothing to run
 
 Source: https://ndcompany.in/projects/sokher-alankar
+Updated: 2026-12-04
 
 A brand identity and a free online store on Blogger for Sokher Alankar, handmade Bengali jewellery by one maker: 42 products, orders on WhatsApp by product code, ₹0 a month to run.
+
+Updated 4 December 2026
 
 - **Client:** Sokher Alankar
 - **Place:** Bengal, India
@@ -13358,7 +14116,7 @@ Sokher Alankar in their own words, from a public Google review.
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -13483,8 +14241,11 @@ Software · Bangali Oikya Manch
 # Bangali Oikya Manch case study: a case management platform
 
 Source: https://ndcompany.in/projects/bangali-oikya-manch
+Updated: 2026-12-04
 
 An applicant portal and case management system for Bangali Oikya Manch, a community service organisation. Reported cases a day: about 5 to 6 by hand and 30 to 40 on a typical day with the platform.
+
+Updated 4 December 2026
 
 - **Client:** Bangali Oikya Manch
 - **Place:** Madhyamgram, West Bengal
@@ -13878,7 +14639,7 @@ Bangali Oikya Manch in their own words, from a public Google review.
 
 Google review
 
-"Really impressed how generously they made the full internal data management system. Great time to work with you guys"
+> "Really impressed how generously they made the full internal data management system. Great time to work with you guys"
 
 Bangali Oikya Manch
 
@@ -14011,8 +14772,11 @@ Software · Axn Sony
 # Affidavit Generator: from 3 or 4 clients a day to 20 to 30 at an advocate's office
 
 Source: https://ndcompany.in/projects/affidavit-generator-software
+Updated: 2026-12-04
 
 A Windows app for Axn Sony, an advocate with Bangali Oikya Manch: one form writes all three affidavits an applicant needs. His office went from 3 or 4 clients a day to 20 to 30.
+
+Updated 4 December 2026
 
 - **Client:** Axn Sony
 - **Service:** [Software Development](https://ndcompany.in/services/software-development)
@@ -14169,7 +14933,7 @@ Axn Sony in their own words, from a public Google review.
 
 Google review
 
-"Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
+> "Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
 
 Axn Sony
 
@@ -14286,8 +15050,11 @@ Software · Michael L.
 # A one-click paste tool for Excel price lists, for a client in the US
 
 Source: https://ndcompany.in/projects/excel-click-to-paste-tool
+Updated: 2026-12-04
 
 A Windows tool for a US client who fills long supplier price lists in Excel: copy a value once, then one click pastes it into any cell. Five builds in three days, rated five stars on Freelancer.
+
+Updated 4 December 2026
 
 - **Client:** Michael L.
 - **Place:** United States
@@ -14442,7 +15209,7 @@ Michael L. in their own words, from a public Freelancer review.
 
 Freelancer review
 
-"Great job. Did what others couldn't do."
+> "Great job. Did what others couldn't do."
 
 Michael L.
 
@@ -14563,8 +15330,11 @@ Branding · Sea Seven Fish
 # Sea Seven Fish case study: a seafood brand identity from Northeast India
 
 Source: https://ndcompany.in/projects/sea-seven-fish
+Updated: 2026-12-04
 
 A brand identity for Sea Seven Fish, a seafood wholesaler from Northeast India: 18 logo concepts, a fish with a fin of mountain peaks, a blue palette, a seal and business cards.
+
+Updated 4 December 2026
 
 - **Client:** Sea Seven Fish
 - **Place:** Northeast India
@@ -14819,7 +15589,7 @@ Sea Seven Fish in their own words, from a public Google review.
 
 Google review
 
-"Highly recommend 😊"
+> "Highly recommend 😊"
 
 Sagar Ghorai
 
@@ -14940,8 +15710,11 @@ Branding · Innovation Texture
 # Innovation Texture case study: a brand identity for a wall texture maker
 
 Source: https://ndcompany.in/projects/innovation-texture
+Updated: 2026-12-04
 
 A logo and brand identity for Innovation Texture, a wall texture maker in Vadodara: a rising sun that forms the letters I and T, five palettes, lockups and mockups.
+
+Updated 4 December 2026
 
 - **Client:** Innovation Texture
 - **Place:** Vadodara, Gujarat
@@ -15213,8 +15986,11 @@ Marketing · Yek Laser Clinic
 # Yek Laser Clinic case study: Meta ads for a Dutch laser clinic
 
 Source: https://ndcompany.in/projects/yek-laser-clinic
+Updated: 2026-12-04
 
 Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+Updated 4 December 2026
 
 - **Client:** Yek Laser Clinic
 - **Place:** Driebergen-Rijsenburg, Netherlands
@@ -15458,8 +16234,11 @@ Marketing · Kebabiyana
 # Restaurant social media, ads, creatives and reels for Kebabiyana
 
 Source: https://ndcompany.in/projects/kebabiyana
+Updated: 2026-12-04
 
 Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
+
+Updated 4 December 2026
 
 - **Client:** Kebabiyana
 - **Services:** [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing), [Graphic Design](https://ndcompany.in/services/graphic-design), [Video Production & Editing](https://ndcompany.in/services/video-production-editing), [Social Media Management](https://ndcompany.in/services/social-media-management)
@@ -15535,7 +16314,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -15622,8 +16401,11 @@ Marketing · Wafflery's
 # Wafflery's: marketing and design for a Kolkata waffle shop
 
 Source: https://ndcompany.in/projects/wafflerys
+Updated: 2026-12-04
 
 Marketing and graphic design for Wafflery's, a growing food venture in Kolkata.
+
+Updated 4 December 2026
 
 - **Client:** Wafflery's
 - **Place:** Kolkata
@@ -15682,7 +16464,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -15769,8 +16551,11 @@ Design · Dream Bar
 # Pio Bhai offer creative for Dream Bar, a bar and restaurant in Barrackpore, Kolkata
 
 Source: https://ndcompany.in/projects/dream-bar
+Updated: 2026-12-04
 
 An offer creative for Dream Bar, a bar and restaurant in Barrackpore, Kolkata, for its Pio Bhai weekend promotion.
+
+Updated 4 December 2026
 
 - **Client:** Dream Bar
 - **Place:** Kolkata
@@ -15882,8 +16667,11 @@ Design · Iron Nerve Fitness
 # Iron Nerve Fitness, Barrackpore: the gym promotion creative we designed
 
 Source: https://ndcompany.in/projects/iron-nerve-fitness
+Updated: 2026-12-04
 
 A promotion creative for Iron Nerve Fitness, a premium Roman-themed gym.
+
+Updated 4 December 2026
 
 - **Client:** Iron Nerve Fitness
 - **Service:** [Graphic Design](https://ndcompany.in/services/graphic-design)
@@ -16001,8 +16789,11 @@ Design
 # Food social media posts and ad creatives: five restaurant design samples
 
 Source: https://ndcompany.in/projects/food-poster-series
+Updated: 2026-12-04
 
 Five food social media posts and ad creatives: a Kolkata brunch, a biryani, a chicken wrap, medu vada and a breakfast promo called Bread and Butter.
+
+Updated 4 December 2026
 
 - **Service:** [Graphic Design](https://ndcompany.in/services/graphic-design)
 - **Category:** [Design](https://ndcompany.in/projects/category/design)
@@ -16133,8 +16924,11 @@ Design
 # YouTube thumbnail design samples in seven video genres
 
 Source: https://ndcompany.in/projects/youtube-thumbnail-series
+Updated: 2026-12-04
 
 Seven YouTube thumbnails for videos on fitness, food, travel, gaming, beauty, money and DIY.
+
+Updated 4 December 2026
 
 - **Service:** [Graphic Design](https://ndcompany.in/services/graphic-design)
 - **Category:** [Design](https://ndcompany.in/projects/category/design)
@@ -16262,8 +17056,11 @@ Branding · Edli Delight
 # Logo design for Edli Delight, a South Indian food chain
 
 Source: https://ndcompany.in/projects/edli-delight
+Updated: 2026-12-04
 
 A modern logo for Edli Delight, a South Indian food chain: the name in green inside a brushed circle, beside a stack of idlis.
+
+Updated 4 December 2026
 
 - **Client:** Edli Delight
 - **Service:** [Logo Design](https://ndcompany.in/services/logo-design)
@@ -16380,8 +17177,11 @@ Branding · Koustav Kitchen
 # Logo design for Koustav Kitchen, a cloud kitchen on Zomato
 
 Source: https://ndcompany.in/projects/koustav-kitchen
+Updated: 2026-12-04
 
 A logo for Koustav Kitchen, a cloud kitchen startup that sells through Zomato: a cartoon chef with a whisk in a round badge.
+
+Updated 4 December 2026
 
 - **Client:** Koustav Kitchen
 - **Service:** [Logo Design](https://ndcompany.in/services/logo-design)
@@ -16496,8 +17296,11 @@ Branding · North East
 # Logo design for North East, a pub and bar in Jaipur
 
 Source: https://ndcompany.in/projects/north-east-pub-and-bar
+Updated: 2026-12-04
 
 A logo for North East, a pub and bar in Jaipur, built around two clinking beer mugs.
+
+Updated 4 December 2026
 
 - **Client:** North East
 - **Place:** Jaipur
@@ -16611,8 +17414,11 @@ Branding · Style & Co.
 # Logo design for Style & Co., a unisex hair salon in Salt Lake, Kolkata
 
 Source: https://ndcompany.in/projects/style-and-co
+Updated: 2026-12-04
 
 A startup logo for Style & Co., a unisex hair salon in Salt Lake, Kolkata.
+
+Updated 4 December 2026
 
 - **Client:** Style & Co.
 - **Place:** Salt Lake, Kolkata
@@ -16725,8 +17531,11 @@ Branding · Sunfresso
 # Logo design for Sunfresso, a coffee shop in Kolkata
 
 Source: https://ndcompany.in/projects/sunfresso
+Updated: 2026-12-04
 
 A logo for Sunfresso, a coffee shop in Kolkata: a steaming cup under an arc, above the name and the words Coffee Shop.
+
+Updated 4 December 2026
 
 - **Client:** Sunfresso
 - **Place:** Kolkata
@@ -16838,8 +17647,11 @@ Branding · Taste and Bite
 # Logo design for Taste and Bite, a restaurant in Bhopal
 
 Source: https://ndcompany.in/projects/taste-and-bite
+Updated: 2026-12-04
 
 A logo for Taste and Bite, a restaurant in Bhopal: a round badge with a flame over a crossed fork and spatula.
+
+Updated 4 December 2026
 
 - **Client:** Taste and Bite
 - **Place:** Bhopal
@@ -16954,8 +17766,11 @@ Open source · Rust
 # ShoutingToad SEO Spider: a free, open-source website crawler
 
 Source: https://ndcompany.in/open-source/shoutingtoad
+Updated: 2026-11-24
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.
+
+Updated 24 November 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -17285,8 +18100,11 @@ Open source · Python
 # MailGrab: an open-source email extractor in Python
 
 Source: https://ndcompany.in/open-source/mailgrab
+Updated: 2026-11-30
 
 A crawler for checking which email addresses your own websites publish, and on which pages. It checks robots.txt by default and also runs as an MCP server.
+
+Updated 30 November 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** Python
@@ -17697,8 +18515,11 @@ Open source · TypeScript and Rust
 # CHERNOBYL: approve your AI coding agents from your phone
 
 Source: https://ndcompany.in/open-source/chernobyl
+Updated: 2026-11-30
 
 An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
+
+Updated 30 November 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** TypeScript and Rust
@@ -30902,9 +31723,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Terms of service
 
 Source: https://ndcompany.in/terms
-Updated: 2026-11-11
+Updated: 2026-12-04
 
-Effective date: 23 October 2026 · Last updated: 11 November 2026
+Effective date: 23 October 2026 · Last updated: 4 December 2026
 
 N&D Co. is a brand and growth agency offering creative and digital services. By using our website at https://ndcompany.in, including the free tools at ndcompany.in/tools, or engaging with our services, you agree to these Terms of Service.
 
@@ -30952,7 +31773,7 @@ Our prices differ by region. We set them separately for each market we serve, ba
 
 The prices we show in each currency are starting prices for that market. They are not currency conversions of each other, and they do not mean that a service has the same monetary value in every market.
 
-Our website shows each visitor prices in one currency, chosen from your device's time zone: Indian rupees in India, UAE dirhams in the United Arab Emirates and US dollars elsewhere. Our Dutch-language pages show starting prices in euros for the Netherlands, set for that market in the same way. Your quote or agreement confirms the final price, its currency and any charges, and that is the price that applies.
+Our website shows each visitor prices in one currency, chosen from your device's time zone: Indian rupees in India, UAE dirhams in the United Arab Emirates, British pounds in the United Kingdom and US dollars elsewhere. Our Dutch-language pages show starting prices in euros for the Netherlands, set for that market in the same way. Your quote or agreement confirms the final price, its currency and any charges, and that is the price that applies.
 
 ## 5. Payments and refunds
 
@@ -31857,8 +32678,11 @@ Free SEO audit
 # Get a free SEO audit report for your website
 
 Source: https://ndcompany.in/free-seo-audit
+Updated: 2026-12-05
 
 We check your homepage and up to nine more pages with our own audit tool and email you a PDF report within 5 working days. It covers speed and Core Web Vitals from Google's PageSpeed Insights, mobile friendliness, titles, headings, links, crawling and indexing, your sitemap, robots.txt and llms.txt, and a short list of the fixes that matter most.
+
+Updated 5 December 2026
 
 [See a sample report](https://ndcompany.in/free-seo-audit#audit-sample)
 
@@ -31994,8 +32818,11 @@ Send the form and the PDF reaches you within 5 working days.
 # Websites, SEO and branding for businesses in the US, UK, Netherlands and UAE
 
 Source: https://ndcompany.in/socials
+Updated: 2026-12-05
 
 You came from one of our profiles. Here is where to go next.
+
+Updated 5 December 2026
 
 ## Start here
 
@@ -32043,66 +32870,69 @@ Ask an SEO question in our subreddit, [r/ProperSEO](https://www.reddit.com/r/Pro
 # Client reviews of N&D Co.
 
 Source: https://ndcompany.in/reviews
+Updated: 2026-12-05
 
 These are the reviews clients have left for N&D Co. on Google, Facebook and Freelancer. We are a brand and growth agency in Barrackpore, Kolkata, India, working with clients in India and abroad. Each review appears here as the client wrote it, spelling included, newest first. We do not choose which reviews to show, and we do not edit them.
+
+Updated 5 December 2026
 
 ## What our clients wrote
 
 - Google review
-  "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+  > "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
   Mumtaj Ahmad
   21 November 2026
   About our work for Gharonix: [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
   Services: [Software Development](https://ndcompany.in/services/software-development), [Website Design & Development](https://ndcompany.in/services/website-design-development)
 - Google review
-  "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+  > "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
   Adrija Rivu
   21 November 2026
   About our work for Sokher Alankar: [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
   Services: [Brand Identity Design](https://ndcompany.in/services/brand-identity-design), [Logo Design](https://ndcompany.in/services/logo-design), [Website Design & Development](https://ndcompany.in/services/website-design-development)
 - Google review
-  "Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
+  > "Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
   Bivu
   30 September 2026
   Service: [Software Development](https://ndcompany.in/services/software-development)
 - Google review
-  "Highly recommend 😊"
+  > "Highly recommend 😊"
   Sagar Ghorai
   23 September 2026
   About our work for Sea Seven Fish: [Brand identity for Sea Seven Fish](https://ndcompany.in/projects/sea-seven-fish)
 - Google review
-  "Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
+  > "Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
   Axn Sony
   23 September 2026
   About our work for Axn Sony: [Affidavit generator desktop app for an advocate's office](https://ndcompany.in/projects/affidavit-generator-software)
   Service: [Software Development](https://ndcompany.in/services/software-development)
 - Google review
-  "Really impressed how generously they made the full internal data management system. Great time to work with you guys"
+  > "Really impressed how generously they made the full internal data management system. Great time to work with you guys"
   Bangali Oikya Manch
   22 September 2026
   About our work for Bangali Oikya Manch: [Case management platform for Bangali Oikya Manch](https://ndcompany.in/projects/bangali-oikya-manch)
   Service: [Software Development](https://ndcompany.in/services/software-development)
 - Google review
-  "Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
+  > "Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
   Rajesh Ghosh
   29 May 2026
   Service: [Full Branding Solutions](https://ndcompany.in/services/full-branding-solutions)
 - Recommends
   Facebook review
-  "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+  > "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
   Wafflery's
   9 August 2025
   About our work for Wafflery's: [Marketing and design for Wafflery's](https://ndcompany.in/projects/wafflerys)
   Service: [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
 - Recommends
   Facebook review
-  "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+  > "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
   Kebabiyana
   1 June 2025
   About our work for Kebabiyana: [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
   Services: [Social Media Management](https://ndcompany.in/services/social-media-management), [Graphic Design](https://ndcompany.in/services/graphic-design)
 - Freelancer review
-  "Great job. Did what others couldn't do."
+  > "Great job. Did what others couldn't do."
   Michael L.
   24 August 2024
   About our work for Michael L.: [Click-to-paste tool for Excel price lists](https://ndcompany.in/projects/excel-click-to-paste-tool)

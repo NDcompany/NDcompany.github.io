@@ -3,6 +3,7 @@ title: "Taste and Bite restaurant logo design, Bhopal | N&D Co."
 description: "Logo design for Taste and Bite, a restaurant in Bhopal: a round black and gold badge with a flame over a crossed fork and spatula, marked ESTD 2015."
 url: "https://ndcompany.in/projects/taste-and-bite"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/taste-and-bite-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Branding · Taste and Bite
 # Logo design for Taste and Bite, a restaurant in Bhopal
 
 A logo for Taste and Bite, a restaurant in Bhopal: a round badge with a flame over a crossed fork and spatula.
+
+Updated 4 December 2026
 
 - **Client:** Taste and Bite
 - **Place:** Bhopal
@@ -143,7 +146,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/taste-and-bite#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

@@ -3,12 +3,15 @@ title: "About N&D Co. | Brand and growth agency for clients worldwide"
 description: "N&D Co. is a brand and growth agency working from Barrackpore, Kolkata, India: branding, websites, SEO and marketing for businesses in the US, Europe, the UAE and beyond."
 url: "https://ndcompany.in/about"
 type: "AboutPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/about.png"
 ---
 
 # About N&D Co.
 
 A brand and growth agency working with businesses worldwide, from Barrackpore, Kolkata, West Bengal, India.
+
+Updated 5 December 2026
 
 ## Who we are
 
@@ -23,7 +26,7 @@ N&D Co. is a brand and growth agency in Barrackpore, Kolkata. We design brand id
 ## How a project runs
 
 1. A call about what you need, then a written quote with the scope, the price, its currency and the timeline.
-2. A 50% payment starts the work. You review designs and a staging version as we go, on your phone and your computer.
+2. A 50% payment, as our [terms of service](https://ndcompany.in/terms) set out, starts the work. You review designs and a staging version as we go, on your phone and your computer.
 3. The balance is due before final delivery. Ownership of the final deliverables named in your quote passes to you once it is paid, as our [terms](https://ndcompany.in/terms) say.
 
 Clients abroad are quoted and invoiced in their own currency and pay by PayPal, through Wise or by bank transfer, depending on the country. Our office day, 9:00 AM to 6:00 PM IST, overlaps with the working day in the UAE and Europe, and we keep part of our evening for calls in US mornings. We do not promise rankings, traffic or sales, because no one can; we promise the work in your quote and a report on what it did.
@@ -112,7 +115,8 @@ Email [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 09455](
         "url": "https://ndcompany.in/assets/share/about.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

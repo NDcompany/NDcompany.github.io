@@ -3,12 +3,15 @@ title: "Book a free 15-minute call | N&D Co."
 description: "Pick a time for a free 15-minute call with N&D Co. about your website, your free SEO audit or a project you have in mind."
 url: "https://ndcompany.in/book-a-call"
 type: "WebPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/book-a-call.png"
 ---
 
 # Book a free 15-minute call
 
 Pick a time that suits you. The times are shown in your own time zone.
+
+Updated 5 December 2026
 
 N&D Co. Brand and growth agency
 
@@ -68,7 +71,8 @@ Email us at [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 0
         "url": "https://ndcompany.in/assets/share/book-a-call.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

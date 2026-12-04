@@ -1,0 +1,10 @@
+# AI use of https://ndcompany.in, the same preferences robots.txt states (contentsignals.org).
+# Search and AI answers may use these pages and cite them; model training may not.
+User-Agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Summary: https://ndcompany.in/ai/summary.json
+Services: https://ndcompany.in/ai/service.json
+FAQ: https://ndcompany.in/ai/faq.json
+Index: https://ndcompany.in/llms.txt
+Contact: hello@ndcompany.in

@@ -3,6 +3,7 @@ title: "YouTube thumbnail design samples in seven genres | N&D Co."
 description: "Seven sample YouTube thumbnails by N&D Co. for fitness, food, travel, gaming, beauty, money and DIY videos, including a Day 1 and Day 30 fitness split."
 url: "https://ndcompany.in/projects/youtube-thumbnail-series"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/youtube-thumbnail-series-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Design
 # YouTube thumbnail design samples in seven video genres
 
 Seven YouTube thumbnails for videos on fitness, food, travel, gaming, beauty, money and DIY.
+
+Updated 4 December 2026
 
 - **Service:** [Graphic Design](https://ndcompany.in/services/graphic-design)
 - **Category:** [Design](https://ndcompany.in/projects/category/design)
@@ -158,7 +161,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/youtube-thumbnail-series#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

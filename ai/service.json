@@ -1,0 +1,72 @@
+{
+  "name": "N&D Co.",
+  "capabilities": [
+    {
+      "name": "Website Design & Development",
+      "description": "Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.",
+      "url": "https://ndcompany.in/services/website-design-development"
+    },
+    {
+      "name": "SEO Services",
+      "description": "A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.",
+      "url": "https://ndcompany.in/services/seo-services"
+    },
+    {
+      "name": "Full Branding Solutions",
+      "description": "A whole brand in one project: logo, colors and type, guidelines, stationery, social templates, print and packaging.",
+      "url": "https://ndcompany.in/services/full-branding-solutions"
+    },
+    {
+      "name": "Software Development",
+      "description": "Custom web applications, CRMs and internal tools for the way your business runs.",
+      "url": "https://ndcompany.in/services/software-development"
+    },
+    {
+      "name": "Mobile App Development",
+      "description": "Android and iOS apps for restaurants, shops and other businesses, built once and published on both stores.",
+      "url": "https://ndcompany.in/services/mobile-app-development"
+    },
+    {
+      "name": "Brand Identity Design",
+      "description": "A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.",
+      "url": "https://ndcompany.in/services/brand-identity-design"
+    },
+    {
+      "name": "E-commerce Solutions",
+      "description": "Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.",
+      "url": "https://ndcompany.in/services/ecommerce-solutions"
+    },
+    {
+      "name": "Digital Marketing & Performance Marketing",
+      "description": "Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.",
+      "url": "https://ndcompany.in/services/digital-marketing"
+    },
+    {
+      "name": "Social Media Management",
+      "description": "A monthly content calendar, designed posts and captions, reels, scheduled publishing and replies to your audience.",
+      "url": "https://ndcompany.in/services/social-media-management"
+    },
+    {
+      "name": "Video Production & Editing",
+      "description": "Promotional and product videos, reels and motion graphics, shot for you or edited from your footage.",
+      "url": "https://ndcompany.in/services/video-production-editing"
+    },
+    {
+      "name": "Graphic Design",
+      "description": "Social media and ad creatives, posters, brochures, stationery and packaging, print-ready and in every platform size.",
+      "url": "https://ndcompany.in/services/graphic-design"
+    },
+    {
+      "name": "Logo Design",
+      "description": "Logo concepts, refinement and lockups, delivered as vector files with the colors and typefaces to use them.",
+      "url": "https://ndcompany.in/services/logo-design"
+    },
+    {
+      "name": "Content Creation",
+      "description": "SEO blog posts, website copy, product descriptions and social captions, planned in a content calendar.",
+      "url": "https://ndcompany.in/services/content-creation"
+    }
+  ],
+  "pricing": "https://ndcompany.in/pricing",
+  "lastModified": "2026-12-04"
+}

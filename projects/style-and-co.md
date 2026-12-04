@@ -3,6 +3,7 @@ title: "Style & Co. hair salon logo design, Kolkata | N&D Co."
 description: "Logo design for Style & Co., a unisex hair salon startup in Salt Lake, Kolkata: open scissors beside a woman's profile, in black over a serif name."
 url: "https://ndcompany.in/projects/style-and-co"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/style-and-co-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Branding · Style & Co.
 # Logo design for Style & Co., a unisex hair salon in Salt Lake, Kolkata
 
 A startup logo for Style & Co., a unisex hair salon in Salt Lake, Kolkata.
+
+Updated 4 December 2026
 
 - **Client:** Style & Co.
 - **Place:** Salt Lake, Kolkata
@@ -143,7 +146,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/style-and-co#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

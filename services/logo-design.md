@@ -3,6 +3,7 @@ title: "Logo Design Company in Kolkata: Custom Logos | N&D Co."
 description: "Custom logo design by N&D Co., Barrackpore, Kolkata: concept directions, refinement, editable vector files and a usage guide for businesses in India and abroad."
 url: "https://ndcompany.in/services/logo-design"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/logo-design.png"
 ---
 
@@ -12,13 +13,17 @@ Custom logo design
 
 We design logos from scratch for businesses starting out or replacing a mark that no longer fits. You receive a primary logo, alternate lockups, a color palette and editable vector files, and the rights to the final design once the project is paid in full.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=logo-design#contact)
 
 [See pricing](https://ndcompany.in/services/logo-design#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Logo Design?
 
-Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide.
+Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. SVG, one of the vector formats we deliver, is specified by the W3C in the [SVG 2 specification](https://www.w3.org/TR/SVG2/). A logo can also be registered as a trademark, which [WIPO](https://www.wipo.int/trademarks/en/) defines as a sign that distinguishes the goods or services of one business from those of others. For an example of the work, see [our case study of the Sea Seven Fish logo and brand identity](https://ndcompany.in/projects/sea-seven-fish).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -175,7 +180,7 @@ After the balance is paid, you receive every lockup in AI, EPS, SVG, PDF and PNG
 
 **How much does a custom logo design cost?**
 
-Each logo project is quoted as a fixed price before we start. The price depends on the number of concept directions, revision rounds and extras such as a usage guide or a social profile kit. We take 50% upfront and the balance before the final files are released.
+Each logo project is quoted as a fixed price before we start. The price depends on the number of concept directions, revision rounds and extras such as a usage guide or a social profile kit. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before the final files are released. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to design a logo?**
 
@@ -287,7 +292,7 @@ Public reviews from clients whose work with us included logo design.
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -344,7 +349,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/logo-design#service",
       "name": "Logo Design",
       "serviceType": "Logo Design",
-      "description": "Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide.",
+      "description": "Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. SVG, one of the vector formats we deliver, is specified by the W3C in the SVG 2 specification. A logo can also be registered as a trademark, which WIPO defines as a sign that distinguishes the goods or services of one business from those of others. For an example of the work, see our case study of the Sea Seven Fish logo and brand identity.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -352,6 +357,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -401,7 +410,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/logo-design.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

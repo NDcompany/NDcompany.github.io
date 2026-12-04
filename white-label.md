@@ -3,6 +3,7 @@ title: "White Label Web Development & SEO for Agencies | N&D Co."
 description: "White label web development, SEO, design and mobile apps for agencies. Unbranded work, your NDA signed, calls in US mornings and prices in USD."
 url: "https://ndcompany.in/white-label"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/white-label.png"
 ---
 
@@ -11,6 +12,8 @@ White label for agencies
 # White label web development, SEO and design for agencies
 
 We do the work and you sell it under your agency's name: websites, SEO, branding and design, mobile apps and software. Nothing we deliver carries our name, we sign your NDA before you share client details, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -130,7 +133,7 @@ No. While we work with you, and for 12 months after our last project for you, we
 
 **Do we pay you if our client pays us late?**
 
-Yes. Our agreement is with your agency, so you pay our invoices on the terms in your quote, usually a 50% advance and the balance before delivery, whether or not your client has paid you yet.
+Yes. Our agreement is with your agency, so you pay our invoices on the terms in your quote, usually a 50% advance (as our terms of service set out) and the balance before delivery, whether or not your client has paid you yet.
 
 **Who owns the work?**
 
@@ -362,7 +365,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "url": "https://ndcompany.in/assets/share/white-label.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

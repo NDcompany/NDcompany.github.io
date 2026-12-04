@@ -3,6 +3,7 @@ title: "WordPress-maatwerk: website op maat voor € 699 | N&D Co."
 description: "WordPress-maatwerk: een WordPress-website op maat met eigen ontwerp en beheerderstoegang voor € 699, inclusief een jaar hosting. Met schriftelijke offerte."
 url: "https://ndcompany.in/nl/wordpress-website-laten-maken"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-wordpress-website-laten-maken.png"
 ---
 
@@ -11,6 +12,8 @@ WordPress-maatwerk
 # WordPress-website op maat laten maken
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We ontwerpen en bouwen WordPress-websites op maat voor bedrijven in Nederland, volledig op afstand: een eigen ontwerp, gebouwd in WordPress, zodat je zelf je pagina's en berichten beheert.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -246,7 +249,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-wordpress-website-laten-maken.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

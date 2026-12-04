@@ -3,6 +3,7 @@ title: "Food social media post and ad creative samples | N&D Co."
 description: "Five food creatives we designed, shown as samples: four 4:5 social media posts (biryani, wrap, medu vada, breakfast) and an A4-shaped Kolkata brunch piece."
 url: "https://ndcompany.in/projects/food-poster-series"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/food-poster-series-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Design
 # Food social media posts and ad creatives: five restaurant design samples
 
 Five food social media posts and ad creatives: a Kolkata brunch, a biryani, a chicken wrap, medu vada and a breakfast promo called Bread and Butter.
+
+Updated 4 December 2026
 
 - **Service:** [Graphic Design](https://ndcompany.in/services/graphic-design)
 - **Category:** [Design](https://ndcompany.in/projects/category/design)
@@ -161,7 +164,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/food-poster-series#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

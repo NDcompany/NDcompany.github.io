@@ -3,6 +3,7 @@ title: "Social media video laten maken vanaf € 79 | N&D Co."
 description: "Social media video laten maken: een reel van jouw beelden vanaf € 79, een promotievideo met motion graphics voor € 399, of een videoserie vanaf € 799."
 url: "https://ndcompany.in/nl/social-media-video-laten-maken"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-social-media-video-laten-maken.png"
 ---
 
@@ -11,6 +12,8 @@ Social media video
 # Social media video laten maken: reels en korte video's
 
 Wij monteren reels en korte video's voor bedrijven in Nederland, op afstand vanuit Kolkata, India. Jij filmt met je telefoon volgens ons script en onze shotlist, of je levert bestaande beelden aan, en wij maken er video's van voor Instagram, TikTok, YouTube en LinkedIn.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -227,7 +230,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-social-media-video-laten-maken.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

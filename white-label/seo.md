@@ -3,6 +3,7 @@ title: "White Label SEO Services for Agencies | N&D Co."
 description: "White label SEO for agencies: monthly SEO from $199 per client, audits from $149, reports under your brand. Your NDA signed, no client contact."
 url: "https://ndcompany.in/white-label/seo"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/white-label-seo.png"
 ---
 
@@ -11,6 +12,8 @@ White label SEO
 # White label SEO services for agencies
 
 We run SEO for your clients under your agency's name: the audit, on-page fixes, content, local SEO, link building and a monthly report that carries your branding or none. You keep the client, and we never contact them.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -261,7 +264,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "url": "https://ndcompany.in/assets/share/white-label-seo.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

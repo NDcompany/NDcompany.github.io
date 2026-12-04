@@ -3,6 +3,7 @@ title: "Company Branding & Full Branding Services, Kolkata | N&D Co."
 description: "Company branding for new businesses and rebrands in Kolkata, India and worldwide: logo, visual identity, brand guidelines and marketing materials by N&D Co."
 url: "https://ndcompany.in/services/full-branding-solutions"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/full-branding-solutions.png"
 ---
 
@@ -12,13 +13,17 @@ Brand identity and collateral
 
 We build complete brand systems for businesses that are starting out or replacing an identity that no longer fits. One project delivers the logo, color and type system, brand guidelines and the first set of marketing materials, so everything you print or post looks like it came from the same company.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=full-branding-solutions#contact)
 
 [See pricing](https://ndcompany.in/services/full-branding-solutions#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What are Full Branding Solutions?
 
-Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.
+Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The [W3C contrast guidance in WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) asks for a contrast ratio of at least 4.5:1 for normal text, which applies to a brand palette used on stationery, social templates and the web alike. Registering the finished logo as a trademark is a separate step, and [WIPO](https://www.wipo.int/trademarks/en/) explains what a trademark is. For an example of the work, see [our case study of the Sea Seven Fish brand identity](https://ndcompany.in/projects/sea-seven-fish), with its seal, business cards and mockups.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -184,7 +189,7 @@ Final files are delivered in organized folders with the guidelines PDF. A 7-day 
 
 **How much does full branding cost?**
 
-It depends on how many pieces are in scope: a logo and guidelines alone costs less than a package with stationery, social templates, print collateral and packaging. Every project is quoted fixed-price or hourly after a discovery call, and the quote is agreed before work starts. A 50% upfront payment starts the project, with the balance due before final files are released.
+It depends on how many pieces are in scope: a logo and guidelines alone costs less than a package with stationery, social templates, print collateral and packaging. Every project is quoted fixed-price or hourly after a discovery call, and the quote is agreed before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final files are released. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does a branding project take?**
 
@@ -260,7 +265,7 @@ Public reviews from clients whose work with us included full branding solutions.
 
 Google review
 
-"Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
+> "Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
 
 Rajesh Ghosh
 
@@ -297,7 +302,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/full-branding-solutions#service",
       "name": "Full Branding Solutions",
       "serviceType": "Full Branding Solutions",
-      "description": "Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide.",
+      "description": "Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The W3C contrast guidance in WCAG 2.2 asks for a contrast ratio of at least 4.5:1 for normal text, which applies to a brand palette used on stationery, social templates and the web alike. Registering the finished logo as a trademark is a separate step, and WIPO explains what a trademark is. For an example of the work, see our case study of the Sea Seven Fish brand identity, with its seal, business cards and mockups.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -305,6 +310,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -354,7 +363,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/full-branding-solutions.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

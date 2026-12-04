@@ -3,6 +3,7 @@ title: "Cloud kitchen logo design for Koustav Kitchen | N&D Co."
 description: "Logo design for Koustav Kitchen, a cloud kitchen startup on Zomato: a cartoon chef with a whisk inside a black ring, with the name on two grey labels."
 url: "https://ndcompany.in/projects/koustav-kitchen"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/koustav-kitchen-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Branding · Koustav Kitchen
 # Logo design for Koustav Kitchen, a cloud kitchen on Zomato
 
 A logo for Koustav Kitchen, a cloud kitchen startup that sells through Zomato: a cartoon chef with a whisk in a round badge.
+
+Updated 4 December 2026
 
 - **Client:** Koustav Kitchen
 - **Service:** [Logo Design](https://ndcompany.in/services/logo-design)
@@ -145,7 +148,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/koustav-kitchen#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

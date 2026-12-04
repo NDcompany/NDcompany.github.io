@@ -3,6 +3,7 @@ title: "Working with an agency: posts and guides | N&D Co."
 description: "Hiring a designer, developer or agency: what to ask before you pay, what to put in writing and how to keep ownership of your domain, accounts and files."
 url: "https://ndcompany.in/tags/working-with-an-agency"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/tag-working-with-an-agency.png"
 ---
 
@@ -11,6 +12,8 @@ Tag
 # Working with an agency
 
 Hiring a designer, developer or agency: what to ask before you pay, what to put in writing and how to keep ownership of your domain, accounts and files.
+
+Updated 4 December 2026
 
 ## What agency websites leave out
 
@@ -465,7 +468,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tag-working-with-an-agency.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "Blog",

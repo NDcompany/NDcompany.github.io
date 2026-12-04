@@ -3,6 +3,7 @@ title: "Software projects by N&D Co., Kolkata"
 description: "Web apps, internal software and tools we have built. 4 projects by N&D Co. in Kolkata, each with what we made."
 url: "https://ndcompany.in/projects/category/software"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/category-software.png"
 ---
 
@@ -11,6 +12,8 @@ Projects
 # Software projects
 
 Web apps, internal software and tools we have built.
+
+Updated 4 December 2026
 
 ## Software projects
 
@@ -120,7 +123,8 @@ Send a few lines about what you need and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/category-software.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "BreadcrumbList",

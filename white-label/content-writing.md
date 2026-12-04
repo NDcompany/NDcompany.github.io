@@ -3,6 +3,7 @@ title: "White Label Content Writing for Agencies | N&D Co."
 description: "White label content writing for agencies: SEO blog posts and website copy under your brand, every claim sourced, from $299 a month per client."
 url: "https://ndcompany.in/white-label/content-writing"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/white-label-content-writing.png"
 ---
 
@@ -11,6 +12,8 @@ White label content writing
 # White label content writing services for agencies
 
 We write blog posts, website copy, landing pages and product descriptions for your clients under your agency's name. Nothing we deliver names N&D Co., and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -206,7 +209,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "url": "https://ndcompany.in/assets/share/white-label-content-writing.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

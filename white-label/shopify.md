@@ -3,6 +3,7 @@ title: "White Label Shopify Development in India | N&D Co."
 description: "White label Shopify and e-commerce development from India for agencies: stores built to your brief, plus Shopify SEO and ads, unbranded, your NDA signed."
 url: "https://ndcompany.in/white-label/shopify"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/white-label-shopify.png"
 ---
 
@@ -11,6 +12,8 @@ White label Shopify
 # White label Shopify development and marketing for agencies, from India
 
 We build Shopify stores for your clients under your agency's name, then run their SEO and ads if you want us to. No credit in the theme, the footer or the admin, and we never contact your client.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -234,7 +237,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "url": "https://ndcompany.in/assets/share/white-label-shopify.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

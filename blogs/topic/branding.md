@@ -3,6 +3,7 @@ title: "Branding tips and guides: logos and identity | N&D Co."
 description: "Branding tips and guides from N&D Co.: what separates a logo from a brand identity, which files you should receive, and what a brand style guide needs."
 url: "https://ndcompany.in/blogs/topic/branding"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/topic-branding.png"
 ---
 
@@ -11,6 +12,8 @@ Topic
 # Branding tips and guides
 
 Brand identity work in plain words: what a logo does and does not cover, what a full identity includes, and how a style guide keeps everything consistent once it exists.
+
+Updated 4 December 2026
 
 ## Latest posts
 
@@ -185,7 +188,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/topic-branding.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "Blog",

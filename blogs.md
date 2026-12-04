@@ -3,6 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -11,6 +12,8 @@ N&D Co. Blogs
 # Insights, tips and guides for growing businesses
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
+
+Updated 5 December 2026
 
 ## Latest posts
 
@@ -583,7 +586,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/blogs.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",

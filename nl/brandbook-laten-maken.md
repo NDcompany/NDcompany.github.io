@@ -3,6 +3,7 @@ title: "Brandbook laten maken vanaf € 299 | N&D Co."
 description: "Brandbook laten maken bij je logo: een merkgids vanaf € 299, een brandbook met tone of voice en voorbeelden voor € 599, of maatwerk vanaf € 1.199."
 url: "https://ndcompany.in/nl/brandbook-laten-maken"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-brandbook-laten-maken.png"
 ---
 
@@ -11,6 +12,8 @@ Brandbook laten maken
 # Brandbook laten maken bij je bestaande logo
 
 Heb je al een logo, maar gebruikt iedereen het anders? Wij maken een brandbook voor bedrijven in Nederland, op afstand vanuit Kolkata, India: de regels voor je logo, kleuren, lettertypen en tone of voice, zodat je team en je leveranciers je merk overal hetzelfde toepassen.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -229,7 +232,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-brandbook-laten-maken.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

@@ -3,6 +3,7 @@ title: "Video Production & Editing Services in Kolkata | N&D Co."
 description: "Corporate videos, product demos, promo videos, reels and motion graphics for businesses across India and worldwide, produced by N&D Co. in Barrackpore, Kolkata."
 url: "https://ndcompany.in/services/video-production-editing"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/video-production-editing.png"
 ---
 
@@ -12,13 +13,17 @@ Filming and post-production
 
 We produce corporate videos, product demos and promotional films, and edit footage you already have into reels, short ads and explainers, with motion graphics for titles and product callouts. Every project is quoted as a fixed price before a camera is switched on.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=video-production-editing#contact)
 
 [See pricing](https://ndcompany.in/services/video-production-editing#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Video Production & Editing?
 
-Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is based in Barrackpore, Kolkata, West Bengal; on-location filming covers India, and editing-only projects are handled remotely for clients worldwide.
+Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is based in Barrackpore, Kolkata, West Bengal; on-location filming covers India, and editing-only projects are handled remotely for clients worldwide. The [video guide in Google Search Central](https://developers.google.com/search/docs/appearance/video) explains the metadata and thumbnail a video needs to appear in Google Search video features. If a video has speech, [WCAG success criterion 1.2.2](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html) asks for captions on prerecorded audio. For an example of the work, see [our Kebabiyana project](https://ndcompany.in/projects/kebabiyana), which includes reel editing.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -179,7 +184,7 @@ Final exports in every agreed format once the balance is paid, with a 7-day wind
 
 **How much does video production cost?**
 
-Every project is quoted as a fixed price after the brief, based on shoot days, crew, locations, video length, motion graphics and the number of deliverables. A 50% upfront payment confirms the booking and the balance is due before the final files are released. Editing-only projects, where you supply the footage, cost less than a shoot.
+Every project is quoted as a fixed price after the brief, based on shoot days, crew, locations, video length, motion graphics and the number of deliverables. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before the final files are released. Editing-only projects, where you supply the footage, cost less than a shoot. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to produce a video?**
 
@@ -302,7 +307,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/video-production-editing#service",
       "name": "Video Production & Editing",
       "serviceType": "Video Production & Editing",
-      "description": "Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is based in Barrackpore, Kolkata, West Bengal; on-location filming covers India, and editing-only projects are handled remotely for clients worldwide.",
+      "description": "Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is based in Barrackpore, Kolkata, West Bengal; on-location filming covers India, and editing-only projects are handled remotely for clients worldwide. The video guide in Google Search Central explains the metadata and thumbnail a video needs to appear in Google Search video features. If a video has speech, WCAG success criterion 1.2.2 asks for captions on prerecorded audio. For an example of the work, see our Kebabiyana project, which includes reel editing.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -310,6 +315,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -359,7 +368,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/video-production-editing.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

@@ -3,6 +3,7 @@ title: "Technical SEO: posts and guides | N&D Co."
 description: "Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages."
 url: "https://ndcompany.in/tags/technical-seo"
 type: "CollectionPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/tag-technical-seo.png"
 ---
 
@@ -11,6 +12,8 @@ Tag
 # Technical SEO
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
+
+Updated 5 December 2026
 
 ## What decides whether Google can index a page
 
@@ -289,7 +292,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tag-technical-seo.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",

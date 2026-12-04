@@ -3,6 +3,7 @@ title: "SEO-bureau Nijmegen: SEO vanaf € 199 per maand | N&D Co."
 description: "SEO-bureau en SEO-specialist voor Nijmegen, ook voor de zorg: een audit, vast werk per maand en blogartikelen in het Nederlands, vanaf € 199 per maand."
 url: "https://ndcompany.in/nl/seo-bureau-nijmegen"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-seo-bureau-nijmegen.png"
 ---
 
@@ -11,6 +12,8 @@ SEO voor Nijmegen
 # SEO-bureau en SEO-specialist voor Nijmegen
 
 Ruim een op de zes bedrijfsvestigingen in Nijmegen zit in de zorg, en bij zorgonderwerpen let Google extra op betrouwbaarheid. Wij doen SEO voor bedrijven in Nijmegen zonder kantoor in de stad, op afstand vanuit Kolkata, India. Je werkt met één vast team, van de audit tot het maandrapport, voor een vast bedrag per maand.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -275,7 +278,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-seo-bureau-nijmegen.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

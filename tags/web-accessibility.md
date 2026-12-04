@@ -3,6 +3,7 @@ title: "Web accessibility: posts and guides | N&D Co."
 description: "WCAG in plain words: contrast ratios for text, alt text, labelled form fields and tap targets, and how to write them into a website brief or a style guide."
 url: "https://ndcompany.in/tags/web-accessibility"
 type: "CollectionPage"
+modified: "2026-11-25"
 image: "https://ndcompany.in/assets/share/tag-web-accessibility.png"
 ---
 
@@ -11,6 +12,8 @@ Tag
 # Web accessibility
 
 WCAG in plain words: contrast ratios for text, alt text, labelled form fields and tap targets, and how to write them into a website brief or a style guide.
+
+Updated 25 November 2026
 
 ## Web accessibility by the numbers
 
@@ -209,7 +212,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tag-web-accessibility.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-11-25"
     },
     {
       "@type": "Blog",

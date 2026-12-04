@@ -3,6 +3,7 @@ title: "Services: Web Design, SEO, Branding & Marketing | N&D Co."
 description: "N&D Co. services from Kolkata for clients worldwide: web design, SEO, branding and logos, e-commerce, software, digital marketing, social media, video and more."
 url: "https://ndcompany.in/services"
 type: "CollectionPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/services.png"
 ---
 
@@ -11,6 +12,8 @@ What we do
 # Services
 
 Everything under one roof, from the first logo sketch to the campaigns that bring in customers. Pick the one you need, or tell us the goal and we will put a plan together.
+
+Updated 5 December 2026
 
 [Talk to us](https://ndcompany.in/#contact)
 
@@ -312,7 +315,8 @@ Tell us what you are trying to achieve and we will suggest the smallest package 
         "url": "https://ndcompany.in/assets/share/services.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

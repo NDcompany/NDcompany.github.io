@@ -1,0 +1,16 @@
+{
+  "name": "N&D Co.",
+  "description": "N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India: brand identity and logos, websites, e-commerce and software, SEO, digital marketing, social media, video and content, for clients in the United States, the Netherlands, Bangladesh, India and more.",
+  "url": "https://ndcompany.in",
+  "founder": "Nakshatra Ranjan Saha",
+  "location": "Barrackpore, Kolkata, West Bengal, India",
+  "contact": {
+    "email": "hello@ndcompany.in",
+    "hours": "Monday to Saturday, 9:00 AM to 6:00 PM IST"
+  },
+  "pages": {
+    "llms": "https://ndcompany.in/llms.txt",
+    "sitemap": "https://ndcompany.in/sitemap_index.xml"
+  },
+  "lastModified": "2026-12-04"
+}

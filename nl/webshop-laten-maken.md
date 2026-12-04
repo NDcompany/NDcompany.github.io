@@ -3,6 +3,7 @@ title: "Webshop laten maken vanaf € 1.299 | Shopify | N&D Co."
 description: "Webshop laten maken in Shopify of WooCommerce: vanaf € 1.299, met eigen paginaontwerpen voor € 2.299, of maatwerk vanaf € 3.499. Met schriftelijke offerte vooraf."
 url: "https://ndcompany.in/nl/webshop-laten-maken"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-webshop-laten-maken.png"
 ---
 
@@ -11,6 +12,8 @@ Webshop laten maken
 # Webshop laten maken in Shopify of WooCommerce
 
 Wij bouwen webshops voor ondernemers in Nederland, volledig op afstand vanuit Kolkata, India: in Shopify of WooCommerce, of helemaal op maat. Je krijgt een schriftelijke offerte voordat we beginnen.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -236,7 +239,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-webshop-laten-maken.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

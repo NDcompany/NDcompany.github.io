@@ -3,6 +3,7 @@ title: "Restaurant social media marketing for Kebabiyana | N&D Co."
 description: "We ran ads, designed posts and ad creatives, edited reels and managed social media for Kebabiyana, a restaurant. One creative sells steamed momos at ₹59."
 url: "https://ndcompany.in/projects/kebabiyana"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/kebabiyana-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Marketing · Kebabiyana
 # Restaurant social media, ads, creatives and reels for Kebabiyana
 
 Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
+
+Updated 4 December 2026
 
 - **Client:** Kebabiyana
 - **Services:** [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing), [Graphic Design](https://ndcompany.in/services/graphic-design), [Video Production & Editing](https://ndcompany.in/services/video-production-editing), [Social Media Management](https://ndcompany.in/services/social-media-management)
@@ -86,7 +89,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -193,7 +196,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/kebabiyana#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

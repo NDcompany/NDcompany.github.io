@@ -3,6 +3,7 @@ title: "Website tips and guides for businesses | N&D Co."
 description: "Website tips and guides from N&D Co. for business owners: planning a site before you hire anyone, page speed and Core Web Vitals, and what to fix first."
 url: "https://ndcompany.in/blogs/topic/websites"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/topic-websites.png"
 ---
 
@@ -11,6 +12,8 @@ Topic
 # Website tips and guides
 
 Planning, building and improving a business website: what to settle before you hire anyone, how page speed affects visitors and search, and what to fix first.
+
+Updated 4 December 2026
 
 ## Latest posts
 
@@ -329,7 +332,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/topic-websites.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "Blog",

@@ -3,6 +3,7 @@ title: "Brand Identity & Corporate Identity Design, Kolkata | N&D Co."
 description: "Brand and corporate identity design for startups and established businesses worldwide: logo, colour palette, typography and brand guidelines by N&D Co."
 url: "https://ndcompany.in/services/brand-identity-design"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/brand-identity-design.png"
 ---
 
@@ -12,13 +13,17 @@ Complete visual identity
 
 We design the visual system your business is recognized by: logo, color palette, typography, and the rules for using them together on everything from a business card to a website. You receive editable vector files and a guidelines document, so any designer or printer can reproduce the identity correctly.
 
+Updated 5 December 2026
+
 [Start your brand](https://ndcompany.in/?service=brand-identity-design#contact)
 
 [See pricing](https://ndcompany.in/services/brand-identity-design#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Brand Identity Design?
 
-Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is based in Barrackpore, Kolkata, and works remotely with clients worldwide.
+Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is based in Barrackpore, Kolkata, and works remotely with clients worldwide. A trademark, as [WIPO](https://www.wipo.int/trademarks/en/) defines it, is a sign that distinguishes the goods or services of one business from those of others, and a logo can be one. The [W3C contrast guidance in WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) asks for a contrast ratio of at least 4.5:1 for normal text, a useful test for any color palette. For an example of the work, see [our case study of the Innovation Texture brand identity](https://ndcompany.in/projects/innovation-texture).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -183,7 +188,7 @@ Files and guidelines are delivered on final payment. A 7-day post-delivery suppo
 
 **How much does brand identity design cost?**
 
-We quote each identity project individually, fixed-price or hourly, based on how many logo variations, applications and guideline pages the scope needs. A 50% upfront payment begins the project and the balance is due before we release the final files. The tiers below are starting points, not fixed packages.
+We quote each identity project individually, fixed-price or hourly, based on how many logo variations, applications and guideline pages the scope needs. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before we release the final files. The tiers below are starting points, not fixed packages. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does a brand identity project take?**
 
@@ -295,7 +300,7 @@ Public reviews from clients whose work with us included brand identity design.
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -352,7 +357,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/brand-identity-design#service",
       "name": "Brand Identity Design",
       "serviceType": "Brand Identity Design",
-      "description": "Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is based in Barrackpore, Kolkata, and works remotely with clients worldwide.",
+      "description": "Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is based in Barrackpore, Kolkata, and works remotely with clients worldwide. A trademark, as WIPO defines it, is a sign that distinguishes the goods or services of one business from those of others, and a logo can be one. The W3C contrast guidance in WCAG 2.2 asks for a contrast ratio of at least 4.5:1 for normal text, a useful test for any color palette. For an example of the work, see our case study of the Innovation Texture brand identity.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -360,6 +365,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -409,7 +418,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/brand-identity-design.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

@@ -3,12 +3,15 @@ title: "Frequently Asked Questions | N&D Co."
 description: "Every question about working with N&D Co. in one searchable place: pricing, timelines, process and support for every service, and our case studies."
 url: "https://ndcompany.in/faq"
 type: "WebPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/faq.png"
 ---
 
 # Frequently asked questions
 
 Every answer in one place, from general questions about how we work to the details of each of our services and case studies. Search below, or filter by topic.
+
+Updated 5 December 2026
 
 **What services does N&D Co. offer? General**
 
@@ -52,7 +55,7 @@ All our designs are custom-made to match your brand and business needs, with no 
 
 **How does pricing work? General**
 
-Projects are billed fixed-price or hourly, with a custom quote based on scope. A 50% upfront payment starts the project and the balance is due before final delivery. We accept UPI, bank transfer, Razorpay and PayPal, and clients abroad can also pay through Wise, with quotes and invoices in their own currency.
+Projects are billed fixed-price or hourly, with a custom quote based on scope. According to our terms of service, most projects start with a 50% upfront payment, and the balance is due before final delivery. We accept UPI, bank transfer, Razorpay and PayPal, and clients abroad can also pay through Wise, with quotes and invoices in their own currency.
 
 [Home](https://ndcompany.in/)
 
@@ -76,7 +79,7 @@ Not right now. You can send your CV and a few work samples to hello@ndcompany.in
 
 **How much does a website cost in Kolkata? Website Design & Development**
 
-It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved.
+It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Website Design & Development page](https://ndcompany.in/services/website-design-development#svc-faq)
 
@@ -146,7 +149,7 @@ You do. Once the final payment clears, ownership of the final deliverables named
 
 **How much do SEO services cost per month? SEO Services**
 
-Pricing depends on the size of the site, how competitive your market is, and how much content needs writing. After the audit we quote a fixed monthly fee, set in writing before any work starts.
+Pricing depends on the size of the site, how competitive your market is, and how much content needs writing. After the audit we quote a fixed monthly fee, set in writing before any work starts. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the SEO Services page](https://ndcompany.in/services/seo-services#svc-faq)
 
@@ -230,7 +233,7 @@ Yes. Local SEO covers your Google Business Profile, consistent name, address and
 
 **How much does full branding cost? Full Branding Solutions**
 
-It depends on how many pieces are in scope: a logo and guidelines alone costs less than a package with stationery, social templates, print collateral and packaging.
+It depends on how many pieces are in scope: a logo and guidelines alone costs less than a package with stationery, social templates, print collateral and packaging. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Full Branding Solutions page](https://ndcompany.in/services/full-branding-solutions#svc-faq)
 
@@ -300,7 +303,7 @@ You do. Once the final payment clears, ownership of all final deliverables trans
 
 **How much does custom software development cost? Software Development**
 
-Every project is quoted individually after a discovery call, either fixed-price or hourly, and the quote is confirmed in writing before work starts.
+Every project is quoted individually after a discovery call, either fixed-price or hourly, and the quote is confirmed in writing before work starts. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Software Development page](https://ndcompany.in/services/software-development#svc-faq)
 
@@ -372,7 +375,7 @@ Every project includes a 7-day post-delivery support window for minor correction
 
 **How much does it cost to build a mobile app in India? Mobile App Development**
 
-A Starter app is our smallest tier: Android and iOS from one codebase, up to 8 screens, login and a Firebase backend, with no admin panel.
+A Starter app is our smallest tier: Android and iOS from one codebase, up to 8 screens, login and a Firebase backend, with no admin panel. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Mobile App Development page](https://ndcompany.in/services/mobile-app-development#svc-faq)
 
@@ -526,7 +529,7 @@ Yes: CHERNOBYL, an open-source Android app our founder designed and built with R
 
 **How much does brand identity design cost? Brand Identity Design**
 
-We quote each identity project individually, fixed-price or hourly, based on how many logo variations, applications and guideline pages the scope needs.
+We quote each identity project individually, fixed-price or hourly, based on how many logo variations, applications and guideline pages the scope needs. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Brand Identity Design page](https://ndcompany.in/services/brand-identity-design#svc-faq)
 
@@ -598,7 +601,7 @@ Yes. On full payment, ownership of the final deliverables transfers to you, incl
 
 **How much does an e-commerce website cost? E-commerce Solutions**
 
-It depends on the platform, catalog size and integrations, so we quote each store after a discovery call, fixed-price or hourly, and confirm the quote in writing before work begins.
+It depends on the platform, catalog size and integrations, so we quote each store after a discovery call, fixed-price or hourly, and confirm the quote in writing before work begins. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the E-commerce Solutions page](https://ndcompany.in/services/ecommerce-solutions#svc-faq)
 
@@ -670,7 +673,7 @@ Every project includes a 7-day post-delivery support window for corrections and 
 
 **How much does digital marketing cost? Digital Marketing & Performance Marketing**
 
-We charge a monthly retainer for managing your campaigns, fixed in a written quote before work starts.
+We charge a monthly retainer for managing your campaigns, fixed in a written quote before work starts. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Digital Marketing & Performance Marketing page](https://ndcompany.in/services/digital-marketing#svc-faq)
 
@@ -742,7 +745,7 @@ Those are separate services. SEO Services covers search rankings and organic tra
 
 **How much does social media management cost per month? Social Media Management**
 
-We charge a fixed monthly retainer based on the number of platforms, how often you post and whether community management is included.
+We charge a fixed monthly retainer based on the number of platforms, how often you post and whether community management is included. The quote is confirmed in writing before we start. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Social Media Management page](https://ndcompany.in/services/social-media-management#svc-faq)
 
@@ -814,7 +817,7 @@ We design the graphics and edit reels from the footage and photos you supply.
 
 **How much does video production cost? Video Production & Editing**
 
-Every project is quoted as a fixed price after the brief, based on shoot days, crew, locations, video length, motion graphics and the number of deliverables.
+Every project is quoted as a fixed price after the brief, based on shoot days, crew, locations, video length, motion graphics and the number of deliverables. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Video Production & Editing page](https://ndcompany.in/services/video-production-editing#svc-faq)
 
@@ -886,7 +889,7 @@ Yes. Animated logos, explainer videos built from illustrations and text, and ani
 
 **How much does graphic design cost? Graphic Design**
 
-We quote each project as a fixed price based on the number of pieces, their sizes and the revision rounds included. The price is agreed before work starts and does not move unless you add scope.
+We quote each project as a fixed price based on the number of pieces, their sizes and the revision rounds included. The price is agreed before work starts and does not move unless you add scope. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Graphic Design page](https://ndcompany.in/services/graphic-design#svc-faq)
 
@@ -956,7 +959,7 @@ No. Each piece is designed from your brand assets and brief. Stock photography o
 
 **How much does a custom logo design cost? Logo Design**
 
-Each logo project is quoted as a fixed price before we start. The price depends on the number of concept directions, revision rounds and extras such as a usage guide or a social profile kit.
+Each logo project is quoted as a fixed price before we start. The price depends on the number of concept directions, revision rounds and extras such as a usage guide or a social profile kit. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Logo Design page](https://ndcompany.in/services/logo-design#svc-faq)
 
@@ -1028,7 +1031,7 @@ Yes. A refresh keeps the recognizable parts of your current mark and fixes the p
 
 **How much does content creation cost per month? Content Creation**
 
-We quote a fixed monthly fee based on the number and type of pieces in your calendar. It is agreed before work starts and stays the same unless you change the volume.
+We quote a fixed monthly fee based on the number and type of pieces in your calendar. It is agreed before work starts and stays the same unless you change the volume. [See the terms of service](https://ndcompany.in/terms).
 
 [Read the full answer on the Content Creation page](https://ndcompany.in/services/content-creation#svc-faq)
 
@@ -2163,7 +2166,8 @@ Send a few lines about your business and we will reply with answers or a quote.
         "url": "https://ndcompany.in/assets/share/faq.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

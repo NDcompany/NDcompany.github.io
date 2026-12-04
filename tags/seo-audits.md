@@ -3,6 +3,7 @@ title: "SEO audits: posts and guides | N&D Co."
 description: "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 6 posts from N&D Co."
 url: "https://ndcompany.in/tags/seo-audits"
 type: "CollectionPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/tag-seo-audits.png"
 ---
 
@@ -11,6 +12,8 @@ Tag
 # SEO audits
 
 What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
+
+Updated 5 December 2026
 
 ## SEO audits: scope, scoring and price
 
@@ -225,7 +228,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/tag-seo-audits.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",

@@ -3,6 +3,7 @@ title: "White Label PPC Outsourcing & Google Ads | N&D Co."
 description: "PPC outsourcing for agencies: white label Google Ads and Meta ads management, setup, tracking, weekly optimization and reports under your brand. USD prices."
 url: "https://ndcompany.in/white-label/google-ads"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/white-label-google-ads.png"
 ---
 
@@ -11,6 +12,8 @@ White label PPC
 # PPC outsourcing for agencies: white label Google Ads and Meta ads management
 
 We run Google Ads and Meta ads campaigns for your clients under your agency's name: setup, conversion tracking, weekly optimization and a monthly report with your branding or none. Your client pays the platforms directly, and we never contact them.
+
+Updated 5 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -206,7 +209,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "url": "https://ndcompany.in/assets/share/white-label-google-ads.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

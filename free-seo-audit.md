@@ -3,6 +3,7 @@ title: "Free SEO audit report, emailed as a PDF | N&D Co."
 description: "Get a free SEO audit report of up to 10 pages: speed, Core Web Vitals, titles, links, indexing and llms.txt, with a short fix list. PDF in 5 working days."
 url: "https://ndcompany.in/free-seo-audit"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/free-seo-audit.png"
 ---
 
@@ -11,6 +12,8 @@ Free SEO audit
 # Get a free SEO audit report for your website
 
 We check your homepage and up to nine more pages with our own audit tool and email you a PDF report within 5 working days. It covers speed and Core Web Vitals from Google's PageSpeed Insights, mobile friendliness, titles, headings, links, crawling and indexing, your sitemap, robots.txt and llms.txt, and a short list of the fixes that matter most.
+
+Updated 5 December 2026
 
 [See a sample report](https://ndcompany.in/free-seo-audit#audit-sample)
 
@@ -182,7 +185,8 @@ Send the form and the PDF reaches you within 5 working days.
         "url": "https://ndcompany.in/assets/share/free-seo-audit.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

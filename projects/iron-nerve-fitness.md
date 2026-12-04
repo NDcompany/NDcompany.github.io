@@ -3,6 +3,7 @@ title: "Iron Nerve Fitness, Barrackpore: our gym creative | N&D Co."
 description: "Iron Nerve Fitness is a Roman-themed gym in Barrackpore, Kolkata. See the Join now! creative we designed for it, with its badge, headline and the gym's address."
 url: "https://ndcompany.in/projects/iron-nerve-fitness"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/iron-nerve-fitness-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Design · Iron Nerve Fitness
 # Iron Nerve Fitness, Barrackpore: the gym promotion creative we designed
 
 A promotion creative for Iron Nerve Fitness, a premium Roman-themed gym.
+
+Updated 4 December 2026
 
 - **Client:** Iron Nerve Fitness
 - **Service:** [Graphic Design](https://ndcompany.in/services/graphic-design)
@@ -148,7 +151,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/iron-nerve-fitness#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

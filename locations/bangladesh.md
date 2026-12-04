@@ -3,6 +3,7 @@ title: "Web Design & Digital Marketing in Bangladesh | N&D Co."
 description: "N&D Co. serves businesses in Bangladesh remotely from Kolkata: websites, e-commerce, branding, SEO and marketing, in Bengali and English, in your timezone."
 url: "https://ndcompany.in/locations/bangladesh"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/locations-bangladesh.png"
 ---
 
@@ -11,6 +12,8 @@ Serving Bangladesh from Kolkata
 # Web design and digital marketing for businesses in Bangladesh
 
 We are a brand and growth agency in Kolkata, West Bengal, half an hour behind Dhaka and a shared language away. We design brand identities, build websites and e-commerce stores, and run SEO and marketing for businesses in Bangladesh, fully remotely.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -126,7 +129,7 @@ Yes. We work with businesses in Bangladesh fully remotely from Kolkata, in Benga
 
 **How do we pay from Bangladesh?**
 
-By international bank transfer from your bank in Bangladesh. We quote and invoice in Bangladeshi taka, the quote is set in writing before work starts, and a 50% upfront payment starts the project, with the balance due before final delivery.
+By international bank transfer from your bank in Bangladesh. We quote and invoice in Bangladeshi taka, the quote is set in writing before work starts, and a 50% upfront payment, as our terms of service set out, starts the project, with the balance due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **Do you work in Bengali?**
 
@@ -140,7 +143,7 @@ Everything runs remotely over calls and email. Our hours are Mon to Sat, 9:00 AM
 
 ## We also work with businesses in
 
-[USA](https://ndcompany.in/locations/usa) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [India](https://ndcompany.in/locations/india)
+[USA](https://ndcompany.in/locations/usa) · [UK](https://ndcompany.in/locations/uk) · [Netherlands](https://ndcompany.in/locations/netherlands) · [UAE](https://ndcompany.in/locations/uae) · [India](https://ndcompany.in/locations/india)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
 
@@ -195,7 +198,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/locations-bangladesh.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

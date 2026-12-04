@@ -3,6 +3,7 @@ title: "Custom Software & Web App Development in Kolkata | N&D Co."
 description: "Custom software and web application development in Kolkata: CRM systems, internal tools, portals and admin dashboards for businesses in India and worldwide."
 url: "https://ndcompany.in/services/software-development"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/software-development.png"
 ---
 
@@ -12,13 +13,17 @@ Built around your workflow
 
 We design and build custom software: web applications, CRM systems, customer portals and internal tools that fit the way your business already works. Scope, timeline and price are set in writing before development starts, and ownership of the deliverables named in your quote passes to you once the final invoice is paid.
 
+Updated 5 December 2026
+
 [Get a quote](https://ndcompany.in/?service=software-development#contact)
 
 [See pricing](https://ndcompany.in/services/software-development#pricing)
 
+Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata).
+
 ## What is Software Development?
 
-Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is based in Barrackpore, Kolkata, and works remotely with businesses worldwide.
+Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is based in Barrackpore, Kolkata, and works remotely with businesses worldwide. The [OWASP Top 10](https://owasp.org/www-project-top-ten/) is a standard awareness document on the most critical security risks to web applications, and the [OWASP Application Security Verification Standard](https://asvs.owasp.org/) provides a basis for testing the technical security controls of a web application. For an example of the work, see [our case study of the Bangali Oikya Manch case management platform](https://ndcompany.in/projects/bangali-oikya-manch).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -188,7 +193,7 @@ A 7-day post-delivery support window covers minor corrections and technical issu
 
 **How much does custom software development cost?**
 
-Every project is quoted individually after a discovery call, either fixed-price or hourly, and the quote is confirmed in writing before work starts. A 50% upfront payment starts the project and the balance is due before final delivery. The tiers on this page are starting points, not fixed packages.
+Every project is quoted individually after a discovery call, either fixed-price or hourly, and the quote is confirmed in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. The tiers on this page are starting points, not fixed packages. [See the terms of service](https://ndcompany.in/terms).
 
 **How long does it take to build custom software?**
 
@@ -300,7 +305,7 @@ Public reviews from clients whose work with us included software development.
 
 Google review
 
-"they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+> "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
 
 Mumtaj Ahmad
 
@@ -308,7 +313,7 @@ Mumtaj Ahmad
 
 Google review
 
-"Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
+> "Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
 
 Bivu
 
@@ -316,7 +321,7 @@ Bivu
 
 Google review
 
-"Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
+> "Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
 
 Axn Sony
 
@@ -324,7 +329,7 @@ Axn Sony
 
 Google review
 
-"Really impressed how generously they made the full internal data management system. Great time to work with you guys"
+> "Really impressed how generously they made the full internal data management system. Great time to work with you guys"
 
 Bangali Oikya Manch
 
@@ -381,7 +386,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/software-development#service",
       "name": "Software Development",
       "serviceType": "Software Development",
-      "description": "Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is based in Barrackpore, Kolkata, and works remotely with businesses worldwide.",
+      "description": "Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is based in Barrackpore, Kolkata, and works remotely with businesses worldwide. The OWASP Top 10 is a standard awareness document on the most critical security risks to web applications, and the OWASP Application Security Verification Standard provides a basis for testing the technical security controls of a web application. For an example of the work, see our case study of the Bangali Oikya Manch case management platform.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -389,6 +394,10 @@ Send a few lines about your business and we will reply with questions or a quote
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "United Kingdom"
         },
         {
           "@type": "Country",
@@ -438,7 +447,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/software-development.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "VideoObject",

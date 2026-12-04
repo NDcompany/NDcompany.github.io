@@ -3,6 +3,7 @@ title: "Bangali Oikya Manch case study: case management platform"
 description: "An applicant portal and case management system for Bangali Oikya Manch. Reported cases a day: 5 to 6 by hand, 30 to 40 on a typical day with the platform."
 url: "https://ndcompany.in/projects/bangali-oikya-manch"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/bangali-oikya-manch-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Software · Bangali Oikya Manch
 # Bangali Oikya Manch case study: a case management platform
 
 An applicant portal and case management system for Bangali Oikya Manch, a community service organisation. Reported cases a day: about 5 to 6 by hand and 30 to 40 on a typical day with the platform.
+
+Updated 4 December 2026
 
 - **Client:** Bangali Oikya Manch
 - **Place:** Madhyamgram, West Bengal
@@ -404,7 +407,7 @@ Bangali Oikya Manch in their own words, from a public Google review.
 
 Google review
 
-"Really impressed how generously they made the full internal data management system. Great time to work with you guys"
+> "Really impressed how generously they made the full internal data management system. Great time to work with you guys"
 
 Bangali Oikya Manch
 
@@ -557,7 +560,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/bangali-oikya-manch#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

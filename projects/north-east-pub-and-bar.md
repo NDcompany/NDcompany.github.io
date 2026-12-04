@@ -3,6 +3,7 @@ title: "Pub and bar logo design for North East, Jaipur | N&D Co."
 description: "Logo design for North East, a pub and bar in Jaipur: the name in red-orange brush script arched over two clinking beer mugs, with PUB & BAR set below."
 url: "https://ndcompany.in/projects/north-east-pub-and-bar"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/north-east-pub-and-bar-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Branding · North East
 # Logo design for North East, a pub and bar in Jaipur
 
 A logo for North East, a pub and bar in Jaipur, built around two clinking beer mugs.
+
+Updated 4 December 2026
 
 - **Client:** North East
 - **Place:** Jaipur
@@ -144,7 +147,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/north-east-pub-and-bar#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

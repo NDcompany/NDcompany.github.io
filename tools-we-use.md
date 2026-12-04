@@ -3,6 +3,7 @@ title: "Tools & Software We Use: Design, Web, SEO & Ads | N&D Co."
 description: "The tools N&D Co. uses and how: Figma and Adobe for design, WordPress and Webflow for sites, Ahrefs and GA4 for SEO, Meta and Google Ads, Claude and n8n."
 url: "https://ndcompany.in/tools-we-use"
 type: "WebPage"
+modified: "2026-11-24"
 image: "https://ndcompany.in/assets/share/tools-we-use.png"
 ---
 
@@ -10,7 +11,9 @@ Our stack
 
 # The tools and software we use
 
-This is what we work with every day, what each tool does in our process and which of our services it supports. Good tooling is a large part of how a small team handles branding, builds and marketing for clients in several countries.
+N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India. This is what we work with every day, what each tool does in our process and which of our services it supports. Good tooling is a large part of how a small team handles branding, builds and marketing for clients in several countries.
+
+Updated 24 November 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -623,7 +626,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/tools-we-use.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-11-24"
     },
     {
       "@type": "BreadcrumbList",

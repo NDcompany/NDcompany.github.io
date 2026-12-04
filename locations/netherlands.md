@@ -3,6 +3,7 @@ title: "Web Design & Marketing in the Netherlands | N&D Co."
 description: "N&D Co. works remotely with businesses in the Netherlands: websites, webshops, branding, SEO and marketing, with hours overlapping most of the Dutch workday."
 url: "https://ndcompany.in/locations/netherlands"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/locations-netherlands.png"
 ---
 
@@ -11,6 +12,8 @@ Serving the Netherlands from Kolkata
 # Web design and digital marketing for businesses in the Netherlands
 
 We are a brand and growth agency based in Kolkata, India, working with businesses in the Netherlands fully remotely. Websites, webshops, brand identities, SEO and marketing, in English, with a written quote before any work starts.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -172,7 +175,7 @@ India is 3.5 to 4.5 hours ahead depending on the season. Our office hours, Mon t
 
 **How do we pay from the Netherlands?**
 
-Our quotes and invoices are in euros, and you can pay by PayPal, through Wise or by bank transfer. The project starts on a 50% upfront payment; the balance is due before final delivery.
+Our quotes and invoices are in euros, and you can pay by PayPal, through Wise or by bank transfer. The project starts on a 50% upfront payment, as our terms of service set out; the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
 **Do you build webshops?**
 
@@ -182,7 +185,7 @@ Yes. E-commerce development is one of our core services: product catalog, cart, 
 
 ## We also work with businesses in
 
-[USA](https://ndcompany.in/locations/usa) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
+[USA](https://ndcompany.in/locations/usa) · [UK](https://ndcompany.in/locations/uk) · [UAE](https://ndcompany.in/locations/uae) · [Bangladesh](https://ndcompany.in/locations/bangladesh) · [India](https://ndcompany.in/locations/india)
 
 [Every country we work with, and how remote projects run](https://ndcompany.in/locations)
 
@@ -237,7 +240,8 @@ Send a few lines about your business and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/locations-netherlands.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

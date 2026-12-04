@@ -3,6 +3,7 @@ title: "Excel click-to-paste tool: a case study for a US client"
 description: "How we built a Windows tool that pastes a value into any Excel cell with one click, for a US client filling long price lists: five builds in three days."
 url: "https://ndcompany.in/projects/excel-click-to-paste-tool"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/excel-click-to-paste-tool-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Software · Michael L.
 # A one-click paste tool for Excel price lists, for a client in the US
 
 A Windows tool for a US client who fills long supplier price lists in Excel: copy a value once, then one click pastes it into any cell. Five builds in three days, rated five stars on Freelancer.
+
+Updated 4 December 2026
 
 - **Client:** Michael L.
 - **Place:** United States
@@ -165,7 +168,7 @@ Michael L. in their own words, from a public Freelancer review.
 
 Freelancer review
 
-"Great job. Did what others couldn't do."
+> "Great job. Did what others couldn't do."
 
 Michael L.
 
@@ -306,7 +309,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/excel-click-to-paste-tool#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

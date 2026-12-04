@@ -3,6 +3,7 @@ title: "N&D Co. | Web Design & SEO Agency for US and European Businesses"
 description: "Brand and growth agency for businesses in the USA, Europe and the UAE: websites, SEO, branding, marketing and video, run from Kolkata, India."
 url: "https://ndcompany.in/"
 type: "WebPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/home.png"
 ---
 
@@ -17,6 +18,8 @@ conversions, clients, sales and growth
 or [send us a message](https://ndcompany.in/#contact)
 
 5.0 on Google from 7 reviews. [Read them](https://ndcompany.in/#testimonials)
+
+Updated 5 December 2026
 
 ![Illustration of two people presenting a growth chart beside the N&D Co. logo on a large screen](https://ndcompany.in/assets/images/growth-trust.svg)
 
@@ -288,7 +291,7 @@ Worked with us? [Review us on Trustpilot](https://www.trustpilot.com/evaluate/nd
 
 Google review
 
-"they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
+> "they genuinely helped me to scale the business and brought my idea to live. we are getting leads now. definitely recommended"
 
 Mumtaj Ahmad
 
@@ -296,7 +299,7 @@ Mumtaj Ahmad
 
 Google review
 
-"Highly recommend 😊"
+> "Highly recommend 😊"
 
 Sagar Ghorai
 
@@ -304,7 +307,7 @@ Sagar Ghorai
 
 Google review
 
-"Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
+> "Can't Imagine that an agency like them helped me closing deals of my real estate business with their full branding solution. really saved me a lot of time and I'll definitely recommend to all. they literally took care of everything of my digital presence."
 
 Rajesh Ghosh
 
@@ -312,7 +315,7 @@ Rajesh Ghosh
 
 Freelancer review
 
-"Great job. Did what others couldn't do."
+> "Great job. Did what others couldn't do."
 
 Michael L.
 
@@ -320,7 +323,7 @@ Michael L.
 
 Google review
 
-"I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
+> "I am genuinely surprised about what they did with my business. Wanted a website with some useful features and also I had an raw idea on my business logo and branding. They just awesomely nailed it. First of all the logo and brand identity, just wow, it genuinely represents my business well enough and in a minimal premium look. Next the website, when I told them that I didn't had the budge to pay for a new domain and hosting, they said, "mam let us handle this in our way, if you don't like don't even pay for the branding" and after a day they send me the link of my website. It was a blogger site, at first I thaught it is just an generic blogspot page what more it could be, and when I opened the link, it was looking like I am viewing a premium jewelry online store. The whole experience was great, the team, the understanding, the price, the timeline, and mostly solving my problems, it was a genuine great experience. I'll definitely recommend to all, and in my openion you'll have the best experience what any agency could not give. If there were 10 stars I would give them 10/10. Thanks a lot guys for the best project of my life."
 
 Adrija Rivu
 
@@ -328,7 +331,7 @@ Adrija Rivu
 
 Google review
 
-"Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
+> "Working with N&D Co has been an absolute game-changer for our business. From the initial discovery phase to the final deployment, their team demonstrated top-tier professionalism, deep technical expertise, and an incredible commitment to our vision.They didn't just write code; they took the time to truly understand our business goals and user needs. The communication was seamless throughout the entire software development lifecycle, with regular updates and quick turnarounds on feedback. What impressed me most was their ability to solve complex technical challenges with clean, scalable, and efficient solutions.Thanks to their hard work, our software was delivered on time and within budget, exceeding all of our performance expectations. If you are looking for a reliable, highly skilled, and proactive software development partner, I cannot recommend N&D Co highly enough"
 
 Axn Sony
 
@@ -338,7 +341,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -346,7 +349,7 @@ Wafflery's
 
 Google review
 
-"Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
+> "Amazing work, never knew the codebase can be fixed so reliably. Highly recommended"
 
 Bivu
 
@@ -354,7 +357,7 @@ Bivu
 
 Google review
 
-"Really impressed how generously they made the full internal data management system. Great time to work with you guys"
+> "Really impressed how generously they made the full internal data management system. Great time to work with you guys"
 
 Bangali Oikya Manch
 
@@ -364,7 +367,7 @@ Recommends
 
 Facebook review
 
-"Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
+> "Will definitely recommend N&D Company. The price is low but they don't compromise on the quality of management and designs."
 
 Kebabiyana
 
@@ -394,7 +397,7 @@ All our designs are custom-made to match your brand and business needs, with no 
 
 **How does pricing work?**
 
-Projects are billed fixed-price or hourly, with a custom quote based on scope. A 50% upfront payment starts the project and the balance is due before final delivery. We accept UPI, bank transfer, Razorpay and PayPal, and clients abroad can also pay through Wise, with quotes and invoices in their own currency.
+Projects are billed fixed-price or hourly, with a custom quote based on scope. According to our terms of service, most projects start with a 50% upfront payment, and the balance is due before final delivery. We accept UPI, bank transfer, Razorpay and PayPal, and clients abroad can also pay through Wise, with quotes and invoices in their own currency.
 
 **Where are you based?**
 
@@ -430,7 +433,8 @@ Not right now. You can send your CV and a few work samples to hello@ndcompany.in
         "url": "https://ndcompany.in/assets/share/home.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     }
   ]
 }

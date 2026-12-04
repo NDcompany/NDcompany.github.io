@@ -3,6 +3,7 @@ title: "Our team | N&D Co."
 description: "N&D Co. is a brand and growth agency in Barrackpore, Kolkata, with one team for branding, websites, SEO and marketing: meet the team and see what we do."
 url: "https://ndcompany.in/team"
 type: "AboutPage"
+modified: "2026-11-24"
 image: "https://ndcompany.in/assets/share/team-hub.png"
 ---
 
@@ -11,6 +12,8 @@ N&D Co.
 # The team behind N&D Co.
 
 N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, India, with one team for branding, websites, SEO and marketing.
+
+Updated 24 November 2026
 
 ## Members
 
@@ -234,7 +237,8 @@ Send a few lines about your business and what you need. We will reply with quest
         "url": "https://ndcompany.in/assets/share/team-hub.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-11-24"
     },
     {
       "@type": "BreadcrumbList",

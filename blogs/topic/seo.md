@@ -3,6 +3,7 @@ title: "SEO tips and guides for small businesses | N&D Co."
 description: "SEO tips, guides and insights from N&D Co. for small businesses: technical checks, indexing and Google Business Profile, with links to Google documentation."
 url: "https://ndcompany.in/blogs/topic/seo"
 type: "CollectionPage"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/topic-seo.png"
 ---
 
@@ -11,6 +12,8 @@ Topic
 # SEO tips and guides
 
 Getting a business found in Google search, from the technical basics that keep a site crawlable to the local listing that puts you on the map. Technical claims link to the Google documentation they come from.
+
+Updated 5 December 2026
 
 ## Latest posts
 
@@ -361,7 +364,8 @@ Send a few lines about your business and what you want to fix or build. We will 
         "url": "https://ndcompany.in/assets/share/topic-seo.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",

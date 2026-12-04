@@ -3,6 +3,7 @@ title: "Shopify Marketing Agency in India: SEO & Ads | N&D Co."
 description: "Shopify marketing agency in India for store owners: Shopify SEO, Google and Meta ads and store builds, each quoted in writing before work starts."
 url: "https://ndcompany.in/shopify-marketing"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/shopify-marketing.png"
 ---
 
@@ -11,6 +12,8 @@ For Shopify store owners
 # Shopify marketing agency in India: SEO, ads and store builds
 
 We run SEO and Google and Meta ads for Shopify stores, and build or rebuild the store when it needs it. We work remotely from Kolkata with sellers in India and abroad, in English, with a written quote before anything starts.
+
+Updated 5 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -54,7 +57,7 @@ Recommends
 
 Facebook review
 
-"Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
+> "Partnering with N&D Co. has been one of the best decisions we've made for our brand. As a growing food venture, we needed more than just a marketing agency, we needed a creative tech partner who understood our vision, our audience, and how to scale our digital presence authentically. Thanks to N&D Co., our customer reach has multiplied, our engagement has skyrocketed, and we're now seeing real results, both in-store and online. If you're a brand looking for real growth through smart, modern marketing and tech execution, we highly recommend N&D Co."
 
 Wafflery's
 
@@ -152,7 +155,8 @@ Tell us about your store and what you need, and we will reply with questions or 
         "url": "https://ndcompany.in/assets/share/shopify-marketing.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

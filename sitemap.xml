@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: every page (177 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: every page (181 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/growth-trust.svg</image:loc>
     </image:image>
@@ -22,87 +22,103 @@
   </url>
   <url>
     <loc>https://ndcompany.in/services</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/website-design-development</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/seo-services</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/full-branding-solutions</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/software-development</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/mobile-app-development</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/brand-identity-design</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/ecommerce-solutions</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/digital-marketing</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/social-media-management</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/video-production-editing</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/graphic-design</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/logo-design</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/content-creation</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/locations</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/locations/usa</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/locations/uk</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/locations/netherlands</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/locations/uae</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/locations/bangladesh</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/locations/india</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/locations/india/west-bengal</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/locations/india/west-bengal/kolkata</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/locations/india/west-bengal/kolkata/seo</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/faq</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools-we-use</loc>
@@ -110,135 +126,135 @@
   </url>
   <url>
     <loc>https://ndcompany.in/book-a-call</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/about</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/pricing</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/restaurant-marketing</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/shopify-marketing</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/website-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/webshop-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/logo-laten-ontwerpen</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/huisstijl-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/website-vernieuwen</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/wordpress-website-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/maatwerk-website-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/dashboard-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/brandbook-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/software-op-maat-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/social-media-video-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/aannemer-website-laten-maken</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/website-laten-maken-friesland</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/website-laten-maken-zoetermeer</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/seo-bureau-zoetermeer</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/seo-bureau-nijmegen</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/seo-roosendaal</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/engelse-teksten-laten-schrijven</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/herroepingsrecht</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label/seo</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label/google-ads</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label/web-development</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label/app-development</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label/design</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label/wordpress</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label/shopify</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/white-label/content-writing</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools</loc>
@@ -965,7 +981,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/open-source</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/open-source/shoutingtoad</loc>
@@ -1640,7 +1656,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/terms</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/privacy</loc>
@@ -1664,7 +1680,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/free-seo-audit</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/blog/free-seo-audit-how-it-works/report-cover.webp</image:loc>
     </image:image>
@@ -1678,7 +1694,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/reviews</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/reviews/google-review-qr.svg</image:loc>
     </image:image>

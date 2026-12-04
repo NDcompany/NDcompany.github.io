@@ -3,6 +3,7 @@ title: "Website laten maken in Zoetermeer vanaf € 349 | N&D Co."
 description: "Website laten maken of webdesign voor je bedrijf in Zoetermeer: maatwerk op afstand vanaf € 349, of € 699 met CMS en een jaar hosting."
 url: "https://ndcompany.in/nl/website-laten-maken-zoetermeer"
 type: "Service"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/nl-website-laten-maken-zoetermeer.png"
 ---
 
@@ -11,6 +12,8 @@ Webdesign voor Zoetermeer
 # Website laten maken in Zoetermeer
 
 We hebben geen kantoor in Zoetermeer: we werken volledig op afstand vanuit Kolkata, India, voor bedrijven in heel Nederland. Je krijgt een maatwerkwebsite met een eigen ontwerp, een schriftelijke offerte vooraf en startprijzen in euro.
+
+Bijgewerkt op 5 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -260,7 +263,8 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "url": "https://ndcompany.in/assets/share/nl-website-laten-maken-zoetermeer.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "BreadcrumbList",

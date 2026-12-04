@@ -3,6 +3,7 @@ title: "Meta ads for a laser clinic: Yek Laser Clinic case study"
 description: "Meta ads for Yek Laser Clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in the clinic's own ad account."
 url: "https://ndcompany.in/projects/yek-laser-clinic"
 type: "CreativeWork"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/projects/yek-laser-clinic-16x9.png"
 ---
 
@@ -11,6 +12,8 @@ Marketing · Yek Laser Clinic
 # Yek Laser Clinic case study: Meta ads for a Dutch laser clinic
 
 Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+Updated 4 December 2026
 
 - **Client:** Yek Laser Clinic
 - **Place:** Driebergen-Rijsenburg, Netherlands
@@ -274,7 +277,8 @@ Tell us about your business in a few lines and we will reply with questions or a
       },
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/yek-laser-clinic#work"
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "CreativeWork",

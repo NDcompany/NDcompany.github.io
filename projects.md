@@ -3,6 +3,7 @@ title: "N&D Co. portfolio: branding, web and software case studies"
 description: "Case studies of the brand identities, websites, software, design and marketing N&D Co. has made for small businesses, with the results clients reported."
 url: "https://ndcompany.in/projects"
 type: "CollectionPage"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/projects.png"
 ---
 
@@ -11,6 +12,8 @@ Projects
 # Portfolio and case studies
 
 Brand identities, websites, software, design and marketing we have made for small businesses. Each project is one client's work with us: everything we did, the results where the client shared them and, where there is one, their own review.
+
+Updated 4 December 2026
 
 ## All projects
 
@@ -418,7 +421,8 @@ Send a few lines about what you need and we will reply with questions or a quote
         "url": "https://ndcompany.in/assets/share/projects.png",
         "width": 1200,
         "height": 675
-      }
+      },
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "BreadcrumbList",
