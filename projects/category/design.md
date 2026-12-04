@@ -1,6 +1,6 @@
 ---
 title: "Design projects by N&D Co., Kolkata"
-description: "Social media posts, ad creatives, thumbnails and other graphics. 7 projects by N&D Co. in Kolkata, each with what we made."
+description: "Social media posts, ad creatives, thumbnails and other graphics. 8 projects by N&D Co. in Kolkata, each with what we made."
 url: "https://ndcompany.in/projects/category/design"
 type: "CollectionPage"
 image: "https://ndcompany.in/assets/share/category-design.png"
@@ -21,6 +21,16 @@ Sea Seven Fish, Northeast India
 ### [Brand identity for Sea Seven Fish](https://ndcompany.in/projects/sea-seven-fish)
 
 A brand identity for Sea Seven Fish, a seafood wholesaler from Northeast India: 18 logo concepts, a fish with a fin of mountain peaks, a blue palette, a seal and business cards.
+
+See the project
+
+Marketing
+
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
 
 See the project
 
@@ -101,7 +111,7 @@ Send a few lines about what you need and we will reply with questions or a quote
       "@id": "https://ndcompany.in/projects/category/design#webpage",
       "url": "https://ndcompany.in/projects/category/design",
       "name": "Design projects by N&D Co., Kolkata",
-      "description": "Social media posts, ad creatives, thumbnails and other graphics. 7 projects by N&D Co. in Kolkata, each with what we made.",
+      "description": "Social media posts, ad creatives, thumbnails and other graphics. 8 projects by N&D Co. in Kolkata, each with what we made.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -124,36 +134,42 @@ Send a few lines about what you need and we will reply with questions or a quote
           {
             "@type": "ListItem",
             "position": 2,
+            "name": "Meta ads for Yek Laser Clinic",
+            "url": "https://ndcompany.in/projects/yek-laser-clinic"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
             "name": "Ads, design, reels and social media for Kebabiyana",
             "url": "https://ndcompany.in/projects/kebabiyana"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Marketing and design for Wafflery's",
             "url": "https://ndcompany.in/projects/wafflerys"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Pio Bhai offer creative for Dream Bar",
             "url": "https://ndcompany.in/projects/dream-bar"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "Gym promotion creative for Iron Nerve Fitness",
             "url": "https://ndcompany.in/projects/iron-nerve-fitness"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "Food posts and ad creatives",
             "url": "https://ndcompany.in/projects/food-poster-series"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "YouTube thumbnail series",
             "url": "https://ndcompany.in/projects/youtube-thumbnail-series"
           }

@@ -1602,6 +1602,64 @@ No. Innovation Texture uses the identity, but photos of it in use are covered by
 
 [Innovation Texture](https://ndcompany.in/projects/innovation-texture#work-faq)
 
+**What did N&D Co. do for Yek Laser Clinic? Yek Laser Clinic case study**
+
+We ran its Meta ads. We studied competitors' ads first, designed five square Megadeal offer ads, a story ad, two Instagram posts and a carousel in Dutch, edited the clinic's raw footage into two short…
+
+[Read the full answer on the Yek Laser Clinic case study](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Projects](https://ndcompany.in/projects)
+
+[Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
+**Can you share the results of the Yek Laser Clinic ads? Yek Laser Clinic case study**
+
+No. We ran the ads in the clinic's own Meta ad account, and our non-disclosure agreement lets us show the creatives only.
+
+[Read the full answer on the Yek Laser Clinic case study](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Projects](https://ndcompany.in/projects)
+
+[Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
+**Why are the creatives in Dutch? Yek Laser Clinic case study**
+
+Because the clinic is in the Netherlands, and the clinic's own website is in Dutch only. The page quotes the Dutch text on each creative and gives an English translation beside it.
+
+[Home](https://ndcompany.in/)
+
+[Projects](https://ndcompany.in/projects)
+
+[Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
+**What is on a Megadeal creative? Yek Laser Clinic case study**
+
+One treatment package and its price per treatment, set in white and yellow over a darkened photo of a laser treatment, the word MEGADEAL, three ticks for a free consult, painless treatment and every s…
+
+[Read the full answer on the Yek Laser Clinic case study](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Projects](https://ndcompany.in/projects)
+
+[Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
+**Can N&D Co. design ad creatives for a clinic outside India? Yek Laser Clinic case study**
+
+Yes. Yek Laser Clinic is in the Netherlands, and we made its creatives in Dutch.
+
+[Read the full answer on the Yek Laser Clinic case study](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Projects](https://ndcompany.in/projects)
+
+[Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic#work-faq)
+
 **What was built for Michael L.? Michael L. case study**
 
 A small Windows program for filling Excel price lists, built in August 2024 by our founder, before he started N&D Co. in June 2025.

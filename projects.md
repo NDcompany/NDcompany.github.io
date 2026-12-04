@@ -86,6 +86,16 @@ See the project
 
 Marketing
 
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
+
+Marketing
+
 Kebabiyana
 
 ### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
@@ -326,72 +336,78 @@ Send a few lines about what you need and we will reply with questions or a quote
           {
             "@type": "ListItem",
             "position": 8,
+            "name": "Meta ads for Yek Laser Clinic",
+            "url": "https://ndcompany.in/projects/yek-laser-clinic"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
             "name": "Ads, design, reels and social media for Kebabiyana",
             "url": "https://ndcompany.in/projects/kebabiyana"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Marketing and design for Wafflery's",
             "url": "https://ndcompany.in/projects/wafflerys"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "Pio Bhai offer creative for Dream Bar",
             "url": "https://ndcompany.in/projects/dream-bar"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "Gym promotion creative for Iron Nerve Fitness",
             "url": "https://ndcompany.in/projects/iron-nerve-fitness"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "Food posts and ad creatives",
             "url": "https://ndcompany.in/projects/food-poster-series"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "YouTube thumbnail series",
             "url": "https://ndcompany.in/projects/youtube-thumbnail-series"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "name": "Logo for Edli Delight",
             "url": "https://ndcompany.in/projects/edli-delight"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "name": "Logo for Koustav Kitchen",
             "url": "https://ndcompany.in/projects/koustav-kitchen"
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 17,
             "name": "Logo for North East, a pub and bar",
             "url": "https://ndcompany.in/projects/north-east-pub-and-bar"
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 18,
             "name": "Logo for Style & Co.",
             "url": "https://ndcompany.in/projects/style-and-co"
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 19,
             "name": "Logo for Sunfresso",
             "url": "https://ndcompany.in/projects/sunfresso"
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 20,
             "name": "Logo for Taste and Bite",
             "url": "https://ndcompany.in/projects/taste-and-bite"
           }

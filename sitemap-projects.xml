@@ -1,25 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: the projects hub, its categories and every project (23 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: the projects hub, its categories and every project (26 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/projects</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/category/software</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/category/branding</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/category/design</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/projects/category/marketing</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/projects/category/video</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/gharonix</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/gharonix-home-discovery.webp</image:loc>
     </image:image>
@@ -62,7 +70,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/sokher-alankar</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/sokher-alankar-store-home.webp</image:loc>
     </image:image>
@@ -126,7 +134,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/bangali-oikya-manch</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/bangali-oikya-manch-home-page.webp</image:loc>
     </image:image>
@@ -202,7 +210,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/affidavit-generator-software</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/axn-sony-affidavit-generator-form-v11.webp</image:loc>
     </image:image>
@@ -230,7 +238,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/excel-click-to-paste-tool</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/excel-click-to-paste-tool-pasting.webp</image:loc>
     </image:image>
@@ -246,7 +254,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/sea-seven-fish</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/sea-seven-fish-primary-logo.webp</image:loc>
     </image:image>
@@ -331,7 +339,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/innovation-texture</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/innovation-texture-logo.webp</image:loc>
     </image:image>
@@ -397,8 +405,48 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ndcompany.in/projects/yek-laser-clinic</loc>
+    <lastmod>2026-12-04</lastmod>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-megadeal-bikinilijn-oksels.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-reel-een-oksel-gratis.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-reel-huid-zacht-als-boter.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-megadeal-hele-benen-bikinilijn.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-megadeal-hele-benen-bikinilijn-oksels.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-megadeal-fullbody-5-zones.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-megadeal-fullbody-laser-behandeling.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-sponsored-story-bikini-oksels-benen.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-post-glad-resultaat.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-post-waxen-of-laser.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-carousel-doet-het-pijn.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/projects/yek-laser-clinic-carousel-zie-je-de-resultaten.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ndcompany.in/projects/kebabiyana</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/kebabiyana-steamed-momo-poster.webp</image:loc>
     </image:image>
@@ -411,14 +459,14 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/wafflerys</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/wafflerys-chocolate-waffle-poster.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/dream-bar</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/dream-bar-pio-bhai-poster.webp</image:loc>
     </image:image>
@@ -428,7 +476,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/iron-nerve-fitness</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/iron-nerve-fitness-gym-poster.webp</image:loc>
     </image:image>
@@ -438,7 +486,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/food-poster-series</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/bread-and-butter-poster.webp</image:loc>
     </image:image>
@@ -457,7 +505,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/youtube-thumbnail-series</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/thumbnail-bali-travel.webp</image:loc>
     </image:image>
@@ -482,42 +530,42 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/edli-delight</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/edli-delight-logo.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/koustav-kitchen</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/koustav-kitchen-logo.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/north-east-pub-and-bar</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/pub-and-bar-logo.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/style-and-co</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/style-and-co-logo.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/sunfresso</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/sunfresso-logo.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ndcompany.in/projects/taste-and-bite</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/taste-and-bite-logo.webp</image:loc>
     </image:image>

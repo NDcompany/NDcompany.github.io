@@ -1,0 +1,214 @@
+---
+title: "Online advertising: posts and projects | N&D Co."
+description: "Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales."
+url: "https://ndcompany.in/tags/online-advertising"
+type: "CollectionPage"
+image: "https://ndcompany.in/assets/share/tag-online-advertising.png"
+---
+
+Tag
+
+# Online advertising
+
+Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.
+
+## Latest posts
+
+Marketing
+
+Guide · 25 Nov 2026
+
+### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
+
+ROAS is revenue divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+
+Read the guide
+
+Marketing
+
+Tips · 11 Nov 2026
+
+### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
+
+Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+
+Read the post
+
+## Projects tagged Online advertising
+
+Work of ours this subject was part of.
+
+Marketing
+
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
+
+## Recently updated
+
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  2 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  1 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  30 Nov 2026
+- [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
+  30 Nov 2026
+
+## Trending tags
+
+- [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
+- [Logos](https://ndcompany.in/tags/logos)
+- [Website costs](https://ndcompany.in/tags/website-costs)
+- [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Website planning](https://ndcompany.in/tags/website-planning)
+- [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
+- [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
+- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
+- [Google Search Console](https://ndcompany.in/tags/google-search-console)
+
+[All tags](https://ndcompany.in/tags)
+
+## Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
+## Rather hand it over?
+
+If you would rather have the work done for you, these are the services that cover it.
+
+![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
+
+![Google Ads logo](https://ndcompany.in/assets/brands/googleAds.svg)
+
+![Mailchimp logo](https://ndcompany.in/assets/brands/mailchimp.svg)
+
+### [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
+
+Google Ads and Meta ads run in your own accounts, with conversion tracking and a monthly report on spend and results.
+
+Learn more
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
+
+![Razorpay logo](https://ndcompany.in/assets/brands/razorpay.svg)
+
+### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
+
+Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
+
+Learn more
+
+![Instagram logo](https://ndcompany.in/assets/brands/instagram.svg)
+
+![Facebook logo](https://ndcompany.in/assets/brands/facebook.svg)
+
+![TikTok logo](https://ndcompany.in/assets/brands/tiktok.svg)
+
+### [Social Media Management](https://ndcompany.in/services/social-media-management)
+
+A monthly content calendar, designed posts and captions, reels, scheduled publishing and replies to your audience.
+
+Learn more
+
+## Want this done for your business?
+
+Send a few lines about your business and what you want to fix or build. We will reply with questions or a quote.
+
+[Get in touch](https://ndcompany.in/#contact)
+
+## Structured data
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://ndcompany.in/tags/online-advertising#webpage",
+      "url": "https://ndcompany.in/tags/online-advertising",
+      "name": "Online advertising: posts and projects | N&D Co.",
+      "description": "Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.",
+      "isPartOf": {
+        "@id": "https://ndcompany.in/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://ndcompany.in/tags/online-advertising#breadcrumb"
+      },
+      "inLanguage": "en-IN",
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Your ads report shows a high return but you are losing money: how to check it",
+            "url": "https://ndcompany.in/blogs/check-ads-agency-report"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "12 restaurant ad examples and ideas, with food ads from our own work",
+            "url": "https://ndcompany.in/blogs/restaurant-ad-ideas"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Meta ads for Yek Laser Clinic",
+            "url": "https://ndcompany.in/projects/yek-laser-clinic"
+          }
+        ]
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://ndcompany.in/assets/share/tag-online-advertising.png",
+        "width": 1200,
+        "height": 675
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://ndcompany.in/blogs#blog",
+      "url": "https://ndcompany.in/blogs",
+      "name": "N&D Co. Blogs",
+      "description": "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.",
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ndcompany.in/tags/online-advertising#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ndcompany.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tags",
+          "item": "https://ndcompany.in/tags"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Online advertising"
+        }
+      ]
+    }
+  ]
+}
+```

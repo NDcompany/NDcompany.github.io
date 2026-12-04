@@ -73,10 +73,10 @@ Read the guide
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website planning](https://ndcompany.in/tags/website-planning)
+- [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
-- [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 
 [All tags](https://ndcompany.in/tags)
 

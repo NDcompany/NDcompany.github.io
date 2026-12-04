@@ -142,7 +142,7 @@ We design posts and ad creatives, edit reels, run ads and manage social media fo
 
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
-- [Online advertising](https://ndcompany.in/tags#online-advertising)
+- [Online advertising](https://ndcompany.in/tags/online-advertising)
 
 ## Share this post
 

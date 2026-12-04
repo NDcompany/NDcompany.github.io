@@ -255,6 +255,16 @@ Projects where Digital Marketing & Performance Marketing was part of the job.
 
 Marketing
 
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
+
+Marketing
+
 Kebabiyana
 
 ### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)

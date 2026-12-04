@@ -106,7 +106,7 @@ Google's advice to advertisers who use an agency is that "The third party agency
 
 Our [digital marketing service](https://ndcompany.in/services/digital-marketing) runs Google Ads and Meta ads in accounts you own, sets up conversion tracking first, and sends a monthly report on spend, clicks, cost per lead and what we change next. You pay the ad spend to Google or Meta directly, so the platform's invoice shows exactly what was spent. We do not promise a return on ad spend. If you sell online, our [Shopify marketing](https://ndcompany.in/shopify-marketing) page shows how ads fit with SEO, and our [restaurant ad ideas](https://ndcompany.in/blogs/restaurant-ad-ideas) show what we make for food businesses.
 
-- [Online advertising](https://ndcompany.in/tags#online-advertising)
+- [Online advertising](https://ndcompany.in/tags/online-advertising)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 
 ## Share this post

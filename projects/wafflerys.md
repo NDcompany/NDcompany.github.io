@@ -15,7 +15,7 @@ Marketing and graphic design for Wafflery's, a growing food venture in Kolkata.
 - **Client:** Wafflery's
 - **Place:** Kolkata
 - **Services:** [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing), [Graphic Design](https://ndcompany.in/services/graphic-design)
-- **Categories:** [Marketing](https://ndcompany.in/projects?category=marketing), [Design](https://ndcompany.in/projects/category/design)
+- **Categories:** [Marketing](https://ndcompany.in/projects/category/marketing), [Design](https://ndcompany.in/projects/category/design)
 - **Industry:** Food (waffles, pancakes and shakes)
 - **Area:** Bhowanipore
 - **Work shown:** One creative
@@ -113,6 +113,16 @@ Read the post
 
 Marketing
 
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
+
+Marketing
+
 Kebabiyana
 
 ### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
@@ -128,16 +138,6 @@ Gharonix, Lucknow, Uttar Pradesh
 ### [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
 
 A property marketplace for Lucknow: listings checked before they go live, 62 locality pages, a live map, buyer tools and an admin console. Gharonix counts 4,500 to 5,300 leads a month.
-
-See the project
-
-Websites
-
-Sokher Alankar, Bengal, India
-
-### [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
-
-A brand identity and a free online store on Blogger for Sokher Alankar, handmade Bengali jewellery by one maker: 42 products, orders on WhatsApp by product code, ₹0 a month to run.
 
 See the project
 
@@ -252,6 +252,12 @@ Tell us about your business in a few lines and we will reply with questions or a
         {
           "@type": "ListItem",
           "position": 3,
+          "name": "Marketing",
+          "item": "https://ndcompany.in/projects/category/marketing"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "name": "Wafflery's"
         }
       ]

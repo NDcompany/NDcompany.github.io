@@ -1,6 +1,6 @@
 ---
 title: "Social media creatives: posts and projects | N&D Co."
-description: "Social media posts, ad creatives and posters for dishes, offers, events and memberships. 1 post and 5 projects from N&D Co."
+description: "Social media posts, ad creatives and posters for dishes, offers, events and memberships. 1 post and 6 projects from N&D Co."
 url: "https://ndcompany.in/tags/social-media-creatives"
 type: "CollectionPage"
 image: "https://ndcompany.in/assets/share/tag-social-media-creatives.png"
@@ -35,6 +35,16 @@ Read the post
 ## Projects tagged Social media creatives
 
 Work of ours this subject was part of.
+
+Marketing
+
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
 
 Marketing
 
@@ -105,10 +115,10 @@ See the project
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website planning](https://ndcompany.in/tags/website-planning)
+- [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
-- [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -173,7 +183,7 @@ Send a few lines about your business and what you want to fix or build. We will 
       "@id": "https://ndcompany.in/tags/social-media-creatives#webpage",
       "url": "https://ndcompany.in/tags/social-media-creatives",
       "name": "Social media creatives: posts and projects | N&D Co.",
-      "description": "Social media posts, ad creatives and posters for dishes, offers, events and memberships. 1 post and 5 projects from N&D Co.",
+      "description": "Social media posts, ad creatives and posters for dishes, offers, events and memberships. 1 post and 6 projects from N&D Co.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -193,30 +203,36 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 2,
+            "name": "Meta ads for Yek Laser Clinic",
+            "url": "https://ndcompany.in/projects/yek-laser-clinic"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
             "name": "Ads, design, reels and social media for Kebabiyana",
             "url": "https://ndcompany.in/projects/kebabiyana"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Marketing and design for Wafflery's",
             "url": "https://ndcompany.in/projects/wafflerys"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Pio Bhai offer creative for Dream Bar",
             "url": "https://ndcompany.in/projects/dream-bar"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "Gym promotion creative for Iron Nerve Fitness",
             "url": "https://ndcompany.in/projects/iron-nerve-fitness"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "Food posts and ad creatives",
             "url": "https://ndcompany.in/projects/food-poster-series"
           }

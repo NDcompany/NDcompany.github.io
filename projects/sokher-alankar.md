@@ -15,7 +15,7 @@ A brand identity and a free online store on Blogger for Sokher Alankar, handmade
 - **Client:** Sokher Alankar
 - **Place:** Bengal, India
 - **Services:** [Brand Identity Design](https://ndcompany.in/services/brand-identity-design), [Website Design & Development](https://ndcompany.in/services/website-design-development), [SEO Services](https://ndcompany.in/services/seo-services), [Content Creation](https://ndcompany.in/services/content-creation), [Video Production & Editing](https://ndcompany.in/services/video-production-editing)
-- **Categories:** [Websites](https://ndcompany.in/projects?category=web), [Branding](https://ndcompany.in/projects/category/branding), [SEO](https://ndcompany.in/projects?category=seo), [Video](https://ndcompany.in/projects?category=video)
+- **Categories:** [Websites](https://ndcompany.in/projects?category=web), [Branding](https://ndcompany.in/projects/category/branding), [SEO](https://ndcompany.in/projects?category=seo), [Video](https://ndcompany.in/projects/category/video)
 - **Running cost:** ₹0 a month
 - **Products:** 42, in four collections
 - **Live since:** 15 November 2026

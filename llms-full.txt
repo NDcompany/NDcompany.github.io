@@ -1,6 +1,6 @@
 # N&D Co.
 
-> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (138 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
+> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (139 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
 
 # We build brands that convert
 
@@ -2949,6 +2949,16 @@ Projects where Digital Marketing & Performance Marketing was part of the job.
 
 Marketing
 
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
+
+Marketing
+
 Kebabiyana
 
 ### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
@@ -3591,6 +3601,16 @@ See the project
 
 Marketing
 
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
+
+Marketing
+
 Kebabiyana
 
 ### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
@@ -3863,21 +3883,21 @@ See the project
 
 Marketing
 
-Kebabiyana
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
 
-### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
 
-Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
 
 See the project
 
 Marketing
 
-Wafflery's, Kolkata
+Kebabiyana
 
-### [Marketing and design for Wafflery's](https://ndcompany.in/projects/wafflerys)
+### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
 
-Marketing and graphic design for Wafflery's, a growing food venture in Kolkata.
+Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
 
 See the project
 
@@ -13082,7 +13102,7 @@ A brand identity and a free online store on Blogger for Sokher Alankar, handmade
 - **Client:** Sokher Alankar
 - **Place:** Bengal, India
 - **Services:** [Brand Identity Design](https://ndcompany.in/services/brand-identity-design), [Website Design & Development](https://ndcompany.in/services/website-design-development), [SEO Services](https://ndcompany.in/services/seo-services), [Content Creation](https://ndcompany.in/services/content-creation), [Video Production & Editing](https://ndcompany.in/services/video-production-editing)
-- **Categories:** [Websites](https://ndcompany.in/projects?category=web), [Branding](https://ndcompany.in/projects/category/branding), [SEO](https://ndcompany.in/projects?category=seo), [Video](https://ndcompany.in/projects?category=video)
+- **Categories:** [Websites](https://ndcompany.in/projects?category=web), [Branding](https://ndcompany.in/projects/category/branding), [SEO](https://ndcompany.in/projects?category=seo), [Video](https://ndcompany.in/projects/category/video)
 - **Running cost:** ₹0 a month
 - **Products:** 42, in four collections
 - **Live since:** 15 November 2026
@@ -15178,6 +15198,251 @@ Tell us about your business in a few lines and we will reply with questions or a
 
 ---
 
+Marketing · Yek Laser Clinic
+
+# Yek Laser Clinic case study: Meta ads for a Dutch laser clinic
+
+Source: https://ndcompany.in/projects/yek-laser-clinic
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+- **Client:** Yek Laser Clinic
+- **Place:** Driebergen-Rijsenburg, Netherlands
+- **Services:** [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing), [Graphic Design](https://ndcompany.in/services/graphic-design), [Video Production & Editing](https://ndcompany.in/services/video-production-editing)
+- **Categories:** [Marketing](https://ndcompany.in/projects/category/marketing), [Design](https://ndcompany.in/projects/category/design), [Video](https://ndcompany.in/projects/category/video)
+- **Industry:** Laser hair removal and facials
+- **Language:** Dutch
+- **Platform:** Meta ads, shown here on Instagram
+- **Formats:** Square ads, a story ad, 4:5 posts, a carousel, vertical video
+- **Ad account:** The clinic's own, run by us
+
+## Overview
+
+N&D Co. ran Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in Driebergen-Rijsenburg, in the Netherlands. We studied competitors' ads first, then designed the ads: square Megadeal offer ads, a vertical story ad, Instagram posts and a carousel. We edited the clinic's raw footage into two short video ads, set up the campaigns and ran them in the clinic's own Meta ad account. Everything is in Dutch, like the clinic's own website.
+
+The set has two styles. Each Megadeal ad sells one treatment package at one price over a dimmed treatment photo. The posts and the carousel are calmer. They ask the questions people have before booking: does it hurt, and will I see a result?
+
+One screenshot on this page shows the story ad live on Instagram. Under our non-disclosure agreement with the clinic we may show the creatives and nothing else, so this page has no figures for leads, results, spend or targeting.
+
+The work covers three of our services: [digital marketing](https://ndcompany.in/services/digital-marketing) for the research and the campaigns, [graphic design](https://ndcompany.in/services/graphic-design) for the ad creatives and posts, and [video production and editing](https://ndcompany.in/services/video-production-editing) for the two video ads.
+
+## About Yek Laser Clinic
+
+Yek Laser Clinic is a cosmetic clinic in Driebergen, in the Utrechtse Heuvelrug area of the Netherlands. Its website lists two kinds of treatment: laser hair removal (laser ontharen), which it describes as suitable for all skin types, and facial treatments (gezichtsbehandelingen), including the Geneo Facial. It offers a free intake to help people choose a treatment. The website is in Dutch only, and so is everything we made for the clinic.
+
+Sources: [yeklaserclinic.nl](https://yeklaserclinic.nl/), [the clinic's treatments page](https://yeklaserclinic.nl/behandelingen).
+
+## What we did
+
+Each part of the work, with the service behind it.
+
+[Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing)
+
+### Competitor research, campaign setup and running the ads
+
+Before we designed anything, we studied a large number of competitors' ads to see what people in the clinic's market were already being shown. Then we set up the clinic's campaigns and ran the ads in its own Meta ad account, not in one of ours.
+
+The campaign figures, the budget and the targeting stay private under our agreement with the clinic, so this page shows the creatives only.
+
+- Research into competitors' ads before design
+- Campaign setup in the clinic's own Meta ad account
+- Running the ads in that account
+
+[Graphic Design](https://ndcompany.in/services/graphic-design)
+
+### Static ads, Instagram posts and a carousel
+
+We designed the clinic's static Meta ads in two styles: square Megadeal offer ads, each built on one treatment package and its price, and a vertical story ad with a bundle offer. We also designed Instagram posts and a carousel in a lighter style, in the 4:5 portrait size Instagram uses for feed posts.
+
+- Five square Megadeal offer creatives for four treatment packages
+- A vertical story creative with a bundle offer
+- Two 4:5 Instagram posts
+- A carousel post on pain and results
+- All copy in Dutch
+
+[Video Production & Editing](https://ndcompany.in/services/video-production-editing)
+
+### Two short vertical video ads
+
+We edited the clinic's raw footage of laser treatments into two vertical video ads, about 8 and 10 seconds long. Both carry their message as Dutch text on screen, so it reads with the sound off.
+
+- Two vertical (9:16) video ads edited from the clinic's raw footage, with Dutch text on screen
+
+*A frame from the first video ad: one underarm free, and "Claim je proef" (claim your trial).*
+
+*A frame from the second video ad: "Wil je een huid zo zacht als boter?" (do you want skin as soft as butter?).*
+
+## What is on a Megadeal ad?
+
+A Megadeal ad shows one treatment package, its price per treatment and three promises, over a darkened photo of a laser treatment. All five share one layout, so they read as a series in a feed.
+
+On four of the five, MEGADEAL glows in amber at the top. The fifth carries it on a black ribbon across the corner. The package sits under it in white capitals. Then come NU VOOR (now for) and the price in large yellow figures, with PER BEHANDELING (per treatment) beneath. Three yellow ticks list the same three promises on every ad. The clinic's name closes each one in a thin serif: Yek Laserkliniek, Driebergen-Rijsenburg.
+
+The photo is darkened so the white and yellow type stays readable. From one ad to the next, the photo, the package and the price change. The layout and the three promises stay the same.
+
+**The packages on the Megadeal creatives, as printed on them**
+
+| Creative | Dutch text | In English | Price shown |
+| --- | --- | --- | --- |
+| Bikini line and underarms | Bikinilijn + oksels | Bikini line + underarms | €65 per treatment |
+| Legs and bikini line | Hele benen + bikinilijn | Full legs + bikini line | €85 per treatment |
+| Legs, bikini line and underarms | Hele benen + bikinilijn + oksels | Full legs + bikini line + underarms | €120 per treatment |
+| Fullbody | Fullbody 5 zones | Full body, 5 zones | €150 per treatment |
+| Fullbody, second version | Fullbody laser behandeling 5 zones | Full body laser treatment, 5 zones | €150 per treatment |
+
+**The three promises on every Megadeal creative**
+
+| Dutch text | In English |
+| --- | --- |
+| Gratis consult | Free consultation |
+| Volledig pijnloos | Completely painless |
+| Voor iedere huidskleur | For every skin colour |
+
+*Hele benen + bikinilijn (full legs and bikini line) for €85.*
+
+*Hele benen + bikinilijn + oksels (legs, bikini line and underarms) for €120.*
+
+*Fullbody, 5 zones, for €150.*
+
+*The second fullbody version: a brighter photo and MEGADEAL on a corner ribbon.*
+
+## How did the story ad look on Instagram?
+
+The story ad ran as a sponsored Instagram story from the clinic's account, yek_laser. It offers bikini, underarms and legs for €100 in a bright, airy style, unlike the dark Megadeal ads.
+
+The photo shows a white laser handpiece on a leg. Over it sit a large white serif headline, BIKINI + OKSELS + BENEN VOOR €100, and a small Tijdelijke actie! (limited offer) tag. A cream badge reads 6+2 GRATIS behandelingen (6+2 free treatments), and a MEER INFORMATIE (more information) link button sits near the bottom.
+
+We cropped Instagram's top bar off the screenshot. It held the account name and the Gesponsord (sponsored) label, so the picture now shows the story itself.
+
+*The story creative as it ran as a sponsored Instagram story, with Instagram's top bar cropped off.*
+
+## What do the Instagram posts and the carousel say?
+
+The posts and the carousel answer the doubts people have before a first laser treatment: does it hurt, will I see a result, and is laser better than waxing. Most of them trade the dark photos and big prices for a cream background, black type and one yellow accent.
+
+- A collage post of three treatment photos above a serif headline: ALS JE EEN GLAD RESULTAAT WILT, WAAROM GEBRUIK JE DAN GEEN LASER? (if you want a smooth result, why not use a laser?), with a yellow PAK JE STOEL! (take your seat) button.
+- A post that asks WAXEN OF LASER? KIES DE SLIMME KEUZE! (waxing or laser? make the smart choice), in yellow condensed capitals on a dark band under a photo of a facial treatment, with a Boek nu! (book now) button.
+- A carousel in a heavy brush lettering on cream, one question per slide: DOET HET PIJN? (does it hurt?) answered with HET KRIEBELT ALLEEN MAAR (it only tickles), then ZIE JE DE RESULTATEN? (can you see the results?), each ending on a yellow highlighted call to book.
+
+*Post: "Als je een glad resultaat wilt, waarom gebruik je dan geen laser?"*
+
+*Post: "Waxen of laser? Kies de slimme keuze!"*
+
+*Carousel, slide 1: "Doet het pijn?" (does it hurt?).*
+
+*Carousel, slide 2: "Zie je de resultaten?" (can you see the results?).*
+
+## What does this case study not show?
+
+This case study shows the creatives and nothing else. We ran the ads in Yek Laser Clinic's own Meta ad account, and our non-disclosure agreement with the clinic lets us share the creatives only. So this page has no figures for leads, bookings, reach, clicks, spend or cost per result. It names no targeting, no campaign settings and no dates, and it makes no claim about what the ads achieved. The competitors' ads we studied are not named or shown either.
+
+- **square Megadeal ads:** 5
+- **sponsored story ad:** 1
+- **posts and carousel slides shown:** 4
+- **vertical video ads:** 2
+
+The prices, offers and promises on the creatives are the clinic's own, as they appeared when the ads were made. They may not be current, and they are not a statement from us about any treatment. For the clinic's current treatments and prices, see its own website.
+
+If you want ads like these for your own business, see our [digital marketing](https://ndcompany.in/services/digital-marketing) and [graphic design](https://ndcompany.in/services/graphic-design) services, our guide to [checking an ads report against your own sales](https://ndcompany.in/blogs/check-ads-agency-report), or more of our work on [the projects page](https://ndcompany.in/projects).
+
+## Frequently asked questions
+
+**What did N&D Co. do for Yek Laser Clinic?**
+
+We ran its Meta ads. We studied competitors' ads first, designed five square Megadeal offer ads, a story ad, two Instagram posts and a carousel in Dutch, edited the clinic's raw footage into two short video ads, and set up and ran the campaigns in the clinic's own Meta ad account.
+
+**Can you share the results of the Yek Laser Clinic ads?**
+
+No. We ran the ads in the clinic's own Meta ad account, and our non-disclosure agreement lets us show the creatives only. We do not publish leads, bookings, reach, clicks, spend or targeting for these ads, and the page makes no claim about what they achieved.
+
+**Why are the creatives in Dutch?**
+
+Because the clinic is in the Netherlands, and the clinic's own website is in Dutch only. The page quotes the Dutch text on each creative and gives an English translation beside it.
+
+**What is on a Megadeal creative?**
+
+One treatment package and its price per treatment, set in white and yellow over a darkened photo of a laser treatment, the word MEGADEAL, three ticks for a free consult, painless treatment and every skin colour, and the clinic's name. The photo, the package and the price change across the series, and one fullbody version carries MEGADEAL on a corner ribbon.
+
+**Can N&D Co. design ad creatives for a clinic outside India?**
+
+Yes. Yek Laser Clinic is in the Netherlands, and we made its creatives in Dutch. We research, design and run ads for clients abroad, in the client's own ad account, and the quote is set in writing before work starts.
+
+## Related reading
+
+Guides from our blogs on the same kind of work.
+
+Marketing
+
+Guide · 25 Nov 2026
+
+### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
+
+ROAS is revenue divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+
+Read the guide
+
+Business
+
+Guide · 25 Nov 2026
+
+### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+
+Give each person their own login with the lowest role that does the job, keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+
+Read the guide
+
+SEO
+
+News · 17 Nov 2026
+
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+
+Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
+
+Read the post
+
+## More projects
+
+Marketing
+
+Kebabiyana
+
+### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
+
+Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
+
+See the project
+
+Marketing
+
+Wafflery's, Kolkata
+
+### [Marketing and design for Wafflery's](https://ndcompany.in/projects/wafflerys)
+
+Marketing and graphic design for Wafflery's, a growing food venture in Kolkata.
+
+See the project
+
+Software
+
+Gharonix, Lucknow, Uttar Pradesh
+
+### [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
+
+A property marketplace for Lucknow: listings checked before they go live, 62 locality pages, a live map, buyer tools and an admin console. Gharonix counts 4,500 to 5,300 leads a month.
+
+See the project
+
+[See all projects](https://ndcompany.in/projects)
+
+## Want something like this?
+
+Tell us about your business in a few lines and we will reply with questions or a quote. We work from Kolkata with clients across India and abroad.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
 Marketing · Kebabiyana
 
 # Restaurant social media, ads, creatives and reels for Kebabiyana
@@ -15188,7 +15453,7 @@ Ads, graphic design, reel editing and social media management for Kebabiyana, a 
 
 - **Client:** Kebabiyana
 - **Services:** [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing), [Graphic Design](https://ndcompany.in/services/graphic-design), [Video Production & Editing](https://ndcompany.in/services/video-production-editing), [Social Media Management](https://ndcompany.in/services/social-media-management)
-- **Categories:** [Marketing](https://ndcompany.in/projects?category=marketing), [Design](https://ndcompany.in/projects/category/design), [Video](https://ndcompany.in/projects?category=video)
+- **Categories:** [Marketing](https://ndcompany.in/projects/category/marketing), [Design](https://ndcompany.in/projects/category/design), [Video](https://ndcompany.in/projects/category/video)
 - **Industry:** Restaurant
 - **Formats:** Posts, ad creatives and reels
 - **Creatives shown:** Steamed momo and BBQ chicken wings, both square (1:1)
@@ -15312,6 +15577,16 @@ Marketing and graphic design for Wafflery's, a growing food venture in Kolkata.
 
 See the project
 
+Marketing
+
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
+
 Software
 
 Gharonix, Lucknow, Uttar Pradesh
@@ -15319,16 +15594,6 @@ Gharonix, Lucknow, Uttar Pradesh
 ### [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
 
 A property marketplace for Lucknow: listings checked before they go live, 62 locality pages, a live map, buyer tools and an admin console. Gharonix counts 4,500 to 5,300 leads a month.
-
-See the project
-
-Websites
-
-Sokher Alankar, Bengal, India
-
-### [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
-
-A brand identity and a free online store on Blogger for Sokher Alankar, handmade Bengali jewellery by one maker: 42 products, orders on WhatsApp by product code, ₹0 a month to run.
 
 See the project
 
@@ -15353,7 +15618,7 @@ Marketing and graphic design for Wafflery's, a growing food venture in Kolkata.
 - **Client:** Wafflery's
 - **Place:** Kolkata
 - **Services:** [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing), [Graphic Design](https://ndcompany.in/services/graphic-design)
-- **Categories:** [Marketing](https://ndcompany.in/projects?category=marketing), [Design](https://ndcompany.in/projects/category/design)
+- **Categories:** [Marketing](https://ndcompany.in/projects/category/marketing), [Design](https://ndcompany.in/projects/category/design)
 - **Industry:** Food (waffles, pancakes and shakes)
 - **Area:** Bhowanipore
 - **Work shown:** One creative
@@ -15451,6 +15716,16 @@ Read the post
 
 Marketing
 
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
+
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
+
+See the project
+
+Marketing
+
 Kebabiyana
 
 ### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
@@ -15466,16 +15741,6 @@ Gharonix, Lucknow, Uttar Pradesh
 ### [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
 
 A property marketplace for Lucknow: listings checked before they go live, 62 locality pages, a live map, buyer tools and an admin console. Gharonix counts 4,500 to 5,300 leads a month.
-
-See the project
-
-Websites
-
-Sokher Alankar, Bengal, India
-
-### [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
-
-A brand identity and a free online store on Blogger for Sokher Alankar, handmade Bengali jewellery by one maker: 42 products, orders on WhatsApp by product code, ₹0 a month to run.
 
 See the project
 
@@ -19834,7 +20099,7 @@ Google's advice to advertisers who use an agency is that "The third party agency
 
 Our [digital marketing service](https://ndcompany.in/services/digital-marketing) runs Google Ads and Meta ads in accounts you own, sets up conversion tracking first, and sends a monthly report on spend, clicks, cost per lead and what we change next. You pay the ad spend to Google or Meta directly, so the platform's invoice shows exactly what was spent. We do not promise a return on ad spend. If you sell online, our [Shopify marketing](https://ndcompany.in/shopify-marketing) page shows how ads fit with SEO, and our [restaurant ad ideas](https://ndcompany.in/blogs/restaurant-ad-ideas) show what we make for food businesses.
 
-- [Online advertising](https://ndcompany.in/tags#online-advertising)
+- [Online advertising](https://ndcompany.in/tags/online-advertising)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 
 ## Share this post
@@ -22947,7 +23212,7 @@ We design posts and ad creatives, edit reels, run ads and manage social media fo
 
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
-- [Online advertising](https://ndcompany.in/tags#online-advertising)
+- [Online advertising](https://ndcompany.in/tags/online-advertising)
 
 ## Share this post
 

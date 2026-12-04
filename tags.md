@@ -215,6 +215,30 @@ Decisions to settle before anyone designs or builds your site: its one job, its 
 
 [Everything tagged Website planning](https://ndcompany.in/tags/website-planning)
 
+## Social media creatives
+
+1 post, 6 projects
+
+Social media posts, ad creatives and posters for dishes, offers, events and memberships.
+
+- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
+  11 Nov 2026
+
+- [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+  Marketing
+- [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
+  Marketing
+- [Marketing and design for Wafflery's](https://ndcompany.in/projects/wafflerys)
+  Marketing
+- [Pio Bhai offer creative for Dream Bar](https://ndcompany.in/projects/dream-bar)
+  Design
+- [Gym promotion creative for Iron Nerve Fitness](https://ndcompany.in/projects/iron-nerve-fitness)
+  Design
+- [Food posts and ad creatives](https://ndcompany.in/projects/food-poster-series)
+  Design
+
+[Everything tagged Social media creatives](https://ndcompany.in/tags/social-media-creatives)
+
 ## Brand guidelines
 
 4 posts, 2 projects
@@ -278,28 +302,6 @@ Setting up Google's free Search Console with the business as owner, then reading
   17 Nov 2026
 
 [Everything tagged Google Search Console](https://ndcompany.in/tags/google-search-console)
-
-## Social media creatives
-
-1 post, 5 projects
-
-Social media posts, ad creatives and posters for dishes, offers, events and memberships.
-
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  11 Nov 2026
-
-- [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
-  Marketing
-- [Marketing and design for Wafflery's](https://ndcompany.in/projects/wafflerys)
-  Marketing
-- [Pio Bhai offer creative for Dream Bar](https://ndcompany.in/projects/dream-bar)
-  Design
-- [Gym promotion creative for Iron Nerve Fitness](https://ndcompany.in/projects/iron-nerve-fitness)
-  Design
-- [Food posts and ad creatives](https://ndcompany.in/projects/food-poster-series)
-  Design
-
-[Everything tagged Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 
 ## Local SEO
 
@@ -391,6 +393,22 @@ Claiming, verifying and keeping your free Google listing accurate on Search and 
 
 [Everything tagged Google Business Profile](https://ndcompany.in/tags/google-business-profile)
 
+## Online advertising
+
+2 posts, 1 project
+
+Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.
+
+- [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
+  25 Nov 2026
+- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
+  11 Nov 2026
+
+- [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+  Marketing
+
+[Everything tagged Online advertising](https://ndcompany.in/tags/online-advertising)
+
 ## Phishing
 
 3 posts
@@ -465,17 +483,6 @@ Software that fills standard documents, such as affidavits and declarations, fro
   Software
 - [Affidavit generator desktop app for an advocate's office](https://ndcompany.in/projects/affidavit-generator-software)
   Software
-
-## Online advertising
-
-2 posts
-
-Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.
-
-- [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
-  25 Nov 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  11 Nov 2026
 
 ## Online reviews
 
@@ -668,26 +675,26 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 7,
+            "name": "Social media creatives",
+            "url": "https://ndcompany.in/tags/social-media-creatives"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
             "name": "Brand guidelines",
             "url": "https://ndcompany.in/tags/brand-guidelines"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "Core Web Vitals",
             "url": "https://ndcompany.in/tags/core-web-vitals"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Google Search Console",
             "url": "https://ndcompany.in/tags/google-search-console"
-          },
-          {
-            "@type": "ListItem",
-            "position": 10,
-            "name": "Social media creatives",
-            "url": "https://ndcompany.in/tags/social-media-creatives"
           },
           {
             "@type": "ListItem",
@@ -722,44 +729,44 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 16,
+            "name": "Online advertising",
+            "url": "https://ndcompany.in/tags/online-advertising"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
             "name": "Phishing",
             "url": "https://ndcompany.in/tags/phishing"
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 18,
             "name": "Website security",
             "url": "https://ndcompany.in/tags/website-security"
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 19,
             "name": "App stores",
             "url": "https://ndcompany.in/tags#app-stores"
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 20,
             "name": "Blogger",
             "url": "https://ndcompany.in/tags#blogger"
           },
           {
             "@type": "ListItem",
-            "position": 20,
+            "position": 21,
             "name": "Community platforms",
             "url": "https://ndcompany.in/tags#community-platforms"
           },
           {
             "@type": "ListItem",
-            "position": 21,
+            "position": 22,
             "name": "Document generation",
             "url": "https://ndcompany.in/tags#document-generation"
-          },
-          {
-            "@type": "ListItem",
-            "position": 22,
-            "name": "Online advertising",
-            "url": "https://ndcompany.in/tags#online-advertising"
           },
           {
             "@type": "ListItem",

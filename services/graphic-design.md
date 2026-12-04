@@ -258,21 +258,21 @@ See the project
 
 Marketing
 
-Kebabiyana
+Yek Laser Clinic, Driebergen-Rijsenburg, Netherlands
 
-### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
+### [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
 
-Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
+Meta ads for Yek Laser Clinic, a laser hair removal and facial clinic in the Netherlands: competitor research, Dutch ad creatives, two video ads and campaigns run in its own account.
 
 See the project
 
 Marketing
 
-Wafflery's, Kolkata
+Kebabiyana
 
-### [Marketing and design for Wafflery's](https://ndcompany.in/projects/wafflerys)
+### [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
 
-Marketing and graphic design for Wafflery's, a growing food venture in Kolkata.
+Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
 
 See the project
 
