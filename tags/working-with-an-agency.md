@@ -118,7 +118,7 @@ Guide · 7 Nov 2026
 
 ### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-We read the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 Read the guide
 
@@ -158,7 +158,7 @@ Guide · 31 Oct 2026
 
 ### [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
 
-Developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
+This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 Read the guide
 
@@ -168,7 +168,7 @@ Guide · 31 Oct 2026
 
 ### [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
 
-Fifteen agencies published monthly SEO prices: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
 Read the guide
 
@@ -240,9 +240,9 @@ Read the guide
   4 Dec 2026
 - [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
   4 Dec 2026
-- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
   4 Dec 2026
-- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
+- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
   4 Dec 2026
 
 ## Trending tags

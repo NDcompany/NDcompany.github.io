@@ -37,7 +37,7 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 - [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
   7 Nov 2026
 - [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  7 Nov 2026
+  4 Dec 2026
 - [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
   6 Nov 2026
 - [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
@@ -45,9 +45,9 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 - [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
   5 Nov 2026
 - [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
-  31 Oct 2026
+  4 Dec 2026
 - [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
-  6 Nov 2026
+  4 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
   14 Nov 2026
 - [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
@@ -70,9 +70,9 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print.
 
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
-  7 Nov 2026
+  4 Dec 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-  30 Nov 2026
+  4 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
   17 Nov 2026
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
@@ -114,7 +114,7 @@ What a website costs to build and run: design and development, domains, hosting,
 - [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
   7 Nov 2026
 - [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  7 Nov 2026
+  4 Dec 2026
 - [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
   5 Nov 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
@@ -138,7 +138,7 @@ What a website costs to build and run: design and development, domains, hosting,
 Logos, posters and promotions for restaurants, cafes, cloud kitchens and bars.
 
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  11 Nov 2026
+  4 Dec 2026
 
 - [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
   Marketing
@@ -203,7 +203,7 @@ Decisions to settle before anyone designs or builds your site: its one job, its 
 - [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
   7 Nov 2026
 - [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  7 Nov 2026
+  4 Dec 2026
 - [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
   5 Nov 2026
 - [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
@@ -224,7 +224,7 @@ Decisions to settle before anyone designs or builds your site: its one job, its 
 Social media posts, ad creatives and posters for dishes, offers, events and memberships.
 
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  11 Nov 2026
+  4 Dec 2026
 
 - [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
   Marketing
@@ -248,9 +248,9 @@ Social media posts, ad creatives and posters for dishes, offers, events and memb
 Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
 
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
-  7 Nov 2026
+  4 Dec 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-  30 Nov 2026
+  4 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
   17 Nov 2026
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
@@ -318,7 +318,7 @@ What an SEO audit checks on a website, how its findings are ranked and scored, a
 - [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
   11 Nov 2026
 - [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
-  6 Nov 2026
+  4 Dec 2026
 - [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
   28 Oct 2026
 - [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
@@ -406,7 +406,7 @@ Google and Meta ads for small businesses: what to advertise, how conversions and
 - [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
   25 Nov 2026
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  11 Nov 2026
+  4 Dec 2026
 
 - [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
   Marketing
@@ -452,7 +452,7 @@ Publishing on Google Play and the App Store: developer accounts and fees, D-U-N-
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
   30 Nov 2026
 - [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
-  31 Oct 2026
+  4 Dec 2026
 
 ## Blogger
 

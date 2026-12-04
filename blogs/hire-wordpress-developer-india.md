@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/hire-wordpress-developer-india"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-07T00:00:00+05:30"
-modified: "2026-11-07T00:00:00+05:30"
+modified: "2026-12-04T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/hire-wordpress-developer-india-16x9.png"
 ---
 
@@ -13,15 +13,17 @@ image: "https://ndcompany.in/assets/blog/hire-wordpress-developer-india-16x9.png
 
 # Hire a WordPress developer in India: what 30 agency websites show
 
-We read the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 7 November 2026
 
-11 min read
+Updated 4 December 2026
 
-![Illustration of a man pointing at a board of 30 agency cards, each with three marks filled in where the agency publishes an hourly rate, says the client owns the code and mentions an NDA](https://ndcompany.in/assets/hire-wordpress-developer-india-CvzO-JXf.svg)
+13 min read
+
+![Illustration of a website in a browser window with a large key beside it, next to a grid of 30 agency cards, eight of them with a red tab](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='100'%20y='170'%20width='660'%20height='500'%20rx='24'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M104%20174h652v66h-652z'%20fill='%23333446'/%3e%3cg%20fill='%23e4e4e4'%3e%3ccircle%20cx='140'%20cy='207'%20r='10'/%3e%3ccircle%20cx='176'%20cy='207'%20r='10'/%3e%3ccircle%20cx='212'%20cy='207'%20r='10'/%3e%3c/g%3e%3crect%20x='150'%20y='280'%20width='560'%20height='110'%20rx='10'%20fill='%23d6d6e3'/%3e%3cpath%20d='M150%20430h250v190h-250zM430%20430h280v80h-280zM430%20540h280v80h-280z'%20fill='%23e4e4e4'/%3e%3cpath%20d='M190%20330h200'%20stroke='%23ffffff'%20stroke-width='14'%20stroke-linecap='round'/%3e%3cg%20transform='translate(560%20560)'%3e%3ccircle%20cx='0'%20cy='0'%20r='62'%20fill='%23e76f51'/%3e%3ccircle%20cx='0'%20cy='0'%20r='24'%20fill='%23f2f2f2'/%3e%3cpath%20d='M50%200h210v34h-34v34h-34v-34h-14v34h-34v-34h-94z'%20fill='%23e76f51'%20transform='translate(-14%20-14)'/%3e%3c/g%3e%3cpath%20d='M880%20130h80v100h-80zM984%20130h80v100h-80zM1088%20130h80v100h-80zM1192%20130h80v100h-80zM1296%20130h80v100h-80zM1400%20130h80v100h-80zM880%20254h80v100h-80zM984%20254h80v100h-80zM1088%20254h80v100h-80zM1192%20254h80v100h-80zM1296%20254h80v100h-80zM1400%20254h80v100h-80zM880%20378h80v100h-80zM984%20378h80v100h-80zM1088%20378h80v100h-80zM1192%20378h80v100h-80zM1296%20378h80v100h-80zM1400%20378h80v100h-80zM880%20502h80v100h-80zM984%20502h80v100h-80zM1088%20502h80v100h-80zM1192%20502h80v100h-80zM1296%20502h80v100h-80zM1400%20502h80v100h-80zM880%20626h80v100h-80zM984%20626h80v100h-80zM1088%20626h80v100h-80zM1192%20626h80v100h-80zM1296%20626h80v100h-80zM1400%20626h80v100h-80z'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='4'/%3e%3cpath%20d='M894%20180h52M894%20198h34M998%20180h52M998%20198h34M1102%20180h52M1102%20198h34M1206%20180h52M1206%20198h34M1310%20180h52M1310%20198h34M1414%20180h52M1414%20198h34M894%20304h52M894%20322h34M998%20304h52M998%20322h34M1102%20304h52M1102%20322h34M1206%20304h52M1206%20322h34M1310%20304h52M1310%20322h34M1414%20304h52M1414%20322h34M894%20428h52M894%20446h34M998%20428h52M998%20446h34M1102%20428h52M1102%20446h34M1206%20428h52M1206%20446h34M1310%20428h52M1310%20446h34M1414%20428h52M1414%20446h34M894%20552h52M894%20570h34M998%20552h52M998%20570h34M1102%20552h52M1102%20570h34M1206%20552h52M1206%20570h34M1310%20552h52M1310%20570h34M1414%20552h52M1414%20570h34M894%20676h52M894%20694h34M998%20676h52M998%20694h34M1102%20676h52M1102%20694h34M1206%20676h52M1206%20694h34M1310%20676h52M1310%20694h34M1414%20676h52M1414%20694h34'%20stroke='%23d6d6e3'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M880%20130h80v26h-80zM1296%20130h80v26h-80zM984%20254h80v26h-80zM1400%20254h80v26h-80zM1088%20378h80v26h-80zM984%20502h80v26h-80zM1296%20502h80v26h-80zM1192%20626h80v26h-80z'%20fill='%23e76f51'/%3e%3c/svg%3e)
 
 To hire a WordPress developer in India, you mostly need to settle things the agencies' own websites leave unsaid: who owns the code, whose name the hosting and licences are in, and what support you get after launch. On 7 November 2026 we read the websites of 30 Indian web development agencies listed on Semrush's agency directory. 22 offer WordPress, only 4 publish an hourly developer rate, and only 8 say that you own the code or site once you have paid. The other 20 say nothing about ownership at all.
 
@@ -31,15 +33,19 @@ Key takeaways
 - Only 4 publish an hourly developer rate: from £10 an hour, from US$20, from US$25 with a 200-hour minimum, and $25 to $55 by seniority at a firm that does not offer WordPress. 1 publishes a monthly dedicated-developer rate, from £1,280 a month for 160 hours.
 - 8 say the client owns the code or site after payment, 1 keeps custom code unless it is transferred in writing, 1 is unclear and 20 say nothing. Put ownership in the contract.
 - 5 state a free support period after launch, from one month to three months. 3 price a maintenance plan, from $45 to $199 a month at the two monthly ones.
-- 0 of the 30 claim a WordPress-specific credential. One says "certified WordPress developers" without saying who certifies them, so ask for work you can open and test.
+- 0 of the 30 claim a WordPress-specific credential. One names a certification for its developers without saying who issues it, so ask for work you can open and test.
 
 If you are weighing India as a whole, not only WordPress, start with our guide to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india). This post goes narrower, to the questions that matter when the site runs on WordPress.
 
-## How we did the study
+## Our methodology
 
-We used the first page of [Semrush's Agency Partners list for web development in India](https://agencies.semrush.com/list/web-development/india/), in the order it showed on 7 November 2026. It listed 37 profiles. We could record 34 of them from the agencies' own websites. Of those 34, 30 are based in India. Four listed agencies were based in the UK, Australia and Canada, so we left them out and kept the sample to Indian firms.
+According to [Semrush's Agency Partners list for web development in India](https://agencies.semrush.com/list/web-development/india/), 37 profiles were on its first page on 7 November 2026. We used that page, in the order it showed. We could record 34 of them from the agencies' own websites. Of those 34, 30 are based in India. Four listed agencies were based in the UK, Australia and Canada, so we left them out and kept the sample to Indian firms.
 
-For each agency we read its own site only: web development and WordPress pages, pricing, "hire a developer" pages, maintenance plans, about pages, FAQs and terms. We copied each claim word for word with the page it came from. The study records what agencies say about themselves. It does not measure how good their work is, and an agency that says nothing about code ownership may still hand over the site without trouble. It covers one directory page, not every agency in India. We do not name any agency, and the rows at the end of this post are numbered, not named.
+For each agency we read its own site only: web development and WordPress pages, pricing, "hire a developer" pages, maintenance plans, about pages, FAQs and terms. We copied each claim word for word with the page it came from. We re-read the two sources quoted below, WordPress.org's licence page and its developer handbook on backups, on 4 December 2026 and checked each quoted line against its page.
+
+### Limitations of this study
+
+The study records what agencies say about themselves. It does not measure how good their work is, and an agency that says nothing about code ownership may still hand over the site without trouble. It covers one directory page, not every agency in India. We do not name any agency, and the rows at the end of this post are numbered, not named.
 
 ## What do Indian WordPress agencies publish about themselves?
 
@@ -53,13 +59,13 @@ What 30 Indian web development agencies publish on their own websites, number of
 | --- | --- |
 | Offer WordPress development | 22 |
 | Mention signing an NDA | 10 |
-| Say the client owns the code or site | 8 |
-| Claim hours that overlap the client's | 7 |
-| State a free support period | 5 |
-| Publish an hourly developer rate | 4 |
+| Say client owns code | 8 |
+| Claim overlapping hours | 7 |
+| Free support period | 5 |
+| Publish hourly rate | 4 |
 | Price a maintenance plan | 3 |
-| Publish a monthly dedicated-developer rate | 1 |
-| Claim a WordPress-specific credential | 0 |
+| Publish monthly rate | 1 |
+| Claim WordPress credential | 0 |
 
 *30 Indian agencies from page 1 of Semrush's web development list for India, each described by its own website. Four agencies on the list based in the UK, Australia and Canada are left out. Source: N&D Co. survey of 30 Indian agency websites, 7 November 2026.*
 
@@ -73,7 +79,7 @@ Three of four are "from" prices, which means the entry-level developer, not the 
 
 One of the 30 publishes a monthly rate for a dedicated developer: from £1,280 a month for 160 hours. Notice what a monthly rate buys. You pay for the hours whether your queue is full or empty. For a steady stream of small changes that suits you. For one build with a date at the end, a fixed scope set in writing is usually clearer. We covered what whole websites cost in [what Indian agencies charge for a website](https://ndcompany.in/blogs/agency-prices-india), and you can test a rough figure for your own project in our [website cost calculator](https://ndcompany.in/tools/website-cost-calculator).
 
-## Should you hire a freelancer or an agency?
+## Freelancer vs agency: who should build your WordPress site?
 
 It depends on what happens when the one person is ill, busy or gone. A freelancer is usually cheaper per hour and you talk to the person who writes the code. An agency costs more per hour and adds a project lead, a second developer who can read the first one's work, and a company you can contract with. Our data cannot tell you which is better, because we only read agencies. It does show what agencies sell as their edge: 7 of the 30 claim to work in or overlap your hours, 10 mention an NDA and 5 give a free support period. None of these is hard for a careful freelancer to offer too, so ask any freelancer the same questions and expect the same answers in writing.
 
@@ -101,13 +107,19 @@ If you are choosing between WooCommerce and another platform, our [website desig
 
 Often nobody says. In our sample, 8 agencies say the client owns the code or site after payment, 1 keeps custom code as its own unless it is transferred in writing, 1 is unclear and 20 say nothing. One more agency on the same list, based outside India, keeps the site and its intellectual property until all 12 monthly payments have been made. We mention it only to show that terms like that exist.
 
-WordPress adds one wrinkle. WordPress's own licence page says [plugins and themes are derivative work and thus inherit the GPL license](https://wordpress.org/about/license/). In practice the question is not whether you may use the theme you paid for, but what you hold: a copy you can edit and keep, or only a licence that ends when the agency relationship does. A custom theme written for you and a premium theme the agency bought are different things, and so are a page builder's licence and a plugin's. Ask the agency which parts of your site are custom, which are licensed from someone else, and in whose name each licence is held. If this matters to your business, show the contract to a lawyer before you sign.
+WordPress adds one wrinkle. According to [WordPress.org's licence page](https://wordpress.org/about/license/), the project's position is clear, although it admits some legal uncertainty:
+
+> "There is some legal grey area regarding what is considered a derivative work, but we feel strongly that plugins and themes are derivative work and thus inherit the GPL license."
+>
+> WordPress.org, [GNU Public License](https://wordpress.org/about/license/)
+
+In practice the question is not whether you may use the theme you paid for, but what you hold: a copy you can edit and keep, or only a licence that ends when the agency relationship does. A custom theme written for you and a premium theme the agency bought are different things, and so are a page builder's licence and a plugin's. Ask the agency which parts of your site are custom, which are licensed from someone else, and in whose name each licence is held. If this matters to your business, show the contract to a lawyer before you sign.
 
 With us, the wording is that ownership of the final deliverables named in your quote passes to you on full payment. We list the deliverables in the quote, so nothing is left to assumption.
 
 ## Do WordPress developers in India have credentials?
 
-None of the 30 claim a credential that is specific to WordPress, such as a place in a WordPress VIP partner listing or a record of contributing to WordPress itself. One says "certified WordPress developers" and does not say who certifies them. That does not make the developers weak. It means a claim on a website tells you very little, and what you can check is the work.
+None of the 30 claim a credential that is specific to WordPress, such as a place in a WordPress VIP partner listing or a record of contributing to WordPress itself. One names a certification for its developers and does not say who issues it. That does not make the developers weak. It means a claim on a website tells you very little, and what you can check is the work.
 
 Ask to open two live sites they built on WordPress, and look at them on your phone. Ask which plugins they chose and why, whether they wrote any custom code, and who maintains the sites now. A developer who has plugins or themes of their own, or a public WordPress.org profile, can point you to them. If they cannot show you any work you can open, treat the claim as unproven.
 
@@ -130,7 +142,41 @@ Almost everything you need is a short list. Put these in the contract or the sig
 9. Payment terms. The price and the stages are set in writing before work starts, along with who pays any payment charges.
 10. Handover. What you receive at the end, such as a copy of the files and database, and the logins, and on what day.
 
+Backups are the item people skip. According to WordPress's [developer handbook on backups](https://developer.wordpress.org/advanced-administration/security/backup/), the database holds the content you would lose:
+
+> "Your WordPress database contains every post, every comment and every link you have on your blog."
+>
+> WordPress Developer Resources, [Backups](https://developer.wordpress.org/advanced-administration/security/backup/)
+
+A backup that covers only the files, or sits on the same server as the site, would not bring that back, which is why the checklist asks where it is stored and who can restore it.
+
 Before you ask for quotes, write down what the site must do and which pages it needs. Our guide on [planning a business website](https://ndcompany.in/blogs/plan-a-business-website) covers that, and a clear brief is what makes two quotes comparable.
+
+## Questions people ask
+
+### How much does it cost to hire a WordPress developer in India?
+
+Only 4 of the 30 agencies publish an hourly rate: from £10, from US$20, from US$25 with a 200-hour minimum, and $25 to $55 at a firm that does not offer WordPress. Most quote per project, so ask which developer level a rate is for and what counts as billable.
+
+### Who owns a WordPress site after an agency builds it?
+
+Often the contract does not say. In our sample 8 agencies say the client owns the code or site after payment and 20 say nothing. Put in writing which parts you own and which are licensed from someone else, and in whose name each licence is held.
+
+### Can I hire a WordPress developer in India if my business is abroad?
+
+Yes. We are a Kolkata agency with clients in India and abroad, and the checks above apply the same way. Before you start, put ownership, hosting, licences, a staging site, backups and call times in writing. The checklist above lists each one.
+
+### How do I hire WordPress developers in India for my own agency's clients?
+
+Ask for white label work, where the developers build under your name. Our terms for agencies are an unbranded delivery, your NDA signed before work starts and no contact with your client. Our [white label WordPress](https://ndcompany.in/white-label/wordpress) page has the details.
+
+### How big is the time zone gap?
+
+India Standard Time is five and a half hours ahead of UTC all year. A UK client has a gap of four and a half to five and a half hours, and a US client nine and a half to thirteen and a half. Agree call times and reply times in writing.
+
+### Where do I start if I want a WordPress site built by our team?
+
+Send us what the site must do and which pages it needs. We answer with a scope and a quote in writing before work starts, as described on our [website design and development](https://ndcompany.in/services/website-design-development) page.
 
 ## The data
 
@@ -273,7 +319,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-07T00:00:00+05:30",
-      "dateModified": "2026-11-07T00:00:00+05:30",
+      "dateModified": "2026-12-04T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -301,7 +347,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "Working with an agency, Website costs, Website planning",
       "genre": "Guide",
-      "wordCount": 2328,
+      "wordCount": 2815,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

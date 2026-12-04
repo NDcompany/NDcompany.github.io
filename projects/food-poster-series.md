@@ -82,7 +82,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 

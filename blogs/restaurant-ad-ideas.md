@@ -1,11 +1,11 @@
 ---
-title: "Restaurant Ad Examples: 12 Food Ads From Our Work | N&D Co."
+title: "Restaurant Advertisement Examples: 12 Food Ads | N&D Co."
 description: "Restaurant advertisement examples: eight food ads our team designed, 12 ideas for Instagram, Facebook and Google, image sizes and a checklist."
 url: "https://ndcompany.in/blogs/restaurant-ad-ideas"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-11T00:00:00+05:30"
-modified: "2026-11-11T00:00:00+05:30"
+modified: "2026-12-04T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/restaurant-ad-ideas-16x9.png"
 ---
 
@@ -13,27 +13,29 @@ image: "https://ndcompany.in/assets/blog/restaurant-ad-ideas-16x9.png"
 
 # 12 restaurant ad examples and ideas, with food ads from our own work
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 11 November 2026
 
-10 min read
+Updated 4 December 2026
 
-![Illustration of a phone showing a food ordering app with dishes and an order button](https://ndcompany.in/assets/restaurant-ad-ideas-B1wOdGuE.svg)
+13 min read
 
-Good restaurant ad ideas are usually simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. The sizes each platform asks for, and a short checklist, come at the end.
+![Illustration of three food ad frames in different shapes, each with a plate of momos, two of them with dashed boxes marking the area to keep free of text](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='130'%20y='130'%20width='440'%20height='550'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='350'%20cy='350'%20r='150'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='350'%20cy='350'%20r='108'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='305'%20cy='330'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(-22%20305%20330)'/%3e%3cellipse%20cx='360'%20cy='314'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(5%20360%20314)'/%3e%3cellipse%20cx='400'%20cy='350'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(25%20400%20350)'/%3e%3cellipse%20cx='330'%20cy='374'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(-10%20330%20374)'/%3e%3cellipse%20cx='385'%20cy='390'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(18%20385%20390)'/%3e%3ccircle%20cx='480'%20cy='230'%20r='58'%20fill='%23e76f51'/%3e%3ccircle%20cx='480'%20cy='230'%20r='34'%20fill='%23ffffff'/%3e%3crect%20x='240'%20y='570'%20width='220'%20height='56'%20rx='28'%20fill='%23333446'/%3e%3cpath%20d='M330%20598h60m-20-14l20%2014l-20%2014'%20stroke='%23ffffff'%20stroke-width='7'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='700'%20y='90'%20width='310'%20height='560'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M704%2094h302v78h-302zM704%20454h302v192h-302z'%20fill='%23e4e4e4'/%3e%3crect%20x='756'%20y='172'%20width='198'%20height='282'%20fill='none'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3ccircle%20cx='855'%20cy='313'%20r='86'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='855'%20cy='313'%20r='61'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='829'%20cy='301'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(-22%20829%20301)'/%3e%3cellipse%20cx='861'%20cy='292'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(5%20861%20292)'/%3e%3cellipse%20cx='883'%20cy='313'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(25%20883%20313)'/%3e%3cellipse%20cx='844'%20cy='327'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(-10%20844%20327)'/%3e%3cellipse%20cx='875'%20cy='336'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(18%20875%20336)'/%3e%3crect%20x='810'%20y='400'%20width='90'%20height='26'%20rx='13'%20fill='%23333446'/%3e%3crect%20x='1130'%20y='250'%20width='340'%20height='340'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='1164'%20y='284'%20width='272'%20height='272'%20fill='none'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3ccircle%20cx='1300'%20cy='420'%20r='100'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='1300'%20cy='420'%20r='72'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='1270'%20cy='406'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(-22%201270%20406)'/%3e%3cellipse%20cx='1307'%20cy='396'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(5%201307%20396)'/%3e%3cellipse%20cx='1333'%20cy='420'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(25%201333%20420)'/%3e%3cellipse%20cx='1287'%20cy='436'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(-10%201287%20436)'/%3e%3cellipse%20cx='1323'%20cy='447'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(18%201323%20447)'/%3e%3cpath%20d='M130%20760h1340'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
+
+The best restaurant advertisement examples are simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad examples and ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. The sizes each platform asks for, and a short checklist, come at the end.
 
 Key takeaways
 
 - Build each ad around one dish and one offer, with a single call to action.
-- Meta recommends a 4:5 image at 1440 by 1800 pixels for Facebook and Instagram feed ads, and 9:16 at 1440 by 2560 for Stories and Reels.
-- In Stories and Reels, keep about 14% at the top, 35% at the bottom and 6% at each side free of text and logos.
-- Google's Performance Max ads need square and landscape images, and Google recommends at least one image without text overlays for each shape.
-- Bar ads that show alcohol fall under Meta's alcohol rules: no one under 18, higher ages in some countries, and no alcohol ads at all in others.
+- Meta recommends a 4:5 image at 1440 by 1800 pixels for Facebook and Instagram feed ads, and 9:16 at 1440 by 2560 for Stories and [Reels](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (archived copy of Meta's page).
+- In Stories and Reels, Meta suggests leaving at least 14% at the top, 35% at the bottom and 6% at each side free of text and logos, [on its Reels page](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels).
+- Google's [Performance Max image rules](https://support.google.com/google-ads/answer/14530211?hl=en) need square and landscape images, and Google recommends at least one image without text overlays for each shape.
+- Bar ads that show alcohol fall under [Meta's alcohol rules](https://web.archive.org/web/20261031051301/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) (archived copy): no one under 18, higher ages in some countries, and no alcohol ads at all in others.
 
-## 1. What is the simplest restaurant ad that sells?
+## 1. A simple restaurant advertisement example: one dish, one price, one button
 
 One dish, one price and one button. The steamed momo creative we designed for [Kebabiyana, a restaurant whose ads and social media we ran](https://ndcompany.in/projects/kebabiyana), does exactly that. The dish name runs across a mustard yellow square in tall white capitals, a black plate of six momos overlaps it, and a dark brown burst reads "ONLY 59/-", which is ₹59. A hand-drawn arrow leads to a white "Order now!" button. Apart from two small labels in the top corners and the logo, there are no other words. Someone who stops scrolling for a second learns what it is, what it costs and what to do.
 
@@ -49,7 +51,7 @@ A discount gives people a reason to act this week rather than someday. Our BBQ c
 
 Weekend hours, a happy hour or a slow weekday evening are easy to fill with a fixed-time offer. The [Pio Bhai offer creative for Dream Bar](https://ndcompany.in/projects/dream-bar), a bar and restaurant in Barrackpore, Kolkata, puts every line of the offer in the left half of a black square: the name, "Saturday & Sunday", 8:00 PM to 10:00 PM and the address. A tall glass of beer fills the right half, and a round yellow stamp reads "Special 30% off offer". No text crosses the photo, so both stay readable.
 
-If your ad shows alcohol, check the platform rules first. [Meta's alcohol ad policy](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) says such ads may not target anyone under 18, sets higher ages in some countries (21 in the US) and bans alcohol ads in others, including the UAE, Bangladesh and some Indian states. Google's [Business Profile posts policy](https://support.google.com/business/answer/7662907?hl=en) lets bars post but asks them to leave alcohol out of the content. This is a summary of the platforms' pages, not legal advice.
+If your ad shows alcohol, check the platform rules first. According to [Meta's alcohol ad policy](https://web.archive.org/web/20261031051301/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) (archived copy), such ads may not target anyone under 18, higher ages apply in some countries (21 in the US) and alcohol ads are banned in others, including the UAE, Bangladesh and some Indian states. Google's [Business Profile posts policy](https://support.google.com/business/answer/7662907?hl=en) lets bars post but asks them to leave alcohol out of the content. This is a summary of the platforms' pages, not legal advice.
 
 *Dream Bar's Pio Bhai offer: days, hours and address on the left, the drink on the right.*
 
@@ -77,11 +79,15 @@ A short line about how the food feels can carry a post that has no offer. Our bi
 
 *The biryani post: a one-line craving headline over the dish.*
 
-## 8. A dark, close food shot that stands out in the feed
+## 8. A dark, close food shot: an ad example for restaurants that stands out in the feed
 
 A dark frame is one way to look different from the posts around it. Our Healthy Chicken Wrap creative puts two halves of a grilled chicken wrap on a wooden table at the bottom of a black frame, with flames on one side and "Healthy" in an orange brush script over CHICKEN WRAP in heavy white capitals. It has no restaurant name, price or address, which is fine for a brand post but not for an ad: before you pay to show it, add your logo and one reason to act.
 
 *The chicken wrap post: dark, close and simple. As an ad it would need a name and an offer.*
+
+## Offer ads vs signature-item posts: which should a restaurant run?
+
+Run both, in different jobs. An offer ad (examples 1 to 4) gives a reason to act this week and asks for an order or a visit. A signature-item post (examples 5, 7 and 8) builds the habit of seeing your food and your name, with no offer to expire. A feed of only prices reads like a flyer, and a feed with no reason to act never asks for the sale. Use the offer ads for the paid budget and the signature posts to keep the page looking like a restaurant.
 
 ## 9. The same logo in the same place, every time
 
@@ -89,29 +95,39 @@ Both Kebabiyana creatives above carry the restaurant's logo in a bottom corner, 
 
 ## 10. Short vertical reels of the food being made or served
 
-We edited reels for Kebabiyana as well as designing its posts. A reel is vertical: Meta's [Instagram Reels ad specs](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) recommend 9:16 at 1440 by 2560 pixels, say captions are recommended and sound strongly recommended, and ask you to keep about 14% at the top, 35% at the bottom and 6% at each side free of text, logos and other key elements, because the profile icon and the call to action can cover those areas. Put the dish name and price in the middle of the frame, not along the bottom.
+We edited reels for Kebabiyana as well as designing its posts. A reel is vertical. According to Meta's [Instagram Reels ad specs](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (archived copy), the recommended size is 9:16 at 1440 by 2560 pixels, captions are optional but recommended, and sound is optional but strongly recommended. The same page advises on the screen edges:
+
+> "Consider leaving at least 14% of the top, 35% of the bottom, and 6% on each side of your asset free from text, logos, or other important creative elements." Meta Ads Guide, [Awareness video ad specs on Instagram Reels](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (archived copy)
+
+Put the dish name and price in the middle of the frame, not along the bottom.
 
 ## 11. A clean food photo with no text, for Google
 
-Keep a version of each dish photo with no words on it. For Performance Max campaigns, Google's [image asset page](https://support.google.com/google-ads/answer/14530211?hl=en) allows images with overlays but recommends at least one without overlays for each aspect ratio, and asks for content to sit in the centre 80% of the image, because the edges can be cut off. Google also needs landscape and square versions, so shoot or crop the dish with room around it.
+Keep a version of each dish photo with no words on it. For Performance Max campaigns, Google's [image asset page](https://support.google.com/google-ads/answer/14530211?hl=en) says it plainly:
+
+> "You can use images with overlays, but it's recommended to use at least one image without overlays for each aspect ratio (square, horizontal, and vertical)."
+>
+> Google Ads Help, [Asset specifications for Performance Max](https://support.google.com/google-ads/answer/14530211?hl=en)
+
+The [same Google page](https://support.google.com/google-ads/answer/14530211?hl=en) asks for content to sit in the centre 80% of the image, because the edges can be cut off. Google also needs landscape and square versions, so shoot or crop the dish with room around it.
 
 ## 12. A free offer post on your Google Business Profile
 
-The offer you run on Instagram can also go on your Google listing, at no cost. Google's help page on [Business Profile posts](https://support.google.com/business/answer/7662907?hl=en) says an offer needs a title, dates and a time, and can add a description, photo or video, coupon code, link and terms. Posts older than six months are archived unless they have a date range, and a phone number in the description may get the post rejected if Google cannot connect it to the business. Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en) ask for JPG or PNG files between 10 KB and 5 MB, 720 by 720 pixels recommended, in focus and well lit, without heavy filters.
+The offer you run on Instagram can also go on your Google listing, at no cost. According to Google's help page on [Business Profile posts](https://support.google.com/business/answer/7662907?hl=en), an offer needs a title, dates and a time, and can add a description, photo or video, coupon code, link and terms. Posts older than six months are archived unless they have a date range, and a phone number in the description may get the post rejected if Google cannot connect it to the business. Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en) ask for JPG or PNG files between 10 KB and 5 MB, 720 by 720 pixels recommended, in focus and well lit, without heavy filters.
 
 ## What size should a food ad be on each platform?
 
-Make one 4:5 version for Facebook and Instagram feeds, one 9:16 version for Stories and Reels, and square and landscape versions for Google. These are the recommended sizes from each platform's own pages, read on 11 November 2026. Platforms change them, so check the linked page before you export.
+Make one 4:5 version for Facebook and Instagram feeds, one 9:16 version for Stories and Reels, and square and landscape versions for Google. These are the recommended sizes from each platform's own pages, first read on 11 November 2026 and checked again on 4 December 2026. Platforms change them, so check the page before you export.
 
 **Recommended image sizes for food ads, from each platform's own pages**
 
 | Placement | Shape | Recommended size (pixels) | Notes |
 | --- | --- | --- | --- |
-| [Instagram feed ad](https://www.facebook.com/business/ads-guide/update/image/instagram-feed) | 4:5 | 1440 x 1800 | JPG or PNG, up to 30 MB, at least 500 wide; headline 40 characters |
-| [Facebook feed ad](https://www.facebook.com/business/ads-guide/update/image/facebook-feed) | 4:5 | 1440 x 1800 | JPG or PNG, up to 30 MB, at least 600 x 750; headline 27 characters |
-| [Instagram Stories ad](https://www.facebook.com/business/ads-guide/update/image/instagram-story) | 9:16 | 1440 x 2560 | Keep 14% top, 35% bottom, 6% sides clear |
-| [Instagram Reels ad](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) | 9:16 | 1440 x 2560 | MP4 or MOV; same clear zones as Stories |
-| [Google Performance Max](https://support.google.com/google-ads/answer/14530211?hl=en) | 1.91:1 and 1:1 (4:5 optional) | 1200 x 628, 1200 x 1200, 960 x 1200 | JPG or PNG, up to 5 MB; content in the centre 80% |
+| Instagram feed ad (Meta Ads Guide) | 4:5 | 1440 x 1800 | JPG or PNG, up to 30 MB, at least 500 wide; headline 40 characters |
+| [Facebook feed ad](https://web.archive.org/web/20260916154230/https://www.facebook.com/business/ads-guide/update/image/facebook-feed) | 4:5 | 1440 x 1800 | [JPG or PNG, up to 30 MB, at least 600 x 750; headline 27 characters](https://web.archive.org/web/20260916154230/https://www.facebook.com/business/ads-guide/update/image/facebook-feed) |
+| Instagram Stories ad (Meta Ads Guide) | 9:16 | 1440 x 2560 | [Keep 14% top, 35% bottom, 6% sides clear](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) |
+| [Instagram Reels ad](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) | 9:16 | 1440 x 2560 | MP4 or MOV; same clear zones as Stories |
+| [Google Performance Max](https://support.google.com/google-ads/answer/14530211?hl=en) | 1.91:1 and 1:1 (4:5 optional) | [1200 x 628, 1200 x 1200, 960 x 1200](https://support.google.com/google-ads/answer/14530211?hl=en) | [JPG or PNG, up to 5 MB; content in the centre 80%](https://support.google.com/google-ads/answer/14530211?hl=en) |
 | [Google Demand Gen](https://support.google.com/google-ads/answer/17140672?hl=en) | 1:1, 1.91:1, 4:5, 9:16 | 1200 x 1200, 1200 x 628, 960 x 1200, 1080 x 1920 | 9:16 is for YouTube Shorts; up to 5 MB |
 | [Google Business Profile photo](https://support.google.com/business/answer/6103862?hl=en) | Any | 720 x 720 | JPG or PNG, 10 KB to 5 MB; videos up to 30 seconds |
 
@@ -130,11 +146,41 @@ Read your Page's own insights in Meta, before and after a change, rather than co
 3. There is one call to action, and it matches the goal: Order now for delivery, Visit now for the restaurant.
 4. Your logo sits in the same place as on your other ads.
 5. The words are short enough to read on a phone at arm's length.
-6. Nothing important sits in the top 14%, bottom 35% or side 6% of a Story or Reel.
+6. Nothing important sits in the top 14%, bottom 35% or side 6% of a Story or Reel, as [Meta's Reels page](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) suggests.
 7. You have a 4:5 feed version, a 9:16 version and a text-free photo for Google.
 8. Any offer has an end date, and the same offer is posted on your Google Business Profile.
 9. If alcohol appears, the ad follows the platform's age and country rules.
 10. Every claim is true: only call a dish a best seller, or a price a discount, if it is one.
+
+## Questions people ask
+
+### What size should a restaurant ad be on Instagram and Facebook?
+
+Meta recommends 4:5 at 1440 by 1800 pixels for Facebook and Instagram feed ads, and 9:16 at 1440 by 2560 for Stories and Reels. Most of our creatives are squares or 4:5 portraits, so we export the 4:5 file for a paid feed ad.
+
+### What makes a good restaurant advertisement?
+
+One dish shown large, one reason to act now, such as a price, a discount or a time, and one button that matches the goal. Order now suits delivery and Visit now suits the restaurant. Add your logo in the same corner every time.
+
+### Can a bar or restaurant advertise alcohol on Instagram and Facebook?
+
+Sometimes. Meta's alcohol policy bars targeting anyone under 18, sets higher ages in some countries and bans alcohol ads in others, so check the rule for each country you target. Google's Business Profile policy asks bars to leave alcohol out of posts.
+
+### Can I post a restaurant offer on Google for free?
+
+Yes. A Google Business Profile lets you publish an offer post at no cost. It needs a title, dates and a time, and can add a photo, coupon code, link and terms. Posts older than six months are archived unless a date range is set.
+
+### How much text should a food ad have?
+
+As little as the job allows: the dish, one offer line and a button. According to [Meta's Reels page](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels), keep text out of the top 14%, bottom 35% and side 6% in Stories and Reels, and for Google keep one version of each photo with no text at all.
+
+## Our methodology
+
+Eight of the twelve examples are creatives our team designed, described only from what the images show. Each platform rule comes from Meta's or Google's own page, linked where it is used. On 4 December 2026 we re-read Google's Business Profile posts, photo guidelines and Performance Max image pages and checked each quoted line against the page. Meta's ad pages block automated readers, so we checked the Reels page and the Facebook feed page in archived copies dated 8 November and 16 September 2026, and the Instagram feed and Stories figures in archived copies dated 23 November 2026. The Facebook insights figures come from the screenshot we posted for Kebabiyana on 11 June 2025.
+
+### Limitations of this guide
+
+We have no sales or reach figures for any ad shown here, so no example is proof that it works. The Kebabiyana insights are one Page's four weeks. Sizes and rules change, the alcohol rules differ by country, and the guide is not legal advice. Our examples come from a few food businesses in and around Kolkata.
 
 ## Want us to make your restaurant ads?
 
@@ -279,7 +325,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-11T00:00:00+05:30",
-      "dateModified": "2026-11-11T00:00:00+05:30",
+      "dateModified": "2026-12-04T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -307,7 +353,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Marketing",
       "keywords": "Social media creatives, Food and drink branding, Online advertising",
       "genre": "Tips",
-      "wordCount": 2119,
+      "wordCount": 2768,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -321,7 +367,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "@type": "WebPage",
       "@id": "https://ndcompany.in/blogs/restaurant-ad-ideas#webpage",
       "url": "https://ndcompany.in/blogs/restaurant-ad-ideas",
-      "name": "Restaurant Ad Examples: 12 Food Ads From Our Work | N&D Co.",
+      "name": "Restaurant Advertisement Examples: 12 Food Ads | N&D Co.",
       "description": "Restaurant advertisement examples: eight food ads our team designed, 12 ideas for Instagram, Facebook and Google, image sizes and a checklist.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"

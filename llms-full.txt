@@ -2053,7 +2053,7 @@ Guide · 31 Oct 2026
 
 ### [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
 
-Developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
+This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 Read the guide
 
@@ -2372,7 +2372,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -2382,7 +2382,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -3318,7 +3318,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -3927,7 +3927,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -4248,7 +4248,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -4258,7 +4258,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -12488,7 +12488,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -12508,7 +12508,7 @@ Guide · 7 Nov 2026
 
 ### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-We read the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 Read the guide
 
@@ -12518,7 +12518,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -12558,7 +12558,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -12568,7 +12568,7 @@ Guide · 31 Oct 2026
 
 ### [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
 
-Developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
+This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 Read the guide
 
@@ -12578,7 +12578,7 @@ Guide · 31 Oct 2026
 
 ### [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
 
-Fifteen agencies published monthly SEO prices: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
 Read the guide
 
@@ -14869,7 +14869,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -14879,7 +14879,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -14889,7 +14889,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -15142,7 +15142,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -15152,7 +15152,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -15825,7 +15825,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -15944,7 +15944,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -16074,7 +16074,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -16203,7 +16203,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -16309,7 +16309,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -16319,7 +16319,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -16425,7 +16425,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -16435,7 +16435,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -16540,7 +16540,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -16550,7 +16550,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -16654,7 +16654,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -16664,7 +16664,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -16767,7 +16767,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -16777,7 +16777,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -16881,7 +16881,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -16891,7 +16891,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -20419,7 +20419,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -23415,29 +23415,31 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # 12 restaurant ad examples and ideas, with food ads from our own work
 
 Source: https://ndcompany.in/blogs/restaurant-ad-ideas
-Updated: 2026-11-11
+Updated: 2026-12-04
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 11 November 2026
 
-10 min read
+Updated 4 December 2026
 
-![Illustration of a phone showing a food ordering app with dishes and an order button](https://ndcompany.in/assets/restaurant-ad-ideas-B1wOdGuE.svg)
+13 min read
 
-Good restaurant ad ideas are usually simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. The sizes each platform asks for, and a short checklist, come at the end.
+![Illustration of three food ad frames in different shapes, each with a plate of momos, two of them with dashed boxes marking the area to keep free of text](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='130'%20y='130'%20width='440'%20height='550'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='350'%20cy='350'%20r='150'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='350'%20cy='350'%20r='108'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='305'%20cy='330'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(-22%20305%20330)'/%3e%3cellipse%20cx='360'%20cy='314'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(5%20360%20314)'/%3e%3cellipse%20cx='400'%20cy='350'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(25%20400%20350)'/%3e%3cellipse%20cx='330'%20cy='374'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(-10%20330%20374)'/%3e%3cellipse%20cx='385'%20cy='390'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(18%20385%20390)'/%3e%3ccircle%20cx='480'%20cy='230'%20r='58'%20fill='%23e76f51'/%3e%3ccircle%20cx='480'%20cy='230'%20r='34'%20fill='%23ffffff'/%3e%3crect%20x='240'%20y='570'%20width='220'%20height='56'%20rx='28'%20fill='%23333446'/%3e%3cpath%20d='M330%20598h60m-20-14l20%2014l-20%2014'%20stroke='%23ffffff'%20stroke-width='7'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='700'%20y='90'%20width='310'%20height='560'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M704%2094h302v78h-302zM704%20454h302v192h-302z'%20fill='%23e4e4e4'/%3e%3crect%20x='756'%20y='172'%20width='198'%20height='282'%20fill='none'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3ccircle%20cx='855'%20cy='313'%20r='86'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='855'%20cy='313'%20r='61'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='829'%20cy='301'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(-22%20829%20301)'/%3e%3cellipse%20cx='861'%20cy='292'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(5%20861%20292)'/%3e%3cellipse%20cx='883'%20cy='313'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(25%20883%20313)'/%3e%3cellipse%20cx='844'%20cy='327'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(-10%20844%20327)'/%3e%3cellipse%20cx='875'%20cy='336'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(18%20875%20336)'/%3e%3crect%20x='810'%20y='400'%20width='90'%20height='26'%20rx='13'%20fill='%23333446'/%3e%3crect%20x='1130'%20y='250'%20width='340'%20height='340'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='1164'%20y='284'%20width='272'%20height='272'%20fill='none'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3ccircle%20cx='1300'%20cy='420'%20r='100'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='1300'%20cy='420'%20r='72'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='1270'%20cy='406'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(-22%201270%20406)'/%3e%3cellipse%20cx='1307'%20cy='396'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(5%201307%20396)'/%3e%3cellipse%20cx='1333'%20cy='420'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(25%201333%20420)'/%3e%3cellipse%20cx='1287'%20cy='436'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(-10%201287%20436)'/%3e%3cellipse%20cx='1323'%20cy='447'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(18%201323%20447)'/%3e%3cpath%20d='M130%20760h1340'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
+
+The best restaurant advertisement examples are simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad examples and ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. The sizes each platform asks for, and a short checklist, come at the end.
 
 Key takeaways
 
 - Build each ad around one dish and one offer, with a single call to action.
-- Meta recommends a 4:5 image at 1440 by 1800 pixels for Facebook and Instagram feed ads, and 9:16 at 1440 by 2560 for Stories and Reels.
-- In Stories and Reels, keep about 14% at the top, 35% at the bottom and 6% at each side free of text and logos.
-- Google's Performance Max ads need square and landscape images, and Google recommends at least one image without text overlays for each shape.
-- Bar ads that show alcohol fall under Meta's alcohol rules: no one under 18, higher ages in some countries, and no alcohol ads at all in others.
+- Meta recommends a 4:5 image at 1440 by 1800 pixels for Facebook and Instagram feed ads, and 9:16 at 1440 by 2560 for Stories and [Reels](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (archived copy of Meta's page).
+- In Stories and Reels, Meta suggests leaving at least 14% at the top, 35% at the bottom and 6% at each side free of text and logos, [on its Reels page](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels).
+- Google's [Performance Max image rules](https://support.google.com/google-ads/answer/14530211?hl=en) need square and landscape images, and Google recommends at least one image without text overlays for each shape.
+- Bar ads that show alcohol fall under [Meta's alcohol rules](https://web.archive.org/web/20261031051301/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) (archived copy): no one under 18, higher ages in some countries, and no alcohol ads at all in others.
 
-## 1. What is the simplest restaurant ad that sells?
+## 1. A simple restaurant advertisement example: one dish, one price, one button
 
 One dish, one price and one button. The steamed momo creative we designed for [Kebabiyana, a restaurant whose ads and social media we ran](https://ndcompany.in/projects/kebabiyana), does exactly that. The dish name runs across a mustard yellow square in tall white capitals, a black plate of six momos overlaps it, and a dark brown burst reads "ONLY 59/-", which is ₹59. A hand-drawn arrow leads to a white "Order now!" button. Apart from two small labels in the top corners and the logo, there are no other words. Someone who stops scrolling for a second learns what it is, what it costs and what to do.
 
@@ -23453,7 +23455,7 @@ A discount gives people a reason to act this week rather than someday. Our BBQ c
 
 Weekend hours, a happy hour or a slow weekday evening are easy to fill with a fixed-time offer. The [Pio Bhai offer creative for Dream Bar](https://ndcompany.in/projects/dream-bar), a bar and restaurant in Barrackpore, Kolkata, puts every line of the offer in the left half of a black square: the name, "Saturday & Sunday", 8:00 PM to 10:00 PM and the address. A tall glass of beer fills the right half, and a round yellow stamp reads "Special 30% off offer". No text crosses the photo, so both stay readable.
 
-If your ad shows alcohol, check the platform rules first. [Meta's alcohol ad policy](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) says such ads may not target anyone under 18, sets higher ages in some countries (21 in the US) and bans alcohol ads in others, including the UAE, Bangladesh and some Indian states. Google's [Business Profile posts policy](https://support.google.com/business/answer/7662907?hl=en) lets bars post but asks them to leave alcohol out of the content. This is a summary of the platforms' pages, not legal advice.
+If your ad shows alcohol, check the platform rules first. According to [Meta's alcohol ad policy](https://web.archive.org/web/20261031051301/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) (archived copy), such ads may not target anyone under 18, higher ages apply in some countries (21 in the US) and alcohol ads are banned in others, including the UAE, Bangladesh and some Indian states. Google's [Business Profile posts policy](https://support.google.com/business/answer/7662907?hl=en) lets bars post but asks them to leave alcohol out of the content. This is a summary of the platforms' pages, not legal advice.
 
 *Dream Bar's Pio Bhai offer: days, hours and address on the left, the drink on the right.*
 
@@ -23481,11 +23483,15 @@ A short line about how the food feels can carry a post that has no offer. Our bi
 
 *The biryani post: a one-line craving headline over the dish.*
 
-## 8. A dark, close food shot that stands out in the feed
+## 8. A dark, close food shot: an ad example for restaurants that stands out in the feed
 
 A dark frame is one way to look different from the posts around it. Our Healthy Chicken Wrap creative puts two halves of a grilled chicken wrap on a wooden table at the bottom of a black frame, with flames on one side and "Healthy" in an orange brush script over CHICKEN WRAP in heavy white capitals. It has no restaurant name, price or address, which is fine for a brand post but not for an ad: before you pay to show it, add your logo and one reason to act.
 
 *The chicken wrap post: dark, close and simple. As an ad it would need a name and an offer.*
+
+## Offer ads vs signature-item posts: which should a restaurant run?
+
+Run both, in different jobs. An offer ad (examples 1 to 4) gives a reason to act this week and asks for an order or a visit. A signature-item post (examples 5, 7 and 8) builds the habit of seeing your food and your name, with no offer to expire. A feed of only prices reads like a flyer, and a feed with no reason to act never asks for the sale. Use the offer ads for the paid budget and the signature posts to keep the page looking like a restaurant.
 
 ## 9. The same logo in the same place, every time
 
@@ -23493,29 +23499,39 @@ Both Kebabiyana creatives above carry the restaurant's logo in a bottom corner, 
 
 ## 10. Short vertical reels of the food being made or served
 
-We edited reels for Kebabiyana as well as designing its posts. A reel is vertical: Meta's [Instagram Reels ad specs](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) recommend 9:16 at 1440 by 2560 pixels, say captions are recommended and sound strongly recommended, and ask you to keep about 14% at the top, 35% at the bottom and 6% at each side free of text, logos and other key elements, because the profile icon and the call to action can cover those areas. Put the dish name and price in the middle of the frame, not along the bottom.
+We edited reels for Kebabiyana as well as designing its posts. A reel is vertical. According to Meta's [Instagram Reels ad specs](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (archived copy), the recommended size is 9:16 at 1440 by 2560 pixels, captions are optional but recommended, and sound is optional but strongly recommended. The same page advises on the screen edges:
+
+> "Consider leaving at least 14% of the top, 35% of the bottom, and 6% on each side of your asset free from text, logos, or other important creative elements." Meta Ads Guide, [Awareness video ad specs on Instagram Reels](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (archived copy)
+
+Put the dish name and price in the middle of the frame, not along the bottom.
 
 ## 11. A clean food photo with no text, for Google
 
-Keep a version of each dish photo with no words on it. For Performance Max campaigns, Google's [image asset page](https://support.google.com/google-ads/answer/14530211?hl=en) allows images with overlays but recommends at least one without overlays for each aspect ratio, and asks for content to sit in the centre 80% of the image, because the edges can be cut off. Google also needs landscape and square versions, so shoot or crop the dish with room around it.
+Keep a version of each dish photo with no words on it. For Performance Max campaigns, Google's [image asset page](https://support.google.com/google-ads/answer/14530211?hl=en) says it plainly:
+
+> "You can use images with overlays, but it's recommended to use at least one image without overlays for each aspect ratio (square, horizontal, and vertical)."
+>
+> Google Ads Help, [Asset specifications for Performance Max](https://support.google.com/google-ads/answer/14530211?hl=en)
+
+The [same Google page](https://support.google.com/google-ads/answer/14530211?hl=en) asks for content to sit in the centre 80% of the image, because the edges can be cut off. Google also needs landscape and square versions, so shoot or crop the dish with room around it.
 
 ## 12. A free offer post on your Google Business Profile
 
-The offer you run on Instagram can also go on your Google listing, at no cost. Google's help page on [Business Profile posts](https://support.google.com/business/answer/7662907?hl=en) says an offer needs a title, dates and a time, and can add a description, photo or video, coupon code, link and terms. Posts older than six months are archived unless they have a date range, and a phone number in the description may get the post rejected if Google cannot connect it to the business. Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en) ask for JPG or PNG files between 10 KB and 5 MB, 720 by 720 pixels recommended, in focus and well lit, without heavy filters.
+The offer you run on Instagram can also go on your Google listing, at no cost. According to Google's help page on [Business Profile posts](https://support.google.com/business/answer/7662907?hl=en), an offer needs a title, dates and a time, and can add a description, photo or video, coupon code, link and terms. Posts older than six months are archived unless they have a date range, and a phone number in the description may get the post rejected if Google cannot connect it to the business. Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en) ask for JPG or PNG files between 10 KB and 5 MB, 720 by 720 pixels recommended, in focus and well lit, without heavy filters.
 
 ## What size should a food ad be on each platform?
 
-Make one 4:5 version for Facebook and Instagram feeds, one 9:16 version for Stories and Reels, and square and landscape versions for Google. These are the recommended sizes from each platform's own pages, read on 11 November 2026. Platforms change them, so check the linked page before you export.
+Make one 4:5 version for Facebook and Instagram feeds, one 9:16 version for Stories and Reels, and square and landscape versions for Google. These are the recommended sizes from each platform's own pages, first read on 11 November 2026 and checked again on 4 December 2026. Platforms change them, so check the page before you export.
 
 **Recommended image sizes for food ads, from each platform's own pages**
 
 | Placement | Shape | Recommended size (pixels) | Notes |
 | --- | --- | --- | --- |
-| [Instagram feed ad](https://www.facebook.com/business/ads-guide/update/image/instagram-feed) | 4:5 | 1440 x 1800 | JPG or PNG, up to 30 MB, at least 500 wide; headline 40 characters |
-| [Facebook feed ad](https://www.facebook.com/business/ads-guide/update/image/facebook-feed) | 4:5 | 1440 x 1800 | JPG or PNG, up to 30 MB, at least 600 x 750; headline 27 characters |
-| [Instagram Stories ad](https://www.facebook.com/business/ads-guide/update/image/instagram-story) | 9:16 | 1440 x 2560 | Keep 14% top, 35% bottom, 6% sides clear |
-| [Instagram Reels ad](https://www.facebook.com/business/ads-guide/update/video/instagram-reels) | 9:16 | 1440 x 2560 | MP4 or MOV; same clear zones as Stories |
-| [Google Performance Max](https://support.google.com/google-ads/answer/14530211?hl=en) | 1.91:1 and 1:1 (4:5 optional) | 1200 x 628, 1200 x 1200, 960 x 1200 | JPG or PNG, up to 5 MB; content in the centre 80% |
+| Instagram feed ad (Meta Ads Guide) | 4:5 | 1440 x 1800 | JPG or PNG, up to 30 MB, at least 500 wide; headline 40 characters |
+| [Facebook feed ad](https://web.archive.org/web/20260916154230/https://www.facebook.com/business/ads-guide/update/image/facebook-feed) | 4:5 | 1440 x 1800 | [JPG or PNG, up to 30 MB, at least 600 x 750; headline 27 characters](https://web.archive.org/web/20260916154230/https://www.facebook.com/business/ads-guide/update/image/facebook-feed) |
+| Instagram Stories ad (Meta Ads Guide) | 9:16 | 1440 x 2560 | [Keep 14% top, 35% bottom, 6% sides clear](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) |
+| [Instagram Reels ad](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) | 9:16 | 1440 x 2560 | MP4 or MOV; same clear zones as Stories |
+| [Google Performance Max](https://support.google.com/google-ads/answer/14530211?hl=en) | 1.91:1 and 1:1 (4:5 optional) | [1200 x 628, 1200 x 1200, 960 x 1200](https://support.google.com/google-ads/answer/14530211?hl=en) | [JPG or PNG, up to 5 MB; content in the centre 80%](https://support.google.com/google-ads/answer/14530211?hl=en) |
 | [Google Demand Gen](https://support.google.com/google-ads/answer/17140672?hl=en) | 1:1, 1.91:1, 4:5, 9:16 | 1200 x 1200, 1200 x 628, 960 x 1200, 1080 x 1920 | 9:16 is for YouTube Shorts; up to 5 MB |
 | [Google Business Profile photo](https://support.google.com/business/answer/6103862?hl=en) | Any | 720 x 720 | JPG or PNG, 10 KB to 5 MB; videos up to 30 seconds |
 
@@ -23534,11 +23550,41 @@ Read your Page's own insights in Meta, before and after a change, rather than co
 3. There is one call to action, and it matches the goal: Order now for delivery, Visit now for the restaurant.
 4. Your logo sits in the same place as on your other ads.
 5. The words are short enough to read on a phone at arm's length.
-6. Nothing important sits in the top 14%, bottom 35% or side 6% of a Story or Reel.
+6. Nothing important sits in the top 14%, bottom 35% or side 6% of a Story or Reel, as [Meta's Reels page](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) suggests.
 7. You have a 4:5 feed version, a 9:16 version and a text-free photo for Google.
 8. Any offer has an end date, and the same offer is posted on your Google Business Profile.
 9. If alcohol appears, the ad follows the platform's age and country rules.
 10. Every claim is true: only call a dish a best seller, or a price a discount, if it is one.
+
+## Questions people ask
+
+### What size should a restaurant ad be on Instagram and Facebook?
+
+Meta recommends 4:5 at 1440 by 1800 pixels for Facebook and Instagram feed ads, and 9:16 at 1440 by 2560 for Stories and Reels. Most of our creatives are squares or 4:5 portraits, so we export the 4:5 file for a paid feed ad.
+
+### What makes a good restaurant advertisement?
+
+One dish shown large, one reason to act now, such as a price, a discount or a time, and one button that matches the goal. Order now suits delivery and Visit now suits the restaurant. Add your logo in the same corner every time.
+
+### Can a bar or restaurant advertise alcohol on Instagram and Facebook?
+
+Sometimes. Meta's alcohol policy bars targeting anyone under 18, sets higher ages in some countries and bans alcohol ads in others, so check the rule for each country you target. Google's Business Profile policy asks bars to leave alcohol out of posts.
+
+### Can I post a restaurant offer on Google for free?
+
+Yes. A Google Business Profile lets you publish an offer post at no cost. It needs a title, dates and a time, and can add a photo, coupon code, link and terms. Posts older than six months are archived unless a date range is set.
+
+### How much text should a food ad have?
+
+As little as the job allows: the dish, one offer line and a button. According to [Meta's Reels page](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels), keep text out of the top 14%, bottom 35% and side 6% in Stories and Reels, and for Google keep one version of each photo with no text at all.
+
+## Our methodology
+
+Eight of the twelve examples are creatives our team designed, described only from what the images show. Each platform rule comes from Meta's or Google's own page, linked where it is used. On 4 December 2026 we re-read Google's Business Profile posts, photo guidelines and Performance Max image pages and checked each quoted line against the page. Meta's ad pages block automated readers, so we checked the Reels page and the Facebook feed page in archived copies dated 8 November and 16 September 2026, and the Instagram feed and Stories figures in archived copies dated 23 November 2026. The Facebook insights figures come from the screenshot we posted for Kebabiyana on 11 June 2025.
+
+### Limitations of this guide
+
+We have no sales or reach figures for any ad shown here, so no example is proof that it works. The Kebabiyana insights are one Page's four weeks. Sizes and rules change, the alcohol rules differ by country, and the guide is not legal advice. Our examples come from a few food businesses in and around Kolkata.
 
 ## Want us to make your restaurant ads?
 
@@ -23912,17 +23958,19 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Hire a WordPress developer in India: what 30 agency websites show
 
 Source: https://ndcompany.in/blogs/hire-wordpress-developer-india
-Updated: 2026-11-07
+Updated: 2026-12-04
 
-We read the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 7 November 2026
 
-11 min read
+Updated 4 December 2026
 
-![Illustration of a man pointing at a board of 30 agency cards, each with three marks filled in where the agency publishes an hourly rate, says the client owns the code and mentions an NDA](https://ndcompany.in/assets/hire-wordpress-developer-india-CvzO-JXf.svg)
+13 min read
+
+![Illustration of a website in a browser window with a large key beside it, next to a grid of 30 agency cards, eight of them with a red tab](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='100'%20y='170'%20width='660'%20height='500'%20rx='24'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M104%20174h652v66h-652z'%20fill='%23333446'/%3e%3cg%20fill='%23e4e4e4'%3e%3ccircle%20cx='140'%20cy='207'%20r='10'/%3e%3ccircle%20cx='176'%20cy='207'%20r='10'/%3e%3ccircle%20cx='212'%20cy='207'%20r='10'/%3e%3c/g%3e%3crect%20x='150'%20y='280'%20width='560'%20height='110'%20rx='10'%20fill='%23d6d6e3'/%3e%3cpath%20d='M150%20430h250v190h-250zM430%20430h280v80h-280zM430%20540h280v80h-280z'%20fill='%23e4e4e4'/%3e%3cpath%20d='M190%20330h200'%20stroke='%23ffffff'%20stroke-width='14'%20stroke-linecap='round'/%3e%3cg%20transform='translate(560%20560)'%3e%3ccircle%20cx='0'%20cy='0'%20r='62'%20fill='%23e76f51'/%3e%3ccircle%20cx='0'%20cy='0'%20r='24'%20fill='%23f2f2f2'/%3e%3cpath%20d='M50%200h210v34h-34v34h-34v-34h-14v34h-34v-34h-94z'%20fill='%23e76f51'%20transform='translate(-14%20-14)'/%3e%3c/g%3e%3cpath%20d='M880%20130h80v100h-80zM984%20130h80v100h-80zM1088%20130h80v100h-80zM1192%20130h80v100h-80zM1296%20130h80v100h-80zM1400%20130h80v100h-80zM880%20254h80v100h-80zM984%20254h80v100h-80zM1088%20254h80v100h-80zM1192%20254h80v100h-80zM1296%20254h80v100h-80zM1400%20254h80v100h-80zM880%20378h80v100h-80zM984%20378h80v100h-80zM1088%20378h80v100h-80zM1192%20378h80v100h-80zM1296%20378h80v100h-80zM1400%20378h80v100h-80zM880%20502h80v100h-80zM984%20502h80v100h-80zM1088%20502h80v100h-80zM1192%20502h80v100h-80zM1296%20502h80v100h-80zM1400%20502h80v100h-80zM880%20626h80v100h-80zM984%20626h80v100h-80zM1088%20626h80v100h-80zM1192%20626h80v100h-80zM1296%20626h80v100h-80zM1400%20626h80v100h-80z'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='4'/%3e%3cpath%20d='M894%20180h52M894%20198h34M998%20180h52M998%20198h34M1102%20180h52M1102%20198h34M1206%20180h52M1206%20198h34M1310%20180h52M1310%20198h34M1414%20180h52M1414%20198h34M894%20304h52M894%20322h34M998%20304h52M998%20322h34M1102%20304h52M1102%20322h34M1206%20304h52M1206%20322h34M1310%20304h52M1310%20322h34M1414%20304h52M1414%20322h34M894%20428h52M894%20446h34M998%20428h52M998%20446h34M1102%20428h52M1102%20446h34M1206%20428h52M1206%20446h34M1310%20428h52M1310%20446h34M1414%20428h52M1414%20446h34M894%20552h52M894%20570h34M998%20552h52M998%20570h34M1102%20552h52M1102%20570h34M1206%20552h52M1206%20570h34M1310%20552h52M1310%20570h34M1414%20552h52M1414%20570h34M894%20676h52M894%20694h34M998%20676h52M998%20694h34M1102%20676h52M1102%20694h34M1206%20676h52M1206%20694h34M1310%20676h52M1310%20694h34M1414%20676h52M1414%20694h34'%20stroke='%23d6d6e3'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M880%20130h80v26h-80zM1296%20130h80v26h-80zM984%20254h80v26h-80zM1400%20254h80v26h-80zM1088%20378h80v26h-80zM984%20502h80v26h-80zM1296%20502h80v26h-80zM1192%20626h80v26h-80z'%20fill='%23e76f51'/%3e%3c/svg%3e)
 
 To hire a WordPress developer in India, you mostly need to settle things the agencies' own websites leave unsaid: who owns the code, whose name the hosting and licences are in, and what support you get after launch. On 7 November 2026 we read the websites of 30 Indian web development agencies listed on Semrush's agency directory. 22 offer WordPress, only 4 publish an hourly developer rate, and only 8 say that you own the code or site once you have paid. The other 20 say nothing about ownership at all.
 
@@ -23932,15 +23980,19 @@ Key takeaways
 - Only 4 publish an hourly developer rate: from £10 an hour, from US$20, from US$25 with a 200-hour minimum, and $25 to $55 by seniority at a firm that does not offer WordPress. 1 publishes a monthly dedicated-developer rate, from £1,280 a month for 160 hours.
 - 8 say the client owns the code or site after payment, 1 keeps custom code unless it is transferred in writing, 1 is unclear and 20 say nothing. Put ownership in the contract.
 - 5 state a free support period after launch, from one month to three months. 3 price a maintenance plan, from $45 to $199 a month at the two monthly ones.
-- 0 of the 30 claim a WordPress-specific credential. One says "certified WordPress developers" without saying who certifies them, so ask for work you can open and test.
+- 0 of the 30 claim a WordPress-specific credential. One names a certification for its developers without saying who issues it, so ask for work you can open and test.
 
 If you are weighing India as a whole, not only WordPress, start with our guide to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india). This post goes narrower, to the questions that matter when the site runs on WordPress.
 
-## How we did the study
+## Our methodology
 
-We used the first page of [Semrush's Agency Partners list for web development in India](https://agencies.semrush.com/list/web-development/india/), in the order it showed on 7 November 2026. It listed 37 profiles. We could record 34 of them from the agencies' own websites. Of those 34, 30 are based in India. Four listed agencies were based in the UK, Australia and Canada, so we left them out and kept the sample to Indian firms.
+According to [Semrush's Agency Partners list for web development in India](https://agencies.semrush.com/list/web-development/india/), 37 profiles were on its first page on 7 November 2026. We used that page, in the order it showed. We could record 34 of them from the agencies' own websites. Of those 34, 30 are based in India. Four listed agencies were based in the UK, Australia and Canada, so we left them out and kept the sample to Indian firms.
 
-For each agency we read its own site only: web development and WordPress pages, pricing, "hire a developer" pages, maintenance plans, about pages, FAQs and terms. We copied each claim word for word with the page it came from. The study records what agencies say about themselves. It does not measure how good their work is, and an agency that says nothing about code ownership may still hand over the site without trouble. It covers one directory page, not every agency in India. We do not name any agency, and the rows at the end of this post are numbered, not named.
+For each agency we read its own site only: web development and WordPress pages, pricing, "hire a developer" pages, maintenance plans, about pages, FAQs and terms. We copied each claim word for word with the page it came from. We re-read the two sources quoted below, WordPress.org's licence page and its developer handbook on backups, on 4 December 2026 and checked each quoted line against its page.
+
+### Limitations of this study
+
+The study records what agencies say about themselves. It does not measure how good their work is, and an agency that says nothing about code ownership may still hand over the site without trouble. It covers one directory page, not every agency in India. We do not name any agency, and the rows at the end of this post are numbered, not named.
 
 ## What do Indian WordPress agencies publish about themselves?
 
@@ -23954,13 +24006,13 @@ What 30 Indian web development agencies publish on their own websites, number of
 | --- | --- |
 | Offer WordPress development | 22 |
 | Mention signing an NDA | 10 |
-| Say the client owns the code or site | 8 |
-| Claim hours that overlap the client's | 7 |
-| State a free support period | 5 |
-| Publish an hourly developer rate | 4 |
+| Say client owns code | 8 |
+| Claim overlapping hours | 7 |
+| Free support period | 5 |
+| Publish hourly rate | 4 |
 | Price a maintenance plan | 3 |
-| Publish a monthly dedicated-developer rate | 1 |
-| Claim a WordPress-specific credential | 0 |
+| Publish monthly rate | 1 |
+| Claim WordPress credential | 0 |
 
 *30 Indian agencies from page 1 of Semrush's web development list for India, each described by its own website. Four agencies on the list based in the UK, Australia and Canada are left out. Source: N&D Co. survey of 30 Indian agency websites, 7 November 2026.*
 
@@ -23974,7 +24026,7 @@ Three of four are "from" prices, which means the entry-level developer, not the 
 
 One of the 30 publishes a monthly rate for a dedicated developer: from £1,280 a month for 160 hours. Notice what a monthly rate buys. You pay for the hours whether your queue is full or empty. For a steady stream of small changes that suits you. For one build with a date at the end, a fixed scope set in writing is usually clearer. We covered what whole websites cost in [what Indian agencies charge for a website](https://ndcompany.in/blogs/agency-prices-india), and you can test a rough figure for your own project in our [website cost calculator](https://ndcompany.in/tools/website-cost-calculator).
 
-## Should you hire a freelancer or an agency?
+## Freelancer vs agency: who should build your WordPress site?
 
 It depends on what happens when the one person is ill, busy or gone. A freelancer is usually cheaper per hour and you talk to the person who writes the code. An agency costs more per hour and adds a project lead, a second developer who can read the first one's work, and a company you can contract with. Our data cannot tell you which is better, because we only read agencies. It does show what agencies sell as their edge: 7 of the 30 claim to work in or overlap your hours, 10 mention an NDA and 5 give a free support period. None of these is hard for a careful freelancer to offer too, so ask any freelancer the same questions and expect the same answers in writing.
 
@@ -24002,13 +24054,19 @@ If you are choosing between WooCommerce and another platform, our [website desig
 
 Often nobody says. In our sample, 8 agencies say the client owns the code or site after payment, 1 keeps custom code as its own unless it is transferred in writing, 1 is unclear and 20 say nothing. One more agency on the same list, based outside India, keeps the site and its intellectual property until all 12 monthly payments have been made. We mention it only to show that terms like that exist.
 
-WordPress adds one wrinkle. WordPress's own licence page says [plugins and themes are derivative work and thus inherit the GPL license](https://wordpress.org/about/license/). In practice the question is not whether you may use the theme you paid for, but what you hold: a copy you can edit and keep, or only a licence that ends when the agency relationship does. A custom theme written for you and a premium theme the agency bought are different things, and so are a page builder's licence and a plugin's. Ask the agency which parts of your site are custom, which are licensed from someone else, and in whose name each licence is held. If this matters to your business, show the contract to a lawyer before you sign.
+WordPress adds one wrinkle. According to [WordPress.org's licence page](https://wordpress.org/about/license/), the project's position is clear, although it admits some legal uncertainty:
+
+> "There is some legal grey area regarding what is considered a derivative work, but we feel strongly that plugins and themes are derivative work and thus inherit the GPL license."
+>
+> WordPress.org, [GNU Public License](https://wordpress.org/about/license/)
+
+In practice the question is not whether you may use the theme you paid for, but what you hold: a copy you can edit and keep, or only a licence that ends when the agency relationship does. A custom theme written for you and a premium theme the agency bought are different things, and so are a page builder's licence and a plugin's. Ask the agency which parts of your site are custom, which are licensed from someone else, and in whose name each licence is held. If this matters to your business, show the contract to a lawyer before you sign.
 
 With us, the wording is that ownership of the final deliverables named in your quote passes to you on full payment. We list the deliverables in the quote, so nothing is left to assumption.
 
 ## Do WordPress developers in India have credentials?
 
-None of the 30 claim a credential that is specific to WordPress, such as a place in a WordPress VIP partner listing or a record of contributing to WordPress itself. One says "certified WordPress developers" and does not say who certifies them. That does not make the developers weak. It means a claim on a website tells you very little, and what you can check is the work.
+None of the 30 claim a credential that is specific to WordPress, such as a place in a WordPress VIP partner listing or a record of contributing to WordPress itself. One names a certification for its developers and does not say who issues it. That does not make the developers weak. It means a claim on a website tells you very little, and what you can check is the work.
 
 Ask to open two live sites they built on WordPress, and look at them on your phone. Ask which plugins they chose and why, whether they wrote any custom code, and who maintains the sites now. A developer who has plugins or themes of their own, or a public WordPress.org profile, can point you to them. If they cannot show you any work you can open, treat the claim as unproven.
 
@@ -24031,7 +24089,41 @@ Almost everything you need is a short list. Put these in the contract or the sig
 9. Payment terms. The price and the stages are set in writing before work starts, along with who pays any payment charges.
 10. Handover. What you receive at the end, such as a copy of the files and database, and the logins, and on what day.
 
+Backups are the item people skip. According to WordPress's [developer handbook on backups](https://developer.wordpress.org/advanced-administration/security/backup/), the database holds the content you would lose:
+
+> "Your WordPress database contains every post, every comment and every link you have on your blog."
+>
+> WordPress Developer Resources, [Backups](https://developer.wordpress.org/advanced-administration/security/backup/)
+
+A backup that covers only the files, or sits on the same server as the site, would not bring that back, which is why the checklist asks where it is stored and who can restore it.
+
 Before you ask for quotes, write down what the site must do and which pages it needs. Our guide on [planning a business website](https://ndcompany.in/blogs/plan-a-business-website) covers that, and a clear brief is what makes two quotes comparable.
+
+## Questions people ask
+
+### How much does it cost to hire a WordPress developer in India?
+
+Only 4 of the 30 agencies publish an hourly rate: from £10, from US$20, from US$25 with a 200-hour minimum, and $25 to $55 at a firm that does not offer WordPress. Most quote per project, so ask which developer level a rate is for and what counts as billable.
+
+### Who owns a WordPress site after an agency builds it?
+
+Often the contract does not say. In our sample 8 agencies say the client owns the code or site after payment and 20 say nothing. Put in writing which parts you own and which are licensed from someone else, and in whose name each licence is held.
+
+### Can I hire a WordPress developer in India if my business is abroad?
+
+Yes. We are a Kolkata agency with clients in India and abroad, and the checks above apply the same way. Before you start, put ownership, hosting, licences, a staging site, backups and call times in writing. The checklist above lists each one.
+
+### How do I hire WordPress developers in India for my own agency's clients?
+
+Ask for white label work, where the developers build under your name. Our terms for agencies are an unbranded delivery, your NDA signed before work starts and no contact with your client. Our [white label WordPress](https://ndcompany.in/white-label/wordpress) page has the details.
+
+### How big is the time zone gap?
+
+India Standard Time is five and a half hours ahead of UTC all year. A UK client has a gap of four and a half to five and a half hours, and a US client nine and a half to thirteen and a half. Agree call times and reply times in writing.
+
+### Where do I start if I want a WordPress site built by our team?
+
+Send us what the site must do and which pages it needs. We answer with a scope and a quote in writing before work starts, as described on our [website design and development](https://ndcompany.in/services/website-design-development) page.
 
 ## The data
 
@@ -24149,19 +24241,21 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Food logo ideas: what the logos of 50 big restaurant chains tell a small food business
 
 Source: https://ndcompany.in/blogs/food-restaurant-logo-ideas
-Updated: 2026-11-07
+Updated: 2026-12-04
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 7 November 2026
 
-10 min read
+Updated 4 December 2026
 
-![Illustration of a painter with a brush beside a canvas of 50 small tiles, one per large restaurant chain, coloured in the main colours of its logo, mostly red](https://ndcompany.in/assets/food-restaurant-logo-ideas-ChbaN621.svg)
+12 min read
 
-The typical food logo among the 50 largest restaurant chains is red lettering that spells out the name, with no symbol and no mascot. Red appears in 31 of the 50 logos (62%), 34 are lettering only, and 47 spell out the full name. On 7 November 2026 we looked at the logo of each of the 50 chains with the most locations, measured the colours by software and judged the rest by eye. This post shows what we found, what it does and does not tell a small business, and which restaurant logo ideas are worth taking from it, with some of our own food and drink logos as examples.
+![Illustration of a round coffee cup logo shown large and shrunk to three small sizes, beside a grid of 50 tiles, 31 of them red, one per large restaurant chain](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3ccircle%20cx='330'%20cy='440'%20r='190'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='330'%20cy='440'%20r='160'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='5'/%3e%3cpath%20d='M260%20380h140v40a70%2070%200%200%201%20-140%200z'%20fill='%23333446'/%3e%3cpath%20d='M296%20356q-14%20-18%200%20-36M338%20356q-14%20-18%200%20-36'%20stroke='%23e76f51'%20stroke-width='10'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='240'%20y='502'%20width='180'%20height='30'%20rx='15'%20fill='%23e76f51'/%3e%3ccircle%20cx='640'%20cy='700'%20r='70'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='5'/%3e%3ccircle%20cx='640'%20cy='700'%20r='59'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='3'/%3e%3cpath%20d='M614%20678h52v15a26%2026%200%200%201%20-52%200z'%20fill='%23333446'/%3e%3cpath%20d='M627%20669q-5%20-7%200%20-13M643%20669q-5%20-7%200%20-13'%20stroke='%23e76f51'%20stroke-width='4'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='607'%20y='723'%20width='66'%20height='11'%20rx='6'%20fill='%23e76f51'/%3e%3ccircle%20cx='790'%20cy='740'%20r='40'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='4'/%3e%3ccircle%20cx='790'%20cy='740'%20r='34'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='2'/%3e%3cpath%20d='M775%20727h29v8a15%2015%200%200%201%20-29%200z'%20fill='%23333446'/%3e%3cpath%20d='M783%20722q-3%20-4%200%20-8M792%20722q-3%20-4%200%20-8'%20stroke='%23e76f51'%20stroke-width='2'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='771'%20y='753'%20width='38'%20height='6'%20rx='3'%20fill='%23e76f51'/%3e%3ccircle%20cx='890'%20cy='760'%20r='24'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='3'/%3e%3ccircle%20cx='890'%20cy='760'%20r='20'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='2'/%3e%3cpath%20d='M881%20752h18v5a9%209%200%200%201%20-18%200z'%20fill='%23333446'/%3e%3cpath%20d='M886%20749q-2%20-2%200%20-5M891%20749q-2%20-2%200%20-5'%20stroke='%23e76f51'%20stroke-width='2'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='879'%20y='768'%20width='23'%20height='4'%20rx='2'%20fill='%23e76f51'/%3e%3cpath%20d='M780%20130h62v62h-62zM854%20130h62v62h-62zM1002%20130h62v62h-62zM1076%20130h62v62h-62zM1224%20130h62v62h-62zM1298%20130h62v62h-62zM1446%20130h62v62h-62zM780%20204h62v62h-62zM928%20204h62v62h-62zM1002%20204h62v62h-62zM1150%20204h62v62h-62zM1224%20204h62v62h-62zM1372%20204h62v62h-62zM1446%20204h62v62h-62zM854%20278h62v62h-62zM928%20278h62v62h-62zM1076%20278h62v62h-62zM1150%20278h62v62h-62zM1298%20278h62v62h-62zM1372%20278h62v62h-62zM780%20352h62v62h-62zM854%20352h62v62h-62zM1002%20352h62v62h-62zM1076%20352h62v62h-62zM1224%20352h62v62h-62zM1298%20352h62v62h-62zM1446%20352h62v62h-62zM780%20426h62v62h-62zM928%20426h62v62h-62zM1150%20426h62v62h-62zM1372%20426h62v62h-62z'%20fill='%23e76f51'/%3e%3cpath%20d='M928%20130h62v62h-62zM1150%20130h62v62h-62zM1372%20130h62v62h-62zM854%20204h62v62h-62zM1076%20204h62v62h-62zM1298%20204h62v62h-62zM1002%20426h62v62h-62zM1224%20426h62v62h-62zM1446%20426h62v62h-62z'%20fill='%23333446'/%3e%3cpath%20d='M780%20278h62v62h-62zM1002%20278h62v62h-62zM1224%20278h62v62h-62zM1446%20278h62v62h-62zM928%20352h62v62h-62zM1150%20352h62v62h-62zM1372%20352h62v62h-62zM854%20426h62v62h-62zM1076%20426h62v62h-62zM1298%20426h62v62h-62z'%20fill='%23d6d6e3'/%3e%3c/svg%3e)
+
+The typical food logo among the 50 largest restaurant chains is red lettering that spells out the name, with no symbol and no mascot. Red appears in 31 of the 50 logos (62%), 34 are lettering only, and 47 spell out the full name. On 7 November 2026 we looked at the logo of each of the 50 chains with the most locations, measured the colours by software and judged the rest by eye. This post shows how restaurant names and logos work together in that sample, what the numbers do and do not tell a small business, and which restaurant logo ideas are worth taking from them, with some of our own food and drink logos as examples.
 
 Key takeaways
 
@@ -24171,9 +24265,11 @@ Key takeaways
 - 47 of 50 spell out the full name. The exceptions are McDonald's (the arches), Dairy Queen (DQ) and Vkusno i Tochka.
 - Lettering style is split almost evenly: 12 bold sans, 12 serif and 12 script or handwritten. There is no single style that food logos use.
 
-## How we did the study
+## Our methodology
 
-We took Wikipedia's [list of the largest fast food restaurant chains](https://en.wikipedia.org/wiki/List_of_the_largest_fast_food_restaurant_chains), which ranks chains by number of locations, and went down it in order, keeping the first 50 chains that have a logo on Wikidata. We downloaded each logo file from Wikimedia Commons on 7 November 2026. The colours were measured by software from the files. Everything else, meaning whether there is a symbol, a mascot, what the lettering style is and whether the name is spelled out, we judged by eye and recorded in a spreadsheet.
+According to Wikipedia's [list of the largest fast food restaurant chains](https://en.wikipedia.org/wiki/List_of_the_largest_fast_food_restaurant_chains), chains are ranked by number of locations. We went down that list in order, keeping the first 50 chains that have a logo on Wikidata. We downloaded each logo file from Wikimedia Commons on 7 November 2026. The colours were measured by software from the files. Everything else, meaning whether there is a symbol, a mascot, what the lettering style is and whether the name is spelled out, we judged by eye and recorded in a spreadsheet. The two sources quoted below, the W3C's WCAG 2.2 and WIPO's trademark page, were read again on 4 December 2026 and each quoted line was checked against its page.
+
+### Limitations of this study
 
 The limits matter. The Commons file is not always the chain's current logo: Taco Bell's file is an older sign, and Starbucks's is the wordmark without the siren. Chains that have no logo on Wikidata are missing, and Popeyes and Chipotle are two of them. Colour measuring gives the dominant colours, so a small accent can be missed. The sample is 50 large chains, most of them American, not the restaurants around the corner from you. We name the chains because they are public brands, and we show none of their logos.
 
@@ -24212,9 +24308,9 @@ By type of food, the burger chains lean red (9 of 14), pizza chains more so (6 o
 | Chicken | 4 of 4 |
 | Coffee | 2 of 4 |
 
-One thing the data cannot say is that red works. These are firms with large advertising budgets, and a logo that is on thousands of signs gets known whatever its colour. For the ads themselves, our [restaurant advertisement examples](https://ndcompany.in/blogs/restaurant-ad-ideas) show ad creatives our team designed for food businesses. What the numbers do show is that red is the default, which is useful to know before you choose it.
+One thing the data cannot say is that red works. These are firms with large advertising budgets, and a logo that is on thousands of signs gets known whatever its colour. What the numbers do show is that red is the default, which is useful to know before you choose it.
 
-## Do food logos need a symbol, a mascot or a name?
+## Do restaurant names and logos need a symbol, a mascot or the full name?
 
 Most do not need a symbol. 34 of the 50 are lettering only, 16 have a symbol or icon, and only 3 have a mascot or character: Hardee's and Carl's Jr. share a smiling star, and Panda Express has a panda.
 
@@ -24248,7 +24344,7 @@ Lettering style is where chains differ most, and they differ evenly:
 
 So the restaurant logotype is a free choice. Pick the style that fits your food and your street, then check that it still reads when small.
 
-## What does this mean for a small food business?
+## What do these restaurant names and logos mean for a small food business?
 
 Four things follow from the numbers, and each one is a decision you can make.
 
@@ -24308,17 +24404,53 @@ This is the practical part. Run every logo option through these tests before you
 6. Check the name against what you sell. Customers should be able to tell if it is a cafe, a restaurant or a bar. Words like Coffee Shop or Pub and Bar, as on two of our examples, do this job.
 7. Search for the name before you commit. A look-alike logo or name in your area causes trouble later. If it matters to you, check with a lawyer about trade marks.
 
+Contrast is the one test nothing else will run for you. According to MDN's [guide to colour contrast and WCAG](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast), logos are exempt from the contrast ratios:
+
+> "These ratios do not apply to 'incidental' text, such as inactive controls, logotypes, or purely decorative text."
+>
+> MDN Web Docs, [Color contrast](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast)
+
+So an accessibility checker will not flag pale lettering on a pale ground in your logo, and the sign and small-size tests above are your check. The last test, searching for the name, is a trade mark question. According to [WIPO](https://www.wipo.int/en/web/trademarks), the idea is simple:
+
+> "A trademark is a sign capable of distinguishing the goods or services of one enterprise from those of other enterprises."
+>
+> WIPO, [Trademarks](https://www.wipo.int/en/web/trademarks)
+
+A name or logo that looks too like another business selling the same kind of food in your area may fail that test, so search first and ask a lawyer if it matters to you.
+
 ### What files to ask for
 
 You need a vector master, so the logo prints sharp on a signboard and a business card, plus PNG files with a transparent background for the web and apps. When we handed over the Sea Seven Fish identity, its logo folders held 59 image files for four versions of one logo. Our guide to [logo file types](https://ndcompany.in/blogs/logo-file-types) explains each format and where to use it. Keep the files in a folder you own, not only in an email thread.
 
-## Is a logo enough, or do you need a brand identity?
+## Logo vs brand identity: which does a food business need?
 
 A logo is one part of how a food business looks. The colours, fonts and rules for using them decide whether your menu, signboard, packaging and social posts look like the same business. We explain the difference in [logo vs brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity). If you have one location and few menus, a logo with a small colour and font guide may be enough. If you are opening more outlets, selling through apps or printing packaging, an identity saves you from deciding the same things again each time.
 
 ## How we work on food and drink logos
 
 We design logos for restaurants, cafes, cloud kitchens and bars, under our [logo design](https://ndcompany.in/services/logo-design) service, and fuller identities under [brand identity design](https://ndcompany.in/services/brand-identity-design). Quotes are set in writing before work starts, and ownership of the final deliverables named in your quote passes to you on full payment. If you also want help with menus, posters and social posts, our [restaurant marketing](https://ndcompany.in/restaurant-marketing) page covers what we do for food businesses. We do not promise what a logo will do for sales.
+
+## Questions people ask
+
+### What colour is best for a restaurant logo?
+
+No colour is proven best. In our sample of 50 large chains, red is the most common, in 31 logos, and 38 use red, orange or yellow. That shows what chains use, not that red sells more. In a food court of red signs, another colour may stand out.
+
+### Does a restaurant logo need a symbol or mascot?
+
+Not usually. Among the 50 chains, 34 logos are lettering only, 16 have a symbol or icon and only 3 have a mascot. If you add a symbol, give it a job, such as showing what you sell, and check that it works in one colour.
+
+### Should a restaurant logo include the full name?
+
+For a new business, yes. 47 of the 50 chains spell out their name, and the three that do not, McDonald's, Dairy Queen and Vkusno i Tochka, have years of advertising behind them. A stranger who sees your logo for two seconds can search for a name.
+
+### How many colours should a food logo use?
+
+One to three. In our sample 22 chains use one colour, 16 use two and 12 use three. A small palette prints cleanly on cups, receipts and carry bags and survives being shrunk to a delivery app icon.
+
+### What logo files should a restaurant ask the designer for?
+
+A vector master (SVG, PDF, EPS or AI) for signboards and print, PNG copies with a transparent background for the web and apps, and a one-colour version. Ask for them before you pay the final invoice, and keep the folder yourself.
 
 ## The data
 
@@ -24364,7 +24496,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -25097,19 +25229,19 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Logo file types and formats: which to use where
 
 Source: https://ndcompany.in/blogs/logo-file-types
-Updated: 2026-11-30
+Updated: 2026-12-04
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 3 November 2026
 
-Updated 30 November 2026
+Updated 4 December 2026
 
-11 min read
+13 min read
 
-![Illustration of a leaf-shaped logo mark drawn as a vector with its anchor points and curve handles, beside the same mark as a grid of square pixels](https://ndcompany.in/assets/logo-file-types-DmwabL3B.svg)
+![Illustration of a leaf-shaped logo mark drawn as a vector with its anchor points and curve handles, beside the same mark as a grid of square pixels](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3cpath%20d='M360%20720C300%20440%20480%20220%20760%20200C780%20480%20640%20700%20360%20720Z'%20fill='%23333446'/%3e%3cpath%20d='M390%20690C500%20540%20620%20400%20730%20232'%20stroke='%23f2f2f2'%20stroke-width='12'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M360%20720L300%20440M480%20220L760%20200M760%20200L780%20480M640%20700L360%20720'%20stroke='%23e76f51'%20stroke-width='5'%20fill='none'/%3e%3cg%20fill='%23e76f51'%3e%3ccircle%20cx='300'%20cy='440'%20r='12'/%3e%3ccircle%20cx='480'%20cy='220'%20r='12'/%3e%3ccircle%20cx='780'%20cy='480'%20r='12'/%3e%3ccircle%20cx='640'%20cy='700'%20r='12'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'%3e%3crect%20x='342'%20y='702'%20width='36'%20height='36'/%3e%3crect%20x='742'%20y='182'%20width='36'%20height='36'/%3e%3c/g%3e%3cpath%20d='M1000%20120v700M1000%20120'%20stroke='%23d6d6e3'%20stroke-width='4'%20stroke-dasharray='14%2014'%20fill='none'/%3e%3cpath%20d='M1436%20200h96v24h-96zM1364%20224h168v24h-168zM1316%20248h216v24h-216zM1268%20272h264v24h-264zM1244%20296h264v24h-264zM1220%20320h288v24h-288zM1196%20344h312v24h-312zM1172%20368h336v24h-336zM1172%20392h336v24h-336zM1148%20416h360v24h-360zM1148%20440h336v24h-336zM1124%20464h360v24h-360zM1124%20488h336v24h-336zM1124%20512h336v24h-336zM1124%20536h312v24h-312zM1100%20560h312v24h-312zM1100%20584h288v24h-288zM1100%20608h264v24h-264zM1100%20632h240v24h-240zM1100%20656h216v24h-216zM1124%20680h120v24h-120zM1124%20704h24v24h-24z'%20fill='%23333446'%20stroke='%23f2f2f2'%20stroke-width='3'/%3e%3cpath%20d='M1124%20200v540M1148%20200v540M1172%20200v540M1196%20200v540M1220%20200v540M1244%20200v540M1268%20200v540M1292%20200v540M1316%20200v540M1340%20200v540M1364%20200v540M1388%20200v540M1412%20200v540M1436%20200v540M1460%20200v540M1484%20200v540M1508%20200v540M1532%20200v540'%20stroke='%23ffffff'%20stroke-width='3'%20fill='none'/%3e%3c/svg%3e)
 
 A logo file is your logo saved in a format that software can open, and a business needs two kinds. The first is a vector master, which can be printed at any size: SVG for the web, PDF for printers, and AI or EPS for designers. The second is a set of PNG files with a transparent background, for everything else. JPG is for the few places that will not take PNG, and favicons need their own small square files. When we handed over the Sea Seven Fish brand identity, its logo folders held 59 image files for four versions of one logo. The smallest, the icon as an SVG, was 4.5 KB. The largest, the primary logo as a 2000 x 2000 pixel PNG, was 1,165 KB.
 
@@ -25140,7 +25272,13 @@ Most logo packages use the same seven or eight formats. This is what each one is
 
 ## What is the difference between a vector and a raster logo?
 
-A vector file stores the logo as shapes: points, curves and fills, described in numbers. Your screen or printer draws those shapes fresh at whatever size it needs. Mozilla's developer documentation says SVG images [can be rendered at any size without loss of quality](https://developer.mozilla.org/en-US/docs/Web/SVG), and the same holds for vector artwork in PDF, EPS and AI files. That is why a vector logo can go on a visiting card and on a shop sign from the same file.
+A vector file stores the logo as shapes: points, curves and fills, described in numbers. Your screen or printer draws those shapes fresh at whatever size it needs. According to [Mozilla's developer documentation](https://developer.mozilla.org/en-US/docs/Web/SVG), a vector image keeps its quality at any size:
+
+> "SVG-format vector images can be rendered at any size without loss of quality"
+>
+> MDN Web Docs, [SVG: Scalable Vector Graphics](https://developer.mozilla.org/en-US/docs/Web/SVG)
+
+The same holds for vector artwork in PDF, EPS and AI files. That is why a vector logo can go on a visiting card and on a shop sign from the same file.
 
 A raster file stores a fixed grid of coloured pixels. A 2000 x 2000 pixel PNG looks crisp on a phone, but blow it up to a 3 metre flex banner and every pixel turns into a visible square. You cannot add detail that the file never had. So the vector file is the master, and every PNG or JPG is a copy made from it at a size chosen for one job.
 
@@ -25156,7 +25294,13 @@ There are two catches. An SVG is code and can carry scripts, and [WordPress leav
 
 ### PNG: the everyday file
 
-PNG is a raster format with lossless compression, so it keeps hard edges and flat colours exactly. The W3C's PNG specification, now in its third edition, supports [an optional alpha channel](https://www.w3.org/TR/png-3/), which is what gives a logo a transparent background. Place it on a coloured slide or a photo and you see only the logo, with no white box behind it.
+PNG is a raster format with lossless compression, so it keeps hard edges and flat colours exactly. MDN's [guide to image file types](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types) says when to choose it:
+
+> "PNG is preferred over JPEG for more precise reproduction of source images, or when transparency is needed."
+>
+> MDN Web Docs, [Image file type and format guide](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types)
+
+According to the same guide, PNG features [full alpha transparency support](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types), which is what gives a logo a transparent background. Place it on a coloured slide or a photo and you see only the logo, with no white box behind it.
 
 That makes PNG the file you will use most: social profiles, Word and PowerPoint, email signatures, invoices, WhatsApp Business and most website builders. Ask for PNGs of each logo version in colour, black and white, at a large size such as 2000 pixels, and make smaller copies when a platform asks for them.
 
@@ -25174,15 +25318,19 @@ One warning: a PDF is only vector if the logo inside it is. Turn a PNG into a PD
 
 Adobe describes AI files as ["the native vector file type for Adobe Illustrator"](https://www.adobe.com/creativecloud/file-types/image/vector/ai-file.html). It is the editable working file. Most people cannot open it, but your next designer will want it.
 
-EPS (Encapsulated PostScript) is older. Adobe calls it [a common legacy format](https://www.adobe.com/creativecloud/file-types/image/vector/eps-file.html) that has been overtaken by PDF, and Windows needs specialised software to open it. Some print and sign shops still ask for EPS, so it is worth having in the package even if you never open it yourself.
+EPS (Encapsulated PostScript) is older. According to Adobe, it is [a common legacy format](https://www.adobe.com/creativecloud/file-types/image/vector/eps-file.html) that has been overtaken by PDF, and Windows needs specialised software to open it. Some print and sign shops still ask for EPS, so it is worth having in the package even if you never open it yourself.
 
 ### WebP: a lighter copy for websites
 
 WebP is a raster format that can be lossless or lossy and keeps transparency. Mozilla's guide says it [offers much better compression than PNG or JPEG](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types). You do not need it in your logo package; your web developer can make it from the PNG or SVG. Our own header logo is a 96 x 96 pixel WebP of 2.8 KB, drawn at 40 pixels on screen. Our full-size logo PNG, 1000 x 1000 pixels, is 33 KB.
 
+### SVG vs PNG: which logo file goes on your website?
+
+Use the SVG when your web developer can add it. It stays sharp at any size, and a simple mark is tiny: in the Sea Seven Fish package below, the same icon is 4.5 KB as an SVG and 137 KB as a PNG. Use the PNG wherever the place takes only pictures, such as a WordPress upload by default, Google Business Profile, Word or an email signature. Keep both, because the SVG is the master for the web and the PNG is the copy that works everywhere.
+
 ### ICO and favicon files: the tiny square
 
-The favicon is the icon in a browser tab and next to your site in Google's results. Google asks for [a square that is at least 8 x 8 pixels](https://developers.google.com/search/docs/appearance/favicon-in-search), recommends one larger than 48 x 48, and lists BMP, GIF, ICO, PNG, JPEG, PPM and TIFF as the formats it supports. If your site's favicon is an SVG, add a PNG or ICO version too. For a website that can be installed like an app, Chrome needs [at least a 192 x 192 pixel icon and a 512 x 512 pixel icon](https://web.dev/articles/add-manifest).
+The favicon is the icon in a browser tab and next to your site in Google's results. According to Google, a favicon must be [a square that is at least 8 x 8 pixels](https://developers.google.com/search/docs/appearance/favicon-in-search). Google recommends one larger than 48 x 48 and lists BMP, GIF, ICO, PNG, JPEG, PPM and TIFF as the formats it supports. If your site's favicon is an SVG, add a PNG or ICO version too. For a website that can be installed like an app, Chrome needs [at least a 192 x 192 pixel icon and a 512 x 512 pixel icon](https://web.dev/articles/add-manifest). An app on Google Play has its own icon spec, a 512 x 512 pixel PNG, which our [Play Store and App Store requirements](https://ndcompany.in/blogs/play-store-app-store-requirements#store-app-icon) post covers.
 
 A wide logo will not survive at 16 pixels. That is why a good logo comes with a compact icon or monogram, and the favicons are cut from that, not from the full logo. Our post on [logo versus brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity) covers the square and circle crops social platforms apply.
 
@@ -25197,7 +25345,7 @@ Sea Seven Fish is a seafood brand whose [brand identity we designed](https://ndc
 | Logos | Primary, secondary and tertiary logos and the icon, each as SVG, PNG and JPG | 12 |
 | Digital files | The same four versions sorted by format, for whoever needs one type | 12 |
 | Logo variations | All four versions in full colour, black, white and greyscale, as PNG | 16 |
-| Favicons | Browser, Apple and Windows tile icons from 16 x 16 to 310 x 310 pixels, an ICO, and the HTML to add them | 19 images and 1 code file |
+| Favicons | Browser, Apple and Windows tile icons from 16 up to 310 pixels square, an ICO, and the HTML to add them | 19 images and 1 code file |
 | Source files | Editable Photoshop files for the three logos, with their layers | Not counted here |
 
 Four logo versions became 59 image files. That sounds like a lot, but each one answers a question someone will ask later: is there a white version for the dark van? A square one for Instagram? A small one for the website tab? Having them ready saves a call to the designer every time.
@@ -25223,7 +25371,7 @@ Three things stand out. First, SVG is far smaller for a simple mark: the icon is
 
 The file type tells you how a file is stored, not what is inside it. An SVG or PDF can wrap a raster picture, and then it behaves like one. We made this mistake ourselves. The illustration at the top of our homepage is an SVG, and the logo inside it was once a 1000 pixel PNG. The file was 54 KB. When we replaced that picture with a 128 pixel copy, close to the size it is drawn at, the file dropped to 18 KB.
 
-You can check a logo file in two quick ways. Open it in a browser and zoom in a long way: a true vector stays sharp, while a hidden picture turns soft or blocky. Or open an SVG in a text editor: if you see a long block of random-looking letters after `data:image/png`, a raster image sits inside it.
+You can check a logo file in two quick ways. Open it in a browser and zoom in a long way: a true vector stays sharp, but a hidden picture turns soft or blocky. Or open an SVG in a text editor: if you see a long block of random-looking letters after `data:image/png`, a raster image sits inside it.
 
 ## What size should a logo file be?
 
@@ -25268,6 +25416,36 @@ Before you sign off a logo job, check the handover against this list.
 
 Store the whole package in two places, such as your Google Drive and a pen drive, and share a link to the folder instead of the files one by one.
 
+## Questions people ask
+
+### What is the best file format for a logo?
+
+No single format covers every job. Keep a vector master (SVG, PDF, EPS or AI) for printing and the web, and PNG copies with a transparent background for everyday use. JPG is only for the odd form that refuses PNG, and a favicon needs its own small square file.
+
+### Can I use a JPG as my logo?
+
+You can, but only on a white page. A JPG cannot hold a transparent background, so the logo always sits in a box, usually white, and its lossy compression blurs sharp text. Ask your designer for a PNG as well.
+
+### Is SVG better than PNG for a logo?
+
+On a website, usually yes, if your developer can add it: it stays sharp at any size and a simple mark is small, 4.5 KB against 137 KB in our Sea Seven Fish package. PNG is the safer file for forms, documents and WordPress uploads.
+
+### How do I get a vector version of my logo?
+
+Ask the designer who made it, and ask before you pay the final invoice. If all you have is a JPG or PNG, a designer can redraw the logo as vector shapes. Saving a PNG as a PDF does not make it vector.
+
+### Do I need an EPS file?
+
+Not for most uses. Adobe describes EPS as a common legacy format overtaken by PDF. Some print and sign shops still ask for it, so it is worth having in the package, but most people will never open it.
+
+## Our methodology
+
+The format descriptions come from the documentation of Mozilla, Google, Adobe, WordPress and web.dev, each linked where it is used. On 4 December 2026 we re-read those pages and checked every quoted line against the page. The file sizes and the file list come from the logo folder we delivered to Sea Seven Fish, and the header logo figures from our own site's files.
+
+### Limitations of this guide
+
+Platforms change their upload rules, so check the current limits before you send a file. The package table describes one brand identity, so another designer's package may be organised differently. We did not open every file in every program, and this guide is not legal advice on who owns a logo.
+
 ## Where to start
 
 If you already have a logo, open the files and check them against the list above. If all you have is a JPG from WhatsApp, a designer can redraw it as a vector before you need it on a sign. If you need a logo, our [logo design service](https://ndcompany.in/services/logo-design): even its first tier hands over AI, EPS, SVG and PDF files plus PNG exports. For a full system with colour, type and usage rules, see [brand identity design](https://ndcompany.in/services/brand-identity-design).
@@ -25306,7 +25484,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -25373,17 +25551,19 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # What do Google Play and the App Store require from a business app in 2026?
 
 Source: https://ndcompany.in/blogs/play-store-app-store-requirements
-Updated: 2026-10-31
+Updated: 2026-12-04
 
-Developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
+This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 31 October 2026
 
-12 min read
+Updated 4 December 2026
 
-![Illustration of a person standing beside a large phone showing an app screen](https://ndcompany.in/assets/play-store-app-store-requirements-DY3u9oJ8.svg)
+15 min read
+
+![Illustration of a person standing beside a large phone showing an app screen](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='620'%20y='80'%20width='360'%20height='700'%20rx='52'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3crect%20x='740'%20y='102'%20width='120'%20height='14'%20rx='7'%20fill='%23d6d6e3'/%3e%3crect%20x='710'%20y='190'%20width='180'%20height='180'%20rx='44'%20fill='%23333446'/%3e%3cpath%20d='M752%20282l32%2032%2066-72'%20stroke='%23fff'%20stroke-width='16'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='690'%20y='410'%20width='220'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='730'%20y='446'%20width='140'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='500'%20width='220'%20height='64'%20rx='32'%20fill='%23333446'/%3e%3crect%20x='750'%20y='526'%20width='100'%20height='12'%20rx='6'%20fill='%23fff'/%3e%3crect%20x='690'%20y='610'%20width='220'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='640'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='670'%20width='190'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='110'%20y='200'%20width='400'%20height='440'%20rx='24'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3crect%20x='150'%20y='240'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20268l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='246'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='274'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='340'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20368l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='346'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='374'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='440'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20468l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='446'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='474'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='540'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='178'%20cy='568'%20r='14'%20fill='%23e76f51'/%3e%3crect%20x='230'%20y='546'%20width='180'%20height='18'%20rx='9'%20fill='%23e76f51'/%3e%3crect%20x='230'%20y='574'%20width='90'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3cg%20fill='%23333446'%3e%3ccircle%20cx='1130'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1130'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1130'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='420'%20r='30'/%3e%3c/g%3e%3crect%20x='1090'%20y='500'%20width='360'%20height='120'%20rx='20'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3cg%20fill='%23333446'%3e%3crect%20x='1112'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1160'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1208'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1256'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1304'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1352'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1400'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1112'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1160'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1208'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1256'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1304'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1352'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1400'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3c/g%3e%3c/svg%3e)
 
 To publish a business app you need a developer account on each store: Google Play charges US$25 once, and the Apple Developer Program charges US$99 for each membership year. Both stores then want the same set of things before a review: a build made with their current tools, a privacy policy page, a statement of what data the app collects, and a way to delete an account if the app has sign-up. Apple also checks the app against its written guidelines, and a business app that is only a website in a frame can be refused. Each requirement below is as Google and Apple state it on 31 October 2026.
 
@@ -25396,7 +25576,7 @@ Key takeaways
 - Have a live privacy policy page, the Data safety form (Google) and the privacy answers (Apple) ready before you submit.
 - If the app has sign-up, build account deletion into it, and give Google a web page for deletion requests too.
 - Apple can refuse a website wrapped as an app, or a template app not submitted by the content provider.
-- Apple says it reviews at least 50% of submissions in under 24 hours and 90% in under 48 hours. Google states no standard time, and says some reviews take up to seven days or longer.
+- Apple says on its [App Review page](https://developer.apple.com/distribute/app-review/) that it reviews at least 50% of submissions in under 24 hours and 90% in under 48 hours. Google states no standard time, and says some reviews take up to seven days or longer.
 
 ## What do you need to open the two developer accounts?
 
@@ -25413,7 +25593,7 @@ One account per store, each with its own fee, its own identity check and its own
 
 Sources: Google on [creating a Play developer account](https://support.google.com/googleplay/android-developer/answer/6112435) and [choosing an account type](https://support.google.com/googleplay/android-developer/answer/13634885); Apple on [enrolling](https://developer.apple.com/programs/enroll/) and [program enrolment requirements](https://developer.apple.com/help/account/membership/program-enrollment).
 
-## Personal or organisation account?
+## Personal vs organisation developer account: which should a business choose?
 
 Google says to choose an organization account if you are creating it "for an organization or business", and a personal one for personal use. They have the same core functionality. Some apps need an organization account: financial products and services, health apps, VPN apps and government apps.
 
@@ -25423,7 +25603,7 @@ If you are a sole proprietor, Apple's individual route covers "an individual or 
 
 ### D-U-N-S numbers
 
-A D-U-N-S number is a nine-digit business identifier from Dun & Bradstreet. Google states that applying "is a completely free process" and that it "can take up to 30 days so you should plan ahead". Apple says they are free in most jurisdictions. Google warns that some services charge high fees for this free registration. Make it the first task of the project.
+A D-U-N-S number is a nine-digit business identifier from Dun & Bradstreet. According to Google's [account type page](https://support.google.com/googleplay/android-developer/answer/13634885), applying through Dun & Bradstreet "is a completely free process". The [Android Developers Blog](https://android-developers.googleblog.com/2023/07/boosting-trust-and-transparency-in-google-play.html) adds that "The process can take up to 30 days, so we encourage you to plan ahead". Apple says they are free in most jurisdictions. Google warns that some services charge high fees for this free registration. Make it the first task of the project.
 
 ### Apple enrolment in India
 
@@ -25431,7 +25611,13 @@ Apple's enrolment page carries one note for India: enrolment "is only available 
 
 ## What is the Play Store closed testing rule?
 
-Google's page says a developer with a personal account created after 13 November 2023 must run a closed test with "a minimum of 12 testers who have been opted in continuously for at least 14 days" before applying for production access. You apply from the Dashboard in Play Console with "Apply for production". Because testers must stay opted in for the whole period, our advice is to recruit more than 12.
+According to Google's [app testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465), a developer with a personal account created after 13 November 2023 must run a closed test before applying for production access:
+
+> "a minimum of 12 testers who have been opted in continuously for at least 14 days"
+>
+> Google Play Console Help, [App testing requirements for new personal developer accounts](https://support.google.com/googleplay/android-developer/answer/14151465)
+
+You apply from the Dashboard in Play Console with "Apply for production". Because testers must stay opted in for the whole period, our advice is to recruit more than 12.
 
 The same page does not mention organisation accounts. It states the rule for personal accounts only and does not say whether organisation accounts are exempt, so we cannot promise that they are. We check the Dashboard of each new account for what Google asks before we give a launch date. If a personal account is the only option, plan at least two weeks of testing before the first release.
 
@@ -25442,13 +25628,19 @@ The same page does not mention organisation accounts. It states the rule for per
 
 An app is not finished at launch: these minimums move, so ask in any quote who updates the app for them and what it costs. Our [mobile app development](https://ndcompany.in/services/mobile-app-development) service covers it.
 
+## What size must the Play Store app icon be?
+
+According to Google Play's [icon design specifications](https://developer.android.com/google-play/resources/icon-design-specifications), the final size is 512 x 512 pixels, a 32-bit PNG in the sRGB colour space, no larger than 1024 KB, as a full square with no shadow. Google Play adds the rounded corners and the shadow itself, so do not draw them. Google's [Play Console help page on preview assets](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en) lists the same 512 x 512 size and 1024 KB limit.
+
+If the Play Console rejects the icon with a message that it must be square, check the file's real pixel size first, because an icon exported at 500 x 512 is not square. We could not find the wording "between 512 px and 2000 px" on either of Google's pages, so we cannot confirm that range. Export the icon at exactly 512 x 512 and read the limits the Console shows you. Keep a vector master of the logo, so the square icon can be cut from it at any size.
+
 ## What privacy paperwork do the stores want?
 
 Both stores ask for a privacy policy page and a description of the data the app handles.
 
 ### The privacy policy
 
-Google requires a privacy policy link "on your store listing and within your app". It must be a standard web page, not a PDF, on a public http:// or https:// URL with a valid SSL certificate, open worldwide with no login. Apple's guideline 5.1.1(i) also wants a link in App Store Connect and inside the app, and it says the policy must identify what data the app collects and how, name third parties that receive it, such as analytics tools and SDKs, and explain how long data is kept and how a user can request deletion. Write one policy page per app, in the business's name. Our [website planning guide](https://ndcompany.in/blogs/plan-a-business-website) covers the same page for a site.
+Google requires a privacy policy link "on your store listing and within your app". It must be a standard web page, not a PDF, on a public http:// or https:// URL with a valid SSL certificate, open worldwide with no login. Apple's guideline 5.1.1(i) also wants a link in App Store Connect and inside the app, and it says the policy must identify what data the app collects and how, name third parties that receive it, such as analytics tools and SDKs, and explain how long data is kept and how a user can request deletion. Write one policy page per app, in the business's name. Our [website planning guide](https://ndcompany.in/blogs/plan-a-business-website) covers the same page for a site. For the cost side of a site, see [small business website costs](https://ndcompany.in/blogs/small-business-website-cost).
 
 ### The Data safety form and the privacy labels
 
@@ -25485,7 +25677,11 @@ In-app purchase is Apple's route for unlocking digital features, and guideline 3
 
 ## How long do the reviews take?
 
-Apple says "App Review works around the clock, typically reviewing at least 50% of submissions in less than 24 hours and 90% in less than 48 hours", on its [App Review page](https://developer.apple.com/distribute/app-review/). Those are typical figures, not a promise. Google's [publishing status page](https://support.google.com/googleplay/android-developer/answer/6334282) gives no standard time for normal apps. It says that for certain developer accounts the review "may result in review times of up to seven days or longer in exceptional cases". Do not fix a public launch date until the app is live.
+According to Apple's [App Review page](https://developer.apple.com/distribute/app-review/), review times are typically short:
+
+> "App Review works around the clock, typically reviewing at least 50% of submissions in less than 24 hours and 90% in less than 48 hours" Apple Developer, [App Review](https://developer.apple.com/distribute/app-review/)
+
+Those are typical figures, not a promise. Google's [publishing status page](https://support.google.com/googleplay/android-developer/answer/6334282) gives no standard time for normal apps. It says that for certain developer accounts the review "may result in review times of up to seven days or longer in exceptional cases". Do not fix a public launch date until the app is live.
 
 ## What is the timeline from account setup to launch?
 
@@ -25501,7 +25697,7 @@ The stores state only some of these durations. The table marks where they say no
 | 4. Build and test the app | Depends on the app | On API level 36 and Xcode 26 or later. Runs alongside steps 1 to 3. |
 | 5. Closed test on Google Play | At least 14 days, with at least 12 testers (new personal accounts) | The page does not mention organisation accounts. |
 | 6. Forms and listing | Not stated | Privacy policy page, Data safety form, Apple privacy answers, screenshots, test login. |
-| 7. Store review | Apple: 50% under 24 hours, 90% under 48 hours. Google: no standard time, up to 7 days or longer for some accounts. | Fix and resubmit if a guideline is cited. |
+| 7. Store review | [Apple: 50% under 24 hours, 90% under 48 hours](https://developer.apple.com/distribute/app-review/). Google: no standard time, up to 7 days or longer for some accounts. | Fix and resubmit if a guideline is cited. |
 
 The D-U-N-S wait, and the closed test if it applies, cannot be rushed. Everything else can run alongside the build, so start the paperwork in week one.
 
@@ -25512,6 +25708,36 @@ The business, in its own legal name. If your agency or freelancer holds the acco
 The workable arrangement is that you create the accounts, pay the fees, and invite the developer with a team role on Play Console and on App Store Connect. Apple says the privacy questions can be answered by the Account Holder, an Admin or an App Manager, so the developer needs one of those roles for that step.
 
 On Apple, the person who enrols an organisation becomes the Account Holder and "must have the legal authority to bind your organization to legal agreements", so it is someone with that authority, not simply the developer you hired.
+
+## Questions people ask
+
+### How much does it cost to publish an app on the Play Store and the App Store?
+
+Google Play charges US$25 once, and the Apple Developer Program charges US$99 for each membership year. Apple shows the rupee price during enrolment in India. The written quote for the app should also say who pays the store fees, and our [pricing page](https://ndcompany.in/pricing) lists starting prices for app development. If the app comes with a website, our guide to [what a website costs in India](https://ndcompany.in/blogs/website-cost-india) shows how those quotes are built.
+
+### How long does a D-U-N-S number take?
+
+Google's blog says the process can take up to 30 days, so start it first. Applying through Dun & Bradstreet is free, and Google warns that some services charge high fees for the same free registration.
+
+### How many testers does the Play Store closed test need?
+
+A personal Google Play account created after 13 November 2023 needs a closed test with at least 12 testers opted in continuously for 14 days before it can apply for production access. Recruit more than 12, because testers must stay opted in for the whole period.
+
+### Does my app have to let users delete their account?
+
+Yes, if the app lets people create an account, on both stores. Google also asks for a web link where users can request deletion. Build the deletion path into the app from the start rather than adding it before review.
+
+### How long does app review take?
+
+According to [Apple's App Review page](https://developer.apple.com/distribute/app-review/), it typically reviews at least 50% of submissions in less than 24 hours and 90% in less than 48 hours. Google gives no standard time for normal apps, so do not fix a public launch date until the app is live.
+
+## Our methodology
+
+Each rule comes from Google's Play Console Help and developer pages and from Apple's developer and App Store Connect pages, linked where it is used. We wrote them as the stores stated them on 31 October 2026, and on 4 December 2026 we re-read the closed testing, D-U-N-S, icon and App Review pages to check every quoted line. The timeline table is a planning estimate built from the times the stores state, not a measurement of our own submissions.
+
+### Limitations of this guide
+
+Store rules, fees and deadlines change, and the API level and Xcode dates are as stated on 31 October 2026. Google's closed testing page does not say whether organisation accounts are exempt, so we do not promise that. The stores decide every review, and this guide is not legal or tax advice. For what agencies in India publish as prices, see [our agency price survey](https://ndcompany.in/blogs/agency-prices-india), and for other guides like this one, the [business topic](https://ndcompany.in/blogs/topic/business).
 
 ## How we handle this
 
@@ -25620,19 +25846,19 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # How much does SEO cost in India in 2026?
 
 Source: https://ndcompany.in/blogs/seo-cost-india
-Updated: 2026-11-06
+Updated: 2026-12-04
 
-Fifteen agencies published monthly SEO prices: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 31 October 2026
 
-Updated 6 November 2026
+Updated 4 December 2026
 
-12 min read
+14 min read
 
-![Illustration of a computer monitor showing a pricing page with three plans](https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg)
+![Illustration of a monthly calendar with one day marked, beside a bar chart of SEO package prices with a magnifying glass over the two tallest bars](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='110'%20y='150'%20width='520'%20height='560'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M114%20154h512v96h-512z'%20fill='%23333446'/%3e%3crect%20x='190'%20y='110'%20width='22'%20height='70'%20rx='11'%20fill='%23e4e4e4'%20stroke='%23333446'%20stroke-width='4'/%3e%3crect%20x='528'%20y='110'%20width='22'%20height='70'%20rx='11'%20fill='%23e4e4e4'%20stroke='%23333446'%20stroke-width='4'/%3e%3cpath%20d='M160%20290h64v68h-64zM250%20290h64v68h-64zM340%20290h64v68h-64zM430%20290h64v68h-64zM520%20290h64v68h-64zM160%20390h64v68h-64zM250%20390h64v68h-64zM340%20390h64v68h-64zM430%20390h64v68h-64zM520%20390h64v68h-64zM160%20490h64v68h-64zM250%20490h64v68h-64zM340%20490h64v68h-64zM430%20490h64v68h-64zM520%20490h64v68h-64zM160%20590h64v68h-64zM250%20590h64v68h-64zM340%20590h64v68h-64zM430%20590h64v68h-64zM520%20590h64v68h-64z'%20fill='%23e4e4e4'/%3e%3cpath%20d='M430%20490h64v68h-64z'%20fill='%23e76f51'/%3e%3cpath%20d='M770%20700h700'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='800'%20y='624'%20width='96'%20height='76'%20rx='8'%20fill='%23d6d6e3'/%3e%3crect%20x='930'%20y='586'%20width='96'%20height='114'%20rx='8'%20fill='%23d6d6e3'/%3e%3crect%20x='1060'%20y='244'%20width='96'%20height='456'%20rx='8'%20fill='%23e76f51'/%3e%3crect%20x='1190'%20y='282'%20width='96'%20height='418'%20rx='8'%20fill='%23e76f51'/%3e%3crect%20x='1320'%20y='358'%20width='96'%20height='342'%20rx='8'%20fill='%23d6d6e3'/%3e%3ccircle%20cx='1180'%20cy='330'%20r='110'%20fill='none'%20stroke='%23333446'%20stroke-width='16'/%3e%3cpath%20d='M1258%20408l110%20110'%20stroke='%23333446'%20stroke-width='22'%20stroke-linecap='round'/%3e%3c/svg%3e)
 
 The SEO price in India is usually a monthly charge: a retainer costs a median of ₹25,000 across published packages, and ₹15,000 at the cheapest tier of the agencies that publish prices. On 29 October 2026 we read the websites of 108 Indian agencies, and 15 of them showed monthly SEO prices in rupees, 37 packages in all. The cheapest package was ₹5,000 a month and the dearest ₹2,00,000, with the middle half between ₹15,000 and ₹45,000. Almost all of it is sold by the month: 37 of the 38 SEO prices we recorded were monthly. Our own SEO packages start at ₹7,999 a month.
 
@@ -25641,12 +25867,12 @@ Key takeaways
 - Monthly SEO: 15 agencies, 37 packages. Each agency's cheapest package had a median of ₹15,000 a month; the median of all packages was ₹25,000, from our [survey of agency prices](https://ndcompany.in/blogs/agency-prices-india).
 - We found no paid one-off SEO audit price and no hourly SEO rate on those websites. Some agencies offer a free audit first.
 - Price follows scope: the number of keywords, content pieces and links, and the kind of site. One agency charged ₹35,000, ₹45,000 and ₹65,000 for a small business, a mid-size business and an online store.
-- Google says "No one can guarantee a #1 ranking on Google" and counts bulk or bought links as spam.
-- GST of 18% is added by registered agencies. Only 2 of the 16 agencies with an SEO price said so on their site.
+- Google says ["No one can guarantee a #1 ranking on Google"](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) and counts bulk or bought links as [spam](https://developers.google.com/search/docs/essentials/spam-policies).
+- GST of 18% ([Notification 11/2017](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf)) is added by registered agencies. Only 2 of the 16 agencies with an SEO price said so on their site.
 
-Hiring from the US, the UK or Europe? Indian agencies that sell abroad usually price in US dollars, not rupees. In our [study of 37 Indian SEO agencies that target clients abroad](https://ndcompany.in/blogs/choose-seo-agency-india), the 10 that publish dollar prices start their entry packages between $150 and $525 a month, with a median of $213, and the median of all 24 dollar packages is $362 a month. The rupee figures below are what the same market charges businesses in India.
+Hiring from the US, the UK or Europe? The rupee figures below are what the Indian market charges businesses in India. Prices for clients abroad are set in writing in the currency shown for your region, and our own are on the [SEO services](https://ndcompany.in/services/seo-services) page.
 
-## What ways are there to pay for SEO?
+## Retainer vs project vs hourly: which way should you pay for SEO?
 
 There are four models. Our survey found one of them in real use.
 
@@ -25655,11 +25881,11 @@ There are four models. Our survey found one of them in real use.
 | Model | What you pay for | What we found |
 | --- | --- | --- |
 | Monthly retainer | Work every month: fixes, content, links and a report | 37 of 38 SEO prices, from 15 agencies, ₹5,000 to ₹2,00,000 a month |
-| Yearly or project package | A set scope for a longer period | One agency sold yearly "online promotion" packages sized by keywords, ₹50,000 for 100 keywords up to ₹1,00,000 for 1,000, plus 18% GST. Another showed an SEO price of "starting at ₹10,000" with no billing period. |
+| Yearly or project package | A set scope for a longer period | One agency sold yearly "online promotion" packages sized by keywords, ₹50,000 for 100 keywords up to ₹1,00,000 for 1,000, plus [18% GST](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf). Another showed an SEO price of "starting at ₹10,000" with no billing period. |
 | One-off audit | A written review of what is wrong and what to fix | No paid audit price. Several agencies offer a free audit before you commit. |
 | Hourly | Time, billed as used | No SEO price was hourly. The only hourly rates we saw were for other work, such as ₹1,200 an hour for extra social media time. |
 
-Retainers dominate because SEO work pays off slowly. Google's SEO starter guide says "some changes might take effect in a few hours, others could take several months" ([Google's SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)). Our guide to [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) sets out Google's own timings and our new site's first weeks. Work that never ends is sold by the month. If you want a price for a single audit or a few hours of advice, you will have to ask for a quote, because you will not find a benchmark on most agency sites. At N&D Co. the audit is the first step of every monthly package, and our [free SEO audit](https://ndcompany.in/blogs/free-seo-audit-how-it-works) gives you a first look before you decide.
+Retainers dominate because SEO work pays off slowly. According to [Google's SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide), "some changes might take effect in a few hours, others could take several months". Work that never ends is sold by the month. If you want a price for a single audit or a few hours of advice, you will have to ask for a quote, because you will not find a benchmark on most agency sites. At N&D Co. the audit is the first step of every monthly package, and our [free SEO audit](https://ndcompany.in/blogs/free-seo-audit-how-it-works) gives you a first look before you decide.
 
 ## What are SEO charges per month in India?
 
@@ -25694,7 +25920,7 @@ Most packages sit between ₹15,000 and ₹50,000 a month: 23 of the 37. Only 5 
 
 ## What does a monthly SEO fee cover?
 
-Google lists what SEO providers do: review of your site's content or structure, technical advice on things such as hosting, redirects and JavaScript, content development, keyword research and expertise in specific markets ([Google's "Do you need an SEO?" page](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). A monthly fee usually pays for some mix of these:
+According to [Google's "Do you need an SEO?" page](https://developers.google.com/search/docs/fundamentals/do-i-need-seo), SEO providers do these things: review of your site's content or structure, technical advice on things such as hosting, redirects and JavaScript, content development, keyword research and expertise in specific markets. A monthly fee usually pays for some mix of these:
 
 - an audit in the first month and technical fixes after it,
 - keyword research and a plan that maps keywords to pages,
@@ -25731,15 +25957,25 @@ A cheaper package usually means fewer keywords, less content and fewer links, no
 
 ### Guaranteed rankings
 
-Google's page for people hiring an SEO says "No one can guarantee a #1 ranking on Google." It also tells you to beware of SEOs who "guarantee rankings, allege a 'special relationship' with Google, or advertise a 'priority submit' to Google" ([Google's "Do you need an SEO?" page](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). It adds that if an SEO guarantees first place, "find someone else". Several agency websites we read say plainly that they do not guarantee rankings. A good quote promises work and reporting, not a position.
+According to [Google's page for people hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo), nobody can promise a position:
+
+> "No one can guarantee a #1 ranking on Google." Google Search Central, [Do you need an SEO professional?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+
+The page also tells you to beware of SEOs who "guarantee rankings, allege a 'special relationship' with Google, or advertise a 'priority submit' to Google", and adds that if an SEO guarantees first place, "find someone else". Several agency websites we read say plainly that they do not guarantee rankings. A good quote promises work and reporting, not a position.
 
 ### Links in bulk
 
-Some packages list their links by the hundred. In October we read one at ₹30,000 plus GST a month that listed 250 web 2.0 links, 400 social bookmarks, 250 profile backlinks and 200 directory submissions. Google's spam policies define link spam as "creating links to or from a site primarily for the purpose of manipulating search rankings", and list "buying or selling links for ranking purposes", "using automated programs or services to create links to your site" and "low-quality directory or bookmark site links" among the examples. The same page says "sites that violate our policies may rank lower in results or not appear in results at all" ([Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies)). Ask what the links are, where they will appear and who writes them.
+Some packages list their links by the hundred. In October we read one at ₹30,000 plus GST a month that listed 250 web 2.0 links, 400 social bookmarks, 250 profile backlinks and 200 directory submissions. According to [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies), that kind of package is risky:
+
+> "Link spam is the practice of creating links to or from a site primarily for the purpose of manipulating search rankings."
+>
+> Google Search Central, [Spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)
+
+The page lists "buying or selling links for ranking purposes", "using automated programs or services to create links to your site" and "low-quality directory or bookmark site links" among the examples, and says "sites that violate our policies may rank lower in results or not appear in results at all". Ask what the links are, where they will appear and who writes them.
 
 ### Secrecy and access
 
-Google says to "be careful if a company is secretive or won't clearly explain what they intend to do", and that "ultimately, you are responsible for the actions of any companies you hire". If an SEO offers an audit, Google says to give read access to Search Console only, not write access, at that stage (same page). Keep Search Console, Analytics and your Business Profile in your own name and add the agency as a user, so you can remove it later.
+Google says to "be careful if a company is secretive or won't clearly explain what they intend to do", and that "you are responsible for the actions of any companies you hire". If an SEO offers an audit, Google says to give read access to Search Console only, not write access, at that stage (same page). Keep Search Console, Analytics and your Business Profile in your own name and add the agency as a user, so you can remove it later.
 
 ### A price with no scope
 
@@ -25749,7 +25985,7 @@ Fifteen of the 37 published monthly packages were "from" prices. A figure with n
 
 Usually you cannot tell. Of the 35 agencies that published a price for any service, 6 said GST is added on top, none said it is included and 29 said nothing. Of the 16 agencies with an SEO price in rupees, 2 said GST is extra. CBIC's list of service codes has no separate entry for SEO. IT consulting and support services (998313) and advertising services (998361) both sit under heading 9983, "Other professional, technical and business services" ([CBIC's scheme of classification of services](https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST-Annexure.pdf)), taxed at 9% central tax plus 9% state tax, 18% in all ([Notification 11/2017-Central Tax (Rate)](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf)). Which code fits your engagement is a question for the agency and your accountant.
 
-An agency must register for GST once its turnover in a financial year exceeds ₹20 lakh, or ₹10 lakh in special category states ([CGST Act, section 22](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section22_v1.00.html)). A registered agency adds 18% to its fee, so a ₹25,000 a month retainer costs ₹29,500. N&D Co. is not registered for GST at present, so our prices are the amount you pay, as our [terms of service](https://ndcompany.in/terms) say. Ask every agency to state GST in its written quote.
+An agency must register for GST once its turnover in a financial year exceeds ₹20 lakh, or ₹10 lakh in special category states ([CGST Act, section 22](https://cbic-gst.gov.in/pdf/CGST-Act-Updated-30092020.pdf)). A registered agency adds 18% to its fee, so a ₹25,000 a month retainer costs ₹29,500. N&D Co. is not registered for GST at present, so our prices are the amount you pay, as our [terms of service](https://ndcompany.in/terms) say. Ask every agency to state GST in its written quote.
 
 ## How to compare SEO quotes
 
@@ -25764,7 +26000,7 @@ Two quotes at the same price can cover very different work. Ask each agency to p
 7. What does the report show, and how often do we talk?
 8. Who owns the accounts and the content, and what do we keep if we stop?
 
-Then ask for examples of previous work and what timeframe they expect, as Google suggests. A figure for a keyword ranking is not a result. Traffic, enquiries and sales are, and a good report ties the work to them. Before the first call, our study on [how to choose an SEO agency in India](https://ndcompany.in/blogs/choose-seo-agency-india) shows which promises and contract terms to question.
+Then ask for examples of previous work and what timeframe they expect, as Google suggests. A figure for a keyword ranking is not a result. Traffic, enquiries and sales are, and a good report ties the work to them. Before the first call, our [local SEO audit](https://ndcompany.in/blogs/local-seo-audit) guide shows what a first review of your own site should look at.
 
 ## What can you do for free?
 
@@ -25777,7 +26013,45 @@ Start with Google's [SEO starter guide](https://developers.google.com/search/doc
 
 ## Is SEO still worth paying for with AI search?
 
-For most businesses, yes, as long as you judge it against sites like yours. Kevin Indig looked at Similarweb's traffic estimates for 10,000 domains in each of the US and France from September 2023 to August 2026 ([Search Engine Land's report of the study](https://searchengineland.com/organic-traffic-down-not-all-ai-499133)). Organic search fell from 20.5% to 18.3% of all US visits in that time. Publishers took most of the loss, about 42% of their organic traffic in both countries, while the median site among the smallest quarter of domains held roughly level: up 2.7% in the US and down 1.9% in France. Visits referred by AI assistants were growing fastest but came to about 0.5% of all visits. The study does not cover India, and a news site and a local business are in different positions, so compare your traffic with businesses like yours, not with the headlines. If you want to be found in AI answers too, our guide to [optimizing content for LLMs](https://ndcompany.in/blogs/optimize-content-for-llms) covers what helps.
+For most businesses, yes, as long as you judge it against sites like yours. According to the Growth Memo newsletter's [analysis of 26 October 2026](https://www.growth-memo.com/p/organic-traffic-is-down-but-its-not), three years of US and France data show uneven organic losses, growing paid search and AI referrals that remain a small share of visits. The study does not cover India, and a news site and a local business are in different positions, so compare your traffic with businesses like yours, not with the headlines. If you want to be found in AI answers too, our guide to [optimizing content for LLMs](https://ndcompany.in/blogs/optimize-content-for-llms) covers what helps.
+
+## Questions people ask
+
+### How much does SEO cost per month in India?
+
+From 15 agencies with published rupee prices, the median of all 37 monthly packages is ₹25,000, and the median of each agency's cheapest package is ₹15,000. Packages run from ₹5,000 to ₹2,00,000 a month, and the middle half is ₹15,000 to ₹45,000.
+
+### Can an SEO agency guarantee a first-page ranking?
+
+No. [Google's own guidance for people hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says no one can guarantee a top ranking, and tells you to beware of anyone who claims to. A fair quote promises work and reporting, not a position.
+
+### Is GST added to SEO fees in India?
+
+A GST-registered agency adds 18%, so a ₹25,000 retainer becomes ₹29,500, but only 2 of the 16 agencies with an SEO price said so on their sites. Ask for GST to be stated in the written quote, as [Notification 11/2017](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf) sets the rate.
+
+### Can I do SEO myself for free?
+
+Partly. Google says a small local business can probably do much of the work itself, and Search Console and a Google Business Profile are free. Start with Google's SEO starter guide, then hire help for the work you cannot finish.
+
+### Is SEO from India cheaper for US and UK businesses?
+
+This survey has no US or UK agency prices, so we cannot give a percentage. Ask agencies in your own country and in India for the same scope in writing, then compare like with like.
+
+### How do you quote for clients abroad?
+
+We set each fee in a written quote before work starts, and we do not guarantee rankings. Our prices for clients outside India are on the [SEO services](https://ndcompany.in/services/seo-services) page, in the currency shown for your region. The quote confirms the final price, its currency and any payment charges.
+
+### What should a US or UK buyer check before hiring?
+
+The same list as in the section above: the scope, the minimum term, what the links are and who owns the accounts. Also agree call times in writing. India Standard Time is five and a half hours ahead of UTC all year.
+
+## Our methodology
+
+On 29 and 30 October 2026 we read the websites of 108 Indian agencies, 101 of them readable, and recorded every published SEO price, the billing period and what the package lists. The agencies are left unnamed, and the method and dataset are in our agency prices post. The Google quotes come from Google Search Central's pages, linked where they are used. On 4 December 2026 we re-read the Google pages and the CGST Act and checked each quoted line against its page.
+
+### Limitations of this guide
+
+Only agencies that publish prices are in the sample: 15 agencies, 37 packages, so it shows what is advertised, not what clients end up paying. Many figures are "from" prices, and a range is placed by its low end. The survey covers rupee prices for India. GST rules and Google's guidance change, and this guide is not tax advice.
 
 ## What do our SEO packages cost?
 
@@ -27685,7 +27959,7 @@ Published 25 October 2026
 
 6 min read
 
-![Illustration of a computer screen showing a pricing page with three plan cards](https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg)
+![Illustration of a computer screen showing a pricing page with three plan cards](https://ndcompany.in/assets/small-business-website-cost--1sb6m_1.svg)
 
 A small business website costs a one-off build plus yearly running costs. With us the build starts at $149 for a landing page or small brochure site, $299 for a multi-page business site on WordPress or another CMS, and $449 for an online store or web application. After that you pay for the domain (about $11 to $23 a year for a .com), hosting (about $10 to $14 a month once the introductory price ends), email if you want it, and card fees of roughly 2.9% plus 30 cents on each online sale.
 
@@ -29296,7 +29570,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -29306,7 +29580,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -30551,7 +30825,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -30561,7 +30835,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 

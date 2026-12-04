@@ -21,7 +21,7 @@ Published 25 October 2026
 
 6 min read
 
-![Illustration of a computer screen showing a pricing page with three plan cards](https://ndcompany.in/assets/seo-cost-india--1sb6m_1.svg)
+![Illustration of a computer screen showing a pricing page with three plan cards](https://ndcompany.in/assets/small-business-website-cost--1sb6m_1.svg)
 
 A small business website costs a one-off build plus yearly running costs. With us the build starts at $149 for a landing page or small brochure site, $299 for a multi-page business site on WordPress or another CMS, and $449 for an online store or web application. After that you pay for the domain (about $11 to $23 a year for a .com), hosting (about $10 to $14 a month once the introductory price ends), email if you want it, and card fees of roughly 2.9% plus 30 cents on each online sale.
 

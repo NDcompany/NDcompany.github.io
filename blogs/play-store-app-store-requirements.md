@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/play-store-app-store-requirements"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-31T00:00:00+05:30"
-modified: "2026-10-31T00:00:00+05:30"
+modified: "2026-12-04T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/play-store-app-store-requirements-16x9.png"
 ---
 
@@ -13,15 +13,17 @@ image: "https://ndcompany.in/assets/blog/play-store-app-store-requirements-16x9.
 
 # What do Google Play and the App Store require from a business app in 2026?
 
-Developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
+This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 31 October 2026
 
-12 min read
+Updated 4 December 2026
 
-![Illustration of a person standing beside a large phone showing an app screen](https://ndcompany.in/assets/play-store-app-store-requirements-DY3u9oJ8.svg)
+15 min read
+
+![Illustration of a person standing beside a large phone showing an app screen](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='620'%20y='80'%20width='360'%20height='700'%20rx='52'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3crect%20x='740'%20y='102'%20width='120'%20height='14'%20rx='7'%20fill='%23d6d6e3'/%3e%3crect%20x='710'%20y='190'%20width='180'%20height='180'%20rx='44'%20fill='%23333446'/%3e%3cpath%20d='M752%20282l32%2032%2066-72'%20stroke='%23fff'%20stroke-width='16'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='690'%20y='410'%20width='220'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='730'%20y='446'%20width='140'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='500'%20width='220'%20height='64'%20rx='32'%20fill='%23333446'/%3e%3crect%20x='750'%20y='526'%20width='100'%20height='12'%20rx='6'%20fill='%23fff'/%3e%3crect%20x='690'%20y='610'%20width='220'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='640'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='670'%20width='190'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='110'%20y='200'%20width='400'%20height='440'%20rx='24'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3crect%20x='150'%20y='240'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20268l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='246'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='274'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='340'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20368l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='346'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='374'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='440'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20468l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='446'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='474'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='540'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='178'%20cy='568'%20r='14'%20fill='%23e76f51'/%3e%3crect%20x='230'%20y='546'%20width='180'%20height='18'%20rx='9'%20fill='%23e76f51'/%3e%3crect%20x='230'%20y='574'%20width='90'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3cg%20fill='%23333446'%3e%3ccircle%20cx='1130'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1130'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1130'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='420'%20r='30'/%3e%3c/g%3e%3crect%20x='1090'%20y='500'%20width='360'%20height='120'%20rx='20'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3cg%20fill='%23333446'%3e%3crect%20x='1112'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1160'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1208'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1256'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1304'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1352'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1400'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1112'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1160'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1208'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1256'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1304'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1352'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1400'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3c/g%3e%3c/svg%3e)
 
 To publish a business app you need a developer account on each store: Google Play charges US$25 once, and the Apple Developer Program charges US$99 for each membership year. Both stores then want the same set of things before a review: a build made with their current tools, a privacy policy page, a statement of what data the app collects, and a way to delete an account if the app has sign-up. Apple also checks the app against its written guidelines, and a business app that is only a website in a frame can be refused. Each requirement below is as Google and Apple state it on 31 October 2026.
 
@@ -34,7 +36,7 @@ Key takeaways
 - Have a live privacy policy page, the Data safety form (Google) and the privacy answers (Apple) ready before you submit.
 - If the app has sign-up, build account deletion into it, and give Google a web page for deletion requests too.
 - Apple can refuse a website wrapped as an app, or a template app not submitted by the content provider.
-- Apple says it reviews at least 50% of submissions in under 24 hours and 90% in under 48 hours. Google states no standard time, and says some reviews take up to seven days or longer.
+- Apple says on its [App Review page](https://developer.apple.com/distribute/app-review/) that it reviews at least 50% of submissions in under 24 hours and 90% in under 48 hours. Google states no standard time, and says some reviews take up to seven days or longer.
 
 ## What do you need to open the two developer accounts?
 
@@ -51,7 +53,7 @@ One account per store, each with its own fee, its own identity check and its own
 
 Sources: Google on [creating a Play developer account](https://support.google.com/googleplay/android-developer/answer/6112435) and [choosing an account type](https://support.google.com/googleplay/android-developer/answer/13634885); Apple on [enrolling](https://developer.apple.com/programs/enroll/) and [program enrolment requirements](https://developer.apple.com/help/account/membership/program-enrollment).
 
-## Personal or organisation account?
+## Personal vs organisation developer account: which should a business choose?
 
 Google says to choose an organization account if you are creating it "for an organization or business", and a personal one for personal use. They have the same core functionality. Some apps need an organization account: financial products and services, health apps, VPN apps and government apps.
 
@@ -61,7 +63,7 @@ If you are a sole proprietor, Apple's individual route covers "an individual or 
 
 ### D-U-N-S numbers
 
-A D-U-N-S number is a nine-digit business identifier from Dun & Bradstreet. Google states that applying "is a completely free process" and that it "can take up to 30 days so you should plan ahead". Apple says they are free in most jurisdictions. Google warns that some services charge high fees for this free registration. Make it the first task of the project.
+A D-U-N-S number is a nine-digit business identifier from Dun & Bradstreet. According to Google's [account type page](https://support.google.com/googleplay/android-developer/answer/13634885), applying through Dun & Bradstreet "is a completely free process". The [Android Developers Blog](https://android-developers.googleblog.com/2023/07/boosting-trust-and-transparency-in-google-play.html) adds that "The process can take up to 30 days, so we encourage you to plan ahead". Apple says they are free in most jurisdictions. Google warns that some services charge high fees for this free registration. Make it the first task of the project.
 
 ### Apple enrolment in India
 
@@ -69,7 +71,13 @@ Apple's enrolment page carries one note for India: enrolment "is only available 
 
 ## What is the Play Store closed testing rule?
 
-Google's page says a developer with a personal account created after 13 November 2023 must run a closed test with "a minimum of 12 testers who have been opted in continuously for at least 14 days" before applying for production access. You apply from the Dashboard in Play Console with "Apply for production". Because testers must stay opted in for the whole period, our advice is to recruit more than 12.
+According to Google's [app testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465), a developer with a personal account created after 13 November 2023 must run a closed test before applying for production access:
+
+> "a minimum of 12 testers who have been opted in continuously for at least 14 days"
+>
+> Google Play Console Help, [App testing requirements for new personal developer accounts](https://support.google.com/googleplay/android-developer/answer/14151465)
+
+You apply from the Dashboard in Play Console with "Apply for production". Because testers must stay opted in for the whole period, our advice is to recruit more than 12.
 
 The same page does not mention organisation accounts. It states the rule for personal accounts only and does not say whether organisation accounts are exempt, so we cannot promise that they are. We check the Dashboard of each new account for what Google asks before we give a launch date. If a personal account is the only option, plan at least two weeks of testing before the first release.
 
@@ -80,13 +88,19 @@ The same page does not mention organisation accounts. It states the rule for per
 
 An app is not finished at launch: these minimums move, so ask in any quote who updates the app for them and what it costs. Our [mobile app development](https://ndcompany.in/services/mobile-app-development) service covers it.
 
+## What size must the Play Store app icon be?
+
+According to Google Play's [icon design specifications](https://developer.android.com/google-play/resources/icon-design-specifications), the final size is 512 x 512 pixels, a 32-bit PNG in the sRGB colour space, no larger than 1024 KB, as a full square with no shadow. Google Play adds the rounded corners and the shadow itself, so do not draw them. Google's [Play Console help page on preview assets](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en) lists the same 512 x 512 size and 1024 KB limit.
+
+If the Play Console rejects the icon with a message that it must be square, check the file's real pixel size first, because an icon exported at 500 x 512 is not square. We could not find the wording "between 512 px and 2000 px" on either of Google's pages, so we cannot confirm that range. Export the icon at exactly 512 x 512 and read the limits the Console shows you. Keep a vector master of the logo, so the square icon can be cut from it at any size.
+
 ## What privacy paperwork do the stores want?
 
 Both stores ask for a privacy policy page and a description of the data the app handles.
 
 ### The privacy policy
 
-Google requires a privacy policy link "on your store listing and within your app". It must be a standard web page, not a PDF, on a public http:// or https:// URL with a valid SSL certificate, open worldwide with no login. Apple's guideline 5.1.1(i) also wants a link in App Store Connect and inside the app, and it says the policy must identify what data the app collects and how, name third parties that receive it, such as analytics tools and SDKs, and explain how long data is kept and how a user can request deletion. Write one policy page per app, in the business's name. Our [website planning guide](https://ndcompany.in/blogs/plan-a-business-website) covers the same page for a site.
+Google requires a privacy policy link "on your store listing and within your app". It must be a standard web page, not a PDF, on a public http:// or https:// URL with a valid SSL certificate, open worldwide with no login. Apple's guideline 5.1.1(i) also wants a link in App Store Connect and inside the app, and it says the policy must identify what data the app collects and how, name third parties that receive it, such as analytics tools and SDKs, and explain how long data is kept and how a user can request deletion. Write one policy page per app, in the business's name. Our [website planning guide](https://ndcompany.in/blogs/plan-a-business-website) covers the same page for a site. For the cost side of a site, see [small business website costs](https://ndcompany.in/blogs/small-business-website-cost).
 
 ### The Data safety form and the privacy labels
 
@@ -123,7 +137,11 @@ In-app purchase is Apple's route for unlocking digital features, and guideline 3
 
 ## How long do the reviews take?
 
-Apple says "App Review works around the clock, typically reviewing at least 50% of submissions in less than 24 hours and 90% in less than 48 hours", on its [App Review page](https://developer.apple.com/distribute/app-review/). Those are typical figures, not a promise. Google's [publishing status page](https://support.google.com/googleplay/android-developer/answer/6334282) gives no standard time for normal apps. It says that for certain developer accounts the review "may result in review times of up to seven days or longer in exceptional cases". Do not fix a public launch date until the app is live.
+According to Apple's [App Review page](https://developer.apple.com/distribute/app-review/), review times are typically short:
+
+> "App Review works around the clock, typically reviewing at least 50% of submissions in less than 24 hours and 90% in less than 48 hours" Apple Developer, [App Review](https://developer.apple.com/distribute/app-review/)
+
+Those are typical figures, not a promise. Google's [publishing status page](https://support.google.com/googleplay/android-developer/answer/6334282) gives no standard time for normal apps. It says that for certain developer accounts the review "may result in review times of up to seven days or longer in exceptional cases". Do not fix a public launch date until the app is live.
 
 ## What is the timeline from account setup to launch?
 
@@ -139,7 +157,7 @@ The stores state only some of these durations. The table marks where they say no
 | 4. Build and test the app | Depends on the app | On API level 36 and Xcode 26 or later. Runs alongside steps 1 to 3. |
 | 5. Closed test on Google Play | At least 14 days, with at least 12 testers (new personal accounts) | The page does not mention organisation accounts. |
 | 6. Forms and listing | Not stated | Privacy policy page, Data safety form, Apple privacy answers, screenshots, test login. |
-| 7. Store review | Apple: 50% under 24 hours, 90% under 48 hours. Google: no standard time, up to 7 days or longer for some accounts. | Fix and resubmit if a guideline is cited. |
+| 7. Store review | [Apple: 50% under 24 hours, 90% under 48 hours](https://developer.apple.com/distribute/app-review/). Google: no standard time, up to 7 days or longer for some accounts. | Fix and resubmit if a guideline is cited. |
 
 The D-U-N-S wait, and the closed test if it applies, cannot be rushed. Everything else can run alongside the build, so start the paperwork in week one.
 
@@ -150,6 +168,36 @@ The business, in its own legal name. If your agency or freelancer holds the acco
 The workable arrangement is that you create the accounts, pay the fees, and invite the developer with a team role on Play Console and on App Store Connect. Apple says the privacy questions can be answered by the Account Holder, an Admin or an App Manager, so the developer needs one of those roles for that step.
 
 On Apple, the person who enrols an organisation becomes the Account Holder and "must have the legal authority to bind your organization to legal agreements", so it is someone with that authority, not simply the developer you hired.
+
+## Questions people ask
+
+### How much does it cost to publish an app on the Play Store and the App Store?
+
+Google Play charges US$25 once, and the Apple Developer Program charges US$99 for each membership year. Apple shows the rupee price during enrolment in India. The written quote for the app should also say who pays the store fees, and our [pricing page](https://ndcompany.in/pricing) lists starting prices for app development. If the app comes with a website, our guide to [what a website costs in India](https://ndcompany.in/blogs/website-cost-india) shows how those quotes are built.
+
+### How long does a D-U-N-S number take?
+
+Google's blog says the process can take up to 30 days, so start it first. Applying through Dun & Bradstreet is free, and Google warns that some services charge high fees for the same free registration.
+
+### How many testers does the Play Store closed test need?
+
+A personal Google Play account created after 13 November 2023 needs a closed test with at least 12 testers opted in continuously for 14 days before it can apply for production access. Recruit more than 12, because testers must stay opted in for the whole period.
+
+### Does my app have to let users delete their account?
+
+Yes, if the app lets people create an account, on both stores. Google also asks for a web link where users can request deletion. Build the deletion path into the app from the start rather than adding it before review.
+
+### How long does app review take?
+
+According to [Apple's App Review page](https://developer.apple.com/distribute/app-review/), it typically reviews at least 50% of submissions in less than 24 hours and 90% in less than 48 hours. Google gives no standard time for normal apps, so do not fix a public launch date until the app is live.
+
+## Our methodology
+
+Each rule comes from Google's Play Console Help and developer pages and from Apple's developer and App Store Connect pages, linked where it is used. We wrote them as the stores stated them on 31 October 2026, and on 4 December 2026 we re-read the closed testing, D-U-N-S, icon and App Review pages to check every quoted line. The timeline table is a planning estimate built from the times the stores state, not a measurement of our own submissions.
+
+### Limitations of this guide
+
+Store rules, fees and deadlines change, and the API level and Xcode dates are as stated on 31 October 2026. Google's closed testing page does not say whether organisation accounts are exempt, so we do not promise that. The stores decide every review, and this guide is not legal or tax advice. For what agencies in India publish as prices, see [our agency price survey](https://ndcompany.in/blogs/agency-prices-india), and for other guides like this one, the [business topic](https://ndcompany.in/blogs/topic/business).
 
 ## How we handle this
 
@@ -283,7 +331,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-31T00:00:00+05:30",
-      "dateModified": "2026-10-31T00:00:00+05:30",
+      "dateModified": "2026-12-04T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -311,7 +359,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Working with an agency, App stores",
       "genre": "Guide",
-      "wordCount": 2595,
+      "wordCount": 3287,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

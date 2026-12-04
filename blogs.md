@@ -210,7 +210,7 @@ Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Twelve restaurant ad ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
 Read the post
 
@@ -230,7 +230,7 @@ Guide · 7 Nov 2026
 
 ### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-We read the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 Read the guide
 
@@ -240,7 +240,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -280,7 +280,7 @@ Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 Read the guide
 
@@ -290,7 +290,7 @@ Guide · 31 Oct 2026
 
 ### [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
 
-Developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
+This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 Read the guide
 
@@ -300,7 +300,7 @@ Guide · 31 Oct 2026
 
 ### [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
 
-Fifteen agencies published monthly SEO prices: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
 Read the guide
 
@@ -462,9 +462,9 @@ Read the guide
   4 Dec 2026
 - [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
   4 Dec 2026
-- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
   4 Dec 2026
-- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
+- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
   4 Dec 2026
 
 ## Trending tags
@@ -851,7 +851,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/restaurant-ad-ideas-16x9.png",
           "url": "https://ndcompany.in/blogs/restaurant-ad-ideas",
           "datePublished": "2026-11-11T00:00:00+05:30",
-          "dateModified": "2026-11-11T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -877,7 +877,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/hire-wordpress-developer-india-16x9.png",
           "url": "https://ndcompany.in/blogs/hire-wordpress-developer-india",
           "datePublished": "2026-11-07T00:00:00+05:30",
-          "dateModified": "2026-11-07T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -890,7 +890,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/food-restaurant-logo-ideas-16x9.png",
           "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas",
           "datePublished": "2026-11-07T00:00:00+05:30",
-          "dateModified": "2026-11-07T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -942,7 +942,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/logo-file-types-16x9.png",
           "url": "https://ndcompany.in/blogs/logo-file-types",
           "datePublished": "2026-11-03T00:00:00+05:30",
-          "dateModified": "2026-11-30T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -955,7 +955,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/play-store-app-store-requirements-16x9.png",
           "url": "https://ndcompany.in/blogs/play-store-app-store-requirements",
           "datePublished": "2026-10-31T00:00:00+05:30",
-          "dateModified": "2026-10-31T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
@@ -968,7 +968,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/seo-cost-india-16x9.png",
           "url": "https://ndcompany.in/blogs/seo-cost-india",
           "datePublished": "2026-10-31T00:00:00+05:30",
-          "dateModified": "2026-11-06T00:00:00+05:30",
+          "dateModified": "2026-12-04T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }

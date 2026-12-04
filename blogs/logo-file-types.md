@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/logo-file-types"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-03T00:00:00+05:30"
-modified: "2026-11-30T00:00:00+05:30"
+modified: "2026-12-04T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/logo-file-types-16x9.png"
 ---
 
@@ -13,17 +13,17 @@ image: "https://ndcompany.in/assets/blog/logo-file-types-16x9.png"
 
 # Logo file types and formats: which to use where
 
-SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 3 November 2026
 
-Updated 30 November 2026
+Updated 4 December 2026
 
-11 min read
+13 min read
 
-![Illustration of a leaf-shaped logo mark drawn as a vector with its anchor points and curve handles, beside the same mark as a grid of square pixels](https://ndcompany.in/assets/logo-file-types-DmwabL3B.svg)
+![Illustration of a leaf-shaped logo mark drawn as a vector with its anchor points and curve handles, beside the same mark as a grid of square pixels](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3cpath%20d='M360%20720C300%20440%20480%20220%20760%20200C780%20480%20640%20700%20360%20720Z'%20fill='%23333446'/%3e%3cpath%20d='M390%20690C500%20540%20620%20400%20730%20232'%20stroke='%23f2f2f2'%20stroke-width='12'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M360%20720L300%20440M480%20220L760%20200M760%20200L780%20480M640%20700L360%20720'%20stroke='%23e76f51'%20stroke-width='5'%20fill='none'/%3e%3cg%20fill='%23e76f51'%3e%3ccircle%20cx='300'%20cy='440'%20r='12'/%3e%3ccircle%20cx='480'%20cy='220'%20r='12'/%3e%3ccircle%20cx='780'%20cy='480'%20r='12'/%3e%3ccircle%20cx='640'%20cy='700'%20r='12'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'%3e%3crect%20x='342'%20y='702'%20width='36'%20height='36'/%3e%3crect%20x='742'%20y='182'%20width='36'%20height='36'/%3e%3c/g%3e%3cpath%20d='M1000%20120v700M1000%20120'%20stroke='%23d6d6e3'%20stroke-width='4'%20stroke-dasharray='14%2014'%20fill='none'/%3e%3cpath%20d='M1436%20200h96v24h-96zM1364%20224h168v24h-168zM1316%20248h216v24h-216zM1268%20272h264v24h-264zM1244%20296h264v24h-264zM1220%20320h288v24h-288zM1196%20344h312v24h-312zM1172%20368h336v24h-336zM1172%20392h336v24h-336zM1148%20416h360v24h-360zM1148%20440h336v24h-336zM1124%20464h360v24h-360zM1124%20488h336v24h-336zM1124%20512h336v24h-336zM1124%20536h312v24h-312zM1100%20560h312v24h-312zM1100%20584h288v24h-288zM1100%20608h264v24h-264zM1100%20632h240v24h-240zM1100%20656h216v24h-216zM1124%20680h120v24h-120zM1124%20704h24v24h-24z'%20fill='%23333446'%20stroke='%23f2f2f2'%20stroke-width='3'/%3e%3cpath%20d='M1124%20200v540M1148%20200v540M1172%20200v540M1196%20200v540M1220%20200v540M1244%20200v540M1268%20200v540M1292%20200v540M1316%20200v540M1340%20200v540M1364%20200v540M1388%20200v540M1412%20200v540M1436%20200v540M1460%20200v540M1484%20200v540M1508%20200v540M1532%20200v540'%20stroke='%23ffffff'%20stroke-width='3'%20fill='none'/%3e%3c/svg%3e)
 
 A logo file is your logo saved in a format that software can open, and a business needs two kinds. The first is a vector master, which can be printed at any size: SVG for the web, PDF for printers, and AI or EPS for designers. The second is a set of PNG files with a transparent background, for everything else. JPG is for the few places that will not take PNG, and favicons need their own small square files. When we handed over the Sea Seven Fish brand identity, its logo folders held 59 image files for four versions of one logo. The smallest, the icon as an SVG, was 4.5 KB. The largest, the primary logo as a 2000 x 2000 pixel PNG, was 1,165 KB.
 
@@ -54,7 +54,13 @@ Most logo packages use the same seven or eight formats. This is what each one is
 
 ## What is the difference between a vector and a raster logo?
 
-A vector file stores the logo as shapes: points, curves and fills, described in numbers. Your screen or printer draws those shapes fresh at whatever size it needs. Mozilla's developer documentation says SVG images [can be rendered at any size without loss of quality](https://developer.mozilla.org/en-US/docs/Web/SVG), and the same holds for vector artwork in PDF, EPS and AI files. That is why a vector logo can go on a visiting card and on a shop sign from the same file.
+A vector file stores the logo as shapes: points, curves and fills, described in numbers. Your screen or printer draws those shapes fresh at whatever size it needs. According to [Mozilla's developer documentation](https://developer.mozilla.org/en-US/docs/Web/SVG), a vector image keeps its quality at any size:
+
+> "SVG-format vector images can be rendered at any size without loss of quality"
+>
+> MDN Web Docs, [SVG: Scalable Vector Graphics](https://developer.mozilla.org/en-US/docs/Web/SVG)
+
+The same holds for vector artwork in PDF, EPS and AI files. That is why a vector logo can go on a visiting card and on a shop sign from the same file.
 
 A raster file stores a fixed grid of coloured pixels. A 2000 x 2000 pixel PNG looks crisp on a phone, but blow it up to a 3 metre flex banner and every pixel turns into a visible square. You cannot add detail that the file never had. So the vector file is the master, and every PNG or JPG is a copy made from it at a size chosen for one job.
 
@@ -70,7 +76,13 @@ There are two catches. An SVG is code and can carry scripts, and [WordPress leav
 
 ### PNG: the everyday file
 
-PNG is a raster format with lossless compression, so it keeps hard edges and flat colours exactly. The W3C's PNG specification, now in its third edition, supports [an optional alpha channel](https://www.w3.org/TR/png-3/), which is what gives a logo a transparent background. Place it on a coloured slide or a photo and you see only the logo, with no white box behind it.
+PNG is a raster format with lossless compression, so it keeps hard edges and flat colours exactly. MDN's [guide to image file types](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types) says when to choose it:
+
+> "PNG is preferred over JPEG for more precise reproduction of source images, or when transparency is needed."
+>
+> MDN Web Docs, [Image file type and format guide](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types)
+
+According to the same guide, PNG features [full alpha transparency support](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types), which is what gives a logo a transparent background. Place it on a coloured slide or a photo and you see only the logo, with no white box behind it.
 
 That makes PNG the file you will use most: social profiles, Word and PowerPoint, email signatures, invoices, WhatsApp Business and most website builders. Ask for PNGs of each logo version in colour, black and white, at a large size such as 2000 pixels, and make smaller copies when a platform asks for them.
 
@@ -88,15 +100,19 @@ One warning: a PDF is only vector if the logo inside it is. Turn a PNG into a PD
 
 Adobe describes AI files as ["the native vector file type for Adobe Illustrator"](https://www.adobe.com/creativecloud/file-types/image/vector/ai-file.html). It is the editable working file. Most people cannot open it, but your next designer will want it.
 
-EPS (Encapsulated PostScript) is older. Adobe calls it [a common legacy format](https://www.adobe.com/creativecloud/file-types/image/vector/eps-file.html) that has been overtaken by PDF, and Windows needs specialised software to open it. Some print and sign shops still ask for EPS, so it is worth having in the package even if you never open it yourself.
+EPS (Encapsulated PostScript) is older. According to Adobe, it is [a common legacy format](https://www.adobe.com/creativecloud/file-types/image/vector/eps-file.html) that has been overtaken by PDF, and Windows needs specialised software to open it. Some print and sign shops still ask for EPS, so it is worth having in the package even if you never open it yourself.
 
 ### WebP: a lighter copy for websites
 
 WebP is a raster format that can be lossless or lossy and keeps transparency. Mozilla's guide says it [offers much better compression than PNG or JPEG](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types). You do not need it in your logo package; your web developer can make it from the PNG or SVG. Our own header logo is a 96 x 96 pixel WebP of 2.8 KB, drawn at 40 pixels on screen. Our full-size logo PNG, 1000 x 1000 pixels, is 33 KB.
 
+### SVG vs PNG: which logo file goes on your website?
+
+Use the SVG when your web developer can add it. It stays sharp at any size, and a simple mark is tiny: in the Sea Seven Fish package below, the same icon is 4.5 KB as an SVG and 137 KB as a PNG. Use the PNG wherever the place takes only pictures, such as a WordPress upload by default, Google Business Profile, Word or an email signature. Keep both, because the SVG is the master for the web and the PNG is the copy that works everywhere.
+
 ### ICO and favicon files: the tiny square
 
-The favicon is the icon in a browser tab and next to your site in Google's results. Google asks for [a square that is at least 8 x 8 pixels](https://developers.google.com/search/docs/appearance/favicon-in-search), recommends one larger than 48 x 48, and lists BMP, GIF, ICO, PNG, JPEG, PPM and TIFF as the formats it supports. If your site's favicon is an SVG, add a PNG or ICO version too. For a website that can be installed like an app, Chrome needs [at least a 192 x 192 pixel icon and a 512 x 512 pixel icon](https://web.dev/articles/add-manifest).
+The favicon is the icon in a browser tab and next to your site in Google's results. According to Google, a favicon must be [a square that is at least 8 x 8 pixels](https://developers.google.com/search/docs/appearance/favicon-in-search). Google recommends one larger than 48 x 48 and lists BMP, GIF, ICO, PNG, JPEG, PPM and TIFF as the formats it supports. If your site's favicon is an SVG, add a PNG or ICO version too. For a website that can be installed like an app, Chrome needs [at least a 192 x 192 pixel icon and a 512 x 512 pixel icon](https://web.dev/articles/add-manifest). An app on Google Play has its own icon spec, a 512 x 512 pixel PNG, which our [Play Store and App Store requirements](https://ndcompany.in/blogs/play-store-app-store-requirements#store-app-icon) post covers.
 
 A wide logo will not survive at 16 pixels. That is why a good logo comes with a compact icon or monogram, and the favicons are cut from that, not from the full logo. Our post on [logo versus brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity) covers the square and circle crops social platforms apply.
 
@@ -111,7 +127,7 @@ Sea Seven Fish is a seafood brand whose [brand identity we designed](https://ndc
 | Logos | Primary, secondary and tertiary logos and the icon, each as SVG, PNG and JPG | 12 |
 | Digital files | The same four versions sorted by format, for whoever needs one type | 12 |
 | Logo variations | All four versions in full colour, black, white and greyscale, as PNG | 16 |
-| Favicons | Browser, Apple and Windows tile icons from 16 x 16 to 310 x 310 pixels, an ICO, and the HTML to add them | 19 images and 1 code file |
+| Favicons | Browser, Apple and Windows tile icons from 16 up to 310 pixels square, an ICO, and the HTML to add them | 19 images and 1 code file |
 | Source files | Editable Photoshop files for the three logos, with their layers | Not counted here |
 
 Four logo versions became 59 image files. That sounds like a lot, but each one answers a question someone will ask later: is there a white version for the dark van? A square one for Instagram? A small one for the website tab? Having them ready saves a call to the designer every time.
@@ -137,7 +153,7 @@ Three things stand out. First, SVG is far smaller for a simple mark: the icon is
 
 The file type tells you how a file is stored, not what is inside it. An SVG or PDF can wrap a raster picture, and then it behaves like one. We made this mistake ourselves. The illustration at the top of our homepage is an SVG, and the logo inside it was once a 1000 pixel PNG. The file was 54 KB. When we replaced that picture with a 128 pixel copy, close to the size it is drawn at, the file dropped to 18 KB.
 
-You can check a logo file in two quick ways. Open it in a browser and zoom in a long way: a true vector stays sharp, while a hidden picture turns soft or blocky. Or open an SVG in a text editor: if you see a long block of random-looking letters after `data:image/png`, a raster image sits inside it.
+You can check a logo file in two quick ways. Open it in a browser and zoom in a long way: a true vector stays sharp, but a hidden picture turns soft or blocky. Or open an SVG in a text editor: if you see a long block of random-looking letters after `data:image/png`, a raster image sits inside it.
 
 ## What size should a logo file be?
 
@@ -182,6 +198,36 @@ Before you sign off a logo job, check the handover against this list.
 
 Store the whole package in two places, such as your Google Drive and a pen drive, and share a link to the folder instead of the files one by one.
 
+## Questions people ask
+
+### What is the best file format for a logo?
+
+No single format covers every job. Keep a vector master (SVG, PDF, EPS or AI) for printing and the web, and PNG copies with a transparent background for everyday use. JPG is only for the odd form that refuses PNG, and a favicon needs its own small square file.
+
+### Can I use a JPG as my logo?
+
+You can, but only on a white page. A JPG cannot hold a transparent background, so the logo always sits in a box, usually white, and its lossy compression blurs sharp text. Ask your designer for a PNG as well.
+
+### Is SVG better than PNG for a logo?
+
+On a website, usually yes, if your developer can add it: it stays sharp at any size and a simple mark is small, 4.5 KB against 137 KB in our Sea Seven Fish package. PNG is the safer file for forms, documents and WordPress uploads.
+
+### How do I get a vector version of my logo?
+
+Ask the designer who made it, and ask before you pay the final invoice. If all you have is a JPG or PNG, a designer can redraw the logo as vector shapes. Saving a PNG as a PDF does not make it vector.
+
+### Do I need an EPS file?
+
+Not for most uses. Adobe describes EPS as a common legacy format overtaken by PDF. Some print and sign shops still ask for it, so it is worth having in the package, but most people will never open it.
+
+## Our methodology
+
+The format descriptions come from the documentation of Mozilla, Google, Adobe, WordPress and web.dev, each linked where it is used. On 4 December 2026 we re-read those pages and checked every quoted line against the page. The file sizes and the file list come from the logo folder we delivered to Sea Seven Fish, and the header logo figures from our own site's files.
+
+### Limitations of this guide
+
+Platforms change their upload rules, so check the current limits before you send a file. The package table describes one brand identity, so another designer's package may be organised differently. We did not open every file in every program, and this guide is not legal advice on who owns a logo.
+
 ## Where to start
 
 If you already have a logo, open the files and check them against the list above. If all you have is a JPG from WhatsApp, a designer can redraw it as a vector before you need it on a sign. If you need a logo, our [logo design service](https://ndcompany.in/services/logo-design): even its first tier hands over AI, EPS, SVG and PDF files plus PNG exports. For a full system with colour, type and usage rules, see [brand identity design](https://ndcompany.in/services/brand-identity-design).
@@ -220,7 +266,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-Red is in 31 of the 50 biggest restaurant chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -312,7 +358,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-03T00:00:00+05:30",
-      "dateModified": "2026-11-30T00:00:00+05:30",
+      "dateModified": "2026-12-04T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -340,7 +386,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Branding",
       "keywords": "Logos, Brand guidelines",
       "genre": "Guide",
-      "wordCount": 2378,
+      "wordCount": 2941,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",
