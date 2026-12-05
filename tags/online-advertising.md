@@ -3,7 +3,7 @@ title: "Online advertising: posts and projects | N&D Co."
 description: "Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales."
 url: "https://ndcompany.in/tags/online-advertising"
 type: "CollectionPage"
-modified: "2026-12-04"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/tag-online-advertising.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.
 
-Updated 4 December 2026
+Updated 5 December 2026
 
 ## Latest posts
 
@@ -177,7 +177,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",
