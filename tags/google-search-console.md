@@ -3,7 +3,7 @@ title: "Google Search Console: posts and guides | N&D Co."
 description: "Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work."
 url: "https://ndcompany.in/tags/google-search-console"
 type: "CollectionPage"
-modified: "2026-12-04"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/tag-google-search-console.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work.
 
-Updated 4 December 2026
+Updated 5 December 2026
 
 ## Search Console: ownership first, then the reports
 
@@ -31,7 +31,7 @@ Guide · 26 Nov 2026
 
 ### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
 
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
+SEO is a process of months, not weeks. What Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our relaunched site saw in its first three weeks.
 
 Read the guide
 
@@ -41,7 +41,7 @@ News · 17 Nov 2026
 
 ### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
+A core update is a broad change to how Google ranks pages; the November 2026 one ran from 10 to 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
 Read the post
 
@@ -51,7 +51,7 @@ Guide · 6 Nov 2026
 
 ### [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
 
-Dollar prices, ranking promises, links sold by count, lock-in contracts and account ownership on 37 Indian SEO agency websites, with a checklist for your first call.
+Choosing an SEO agency in India is a matter of four checks on its own website: ranking promises, links sold by count, minimum terms and who owns your Google accounts. We read 37 agency websites to see how many pass.
 
 Read the guide
 
@@ -61,7 +61,7 @@ Guide · 30 Oct 2026
 
 ### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
 
-Optimizing for AI answers is still SEO. What each company states about its crawlers, and how a small business should set up robots.txt, content and measurement.
+LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
 
 Read the guide
 
@@ -87,16 +87,16 @@ Read the guide
 
 ## Recently updated
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  4 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
-- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+  5 Dec 2026
 
 ## Trending tags
 
@@ -229,7 +229,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",

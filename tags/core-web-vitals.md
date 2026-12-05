@@ -3,7 +3,7 @@ title: "Core Web Vitals: posts and guides | N&D Co."
 description: "How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages."
 url: "https://ndcompany.in/tags/core-web-vitals"
 type: "CollectionPage"
-modified: "2026-12-04"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/tag-core-web-vitals.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages.
 
-Updated 4 December 2026
+Updated 5 December 2026
 
 ## Core Web Vitals in short
 
@@ -41,7 +41,7 @@ Insight · 30 Oct 2026
 
 ### [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
 
-52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and only 13% of working sites score 90 or more on mobile speed. What we found and what to fix first.
+52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
 
 Read the post
 
@@ -51,7 +51,7 @@ Guide · 25 Oct 2026
 
 ### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
 
-From the four-field form to the PDF in your inbox: the checks before we read your site, the ten pages we audit, how findings are scored and ranked, and what happens to your details.
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
 
 Read the guide
 
@@ -71,7 +71,7 @@ Guide · 23 Oct 2026
 
 ### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
 
-Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
+A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 Read the guide
 
@@ -87,16 +87,16 @@ Read the guide
 
 ## Recently updated
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  4 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
-- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+  5 Dec 2026
 
 ## Trending tags
 
@@ -229,7 +229,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",

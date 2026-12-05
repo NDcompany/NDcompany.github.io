@@ -167,6 +167,22 @@ Lees ook de [informatie over het herroepingsrecht en het modelformulier](https:/
 
 ## Veelgestelde vragen
 
+**Hoe kies ik een SEO-bureau in Nijmegen?**
+
+Vraag wat je elke maand krijgt, wat het kost en hoe je het werk terugziet. Een goed bureau zet dat op schrift, stuurt een maandrapport en belooft geen posities, want die bepaalt Google. Kijk ook of de prijs op de site staat. Bij ons staat hij er: vanaf € 199 per maand.
+
+**Waar vind ik een SEO-specialist in Nijmegen?**
+
+Zoek op "seo specialist Nijmegen" en lees wat de bureaus aanbieden: noemen ze prijzen, en wie doet het werk? Een specialist hoeft niet in de stad te zitten, want Google kijkt naar je website, niet naar het kantoor. Wij werken op afstand vanuit Kolkata, met videobellen en een maandrapport per e-mail.
+
+**Hoe kan ik beter scoren met SEO in Nijmegen?**
+
+Begin met wat Google tegenhoudt bij het indexeren van je pagina's. Kies daarna per zoekwoord de pagina die erbij hoort, houd je Google Bedrijfsprofiel bij en publiceer regelmatig nieuwe content. Hoge posities bij veel concurrentie vragen enkele maanden, dus SEO is doorlopend werk.
+
+**Hoe werkt linkbuilding voor een bedrijf in Nijmegen?**
+
+We zetten je bedrijf in bedrijvengidsen en vragen relevante sites om een vermelding met een link naar jou. Gekochte links gebruiken we niet, want Google noemt dat linkspam. Hoeveel links het oplevert, beloven we niet: dat hangt af van wat andere sites willen plaatsen.
+
 **Wat kost een SEO-specialist in Nijmegen?**
 
 Bij ons begint het bij € 199 per maand. Wil je meer content en doorlopend technisch werk, dan kost Growth € 349 per maand. Voor grote sites is er Custom, vanaf € 599 per maand. Na de audit krijg je je maandbedrag zwart op wit, in een offerte.

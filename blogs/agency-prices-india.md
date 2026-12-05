@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/agency-prices-india"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-29T00:00:00+05:30"
-modified: "2026-11-14T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/agency-prices-india-16x9.png"
 ---
 
@@ -13,33 +13,49 @@ image: "https://ndcompany.in/assets/blog/agency-prices-india-16x9.png"
 
 # What Indian agencies charge in 2026: prices from 108 agency websites
 
-Only 35 of 101 agency websites we could read show any price. The rest of what we found: website builds from a median ₹15,000, SEO from ₹15,000 a month, and GST that almost nobody mentions.
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 29 October 2026
 
-Updated 14 November 2026
+Updated 5 December 2026
 
-8 min read
+12 min read
 
-![Illustration of a computer monitor showing a table of figures](https://ndcompany.in/assets/agency-prices-india-BMsQmX6r.svg)
+![Illustration of eight agency web pages, three showing a price tag and five only a contact envelope, beside a magnifying glass over a price tag and a stack of coins](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cdefs%3e%3cg%20id='apc'%3e%3crect%20width='230'%20height='220'%20rx='16'%20fill='%23f2f2f2'/%3e%3crect%20width='230'%20height='36'%20rx='16'%20fill='%233f3d56'/%3e%3crect%20y='20'%20width='230'%20height='16'%20fill='%233f3d56'/%3e%3crect%20x='24'%20y='60'%20width='130'%20height='14'%20rx='7'%20fill='%23dfdfe0'/%3e%3crect%20x='24'%20y='86'%20width='90'%20height='14'%20rx='7'%20fill='%23dfdfe0'/%3e%3c/g%3e%3cg%20id='apt'%3e%3cpath%20d='M0%200h100l42%2038-42%2038H0z'%20fill='%23e0a33b'/%3e%3ccircle%20cx='104'%20cy='38'%20r='10'%20fill='%23f2f2f2'/%3e%3crect%20x='18'%20y='26'%20width='60'%20height='10'%20rx='5'%20fill='%23bd8530'/%3e%3crect%20x='18'%20y='44'%20width='40'%20height='10'%20rx='5'%20fill='%23bd8530'/%3e%3c/g%3e%3cg%20id='ape'%3e%3crect%20width='110'%20height='70'%20rx='8'%20fill='%23ffffff'%20stroke='%23d6d6e3'%20stroke-width='6'/%3e%3cpath%20d='M6%208l49%2036%2049-36'%20stroke='%23d6d6e3'%20stroke-width='6'%20fill='none'/%3e%3c/g%3e%3c/defs%3e%3cpath%20d='M60%20812h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3cuse%20href='%23apc'%20x='120'%20y='170'/%3e%3cuse%20href='%23apc'%20x='390'%20y='170'/%3e%3cuse%20href='%23apc'%20x='660'%20y='170'/%3e%3cuse%20href='%23apc'%20x='930'%20y='170'/%3e%3cuse%20href='%23apc'%20x='120'%20y='440'/%3e%3cuse%20href='%23apc'%20x='390'%20y='440'/%3e%3cuse%20href='%23apc'%20x='660'%20y='440'/%3e%3cuse%20href='%23apc'%20x='930'%20y='440'/%3e%3cuse%20href='%23apt'%20x='164'%20y='290'/%3e%3cuse%20href='%23ape'%20x='434'%20y='296'/%3e%3cuse%20href='%23apt'%20x='704'%20y='290'/%3e%3cuse%20href='%23ape'%20x='974'%20y='296'/%3e%3cuse%20href='%23ape'%20x='164'%20y='566'/%3e%3cuse%20href='%23apt'%20x='434'%20y='560'/%3e%3cuse%20href='%23ape'%20x='704'%20y='566'/%3e%3cuse%20href='%23ape'%20x='974'%20y='566'/%3e%3cg%20fill='%23e0a33b'%20stroke='%23bd8530'%20stroke-width='4'%3e%3cellipse%20cx='1360'%20cy='790'%20rx='80'%20ry='22'/%3e%3cellipse%20cx='1360'%20cy='760'%20rx='80'%20ry='22'/%3e%3cellipse%20cx='1360'%20cy='730'%20rx='80'%20ry='22'/%3e%3cellipse%20cx='1360'%20cy='700'%20rx='80'%20ry='22'/%3e%3cellipse%20cx='1360'%20cy='670'%20rx='80'%20ry='22'/%3e%3c/g%3e%3cpath%20d='M1446%20452l84%2096'%20stroke='%23333446'%20stroke-width='34'%20stroke-linecap='round'%20fill='none'/%3e%3ccircle%20cx='1360'%20cy='360'%20r='126'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='24'/%3e%3cuse%20href='%23apt'%20x='1290'%20y='322'/%3e%3cpath%20d='M1300%20260l20%2020%2040-44'%20stroke='%2322a06b'%20stroke-width='14'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e)
 
-Most Indian digital agencies do not publish their prices. On 29 October 2026 we checked the websites of 108 agencies that Google showed for "website design company" and "SEO company" searches in eight cities, and only 35 of the 101 whose sites we could read (35%) showed any price at all. Among those that did, the cheapest website package had a median starting price of ₹15,000, monthly SEO also started at a median of ₹15,000 a month, and an online store started at about ₹50,000. Only 6 of the 35 said whether GST was added.
+Indian digital agencies that publish prices charge a median of ₹15,000 to start a website, ₹15,000 a month to start SEO and about ₹50,000 to start an online store. Most do not publish prices at all, though. On 29 October 2026 we checked 108 agencies that Google showed for "website design company" and "SEO company" searches in eight cities. Only 35 of the 101 whose sites we could read (35%) showed any price. And only 6 of those 35 said whether GST was added.
 
 Key takeaways
 
 - 35 of 101 agency websites we could read (35%) showed a price for any service. The rest ask you to call, fill in a form or book a meeting.
 - Website builds: 13 agencies, 34 packages. The cheapest package per agency ranged from ₹3,300 to ₹80,000, with a median of ₹15,000.
-- Monthly SEO: 15 agencies, 37 packages. Starting prices ran from ₹5,000 to ₹40,000 a month, median ₹15,000; the median of all packages was ₹25,000 a month.
-- Logo and brand identity prices were almost never shown: one agency listed a logo price in rupees, none listed a brand identity package in rupees.
+- Monthly SEO: 15 agencies, 37 packages. Starting prices ran from ₹5,000 to ₹40,000 a month, median ₹15,000. The median of all packages was ₹25,000 a month.
+- Logo and brand identity prices were almost never shown: 1 agency listed a logo price in rupees, and 0 listed a brand identity package in rupees.
 - 29 of the 35 agencies that publish prices say nothing about GST. On web design and development it adds 18%, so ask whether a quote includes it.
+
+## Our methodology
+
+On 29 October 2026 we ran two web searches for each of eight cities: "website design company in [city]" and "SEO company in [city]". The cities were Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Kolkata, Mumbai and Pune. From each search we took the first eight results that were a single agency's own website, in the order shown. We skipped directories, "top 10" lists, marketplaces and freelancer profiles. When a search had too few usable results, we went to its next page of results rather than adding new searches. That gave 125 results and 108 different agencies, 7 of whose websites we could not read.
+
+For each agency we read its own website only: the pricing or packages page, the service pages and the FAQ. We copied every price exactly as shown, with its basis (fixed, "from" or a range), its billing period and any GST wording. We left out market estimates that an agency quotes in an FAQ, because they are not its own price. On 30 October a second researcher opened every rupee price again. 115 were confirmed, 9 were corrected (mostly the billing period or the service), and 2 turned out to be market estimates and were removed. A "starting price" here is an agency's cheapest published package for a service, and the medians are across agencies.
+
+### Ethics
+
+We read only public pages, about 6 at most per agency, and recorded business names and published prices only. We did not submit forms, log in or start chats, and we collected no personal data. Agencies are numbered, not named, in the post and in our CSV, because the point is the market, not any one business.
+
+### Limitations of this data
+
+Search results change by day and by person, so a repeat search will find a somewhat different set of agencies. These 108 are agencies that rank for those searches, not every agency in India. Small studios and freelancers who do not rank are missing. Some services rest on few agencies (3 for social media, 5 for ads), so treat those figures as indicative. The 66 readable agencies that show no price are not in any price figure.
+
+The 95% confidence intervals below are worked out from the rows of our survey's CSV, with the Wilson score method for shares and the ordered prices for medians. 35% of agencies publish a price (26% to 44%). Of those 35, 17% say GST is added (8% to 33%) and 83% say nothing about it (67% to 92%). The median starting price is ₹15,000 for a website (₹8,000 to ₹30,000), ₹15,000 a month for SEO (₹14,999 to ₹25,000) and ₹50,000 for an online store (₹20,000 to ₹2,67,750).
 
 ## How many Indian agencies publish their prices?
 
-About one in three. Of the 108 agencies in our sample, 7 had websites we could not read: domains that no longer worked, sites that blocked our requests, or pages that showed nothing without JavaScript. Of the other 101, 35 showed a price for at least one service, as a fixed price, a "from" price or a range. 30 of them showed at least one price in rupees, and 5 showed prices only in US dollars, written for clients abroad.
+About one in three Indian agencies publishes a price. Of the 101 agencies whose sites we could read, 35 showed a price for at least one service, as a fixed price, a "from" price or a range. 30 of them showed at least one price in rupees, and 5 showed prices only in US dollars, written for clients abroad. The other 7 of the 108 had domains that no longer worked, sites that blocked our requests, or pages that showed nothing without JavaScript.
 
-The share was similar in every city, between about a quarter and a half of the agencies each search turned up. Ten agencies appeared in more than one city's results, so the city counts below add up to more than 108.
+The share was similar in every city, between about a quarter and a half of the agencies each search turned up. For example, 6 of 14 Hyderabad agencies (43%) showed a price, against 4 of 15 in [Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata) (27%). With 14 or 15 agencies per city, though, a city's share has a wide margin: Kolkata's 95% confidence interval runs from 11% to 52%. Ten agencies appeared in more than one city's results, so the city counts below add up to more than 108.
 
 Agencies that show any price on their website, by city searched
 
@@ -72,11 +88,13 @@ Agencies that show any price on their website, by city searched
 | Pune | 15 | 4 | 27% |
 | All cities, each agency counted once | 101 | 35 | 35% |
 
-Even the agencies that publish prices rarely give a fixed figure for everything. Of the 111 rupee prices we recorded, 69 were fixed, 34 were "starting from" figures and 8 were ranges. A "from" price tells you the floor, not what your project will cost.
+### Fixed prices vs "from" prices
+
+A fixed price is the commoner kind. Of the 111 rupee prices in our survey, 69 were fixed (62%), 34 were "starting from" figures and 8 were ranges. A "from" price tells you the floor, not what your project will cost. As a result, two agencies with the same "from" figure can send very different quotes once they see your brief. So a published price is where a conversation starts, and the written quote is what you compare.
 
 ## What does an Indian agency charge for a website?
 
-Thirteen agencies showed rupee prices for building a website, 34 packages in all. Each agency's cheapest package started between ₹3,300 and ₹80,000, and the median starting price was ₹15,000. Across all 34 packages the median was ₹25,000, half of them fell between ₹14,999 and about ₹57,500, and the most expensive was ₹1,50,000.
+An Indian agency website starts at a median of ₹15,000. Thirteen agencies showed rupee prices for building a website, 34 packages in all. Each agency's cheapest package started between ₹3,300 and ₹80,000. Across all 34 packages the median was ₹25,000, half of them fell between ₹14,999 and about ₹57,500, and the most expensive was ₹1,50,000.
 
 **Published website build prices, 13 agencies, checked 29 and 30 October 2026**
 
@@ -89,17 +107,17 @@ Thirteen agencies showed rupee prices for building a website, 34 packages in all
 | Middle half of all packages | ₹14,999 to ₹57,499 |
 | Highest package | ₹1,50,000 |
 
-The cheapest packages are usually priced by page count: up to 5, 6 or 10 pages, a contact form and WhatsApp or Google Maps links. Four of the 13 agencies included a domain, and in most cases hosting, in a website package, usually for the first year. That makes the package look cheaper than it is, because [domain and hosting renewals](https://ndcompany.in/blogs/website-cost-india) start in year two. Only 2 of the 13 agencies said their website price was one-time; the rest did not say.
+The cheapest packages are usually priced by page count: up to 5, 6 or 10 pages, a contact form and WhatsApp or Google Maps links. Four of the 13 agencies included a domain, and in most cases hosting, in a website package, usually for the first year. That makes the package look cheaper than it is, because [domain and hosting renewals](https://ndcompany.in/blogs/website-cost-india) start in year two. In addition, only 2 of the 13 agencies said their website price was one-time; the other 11 did not say.
 
-A quote is only comparable with another if both price the same job, so [plan the site and write a short brief](https://ndcompany.in/blogs/plan-a-business-website) before you ask. What a site involves, page by page, is on our [website design and development](https://ndcompany.in/services/website-design-development) page.
+A quote is only comparable with another if both price the same job. With 13 agencies starting anywhere from ₹3,300 to ₹80,000, [plan the site and write a short brief](https://ndcompany.in/blogs/plan-a-business-website) before you ask. What a site involves, page by page, is on our [website design and development](https://ndcompany.in/services/website-design-development) page.
 
 ## What does an online store cost?
 
-Eight agencies published a rupee price for an e-commerce site, 10 packages in all. Their starting prices ran from ₹20,000 to ₹2,67,750, with a median of about ₹50,000. The packages that list their contents include a product catalogue, cart, payment gateway and order management; several also bundle a few months of maintenance. What goes into a store build is on our [e-commerce development](https://ndcompany.in/services/ecommerce-solutions) page. Store platform fees and payment gateway charges come on top of any build price.
+An online store starts at about ₹50,000 at the median. Eight agencies published a rupee price for an e-commerce site, 10 packages in all, and their starting prices ran from ₹20,000 to ₹2,67,750. The packages that list their contents include a product catalogue, cart, payment gateway and order management, and several also bundle a few months of maintenance. With only 8 agencies, though, the 95% confidence interval for that median is as wide as the range itself. Store platform fees and payment gateway charges come on top of any build price. What goes into a store build is on our [e-commerce development](https://ndcompany.in/services/ecommerce-solutions) page.
 
-## SEO: what 15 agencies publish
+## How much do Indian agencies charge for SEO?
 
-SEO is the service agencies price most openly. Fifteen agencies published monthly SEO prices in rupees, 37 packages in all. Their starting prices ran from ₹5,000 to ₹40,000 a month, with a median of ₹15,000, and the median of all 37 packages was ₹25,000 a month.
+Monthly SEO starts at a median of ₹15,000 a month. It is also the service agencies price most openly: fifteen agencies published monthly SEO prices in rupees, 37 packages in all. Their starting prices ran from ₹5,000 to ₹40,000 a month, and the median of all 37 packages was ₹25,000 a month. Most packages are sized by the number of target keywords. A cheaper one usually means fewer keywords, less content and fewer links, not the same work for less.
 
 Median starting price by service, in rupees
 
@@ -107,33 +125,47 @@ Median starting price by service, in rupees
 
 | Category | Value |
 | --- | --- |
-| Online store build (8 agencies) | 50,000 |
-| Website build (13 agencies) | 15,000 |
-| SEO, per month (15 agencies) | 15,000 |
-| Social media, per month (3 agencies) | 15,000 |
-| Ads management, per month (5 agencies) | 12,000 |
+| Online store build | 50,000 |
+| Website build | 15,000 |
+| SEO per month | 15,000 |
+| Social media monthly | 15,000 |
+| Ads management fee | 12,000 |
 
-*Starting price is each agency's cheapest published package for that service, in rupees, as shown on its own website. Ad spend is not included in ads management fees. Social media and ads figures rest on three and five agencies. Source: N&D Co. survey of agency websites, 29 October 2026.*
+*Starting price is each agency's cheapest published package for that service, in rupees, as shown on its own website: online stores 8 agencies, websites 13, SEO 15, social media 3, ads management 5. Ad spend is not included in ads management fees. Source: N&D Co. survey of agency websites, 29 October 2026.*
 
-Most packages are sized by the number of target keywords, and a cheaper one usually means fewer keywords, less content and fewer links, not the same work for less. The full breakdown of [SEO charges per month in India](https://ndcompany.in/blogs/seo-cost-india) covers what a fee buys, which quotes to doubt and how to compare them. Hiring from abroad? Our study on [how to choose an SEO agency in India](https://ndcompany.in/blogs/choose-seo-agency-india) reads 37 agency websites for their US dollar prices, promises and contract terms. A [free SEO audit](https://ndcompany.in/blogs/free-seo-audit-how-it-works) shows what a site needs before you pay for anything, and our [SEO services](https://ndcompany.in/services/seo-services) page lists what each month of work covers.
+A [free SEO audit](https://ndcompany.in/blogs/free-seo-audit-how-it-works) shows what a site needs before you pay ₹15,000 or more a month for anything. In Kolkata, where 4 of 15 agencies in our search showed a price, our [SEO in Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata/seo) page sets out local prices and what they buy. Our [SEO services](https://ndcompany.in/services/seo-services) page lists what each month of our own work covers.
 
 ## What do social media and ads management cost?
 
-Few agencies publish these prices. Three agencies showed rupee prices for social media management: two started at ₹15,000 a month and one at ₹25,000, and the top package was ₹40,000 a month. The packages list how many posts or images a month go on which platforms, and how often you get a report.
+Social media management starts at ₹15,000 a month at two of the three agencies that publish a rupee price; the third starts at ₹25,000, and the top package was ₹40,000 a month. The packages list how many posts or images a month go on which platforms, and how often you get a report. Three agencies are too few for a reliable median, so treat these figures as examples rather than a market rate.
 
-Five agencies showed a fee for managing Google or Meta ads. Their starting fees ran from ₹6,000 to ₹25,000, median ₹12,000, and three of the five said the ad budget is paid separately. Several did not say whether the fee is monthly. When you compare ads quotes, separate the management fee from the money spent on ads. Our [social media management](https://ndcompany.in/services/social-media-management) and [digital marketing](https://ndcompany.in/services/digital-marketing) pages show what a monthly package covers.
+Ads management fees start at a median of ₹12,000. Five agencies showed a fee for managing Google or Meta ads, starting from ₹6,000 to ₹25,000, and 3 of the 5 said the ad budget is paid separately. Several did not say whether the fee is monthly. When you compare ads quotes, separate the management fee from the money spent on ads. Our [social media management](https://ndcompany.in/services/social-media-management) and [digital marketing](https://ndcompany.in/services/digital-marketing) pages show what a monthly package covers.
 
 ## Why are logo and branding prices so rarely published?
 
-Only one of the 101 agencies listed a logo price in rupees (two packages, ₹15,000 and ₹33,000), and none listed a brand identity package in rupees; one listed brand identity in US dollars. Agencies that rank for website and SEO searches mostly sell branding as a quote-only extra. That leaves owners with no reference point, and the scope varies more than in any other service: a logo alone is a different job from a brand identity with colours, fonts and rules for using them, which we explain in [logo vs brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity). The deliverables of each are on our [logo design](https://ndcompany.in/services/logo-design) and [brand identity design](https://ndcompany.in/services/brand-identity-design) pages.
+Logo and branding prices are almost never on agency websites. Only 1 of the 101 agencies listed a logo price in rupees (two packages, ₹15,000 and ₹33,000), and none listed a brand identity package in rupees; one listed brand identity in US dollars. Agencies that rank for website and SEO searches mostly sell branding as a quote-only extra. That leaves owners with no reference point, and the scope varies more than in any other service.
+
+A logo alone is a different job from a brand identity with colours, fonts and rules for using them, which we explain in [logo vs brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity). In our sample, the single rupee logo price ran from ₹15,000 to ₹33,000 across its two packages, so ask what each tier delivers. The deliverables of each are on our [logo design](https://ndcompany.in/services/logo-design) and [brand identity design](https://ndcompany.in/services/brand-identity-design) pages.
 
 ## Do agency prices include GST?
 
-Usually you cannot tell. Of the 35 agencies that published prices, 6 said GST is added on top, none said their prices include it, and 29 said nothing. Web design and development is "information technology design and development services", service code 998314 ([CBIC's scheme of classification of services](https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST-Annexure.pdf)), taxed at 18% in all ([Notification 11/2017-Central Tax (Rate)](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf)). So a ₹15,000 website from a GST-registered agency costs ₹17,700. Ask every agency to state the GST in its written quote. N&D Co. is not registered for GST at present, so our prices are the amount you pay, as our [terms of service](https://ndcompany.in/terms) say.
+Usually you cannot tell whether an agency price includes GST. Of the 35 agencies that published prices, 6 said GST is added on top, none said their prices include it, and 29 said nothing. According to CBIC's [scheme of classification of services](https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST-Annexure.pdf), web design and development falls under service code 998314:
+
+> 998314 Information technology design and development services
+>
+> CBIC, Annexure: Scheme of Classification of Services
+
+That code sits in heading 9983. According to [Notification 11/2017-Central Tax (Rate)](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf), the central tax on the services in that heading is 9%, and the state or union territory tax charged with it brings the total to 18%. The heading's line in the notification reads:
+
+> Other professional, technical and business services other than (i) above
+>
+> Notification No. 11/2017-Central Tax (Rate), Heading 9983 (ii)
+
+So a ₹15,000 website from a GST-registered agency costs ₹17,700 once 18% is added. Ask every agency to state the GST in its written quote. N&D Co. is not registered for GST at present, so our prices are the amount you pay, as our [terms of service](https://ndcompany.in/terms) say.
 
 ## How to compare agency quotes
 
-Two quotes with the same price can cover very different work. Before you compare them, check that each one answers these questions in writing:
+Compare agency quotes only after each one answers the same six questions in writing, because two quotes with the same price can cover very different work. In our sample, 34 of 111 rupee prices were "from" figures and 29 of 35 agencies said nothing about GST, so the published number alone rarely tells you the bill. Check that each quote answers these:
 
 1. Is the price fixed, a "from" price or an estimate?
 2. Is it one-time, monthly or yearly, and is there a minimum term?
@@ -146,19 +178,33 @@ If you are hiring from outside India, our guide to [outsourcing web development 
 
 ## Where our prices sit
 
-We are an agency too, so here are our own published starting prices against the medians above: a website from ₹9,999, an online store from ₹14,999, SEO from ₹7,999 a month, social media management from ₹4,999 a month, ads management from ₹5,999 a month with ad spend separate, a logo from ₹2,999 and a brand identity from ₹9,999. Each is set in a written quote before work starts, and every tier is on our [pricing page](https://ndcompany.in/pricing).
+Our own starting prices sit below each median above. We are an agency too: a website from ₹9,999, an online store from ₹14,999, SEO from ₹7,999 a month, social media management from ₹4,999 a month, ads management from ₹5,999 a month with ad spend separate, a logo from ₹2,999 and a brand identity from ₹9,999. Each is set in a written quote before work starts, and every tier is on our [pricing page](https://ndcompany.in/pricing).
 
-## How we collected the data
+## Questions people ask
 
-On 29 October 2026 we ran two web searches for each of eight cities, "website design company in [city]" and "SEO company in [city]", for Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Kolkata, Mumbai and Pune. From each search we took the first eight results that were a single agency's own website, in the order shown, and skipped directories, "top 10" lists, marketplaces and freelancer profiles. When a search had too few usable results, we ran the same search again in a fuller search mode rather than adding new searches. That gave 125 results and 108 different agencies, 7 of whose websites we could not read.
+### How much does a website cost from an Indian agency?
 
-For each agency we read its own website only: the pricing or packages page, the service pages and the FAQ. We copied every price exactly as shown and recorded whether it was fixed, "from" or a range, its billing period and any GST wording. We left out general market estimates that an agency quotes in an FAQ, because they are not its own price. On 30 October a second researcher opened every rupee price again: 115 were confirmed, 9 were corrected (mostly the billing period or the service), and 2 turned out to be market estimates and were removed, along with one price table that may show market rates rather than the agency's own prices. A "starting price" in this post is an agency's cheapest published package for a service, and the medians are across agencies.
+A website from an Indian agency starts at a median of ₹15,000, among the 13 agencies in our October 2026 survey that published a rupee price. Their cheapest packages ran from ₹3,300 to ₹80,000. Half of all 34 packages cost between ₹14,999 and ₹57,499.
 
-The limits: search results change by day and by person, so a repeat search will find a somewhat different set of agencies. These are agencies that rank for those searches, not every agency in India, and small studios and freelancers who do not rank are missing. Some services rest on few agencies (three for social media, five for ads), so treat those figures as indicative. We name no agency, because the point is the market, not any one business.
+### How much does SEO cost per month in India?
+
+SEO from an Indian agency starts at a median of ₹15,000 a month, among the 15 agencies in our survey that published rupee prices. Starting prices ran from ₹5,000 to ₹40,000 a month, and the median of all 37 packages was ₹25,000 a month.
+
+### Do Indian agency prices include GST?
+
+Most agency websites do not say. Of the 35 agencies in our survey that published prices, 6 said GST is added and 29 said nothing. Web design and development carries 18% GST, so a ₹15,000 quote from a registered agency becomes ₹17,700.
+
+### Why do most Indian agencies not show prices?
+
+We did not ask the agencies, so we can only report what their websites show. 66 of the 101 sites we could read had no price at all and asked visitors to call, fill in a form or book a meeting. The rest mostly showed "from" prices or package tables.
+
+### Can I use this data?
+
+Yes. The 192 price rows are in our CSV, licensed CC BY 4.0, with agencies numbered rather than named. If you use the figures, please link to this page as the source. We plan to repeat the same 16 searches once a year.
 
 ## Download the data
 
-The full dataset, one row per published price with the city searched, service, billing period, price basis, amount and GST wording, is [a CSV file (agency-prices-india-2026.csv)](https://ndcompany.in/assets/data/agency-prices-india-2026.csv). Agencies are numbered, not named. If you use the figures, please link to this page as the source.
+The full dataset is [a CSV file (agency-prices-india-2026.csv)](https://ndcompany.in/assets/data/agency-prices-india-2026.csv), one row per published price, 192 rows in all. According to that file, 111 of the rows are rupee prices and 81 are in other currencies; each row has the city searched, service, billing period, price basis, amount and GST wording. Agencies are numbered, not named. If you use the figures, please link to this page as the source.
 
 How to cite this study
 
@@ -200,7 +246,7 @@ Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
 Read the guide
 
@@ -210,7 +256,7 @@ Guide · 25 Nov 2026
 
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
@@ -220,7 +266,7 @@ Guide · 25 Nov 2026
 
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -304,7 +350,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-29T00:00:00+05:30",
-      "dateModified": "2026-11-14T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -332,7 +378,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Website costs, Working with an agency",
       "genre": "Insight",
-      "wordCount": 1868,
+      "wordCount": 2542,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

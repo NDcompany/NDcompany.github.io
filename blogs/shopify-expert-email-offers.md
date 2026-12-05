@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/shopify-expert-email-offers"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-25T00:00:00+05:30"
-modified: "2026-11-25T00:00:00+05:30"
+modified: "2026-12-01T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/shopify-expert-email-offers-16x9.png"
 ---
 
@@ -13,13 +13,15 @@ image: "https://ndcompany.in/assets/blog/shopify-expert-email-offers-16x9.png"
 
 # Got an email from a "Shopify expert"? How to check it before you reply
 
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 25 November 2026
 
-12 min read
+Updated 1 December 2026
+
+15 min read
 
 ![Illustration of an open envelope with a letter and a yellow warning sign, more envelopes flying in, and a shield with a check mark](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3cg%20transform='translate(960%20130)%20rotate(-12)'%3e%3crect%20width='170'%20height='112'%20rx='12'%20fill='%23d6d6e3'/%3e%3cpath%20d='M0%2012a12%2012%200%200%201%2012-12h146a12%2012%200%200%201%2012%2012l-85%2062z'%20fill='%233f3d56'/%3e%3c/g%3e%3cg%20transform='translate(1180%20210)%20rotate(10)'%3e%3crect%20width='170'%20height='112'%20rx='12'%20fill='%23d6d6e3'/%3e%3cpath%20d='M0%2012a12%2012%200%200%201%2012-12h146a12%2012%200%200%201%2012%2012l-85%2062z'%20fill='%233f3d56'/%3e%3c/g%3e%3cg%20transform='translate(1000%20330)%20rotate(-4)'%3e%3crect%20width='150'%20height='100'%20rx='12'%20fill='%23d6d6e3'/%3e%3cpath%20d='M0%2012a12%2012%200%200%201%2012-12h126a12%2012%200%200%201%2012%2012l-75%2055z'%20fill='%233f3d56'/%3e%3c/g%3e%3cpath%20d='M236%20340L550%20130%20864%20340z'%20fill='%233f3d56'/%3e%3crect%20x='300'%20y='190'%20width='500'%20height='380'%20rx='14'%20fill='%23ffffff'/%3e%3crect%20x='340'%20y='228'%20width='260'%20height='24'%20rx='12'%20fill='%23333446'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='340'%20y='272'%20width='400'%20height='14'%20rx='7'/%3e%3crect%20x='340'%20y='300'%20width='360'%20height='14'%20rx='7'/%3e%3crect%20x='340'%20y='328'%20width='380'%20height='14'%20rx='7'/%3e%3crect%20x='340'%20y='356'%20width='300'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='230'%20y='330'%20width='640'%20height='390'%20rx='22'%20fill='%233f3d56'/%3e%3cpath%20d='M234%20346l300%20230c10%208%2022%208%2032%200l300-230v350a20%2020%200%200%201-20%2020H254a20%2020%200%200%201-20-20z'%20fill='%23333446'/%3e%3cpath%20d='M234%20700l250-190M866%20700L616%20510'%20stroke='%233f3d56'%20stroke-width='10'%20fill='none'/%3e%3cpath%20d='M820%20530L924%20716H716z'%20fill='%23f5b301'%20stroke='%23f5b301'%20stroke-width='28'%20stroke-linejoin='round'/%3e%3crect%20x='809'%20y='590'%20width='22'%20height='78'%20rx='11'%20fill='%23090814'/%3e%3ccircle%20cx='820'%20cy='696'%20r='13'%20fill='%23090814'/%3e%3cpath%20d='M1340%20430l140%2050v120c0%20100-70%20160-140%20200-70-40-140-100-140-200V480z'%20fill='%23333446'/%3e%3cpath%20d='M1282%20612l42%2042%2080-92'%20fill='none'%20stroke='%23ffffff'%20stroke-width='28'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e)
 
@@ -39,7 +41,11 @@ In one Shopify Community thread, an owner listed a new store and within a day ha
 
 They land when the store has no sales yet. Another owner with no traffic got an email offering to fix "problems" for a fee ([Shopify Community: "website developer"](https://community.shopify.com/t/website-developer/420079)). One reply said some offers are real; another said the aim is a first payment, then rising fees for "fixes" sold as urgent. Both can be true, so you need a way to check, not a rule to ignore everything.
 
-Google's own page on hiring an SEO says "Be wary of SEO firms and web consultants or agencies that email you out of the blue," and quotes a typical opener: "I visited your website and noticed that you are not listed..." ([Google Search Central: Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)).
+Google has seen the same pattern for years. According to [Google Search Central's page on hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo), which even quotes a typical opener ("I visited your website and noticed that you are not listed..."), the first filter is how the offer reached you:
+
+> "Be wary of SEO firms and web consultants or agencies that email you out of the blue."
+>
+> Google Search Central, [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
 
 ## Which messages are the common ones?
 
@@ -51,7 +57,7 @@ The same few approaches came up again and again in the threads we read.
 | --- | --- | --- |
 | "Shopify team" or "Shopify support" email | A click, a login, ID or payment details | Look at the sender's domain. Shopify does not send from Gmail and does not ask for passwords by email. |
 | "Your store has errors" audit | A fee to fix problems they name but do not show | Ask which pages and what exactly is wrong, then check it yourself or ask in the Shopify Community. |
-| "Shopify SEO strategist" or "certified expert" | A small fee by PayPal, then your collaborator code | Search the Partner Directory for the business, and ask for a video call before anything else. |
+| "SEO strategist" or "certified expert" | A small fee by PayPal, then your collaborator code | Search the Partner Directory for the business, and ask for a video call before anything else. |
 | Commission-only sales help | A share of your sales, and often access to the store | Written terms that say how a sale is counted, and no store access until you have checked who they are. |
 | "Purchase code" or upfront activation fee | A payment before your checkout will "work" | No such code exists. Ask Shopify Support through the help centre, not the person who emailed you. |
 | "Send me your login" or "add me as staff" | Your email and password, or a staff account | Never share a password. A partner sends a collaborator request with the code you give them. |
@@ -64,7 +70,7 @@ Others were less lucky. One owner says a developer who falsely claimed to be aff
 
 Shopify's help centre gives the official domains: "@shopify.com", "@email.shopify.com", "@em.shopify.com" and "@shopify-billpay.melio.com". It says emails from public services like Gmail or Yahoo are not from Shopify, and that "Shopify never asks you for sensitive information directly through an email message", with passwords, identification and banking details as examples ([Shopify Help Center: protect your account against phishing](https://help.shopify.com/en/manual/your-account/account-security/phishing)). Its other signs include urgent or threatening language and links to unfamiliar websites.
 
-Anyone can type "Shopify Support" as their name, so look at the address after the @, and do not use the message's links or phone numbers. The US Federal Trade Commission's advice is "Don't use the contact information in the unexpected message"; contact the company through an address you already know is real ([FTC: how to avoid imposter scams](https://consumer.ftc.gov/features/how-avoid-imposter-scams)). For Shopify, that means typing the admin address yourself and opening Support from the help centre.
+Anyone can type "Shopify Support" as their name, so look at the address after the @, and do not use the message's links or phone numbers. According to [the US Federal Trade Commission's guide to avoiding imposter scams](https://consumer.ftc.gov/features/how-avoid-imposter-scams), "Don't use the contact information in the unexpected message"; contact the company through an address you already know is real. For Shopify, that means typing the admin address yourself and opening Support from the help centre.
 
 Fake Shopify emails are a cousin of the fake client briefs that reach agencies. Our case studies of the [Quatgio scam email](https://ndcompany.in/blogs/quatgio-scam-email) and the [Fiverr fake order scam](https://ndcompany.in/blogs/fiverr-fake-order-scam) show where the links in those messages actually lead.
 
@@ -89,7 +95,7 @@ Before you pay or grant access, anyone who wants to work on your store should be
 - A written quote with the scope, the price, the timeline and what you will own at the end.
 - A collaborator request sent with the code you give them, not a request for your password.
 
-For SEO, our study of [how to choose an SEO agency](https://ndcompany.in/blogs/choose-seo-agency-india) covers the questions to ask and the promises to walk away from. For store builds, our look at [what Shopify partners charge](https://ndcompany.in/blogs/shopify-development-india) uses the directory's own profiles.
+For SEO, our study of [how to choose an SEO agency](https://ndcompany.in/blogs/choose-seo-agency-india) covers the questions to ask and the promises to walk away from, and our guide to [what SEO costs in India](https://ndcompany.in/blogs/seo-cost-india) shows what real monthly work is priced at. For store builds, our look at [what Shopify partners charge](https://ndcompany.in/blogs/shopify-development-india) uses the directory's own profiles.
 
 ## Should you accept a commission-only sales offer?
 
@@ -97,9 +103,13 @@ Commission sounds safe, because you only pay when you sell. In one thread, an ow
 
 Watch for the access request inside the offer. "Add me as staff so I can set up tracking" gives a stranger your store before you know who they are. A screenshot or a product link usually shows them enough; real work goes through a collaborator account, as below.
 
-## How do you get help without handing over your store?
+## Collaborator account vs your password: how to get help safely
 
-Shopify built collaborator accounts for this. You copy a 4-digit collaborator request code from the Security section of your Users page and give it only to the partner you have chosen; "Only the Partners who you share the code with can request access to your store." A new code stops the old ones working, and Shopify's advice on an unexpected request is plain: "If you aren't expecting a request, or if you don't recognize the sender, then you shouldn't accept their request" ([Shopify Help Center: collaborator accounts](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts)).
+A collaborator account is the login Shopify built for this job. You copy a 4-digit collaborator request code from the Security section of your Users page and give it only to the partner you have chosen. According to [Shopify's help page on collaborator accounts](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts), "Only the Partners who you share the code with can request access to your store." A new code stops the old ones working. In contrast, a shared password gives away everything at once and cannot be limited. Shopify's advice on an unexpected request is plain:
+
+> "If you aren't expecting a request, or if you don't recognize the sender, then you shouldn't accept their request."
+>
+> Shopify Help Center, [Collaborator accounts](https://help.shopify.com/en/manual/your-account/users/security/collaborator-accounts)
 
 Give the fewest permissions the job needs. Shopify marks some permissions as sensitive, such as managing payment settings, and some things stay with the store owner whatever you grant: managing Shopify Payments, deactivating the store and "Transferring or changing ownership" ([Shopify Help Center: store permissions](https://help.shopify.com/en/manual/your-account/users/roles/permissions/store-permissions); [roles managed by Shopify](https://help.shopify.com/en/manual/your-account/users/roles/roles-managed-by-shopify)). Two small habits help as well:
 
@@ -152,6 +162,36 @@ Before you answer any message offering to fix, grow or "help" your store:
 
 We are a brand and growth agency in Kolkata, India, and we work with store owners abroad in English. If you contact us, we reply with questions or a written quote set before work starts; ownership of the final deliverables named in your quote passes to you on full payment. We ask you to own the store and every account, and we work through a collaborator account you approve, never your password. Our [ecommerce solutions](https://ndcompany.in/services/ecommerce-solutions) page covers store builds and fixes, and our [Shopify marketing](https://ndcompany.in/shopify-marketing) page covers SEO and ads for a store that is already live. We do not promise sales or rankings, because no one can.
 
+## Questions people ask
+
+### What email address does Shopify use?
+
+Shopify's help centre lists @shopify.com, @email.shopify.com, @em.shopify.com and @shopify-billpay.melio.com. It says email from Gmail, Yahoo or another public service is not from Shopify. Forward a fake one to phishing@shopify.com and delete it without clicking its links.
+
+### Is every cold Shopify SEO offer a scam?
+
+No. Some are real businesses with a sales script. But a stranger who emails you first has not earned your trust, so check the business in the Partner Directory, ask what exactly is wrong on which page, and pay nothing before a written quote.
+
+### Is it safe to give someone my collaborator request code?
+
+Only to a partner you chose and checked. The code lets them request access, and you still approve the request and pick the permissions. If a code has spread too far, generate a new one in the Security section of your Users page, which stops the old codes working.
+
+### Do I need to buy a code to make my Shopify checkout work?
+
+No. In the Shopify Community thread about this, everyone who replied said no such code exists and that the Shopify plan already covers checkout. If you are unsure, ask Shopify Support through the help centre, not the person who asked you to pay.
+
+### What should I do if I already paid a fake Shopify expert?
+
+Remove their access in Settings, then Users, change your password and turn on two-step authentication. Call your bank or card provider the same day, open a dispute on the marketplace or PayPal if you paid there, save the messages, then report it to Shopify and your country's fraud service.
+
+## Our methodology
+
+This guide is built from primary sources and from store owners' own accounts. On 16 November 2026 we read Shopify's help centre and developer changelog, Google's page on hiring an SEO, the regulators' reporting pages in five countries (the US, the UK, the Netherlands, Australia and the UAE) and nine Shopify Community threads from owners who got these messages. Every quotation is from those pages, and we checked the two longer ones word for word again on 1 December 2026. The safe-access advice is also how we work on client stores in practice.
+
+### Limitations of this guide
+
+The stories come from nine public forum threads, so they show what owners chose to post, not how common each scam is. We could not check any of those accounts ourselves, and we name no one in them. Shopify's directory rules also change: its eligibility moves to the Silver tier on 1 January 2027, for example. Although the reporting routes were correct on the day we read them, check your own country's page before you file. This is not legal advice.
+
 - [Phishing](https://ndcompany.in/tags/phishing)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Payment fraud](https://ndcompany.in/tags#payment-fraud)
@@ -187,7 +227,7 @@ Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
 Read the guide
 
@@ -197,7 +237,7 @@ Guide · 25 Nov 2026
 
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
@@ -279,7 +319,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-25T00:00:00+05:30",
-      "dateModified": "2026-11-25T00:00:00+05:30",
+      "dateModified": "2026-12-01T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -307,7 +347,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Phishing, Working with an agency, Payment fraud",
       "genre": "Guide",
-      "wordCount": 2712,
+      "wordCount": 3225,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

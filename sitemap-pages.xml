@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: the homepage, the FAQ, the tools we use and the legal pages (46 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: the homepage, the FAQ, the tools we use and the legal pages (48 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/</loc>
@@ -208,5 +208,13 @@
   <url>
     <loc>https://ndcompany.in/free-seo-audit-conditions</loc>
     <lastmod>2026-10-26</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/resources/google-business-profile-checklist</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/resources/freelancer-scam-red-flags</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>

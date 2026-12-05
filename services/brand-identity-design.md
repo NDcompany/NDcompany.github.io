@@ -1,6 +1,6 @@
 ---
-title: "Brand Identity & Corporate Identity Design, Kolkata | N&D Co."
-description: "Brand and corporate identity design for startups and established businesses worldwide: logo, colour palette, typography and brand guidelines by N&D Co."
+title: "Brand Identity Design for Startups, Done Remotely | N&D Co."
+description: "Brand identity design for startups and small businesses in the US, UK and UAE: logo, color palette, typography and guidelines, delivered as editable files."
 url: "https://ndcompany.in/services/brand-identity-design"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/brand-identity-design.png"
 
 Complete visual identity
 
-# Brand identity design for startups and small businesses
+# Brand identity design for startups and small businesses in the US, UK and UAE
 
-We design the visual system your business is recognized by: logo, color palette, typography, and the rules for using them together on everything from a business card to a website. You receive editable vector files and a guidelines document, so any designer or printer can reproduce the identity correctly.
+We design the visual system your business is recognized by, remotely from India: logo, color palette, typography, and the rules for using them together on everything from a business card to a website. You receive editable vector files and a guidelines document, so any designer or printer can reproduce the identity correctly.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Brand Identity Design?
 
-Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is based in Barrackpore, Kolkata, and works remotely with clients worldwide. A trademark, as [WIPO](https://www.wipo.int/trademarks/en/) defines it, is a sign that distinguishes the goods or services of one business from those of others, and a logo can be one. The [W3C contrast guidance in WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) asks for a contrast ratio of at least 4.5:1 for normal text, a useful test for any color palette. For an example of the work, see [our case study of the Innovation Texture brand identity](https://ndcompany.in/projects/innovation-texture).
+Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is an India-based team that works remotely with clients worldwide. A trademark, as [WIPO](https://www.wipo.int/trademarks/en/) defines it, is a sign that distinguishes the goods or services of one business from those of others, and a logo can be one. The [W3C contrast guidance in WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) asks for a contrast ratio of at least 4.5:1 for normal text, a useful test for any color palette. For an example of the work, see [our case study of the Innovation Texture brand identity](https://ndcompany.in/projects/innovation-texture).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -178,7 +178,7 @@ Files and guidelines are delivered on final payment. A 7-day post-delivery suppo
 
 ## Who this is for
 
-- New businesses and startups in India and worldwide that need a logo and identity ready before launch.
+- New businesses and startups in the US, UK, UAE and elsewhere that need a logo and identity ready before launch.
 - Established businesses whose logo dates from an earlier stage and no longer matches what they sell.
 - Businesses that have a logo but no system around it, so every new piece of material looks slightly different.
 - Companies preparing for a website redesign, a product launch or a funding round that want the identity settled first.
@@ -312,6 +312,16 @@ Guides on the work behind Brand Identity Design.
 
 Branding
 
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
+
+Branding
+
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -327,16 +337,6 @@ Guide · 3 Nov 2026
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
-
-Branding
-
-Guide · 23 Oct 2026
-
-### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-
-What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -357,7 +357,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/brand-identity-design#service",
       "name": "Brand Identity Design",
       "serviceType": "Brand Identity Design",
-      "description": "Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is based in Barrackpore, Kolkata, and works remotely with clients worldwide. A trademark, as WIPO defines it, is a sign that distinguishes the goods or services of one business from those of others, and a logo can be one. The W3C contrast guidance in WCAG 2.2 asks for a contrast ratio of at least 4.5:1 for normal text, a useful test for any color palette. For an example of the work, see our case study of the Innovation Texture brand identity.",
+      "description": "Brand Identity Design at N&D Co. is the creation of a complete visual identity for a business: a custom logo with its variations, a color palette, typography, supporting graphic elements and a brand guidelines document that explains how to use them. The service is for new businesses that need an identity from scratch and for established businesses whose current look no longer matches what they do. All designs are custom, not templates. N&D Co. is an India-based team that works remotely with clients worldwide. A trademark, as WIPO defines it, is a sign that distinguishes the goods or services of one business from those of others, and a logo can be one. The W3C contrast guidance in WCAG 2.2 asks for a contrast ratio of at least 4.5:1 for normal text, a useful test for any color palette. For an example of the work, see our case study of the Innovation Texture brand identity.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -398,8 +398,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/brand-identity-design#webpage",
       "url": "https://ndcompany.in/services/brand-identity-design",
-      "name": "Brand Identity & Corporate Identity Design, Kolkata | N&D Co.",
-      "description": "Brand and corporate identity design for startups and established businesses worldwide: logo, colour palette, typography and brand guidelines by N&D Co.",
+      "name": "Brand Identity Design for Startups, Done Remotely | N&D Co.",
+      "description": "Brand identity design for startups and small businesses in the US, UK and UAE: logo, color palette, typography and guidelines, delivered as editable files.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

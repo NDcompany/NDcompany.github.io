@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/website-cost-india"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-25T00:00:00+05:30"
-modified: "2026-11-24T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/website-cost-india-16x9.png"
 ---
 
@@ -13,33 +13,34 @@ image: "https://ndcompany.in/assets/blog/website-cost-india-16x9.png"
 
 # How much does a website cost in India in 2026?
 
-The build price, then the running costs most quotes leave out: domain and hosting renewals, Shopify and gateway fees, the new UPI charge above ₹2,000, email and GST, with a two-year example.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 25 October 2026
 
-Updated 24 November 2026
+Updated 5 December 2026
 
-8 min read
+9 min read
 
-![Illustration of a person pointing at a large calculator](https://ndcompany.in/assets/website-cost-india-ur-c4-5g.svg)
+![Illustration of a calculator beside a calendar with one tall block for the build and three smaller repeating blocks for the yearly costs, and a coin](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='130'%20y='170'%20width='380'%20height='580'%20rx='40'%20fill='%23333446'/%3e%3crect%20x='175'%20y='215'%20width='290'%20height='120'%20rx='18'%20fill='%23ffffff'/%3e%3cpath%20d='M230%20275h180'%20stroke='%23d6d6e3'%20stroke-width='20'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M215%20400h50M305%20400h50M395%20400h50M215%20480h50M305%20480h50M395%20480h50M215%20560h50M305%20560h50M215%20640h50M305%20640h50'%20stroke='%23ffffff'%20stroke-width='46'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M420%20560v80'%20stroke='%23f4b400'%20stroke-width='46'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='640'%20y='230'%20width='840'%20height='520'%20rx='28'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M640%20330h840'%20stroke='%23333446'%20stroke-width='8'%20fill='none'/%3e%3cpath%20d='M760%20200v70M1360%20200v70'%20stroke='%23333446'%20stroke-width='16'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='720'%20y='400'%20width='200'%20height='300'%20rx='12'%20fill='%232a9d8f'%20stroke='%23333446'%20stroke-width='7'/%3e%3crect%20x='980'%20y='580'%20width='120'%20height='120'%20rx='12'%20fill='%23e76f51'%20stroke='%23333446'%20stroke-width='7'/%3e%3crect%20x='1150'%20y='580'%20width='120'%20height='120'%20rx='12'%20fill='%23e76f51'%20stroke='%23333446'%20stroke-width='7'/%3e%3crect%20x='1320'%20y='580'%20width='120'%20height='120'%20rx='12'%20fill='%23e76f51'%20stroke='%23333446'%20stroke-width='7'/%3e%3cpath%20d='M1000%20520c80-70%20330-70%20420%200M1420%20520l-20-40M1420%20520l-45%205'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3ccircle%20cx='1500'%20cy='780'%20r='60'%20fill='%23f4b400'%20stroke='%23333446'%20stroke-width='7'/%3e%3ccircle%20cx='1500'%20cy='780'%20r='34'%20fill='none'%20stroke='%23ffffff'%20stroke-width='8'/%3e%3c/svg%3e)
 
-A website in India costs two things: the build, paid once, and the running costs, paid every year. With us the build is ₹9,999 for a landing page or small brochure site, ₹19,999 for a multi-page business site on WordPress or another CMS, and from ₹29,999 for an online store or web application. On top of that you pay for a domain (₹899 to ₹1,499 a year at renewal for .in and .com), hosting (₹289 to ₹649 a month at renewal on Hostinger's three main plans), business email if you want it, and payment gateway fees if you sell online. Most of these third-party prices are listed before GST, which adds 18%.
+A website in India costs two things: the build, paid once, and the running costs, paid every year. With us the build is ₹9,999 for a landing page or small brochure site, ₹19,999 for a multi-page business site, and from ₹29,999 for an online store or web application. On top of that you pay for a domain (₹899 to ₹1,499 a year at renewal for .in and .com) and hosting (₹289 to ₹649 a month at renewal on Hostinger's three main plans). Business email and payment gateway fees come on top if you need them. Most third-party prices are listed before GST, which adds 18%.
 
 Key takeaways
 
 - Build: ₹9,999, ₹19,999 or from ₹29,999 with us, set in a written quote before work starts. Our [pricing page](https://ndcompany.in/pricing) lists every service.
 - Domains and hosting are cheap in year one and cost more from year two. Price the renewal, not the ₹1 or ₹69 headline.
 - Hostinger's ₹69 a month hosting needs 48 months paid upfront and renews at ₹289 a month.
-- Online payments cost about 2% a transaction through a gateway such as Razorpay, plus 18% GST on that fee. UPI payments above ₹2,000 to merchants are due to carry a 0.4% charge, small merchants excepted, from a date still to be notified.
+- Online payments cost a 2% platform fee plus GST on that fee through Razorpay's standard pricing, according to [Razorpay's pricing page](https://razorpay.com/pricing/).
+- A 0.4% charge on UPI payments above ₹2,000 to merchants was announced in a [government release of September 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1), with small merchants left out.
 - WordPress, WooCommerce and SSL certificates from Let's Encrypt are free. Your time, content and the people who build the site are what cost money.
 
 ## What the build costs
 
-The build is the design and development work: page layouts, the content management system, forms, the store if there is one, on-page SEO and the launch. It is a one-off payment. These are our starting prices for clients in India; your quote sets the final price in writing before any work starts.
+The build costs ₹9,999 to ₹29,999 and up with us, paid once. It is the design and development work: page layouts, the content management system, forms, the store if there is one, on-page SEO and the launch. These are our starting prices for clients in India; your quote sets the final price in writing before any work starts.
 
-**Our website build prices in India, October 2026**
+**Our website build prices in India, December 2026**
 
 | Plan | Price | What it is | Delivery |
 | --- | --- | --- | --- |
@@ -49,26 +50,26 @@ The build is the design and development work: page layouts, the content manageme
 
 A dedicated store with a large catalogue has its own [e-commerce development](https://ndcompany.in/services/ecommerce-solutions) packages, from ₹14,999 for a Shopify or WooCommerce store. The full list of what each website plan includes is on the [website design and development](https://ndcompany.in/services/website-design-development) page.
 
-Three things move the build price more than anything else: how many pages or products there are, who writes the content, and what the site has to do beyond showing information (take payments, book appointments, connect to other software). If you [plan the site before you ask for quotes](https://ndcompany.in/blogs/plan-a-business-website), every provider prices the same job and you can compare them. For what other Indian agencies charge, see our [survey of published agency prices](https://ndcompany.in/blogs/agency-prices-india): of 13 agencies that list a website price, the median starting price was ₹15,000.
+Three things move the build price most: how many pages or products there are, who writes the content, and what the site has to do beyond showing information. That means taking payments, booking appointments or connecting to other software. If you [plan the site before you ask for quotes](https://ndcompany.in/blogs/plan-a-business-website), every provider prices the same job and you can compare them.
+
+For what other agencies publish, our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata) lists the website prices of 11 Kolkata agencies we checked on 4 December 2026: a median starting price of ₹7,990.
 
 ## Domain name: cheap in year one, then the renewal
 
-Registrars in India advertise .in and .com domains at ₹1 for the first year. The renewal is the price you will pay every year after that.
+A .in domain renews at ₹899 a year and a .com at ₹1,499 at Hostinger, after a ₹1 first year. The renewal is the price you will pay every year after that.
 
-**.in and .com prices from two registrars in India, checked 25 October 2026**
+**.in and .com prices at Hostinger India, checked 5 December 2026**
 
-| Registrar and domain | First year | Renewal, per year | Condition |
+| Domain | First year | Renewal, per year | Condition |
 | --- | --- | --- | --- |
-| Hostinger, .in | ₹1 | ₹899 | Prices without GST |
-| Hostinger, .com | ₹1 | ₹1,499 | Only with a 3-year term (₹2,999 due today); prices without GST |
-| BigRock, .in | ₹549 | ₹899 | ₹1 offer shown on the 3-year option |
-| BigRock, .com | ₹749 | ₹1,479 | ₹1 offer shown on the 3-year option |
+| [.in](https://www.hostinger.com/in/tld/in-domain) | ₹1 | ₹899 | Best value on a 3-year term; prices without GST |
+| [.com](https://www.hostinger.com/in/tld/com-domain) | ₹1 | ₹1,499 | Best value on a 3-year term; prices without GST |
 
-Sources: [Hostinger's .in page](https://www.hostinger.com/in/tld/in-domain), [Hostinger's .com page](https://www.hostinger.com/in/tld/com-domain) and [BigRock's domain price table](https://www.bigrock.in/domain-registration/). Register the domain in your business's name, not your developer's, so you can move the site later.
+Register the domain in your business's name, not your developer's, so you can move the site later.
 
 ## Hosting: the long prepaid term and the renewal price
 
-Shared hosting is the entry level, and the low monthly prices in the adverts are introductory: they need a long term paid upfront, and the plan renews at a higher monthly price.
+Shared hosting costs ₹289 to ₹649 a month at renewal on Hostinger's plans. The low monthly prices in the adverts are introductory: they need a long term paid upfront, and the plan renews at a higher monthly price.
 
 Hostinger India web hosting, rupees per month
 
@@ -80,48 +81,60 @@ Hostinger India web hosting, rupees per month
 | Premium | 139 | 449 |
 | Unlimited | 199 | 649 |
 
-*Monthly prices in rupees without GST. The introductory price needs a 48-month term paid upfront, for example ₹3,312 for Single. Source: [Hostinger India, web hosting plans, checked 25 October 2026](https://www.hostinger.com/in/web-hosting).*
+*Monthly prices in rupees without GST. The introductory price needs a 48-month term paid upfront, for example ₹3,312 for Single. Source: [Hostinger India, web hosting plans, checked 5 December 2026](https://www.hostinger.com/in/web-hosting).*
 
-Other hosts work the same way. Bluehost India's Starter plan is ₹199 a month for 36 months and renews at ₹349; its Business plan is ₹279 and renews at ₹529 ([Bluehost India's shared hosting page](https://www.bluehost.com/in/hosting/shared), GST not included). GoDaddy India's Economy plan is ₹219 a month "for first 3-yr term", and its page does not show the renewal price ([GoDaddy India's web hosting page](https://www.godaddy.com/en-in/hosting/web-hosting)).
+For a business site, budget for the renewal price from the year the introductory term ends. A slow host also costs you in a way that is not on the invoice. Google reports how fast your pages load for real visitors, and our guide to [Core Web Vitals](https://ndcompany.in/blogs/core-web-vitals-explained) explains how to check it.
 
-For a business site, budget for the renewal price from the year the introductory term ends. A slow host also costs you in a way that is not on the invoice: Google reports how fast your pages load for real visitors, and our guide to [Core Web Vitals](https://ndcompany.in/blogs/core-web-vitals-explained) explains how to check it.
+## Shopify vs WooCommerce: what an online store adds
 
-## An online store: Shopify or WooCommerce
+Shopify charges a monthly plan fee, and WooCommerce has none. According to [Shopify's India pricing page](https://www.shopify.com/in/pricing), paying yearly, Basic is ₹1,499 a month, Grow ₹5,599 and Advanced ₹22,680, with no setup fees. If you take payments through a third-party gateway instead of Shopify's own, Shopify adds a transaction fee: 2% on Basic, 1% on Grow and 0.6% on Advanced.
 
-Shopify charges a monthly plan fee. On its India pricing page, paying yearly, Basic is ₹1,499 a month, Grow ₹5,599 and Advanced ₹22,680, with no setup fees. If you take payments through a third-party gateway instead of Shopify's own, Shopify adds a transaction fee of 2% on Basic, 1% on Grow and 0.6% on Advanced ([Shopify India pricing](https://www.shopify.com/in/pricing)).
+WooCommerce is the free alternative on WordPress. Its plugin directory listing puts it plainly:
 
-WooCommerce is the free alternative on WordPress. The plugin directory says "Our core platform is free" and that it "offers additional paid commercial upgrades or support" ([WooCommerce on WordPress.org](https://wordpress.org/plugins/woocommerce/)); WordPress itself is free to download ([WordPress.org](https://wordpress.org/download/)). A WooCommerce store has no platform fee, but it needs hosting that can carry it, and any paid extensions you choose.
+> "This plugin is free but offers additional paid commercial upgrades or support."
+>
+> WordPress.org plugin directory, [WooCommerce](https://wordpress.org/plugins/woocommerce/)
+
+WordPress itself is free to download from [WordPress.org](https://wordpress.org/download/). A WooCommerce store has no platform fee, but it needs hosting that can carry it, and any paid extensions you choose.
 
 ## Payment gateway fees, and what changed for UPI
 
-Every online payment costs a fee. Razorpay charges "a single flat platform fee across all domestic payment instruments" of 2% per successful transaction, 2.15% on corporate credit cards and up to 3% on international cards, with no setup or annual fee, and 18% GST on its fee ([Razorpay pricing](https://razorpay.com/pricing/)). Its UPI row says the MDR is zero but the 2% platform fee applies: the bank charge is nothing, the gateway's own fee is not.
+Every online payment costs a fee, usually 2% plus GST through a gateway. According to [Razorpay's pricing page](https://razorpay.com/pricing/), its standard platform fee is 2% plus GST per successful domestic transaction, with 3% on international cards and no setup or annual maintenance fee. Its UPI answer says the bank charge (MDR) on standard UPI payments is zero, but the 2% platform fee still applies.
 
-The rules for UPI itself changed in September 2026. A Gazette notification of 14 September 2026 says no bank or system provider may charge for payments by RuPay debit card or by UPI "upto Rs. 2,000" ([Gazette of India, S.O. 5067(E)](https://egazette.gov.in/WriteReadData/2026/276170.pdf)). The government's release the next day said "a nominal MDR of 0.4% will apply only to P2M transactions above ₹2,000", capped at ₹300 for payments of ₹75,000 and above, while small merchants receiving up to ₹1 lakh a month through UPI QR codes keep zero MDR ([PIB release of 15 September 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1)).
+The rules for UPI itself changed in September 2026. A Gazette notification of 14 September 2026 bars any charge by a bank or system provider on payments by RuPay debit card or by UPI "upto Rs. 2,000" ([Gazette of India, S.O. 5067(E)](https://egazette.gov.in/WriteReadData/2026/276170.pdf)). The government's release of the next day set the charge above that line:
 
-The start date is not settled. The Ministry of Finance's FAQ gave 15 October 2026 ([Department of Financial Services FAQ](https://financialservices.gov.in/sites/default/files/2026-09/FAQs---Merchant-Discount-Rate--MDR--on-Select-UPI--P2M--Transactions_0.pdf)), and on 13 October NPCI said the charge "shall be implemented immediately post Diwali at a date to be notified separately" ([NPCI press note](https://www.npci.org.in/uploads/UPI_MDR_on_Select_Merchant_Transactions_Shall_be_Implemented_Post_Diwali_4c9cdd77d5.pdf)). If you sell items above ₹2,000, check your gateway's current UPI rate before you price them.
+> "A nominal MDR of 0.4% will apply only to P2M transactions above ₹2,000."
+>
+> Press Information Bureau, [release of 15 September 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1)
+
+The same release caps the charge at ₹300 for payments of ₹75,000 and above. Small merchants receiving up to ₹1 lakh a month through UPI QR codes keep zero MDR.
+
+According to the [Department of Financial Services FAQ](https://financialservices.gov.in/sites/default/files/2026-09/FAQs---Merchant-Discount-Rate--MDR--on-Select-UPI--P2M--Transactions_0.pdf) of 15 September 2026, the framework takes effect from 15 October 2026. If you sell items above ₹2,000, ask your gateway whether the charge applies to your account before you price them.
 
 ## The parts that are free
 
-- **SSL certificate.** Let's Encrypt "provides free TLS certificates" ([Let's Encrypt](https://letsencrypt.org/)), and most hosts install one for you. Nobody should charge you for a basic certificate.
+The security certificate and the WordPress software cost nothing.
+
+- **SSL certificate.** Let's Encrypt is "a nonprofit providing free TLS certificates" ([Let's Encrypt](https://letsencrypt.org/)), and most hosts install one for you. Nobody should charge you for a basic certificate.
 - **WordPress and WooCommerce.** Both are free software. You pay for the work, the hosting and any paid themes or extensions.
 
 ## Business email
 
-An address at your own domain needs a paid mailbox service. Google Workspace's Starter plan is ₹270 per user per month in India, before tax ([Google Workspace India pricing](https://workspace.google.com/intl/en_in/pricing)). Zoho's Mail Lite is ₹59 per user per month, billed annually only, with local taxes added ([Zoho Mail pricing](https://www.zoho.com/mail/zohomail-pricing.html)).
+An address at your own domain needs a paid mailbox service, about ₹270 per user a month. That is Google Workspace's Starter plan in India; the page says the price "does not include tax" ([Google Workspace India pricing](https://workspace.google.com/intl/en_in/pricing)).
 
 ## GST: who adds it and when
 
-Web design and development is "information technology design and development services", service code 998314 ([CBIC's scheme of classification of services](https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST-Annexure.pdf)), taxed at 9% central tax plus 9% state tax, 18% in all ([Notification 11/2017-Central Tax (Rate)](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf)). A service provider must register for GST once its turnover in a financial year exceeds ₹20 lakh, or ₹10 lakh in special category states ([CGST Act, section 22](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section22_v1.00.html)).
+A GST-registered agency adds 18% to a website quote. Web design and development is "information technology design and development services", service code 998314 ([CBIC's scheme of classification of services](https://cbic-gst.gov.in/hindi/pdf/central-tax-rate/Notification11-CGST-Annexure.pdf)). It is taxed at 9% central tax plus 9% state tax ([Notification 11/2017-Central Tax (Rate)](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf)).
 
-So a quote from a registered agency adds 18% to its price, and the hosting, domain and email prices above are also before GST. N&D Co. is not registered for GST at present, so our prices are the amount you pay, as our [terms of service](https://ndcompany.in/terms) say.
+A service provider must register for GST once its turnover in a financial year exceeds ₹20 lakh, or ₹10 lakh in special category states ([CGST Act, section 22](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter6/section22_v1.00.html)). The hosting, domain and email prices above are also before GST. N&D Co. is not registered for GST at present, so our prices are the amount you pay, as our [terms of service](https://ndcompany.in/terms) say.
 
 ## Doing it yourself with a website builder
 
-A builder such as Squarespace bundles hosting, templates and the editor in one subscription: its Basic plan is ₹630 a month paid annually in India, with a 2% transaction fee on its online store ([Squarespace pricing](https://www.squarespace.com/pricing)). The subscription is cheap; the cost is your time to design, write and maintain the site, and the limits of the template.
+A website builder costs less in cash and more in your time. Squarespace bundles hosting, templates and the editor in one subscription: its Basic plan is ₹630 a month paid annually in India, with a 2% transaction fee on its online store ([Squarespace pricing](https://www.squarespace.com/pricing)). The real cost is the time to design, write and maintain the site, and the limits of the template.
 
 ## Example: a business website over two years
 
-Here is the Business plan with one Google Workspace user, using the published prices above. Year one includes hosting and a domain in our price; from year two you pay them at the provider's renewal rate.
+A business website with one email user costs about ₹23,239 in year one and ₹10,127 in year two, before GST on third-party items. The example takes our Business plan with one Google Workspace user, at the published prices above. Year one includes hosting and a domain in our price; from year two you pay them at the provider's renewal rate.
 
 **A business website with one email user, first two years**
 
@@ -137,13 +150,45 @@ A store adds its platform fee (Shopify Basic is ₹17,988 a year at ₹1,499 a m
 
 ## How to compare website quotes
 
+Compare quotes only once they describe the same job. Check these five things:
+
 - Check that each quote names the same pages, features and number of revision rounds.
 - Ask whether hosting, the domain and email are included, for how long, and what they renew at.
 - Ask whether the price includes GST, and whether the provider is registered.
 - Ask who owns the domain, the accounts and the final files once you have paid.
 - Get the price, the deliverables and the payment schedule in writing before you pay an advance.
 
-If you want a figure for your own site, our [pricing page](https://ndcompany.in/pricing) has every starting price, and a short brief through our contact form gets you a written quote.
+Hiring a freelancer instead? Our [freelancer scam red flags checklist](https://ndcompany.in/resources/freelancer-scam-red-flags) lists the warning signs to check before you pay. If you want a figure for your own site, our [pricing page](https://ndcompany.in/pricing) has every starting price, and a short brief through our contact form gets you a written quote.
+
+## Our methodology
+
+Every third-party price here comes from the provider's own page or the government's own notice, linked where it is used. We first checked them on 25 October 2026 and read every page again with a script on 5 December 2026. Our own prices come from our service pages and are the rupee prices a visitor in India sees.
+
+### Limitations of this guide
+
+Hosting and domain prices change often, and many are sale prices. Some pages could not be read again on 5 December, so we removed their figures: BigRock, Bluehost India and GoDaddy India refused our requests, and Zoho's mail prices load only in a browser. NPCI's website could not be reached, so its October notice on the UPI charge's start date is no longer cited.
+
+## Questions people ask
+
+### How much does a website cost for a small business in India?
+
+With us, ₹9,999 for a landing page, ₹19,999 for a multi-page business site and from ₹29,999 for a store or web application. After the first year, add the domain renewal, hosting at its renewal price and email, roughly ₹10,000 a year for a typical business site.
+
+### What are the yearly costs of a website in India?
+
+A .in domain renews at ₹899 and a .com at ₹1,499 a year at Hostinger. Shared hosting renews at ₹289 to ₹649 a month on Hostinger's three main plans. Email is about ₹270 per user a month on Google Workspace Starter, and all of these are before GST.
+
+### Is GST charged on website development?
+
+Yes, if the provider is registered for GST: website design and development is taxed at 18%, 9% central and 9% state tax, under [Notification 11/2017](https://www.gstcouncil.gov.in/sites/default/files/2024-02/11-rate_notification-cgst-01.04.2019.pdf). A provider must register once its yearly turnover passes ₹20 lakh, or ₹10 lakh in special category states.
+
+### Is there a charge on UPI payments for an online store?
+
+The government [announced](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&reg=48&lang=1) a 0.4% charge on UPI payments to merchants above ₹2,000, capped at ₹300, with small merchants exempt. Gateways such as Razorpay also charge their own platform fee on UPI, so check your gateway's rate.
+
+### Can I make a website for free in India?
+
+The software can be free: WordPress, WooCommerce and Let's Encrypt certificates cost nothing. You still pay for a domain and hosting, and for your own time or a developer's to design, write and maintain the site.
 
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -190,7 +235,7 @@ Guide · 25 Nov 2026
 
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
-What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
 Read the guide
 
@@ -200,7 +245,7 @@ Guide · 20 Nov 2026
 
 ### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-A free Blogger store with an Order on WhatsApp button and a product code on every piece: the setup we built for a solo jewellery maker, step by step.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
@@ -272,7 +317,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-25T00:00:00+05:30",
-      "dateModified": "2026-11-24T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -300,7 +345,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "Website costs, Website planning, Working with an agency",
       "genre": "Guide",
-      "wordCount": 1722,
+      "wordCount": 2056,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

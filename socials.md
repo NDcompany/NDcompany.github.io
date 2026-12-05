@@ -31,9 +31,9 @@ Updated 5 December 2026
 
 ## Latest from the blog
 
+- [How much does a logo cost? What 319 US designers charge: 6 Dec 2026](https://ndcompany.in/blogs/logo-design-cost)
 - [How to find broken links on your website, free, with no page limit: 5 Dec 2026](https://ndcompany.in/blogs/find-broken-links)
 - [SEO for React and single-page apps: how our React site scores 100: 4 Dec 2026](https://ndcompany.in/blogs/react-seo-single-page-apps)
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do: 2 Dec 2026](https://ndcompany.in/blogs/shopify-ai-search)
 
 [All posts](https://ndcompany.in/blogs)
 

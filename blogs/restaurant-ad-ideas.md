@@ -221,7 +221,17 @@ Guide · 25 Nov 2026
 
 ### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
 
-ROAS is revenue divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+ROAS is the revenue an ad platform credits, divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+
+Read the guide
+
+Branding
+
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
 
 Read the guide
 
@@ -232,16 +242,6 @@ Guide · 5 Dec 2026
 ### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
 
 A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
-
-Read the guide
-
-SEO
-
-Guide · 4 Dec 2026
-
-### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-
-Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 

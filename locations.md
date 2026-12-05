@@ -11,7 +11,7 @@ Where we work
 
 # Countries we work with, remotely from Kolkata
 
-N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India, founded by [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha). We work with businesses across India and worldwide, remotely over calls and email. India, Bangladesh, the United States, the Netherlands and the UAE each have their own page below, with the time difference, how payment works and answers to common questions.
+N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India, founded by [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha). We work with businesses across India and worldwide, remotely over calls and email. India, Bangladesh, the United States, the UK, the Netherlands and the UAE each have their own page below, with the time difference, how payment works and answers to common questions.
 
 Updated 5 December 2026
 
@@ -79,6 +79,8 @@ We are based here and work with businesses anywhere in India, including the Seve
 - **Payment:** UPI, bank transfer or Razorpay
 
 Working with us in India
+
+Closer to our office, [West Bengal](https://ndcompany.in/locations/india/west-bengal), [Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata) and [SEO in Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata/seo) have pages of their own.
 
 ## How a remote project runs
 

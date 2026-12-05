@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/white-label-seo-explained"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-11T00:00:00+05:30"
-modified: "2026-11-11T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/white-label-seo-explained-16x9.png"
 ---
 
@@ -13,41 +13,47 @@ image: "https://ndcompany.in/assets/blog/white-label-seo-explained-16x9.png"
 
 # White label SEO explained: how agencies resell SEO safely
 
-We read 16 white label SEO provider websites. 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts. How the model works and what to put in writing.
+White label SEO is a service one company does and another sells under its own name. We read 16 provider websites: 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 11 November 2026
 
-13 min read
+Updated 5 December 2026
 
-![Illustration of two hands shaking over a signed agreement](https://ndcompany.in/assets/white-label-seo-explained-DKPeBDgT.svg)
+15 min read
 
-White label SEO is search engine optimisation done by one company and sold by another under its own name. The agency keeps the client, sets the price and sends the reports with its own logo. The provider does the work and stays out of sight. It is safe when four things are written down: who talks to the client, who owns the client's Google accounts, how links are built and what happens when the work ends. On 11 November 2026 we read the websites of 16 white label SEO providers. 15 offer reports under the agency's brand, 3 publish a monthly price, 5 mention an NDA, and none says who keeps the client's Search Console, Analytics or Business Profile once the arrangement ends.
+![Illustration of an SEO report with rising bars and a blank label tied to its corner, a person standing behind it and a padlock](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='560'%20y='120'%20width='520'%20height='660'%20rx='24'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='610'%20y='170'%20width='120'%20height='120'%20rx='16'%20fill='%23f2f2f2'%20stroke='%23d6d6e3'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3cpath%20d='M770%20200h250M770%20260h180'%20stroke='%23d6d6e3'%20stroke-width='20'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M630%20640V560M730%20640V500M830%20640V440M930%20640V380'%20stroke='%232a9d8f'%20stroke-width='56'%20fill='none'/%3e%3cpath%20d='M610%20660h420'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M620%20470l300-150M920%20320l-60%200M920%20320l-25%2055'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3cpath%20d='M640%20720h300'%20stroke='%23d6d6e3'%20stroke-width='18'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M1080%20200c80%2010%20120%2050%20130%20110'%20stroke='%23333446'%20stroke-width='6'%20fill='none'/%3e%3cpath%20d='M1160%20300h110v190l-55%2040-55-40z'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'%20stroke-linejoin='round'/%3e%3ccircle%20cx='1215'%20cy='340'%20r='14'%20fill='%23f4b400'%20stroke='%23333446'%20stroke-width='5'/%3e%3crect%20x='170'%20y='300'%20width='300'%20height='380'%20rx='24'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='320'%20cy='420'%20r='60'%20fill='%23d6d6e3'/%3e%3cpath%20d='M230%20600c20-70%20160-70%20180%200'%20fill='%23d6d6e3'/%3e%3cpath%20d='M480%20490h60M520%20470l25%2020-25%2020'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='1300'%20y='560'%20width='200'%20height='200'%20rx='20'%20fill='%23333446'/%3e%3crect%20x='1355'%20y='610'%20width='90'%20height='70'%20rx='10'%20fill='%23e76f51'/%3e%3cpath%20d='M1370%20610v-25a30%2030%200%200%201%2060%200v25'%20stroke='%23e76f51'%20stroke-width='12'%20fill='none'/%3e%3c/svg%3e)
+
+White label SEO is search engine optimisation done by one company and sold by another under its own name. The agency keeps the client, sets the price and sends the reports with its own logo; the provider does the work and stays out of sight. It is safe when four things are written down: who talks to the client, who owns the client's Google accounts, how links are built and what happens when the work ends.
+
+On 11 November 2026 we read the websites of 16 white label SEO providers. 15 offer reports under the agency's brand, 3 publish a monthly price, 5 mention an NDA, and none says who keeps the client's Search Console, Analytics or Business Profile once the arrangement ends.
 
 Key takeaways
 
 - White label SEO, private label SEO and SEO reselling describe the same basic model: one firm does the SEO, another sells it as its own. No official body defines the terms, so read what each provider's contract says.
 - 15 of the 16 provider sites we read offer unbranded or agency-branded reports or a dashboard. Only 5 mention signing an NDA.
-- 3 of 16 publish a monthly price: $99 to $349 a month per website, $355 to $2,219 a month at one provider's member rate, and 1,300 to 2,500 pounds a month per client.
-- 2 of 16 publish prices per link, from $175 to $450 at one and 80 to 2,500 pounds per placement at the other. Google's spam policies call buying links for ranking purposes link spam.
-- 0 of 16 say who keeps the client's Google accounts when the work ends. Google's own rules say the business should stay the owner of its Business Profile at all times.
+- 3 of the 16 we read publish a monthly price: $99 to $349 a month per website, $355 to $2,219 a month at one provider's member rate, and 1,300 to 2,500 pounds a month per client.
+- 2 of the 16 we read publish prices per link. [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call buying links for ranking purposes link spam.
+- None of the 16 we read says who keeps the client's Google accounts when the work ends. Google's rules say the business must keep ownership of its Business Profile at all times.
 
-This post is part of our guide to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india). It is written for agency owners in the US, UK and Europe who want to add SEO to what they sell without hiring an SEO team.
-
-## How we did the study
-
-We searched for white label SEO pricing and SEO reseller programs on 11 November 2026 and took the 20 providers whose own websites came up. Four of them refused automated reading of every page, so the study covers the 16 we could read. For each one we read only its own pages: the white label or reseller page, pricing, FAQ and terms. We recorded what each site says, with the page it came from. It records what providers say about themselves, not how good their work is, and we do not name them here.
+This post is part of our guide to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india). We wrote it for agency owners in the US, UK and Europe who want to add SEO to what they sell without hiring an SEO team.
 
 ## What is white label SEO?
 
-White label SEO is an arrangement in which an SEO provider does search optimisation work for an agency's clients, and the agency sells that work as its own. The client signs with the agency and pays the agency. The agency pays the provider a wholesale price agreed between them and charges its client whatever it chooses. Everything the client sees, from the audit and the monthly report to any email about the work, carries the agency's name or no name at all. The provider never sells to the client directly and usually never speaks to it. The name comes from white label goods: a product made by one company and packaged under another's brand. For an agency, the appeal is that it can offer SEO next to web design, ads or social media without hiring SEO specialists. The risk is that the agency answers to its client for work it did not do itself, so it needs to know exactly how that work is done.
+White label SEO is an arrangement in which an SEO provider does search work for an agency's clients, and the agency sells that work as its own. The client signs with the agency and pays the agency. The agency pays the provider a wholesale price and charges its client whatever it chooses.
 
-## Is private label SEO the same thing? What is an SEO reseller?
+Everything the client sees, from the audit and the monthly report to any email about the work, carries the agency's name or no name at all. The provider never sells to the client directly and usually never speaks to it. The name comes from white label goods: a product made by one company and packaged under another's brand.
 
-Mostly, yes. Private label SEO, SEO reselling and outsourced SEO fulfilment are all used for one firm doing the SEO and another selling it. Some providers draw lines between them, such as exclusivity or a fixed menu of packages, but there is no standard definition, so a label tells you less than the contract does.
+For an agency, the appeal is that it can offer SEO next to web design, ads or social media without hiring SEO specialists. The risk is that the agency answers to its client for work it did not do itself, so it needs to know exactly how that work is done.
 
-A white label SEO program, or reseller program, is a provider's standing offer to agencies: a wholesale price list, a branded reporting dashboard, sometimes sales material, and an account manager. One provider in our sample sells a membership that sets the wholesale rate an agency pays. Another sells a platform at $99 to $999 a month, on a one-year contract for its paid plans, with SEO as one of the services on it. Ask which of these you are buying: a person doing work on your client's site, software that produces reports, or both.
+## White label vs private label SEO: is there a difference?
+
+Mostly, no. Private label SEO, SEO reselling and outsourced SEO fulfilment all mean one firm doing the SEO and another selling it. Some providers draw lines between them, such as exclusivity or a fixed menu of packages, but there is no standard definition, so a label tells you less than the contract does.
+
+A white label SEO program, or reseller program, is a provider's standing offer to agencies: a wholesale price list, a branded reporting dashboard, sometimes sales material, and an account manager. One provider in our sample sells a membership that sets the wholesale rate an agency pays. Another sells a platform at $99 to $999 a month, with a one-year contract on its two upper plans when we checked again on 5 December 2026, and SEO as one of the services on it.
+
+Ask which of these you are buying: a person doing work on your client's site, software that produces reports, or both.
 
 ## How does white label SEO work day to day?
 
@@ -65,11 +71,13 @@ The work itself is ordinary SEO. What changes is who does what, and whose name i
 | Monthly report | Sends it to the client | Writes it, unbranded or with the agency's logo |
 | Client calls and complaints | Handles them | Joins only if the agency asks |
 
-Access is where most of the practical detail sits. In Google Search Console, [Google's help page on users and permissions](https://support.google.com/webmasters/answer/7687615) says owners can add and remove users and use every tool, a full user can view all data and take some actions, and a restricted user has simple view rights on most data. Only an owner can add users. So the client stays the owner, the agency gets the access it needs, and the provider is added as a full or restricted user, under an email address the agency chooses if the provider should not appear by name.
+Access is where most of the practical detail sits. Owners in Search Console can add and remove users and use every tool, a full user can view all data and take some actions, and a restricted user has simple view rights on most data, according to [Google's help page on users and permissions](https://support.google.com/webmasters/answer/7687615).
+
+So the client stays the owner, the agency gets the access it needs, and the provider is added as a full or restricted user, under an email address the agency chooses if the provider should not appear by name. Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) shows what that access is used for.
 
 ## Who talks to the client?
 
-In most arrangements, only the agency. In our sample, 7 of the 16 providers say they never contact the agency's clients or that the client never learns they exist. 4 offer to speak to the client as part of the agency's team, on calls or through a support line, if the agency wants that. One of them says that if an agency's client approaches it directly, it declines the work and tells the agency. The rest do not say.
+In most arrangements, only the agency talks to the client. In our sample, 7 of the 16 providers say they never contact the agency's clients or that the client never learns they exist. 4 offer to speak to the client as part of the agency's team, on calls or through a support line, if the agency wants that. One of them says that if an agency's client approaches it directly, it declines the work and tells the agency. The rest do not say.
 
 Either model can work if it is agreed in advance. Before the first client, settle three things in writing: whether the provider may ever speak to your client, under what name it introduces itself, and what it does if your client finds it and asks it to work directly. That last point is what a non-solicitation clause covers, in the next section.
 
@@ -79,26 +87,26 @@ What 16 white label SEO provider websites publish, number of providers
 
 | Category | Value |
 | --- | --- |
-| Unbranded or agency-branded reports | 15 |
-| Month to month, or no long-term contract | 11 |
-| Say they never contact your client | 7 |
-| Say rankings cannot be guaranteed | 6 |
-| Mention signing an NDA | 5 |
-| Offer to speak to your client as your team | 4 |
-| Publish a monthly white label price | 3 |
-| State a notice period | 3 |
-| Publish prices per link | 2 |
-| Say who keeps the client's Google accounts | 0 |
+| Branded reports | 15 |
+| Month to month | 11 |
+| Never contact client | 7 |
+| No ranking guarantee | 6 |
+| Mention an NDA | 5 |
+| Speak as your team | 4 |
+| Monthly price published | 3 |
+| Notice period stated | 3 |
+| Per-link prices | 2 |
+| Account ownership after exit | 0 |
 
-*16 providers that came up in searches for white label SEO pricing and SEO reseller programs, each described by its own website. A provider can appear in several rows. Four more refused automated reading and are left out. Source: N&D Co. survey of 16 white label SEO provider websites, 11 November 2026.*
+*16 providers that came up in searches for white label SEO pricing and SEO reseller programs, each described by its own website. Branded reports means unbranded or agency-branded reports or a dashboard. A provider can appear in several rows. Four more refused automated reading and are left out. Source: N&D Co. survey of 16 white label SEO provider websites, 11 November 2026.*
 
 ## NDAs, non-solicitation and ownership: what goes in the contract?
 
-Three clauses carry most of the protection in a white label deal. We explain what each one is for. This is general information, not legal advice, and a lawyer in your own country should read the contract before you sign.
+Three clauses carry most of the protection in a white label deal: the NDA, the non-solicitation clause and ownership. This is general information, not legal advice, and a lawyer in your own country should read the contract before you sign. Our post on [NDAs and IP ownership when outsourcing](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership) covers the clauses in more depth.
 
 ### The NDA
 
-A non-disclosure agreement stops the provider from sharing your client's name, data or results, and from showing the work in its portfolio. Only 5 of the 16 providers mention one on their sites. Others may still sign, so ask, and have it signed before you send the client's name or give anyone access to an account.
+A non-disclosure agreement stops the provider from sharing your client's name, data or results, and from showing the work in its portfolio. Only 5 of the 16 providers we read mention one on their sites. Others may still sign, so ask, and have it signed before you send the client's name or give anyone access to an account.
 
 ### The non-solicitation clause
 
@@ -106,29 +114,47 @@ This is the provider's promise not to approach your clients, or take work from t
 
 ### Ownership of accounts and work
 
-None of the 16 sites says who keeps the client's Search Console, Analytics or Business Profile when the arrangement ends. Four say deliverables become yours on payment, which covers reports and content, not accounts. Keep every account registered to the client, never to the provider. For local SEO there is a Google rule as well: [Google's Business Profile third-party policies](https://support.google.com/business/answer/7353941) tell anyone managing a profile for a business to make the business owner the owner of the profile and themselves the manager, and say the business must keep ownership or co-ownership at all times. The same policy requires the business owner's express consent before a third party claims or manages a profile, and bans guaranteeing top placement on Google.
+None of the 16 sites we read says who keeps the client's Search Console, Analytics or Business Profile when the arrangement ends. Four say deliverables become yours on payment, which covers reports and content, not accounts. Keep every account registered to the client, never to the provider.
+
+For local SEO there is a Google rule as well. [Google's Business Profile third-party policies](https://support.google.com/business/answer/7353941) tell anyone creating a profile for a client to make the business owner the owner of the profile, and to ask to be invited as a manager on an existing one:
+
+> "Also, all end customers must retain ownership or co-ownership of their Business Profile at all times."
+>
+> Google Business Profile Help, [Business Profile third-party policies](https://support.google.com/business/answer/7353941)
+
+The same policy requires the business owner's express consent before a third party claims or manages a profile, and bans guaranteeing top placement on Google. Our [Business Profile checklist](https://ndcompany.in/resources/google-business-profile-checklist) lists what to set up on the client's side.
 
 ## What are the risks of white label SEO?
 
-The main risk is that your agency's name goes on work you cannot see being done. Google is clear about where that leaves you. Its page ["Do you need an SEO?"](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says: "Ultimately, you are responsible for the actions of any companies you hire." In a white label chain, your client hired you, so your client holds you responsible for what the provider does.
+The main risk is that your agency's name goes on work you cannot see being done. Google is clear about where that leaves you:
+
+> "...you are responsible for the actions of any companies you hire, so it's best to be sure you know exactly how they intend to 'help' you."
+>
+> Google Search Central, [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+
+In a white label chain, your client hired you, so your client holds you responsible for what the provider does.
 
 ### Link spam
 
-[Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) define link spam as creating links to or from a site primarily to manipulate search rankings. The examples include buying or selling links for ranking purposes, exchanging goods or services for links, links with optimised anchor text in guest posts and press releases on other sites, and using automated programs or services to create links. The same page says sites that break the policies may rank lower or not appear at all. Paid links are allowed when they are marked: Google's page on [qualifying outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) asks for paid placements to carry `rel="sponsored"`, with `rel="nofollow"` still accepted.
+Link spam is creating links to or from a site primarily to manipulate search rankings, according to [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies). The examples include buying or selling links for ranking purposes, exchanging goods or services for links, links with optimised anchor text in guest posts or press releases distributed on other sites, and using automated programs or services to create links. The same page says sites that break the policies may rank lower or not appear at all.
 
-Two of our 16 providers publish prices per link, from $175 to $450 at one and from 80 to 2,500 pounds per placement at the other. One more bundles 25 to 100 backlinks a month into its general SEO packages. None of this is proof of anything wrong, because outreach and digital PR can earn real links. But a price per link or a monthly link count bought to raise rankings is what Google describes, and the client's site carries the result. Ask where links will come from and ask to see five built last month.
+Paid links are allowed when they are marked: Google's page on [qualifying outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) asks for paid placements to carry `rel="sponsored"`.
+
+Two of the 16 providers we read publish prices per link, from $175 to $450 at one and from 80 to 2,500 pounds per placement at the other. One more bundles 25 to 100 backlinks a month into its general SEO packages. None of this proves anything wrong, because outreach and digital PR can earn real links. But a price per link bought to raise rankings is what Google describes, and the client's site carries the result. Ask where links will come from and ask to see five built last month.
 
 ### Ranking guarantees
 
-None of the 16 promises a ranking, and 6 say rankings cannot be guaranteed or disclaim any warranty of results. Google's hiring page says no one can guarantee a number one ranking on Google. One provider's general SEO packages, not its reseller offer, still charge a fee per keyword that reaches page one. If a provider promises you positions, do not pass that promise on to a client.
+None of the 16 we read promises a ranking, and 6 say rankings cannot be guaranteed or disclaim any warranty of results. Google's hiring page says no one can guarantee a top ranking on Google. One provider's general SEO packages, not its reseller offer, still charge a fee per keyword that reaches page one. If a provider promises you positions, do not pass that promise on to a client.
 
 ### Charging for Google's free products
 
-If your fee includes managing a client's Business Profile, Google's third-party policy requires you to tell the client that Business Profile is a service provided at no extra cost, to disclose your management fee in writing before you start, and to show it on invoices. It also requires agencies that mainly serve small and medium businesses to link Google's disclosure notice from a clearly discoverable place on their website. A white label provider cannot do this for you, because the client relationship is yours.
+If your fee includes managing a client's Business Profile, Google's third-party policy requires you to tell the client that Business Profile is a service provided at no extra cost, to tell new clients about your fee in writing before you start, and to show it on invoices. It also asks third parties that mainly serve small and medium businesses to link Google's disclosure notice from a clearly discoverable place on their website.
+
+A white label provider cannot do this for you, because the client relationship is yours. Our [Google Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide) covers the rest of the profile rules.
 
 ## What does a monthly white label SEO deliverable list look like?
 
-A useful list names the work and the evidence for it, so you can check one against the other before forwarding the report. Here is the list behind our own [white label SEO service](https://ndcompany.in/white-label/seo), as an example of what to expect from any provider.
+A useful deliverable list names the work and the evidence for it, so you can check one against the other before forwarding the report. Here is the list behind our own [white label SEO service](https://ndcompany.in/white-label/seo), as an example of what to expect from any provider.
 
 - In the first month, an audit: a crawl of the client's site for indexing problems, broken links, redirect chains, slow templates and missing metadata, delivered as a fix list ranked by priority.
 - Keyword research: the phrases the client's customers search for, grouped by intent and mapped to existing or new pages.
@@ -142,7 +168,7 @@ The log matters most. A report that shows rankings without saying what changed o
 
 ## How much does white label SEO cost?
 
-Where a provider publishes a price, white label SEO costs $99 to $349 a month per website at one, $355 to $2,219 a month at another's member rate, and 1,300 to 2,500 pounds a month per client at a third. Those are the only three of the 16 we read that publish a monthly price. The other 13 price by quote, by volume or by project, and the three that do publish price in very different ways.
+Where a provider in our sample publishes a price, white label SEO costs $99 to $349 a month per website at one, $355 to $2,219 a month at another's member rate, and 1,300 to 2,500 pounds a month per client at a third. Those are the only three of the 16 we read that publish a monthly price. The other 13 price by quote, by volume or by project.
 
 **White label SEO prices published on 3 of 16 provider websites, 11 November 2026**
 
@@ -158,7 +184,7 @@ The price you pay a provider and the price your client pays you are separate dec
 
 ## What should you check before choosing a white label SEO provider?
 
-Start with the questions Google suggests on its hiring page, such as asking for examples of previous work, whether the SEO follows Google Search Essentials, what results it expects and in what timeframe, and whether it will share every change it makes to the site. Then add the white label ones.
+Check the provider against Google's own hiring questions first, then the white label ones. Google's hiring page suggests asking for examples of previous work, whether the SEO follows Google Search Essentials, what results it expects and in what timeframe, and whether it will share every change it makes to the site. Then add these:
 
 1. Will you sign our NDA before we share a client's name?
 2. Will you ever contact our client, and under what name do you appear in their accounts and on calls?
@@ -173,11 +199,45 @@ Start with the questions Google suggests on its hiring page, such as asking for 
 
 We ran similar checks on Indian SEO agencies that sell to clients directly in [how to choose an SEO agency in India](https://ndcompany.in/blogs/choose-seo-agency-india), and the same warning signs apply here.
 
+## Our methodology
+
+We searched for white label SEO pricing and SEO reseller programs on 11 November 2026 and took the 20 providers whose own websites came up. Four of them refused automated reading of every page, so the study covers the 16 we could read. For each one we read only its own pages: the white label or reseller page, pricing, FAQ and terms, and we recorded what each site says with the page it came from.
+
+On 5 December 2026 we fetched the three published monthly prices, the per-link price list and the platform price list again. Two of the three monthly prices and the per-link prices were unchanged, and the third loads only in a browser, so it stays as recorded on 11 November. The platform's lowest plan no longer has a one-year contract, and the post now says so. We also re-read every Google page the post quotes.
+
+### Limitations of this data
+
+The study records what 16 providers say about themselves, not how good their work is, and we do not name them. It is a sample of providers that came up in our searches on one day, not every provider. A provider that does not mention an NDA or notice period on its site may still offer one.
+
 ## How our white label SEO works
 
-We are a brand and growth agency in Kolkata, India, and every service on our site is also available [white label for agencies](https://ndcompany.in/white-label). Our terms of service set out the white label rules. Our agreement is with the agency, which pays our invoices whether or not its client has paid it. We sign the agency's NDA once we have read it, or offer our own mutual one. Nothing we deliver carries our name, and we do not show the work in our portfolio unless the agency agrees in writing. We deal only with the agency, and never contact its client unless the agency asks us to join as part of its team. While we work with an agency, and for 12 months after our last project for it, we do not approach or knowingly take work from a client it introduced to us. On full payment, the final deliverables named in the quote are assigned to the agency, which may pass them to its client.
+We are a brand and growth agency in Kolkata, India, and every service on our site is also available [white label for agencies](https://ndcompany.in/white-label). Our terms of service set out the white label rules. Our agreement is with the agency, which pays our invoices whether or not its client has paid it. We sign the agency's NDA once we have read it, or offer our own mutual one.
 
-The SEO work is the same as our own [SEO services](https://ndcompany.in/services/seo-services), with the agency's name in place of ours. Agency prices start at $199 a month for monthly SEO and $149 for a single audit, and the written quote confirms the price before work starts. We do not promise rankings, and our [white label SEO page](https://ndcompany.in/white-label/seo) lists what each package includes.
+Nothing we deliver carries our name, and we do not show the work in our portfolio unless the agency agrees in writing. We deal only with the agency, and never contact its client unless the agency asks us to join as part of its team. During our work with an agency, and for 12 months after our last project for it, we do not approach or knowingly take work from a client it introduced to us. On full payment, the final deliverables named in the quote are assigned to the agency, which may pass them to its client.
+
+The SEO work is the same as our own [SEO services](https://ndcompany.in/services/seo-services), with the agency's name in place of ours. Agency prices start at $199 a month for monthly SEO and $149 for a single audit, and the written quote confirms the price before work starts. We do not promise rankings, and our [white label SEO page](https://ndcompany.in/white-label/seo) lists what each package includes. Our [USA](https://ndcompany.in/locations/usa) and [UK](https://ndcompany.in/locations/uk) pages cover working with us from those countries.
+
+## Questions people ask
+
+### Is white label SEO legitimate?
+
+Yes. Reselling work under your own name is a normal arrangement. The risk is in how the work is done: you are responsible for the provider's methods, so check how it builds links and keep every Google account in the client's name.
+
+### Will my client know I use a white label provider?
+
+Not unless you tell them or the provider makes itself known. 7 of the 16 providers we read say they never contact the agency's clients. Put that promise, and the name the provider uses in your client's accounts, in writing.
+
+### How much should an agency charge for white label SEO?
+
+That is your decision, separate from what you pay the provider. Price what a month delivers to your client, including your own time on reporting and calls, and compare providers by deliverables, not by the wholesale price alone.
+
+### Who should own the client's Google accounts?
+
+The client. Keep Search Console, Analytics and the Business Profile registered to the client and add the agency and provider as users. The business must keep ownership or co-ownership of its profile at all times, according to [Google's third-party policies](https://support.google.com/business/answer/7353941).
+
+### Do white label SEO providers require long contracts?
+
+Most of the providers we read do not: 11 of the 16 work month to month or say there is no long-term contract. Ask for the notice period in writing, because only 3 of the 16 state one on their sites.
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [SEO audits](https://ndcompany.in/tags/seo-audits)
@@ -233,7 +293,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -293,7 +353,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-11T00:00:00+05:30",
-      "dateModified": "2026-11-11T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -321,7 +381,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Working with an agency, SEO audits",
       "genre": "Guide",
-      "wordCount": 2816,
+      "wordCount": 3263,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

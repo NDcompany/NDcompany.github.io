@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/hire-wordpress-developer-india"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-07T00:00:00+05:30"
-modified: "2026-12-04T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/hire-wordpress-developer-india-16x9.png"
 ---
 
@@ -19,7 +19,7 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO
 
 Published 7 November 2026
 
-Updated 4 December 2026
+Updated 5 December 2026
 
 13 min read
 
@@ -43,9 +43,15 @@ According to [Semrush's Agency Partners list for web development in India](https
 
 For each agency we read its own site only: web development and WordPress pages, pricing, "hire a developer" pages, maintenance plans, about pages, FAQs and terms. We copied each claim word for word with the page it came from. We re-read the two sources quoted below, WordPress.org's licence page and its developer handbook on backups, on 4 December 2026 and checked each quoted line against its page.
 
+### Ethics
+
+The study's rules were simple. We read only pages each agency publishes, at most about eight per agency. We filled in no forms, logged in nowhere, started no chats and downloaded no files. We kept no personal data, and agency names stay in our research notes.
+
 ### Limitations of this study
 
 The study records what agencies say about themselves. It does not measure how good their work is, and an agency that says nothing about code ownership may still hand over the site without trouble. It covers one directory page, not every agency in India. We do not name any agency, and the rows at the end of this post are numbered, not named.
+
+With 30 agencies, every share here is rough. As 95% confidence intervals, worked out with the Wilson score method from the counts in our data: 22 of 30 offer WordPress (73%, 56% to 86%), 8 say the client owns the code after payment (27%, 14% to 44%), 20 say nothing about ownership (67%, 49% to 81%), 10 mention an NDA (33%, 19% to 51%) and 4 publish an hourly rate (13%, 5% to 30%). Read them as a picture of one directory page.
 
 ## What do Indian WordPress agencies publish about themselves?
 
@@ -237,7 +243,7 @@ Guide · 25 Nov 2026
 
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
-What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
 Read the guide
 
@@ -247,7 +253,7 @@ Guide · 20 Nov 2026
 
 ### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-A free Blogger store with an Order on WhatsApp button and a product code on every piece: the setup we built for a solo jewellery maker, step by step.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
@@ -319,7 +325,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-07T00:00:00+05:30",
-      "dateModified": "2026-12-04T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -347,7 +353,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "Working with an agency, Website costs, Website planning",
       "genre": "Guide",
-      "wordCount": 2815,
+      "wordCount": 2945,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

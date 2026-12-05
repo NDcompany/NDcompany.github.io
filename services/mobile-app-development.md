@@ -1,5 +1,5 @@
 ---
-title: "Mobile App Development Company in India | N&D Co."
+title: "Mobile App Developers in India for US, UK, UAE | N&D Co."
 description: "Android and iOS apps built in India for businesses in the US, UK, Europe and the UAE: one codebase, store submission included, a written quote first."
 url: "https://ndcompany.in/services/mobile-app-development"
 type: "Service"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/mobile-app-development.png"
 
 Android and iOS apps for clients worldwide
 
-# Mobile app development company in India
+# Mobile app development from India for businesses in the US, UK and UAE
 
-We build Android and iOS apps for businesses in the US, the UK, Europe, the UAE and India, working remotely from India. One codebase serves both stores, we submit the app to Google Play and the App Store in your own accounts, and you see working builds on your phone as we go. Scope, timeline and price are set in writing before work starts.
+We build Android and iOS apps from India for businesses in the US, UK, Europe and the UAE, with one codebase for both stores and the app submitted to Google Play and the App Store in your own accounts. You see working builds on your phone as we go. Scope, timeline and price are set in writing before work starts.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Mobile App Development?
 
-Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development company in India, based in Barrackpore, Kolkata, and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is [CHERNOBYL](https://ndcompany.in/open-source/chernobyl), our founder's open-source Android app for approving AI coding agents, built with React Native and Expo. Expo documents how [EAS Submit](https://docs.expo.dev/submit/introduction/) uploads a finished build to Google Play and App Store Connect. The stores set the rules for what they accept: see Apple's [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) and Google's [target API level requirements](https://developer.android.com/google/play/requirements/target-sdk). Our guide to [what Google Play and the App Store require from a business app](https://ndcompany.in/blogs/play-store-app-store-requirements) sets out the same checks.
+Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development team in India and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is [CHERNOBYL](https://ndcompany.in/open-source/chernobyl), our founder's open-source Android app for approving AI coding agents, built with React Native and Expo. Expo documents how [EAS Submit](https://docs.expo.dev/submit/introduction/) uploads a finished build to Google Play and App Store Connect. The stores set the rules for what they accept: see Apple's [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) and Google's [target API level requirements](https://developer.android.com/google/play/requirements/target-sdk). Our guide to [what Google Play and the App Store require from a business app](https://ndcompany.in/blogs/play-store-app-store-requirements) sets out the same checks.
 
 ## What changes for your business
 
@@ -315,7 +315,7 @@ Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
-Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the costs after launch: store fees, backend, SMS, maps, commissions and yearly updates.
+App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 Read the guide
 
@@ -325,7 +325,7 @@ Guide · 11 Nov 2026
 
 ### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-Paying an agency does not make the code yours. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 
@@ -356,7 +356,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/mobile-app-development#service",
       "name": "Mobile App Development",
       "serviceType": "Mobile App Development",
-      "description": "Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development company in India, based in Barrackpore, Kolkata, and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is CHERNOBYL, our founder's open-source Android app for approving AI coding agents, built with React Native and Expo. Expo documents how EAS Submit uploads a finished build to Google Play and App Store Connect. The stores set the rules for what they accept: see Apple's App Review Guidelines and Google's target API level requirements. Our guide to what Google Play and the App Store require from a business app sets out the same checks.",
+      "description": "Mobile App Development at N&D Co. is the design and build of Android and iOS apps for businesses: restaurant ordering apps, e-commerce apps, booking apps and custom apps with separate roles for customers, staff and delivery. We build with React Native and Expo by default, so one codebase serves both Google Play and the App Store, and we build native Kotlin or Swift apps on request at extra cost. Every tier includes store submission, and your developer accounts are in your name. N&D Co. is an app development team in India and works remotely with clients worldwide. It is a new service for us: we have no client app to show yet, and the app we can show is CHERNOBYL, our founder's open-source Android app for approving AI coding agents, built with React Native and Expo. Expo documents how EAS Submit uploads a finished build to Google Play and App Store Connect. The stores set the rules for what they accept: see Apple's App Review Guidelines and Google's target API level requirements. Our guide to what Google Play and the App Store require from a business app sets out the same checks.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -397,7 +397,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/mobile-app-development#webpage",
       "url": "https://ndcompany.in/services/mobile-app-development",
-      "name": "Mobile App Development Company in India | N&D Co.",
+      "name": "Mobile App Developers in India for US, UK, UAE | N&D Co.",
       "description": "Android and iOS apps built in India for businesses in the US, UK, Europe and the UAE: one codebase, store submission included, a written quote first.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"

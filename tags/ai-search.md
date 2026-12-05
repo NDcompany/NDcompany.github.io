@@ -3,7 +3,7 @@ title: "AI search: posts and guides | N&D Co."
 description: "How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change."
 url: "https://ndcompany.in/tags/ai-search"
 type: "CollectionPage"
-modified: "2026-12-04"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/tag-ai-search.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
 
-Updated 4 December 2026
+Updated 5 December 2026
 
 ## AI search in short: what sites block and what reaches the answers
 
@@ -41,7 +41,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -51,7 +51,7 @@ Insight · 14 Nov 2026
 
 ### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
 
-Only 3 in 100 small business websites that let Google in block an AI crawler, and two thirds of those blocks come from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
+Blocking AI crawlers is rare among small businesses: only 3 in 100 websites that let Google in block one, and two thirds of those blocks are the managed robots.txt from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
 
 Read the post
 
@@ -61,22 +61,22 @@ Guide · 30 Oct 2026
 
 ### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
 
-Optimizing for AI answers is still SEO. What each company states about its crawlers, and how a small business should set up robots.txt, content and measurement.
+LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
 
 Read the guide
 
 ## Recently updated
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  4 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
-- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+  5 Dec 2026
 
 ## Trending tags
 
@@ -197,7 +197,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",

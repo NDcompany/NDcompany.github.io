@@ -3,7 +3,7 @@ title: "Website planning: posts and guides | N&D Co."
 description: "Decisions to settle before anyone designs or builds your site: its one job, its pages, the content you supply, the platform and a written brief."
 url: "https://ndcompany.in/tags/website-planning"
 type: "CollectionPage"
-modified: "2026-12-04"
+modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/tag-website-planning.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Decisions to settle before anyone designs or builds your site: its one job, its pages, the content you supply, the platform and a written brief.
 
-Updated 4 December 2026
+Updated 5 December 2026
 
 ## Planning for phones, platforms and languages
 
@@ -31,7 +31,7 @@ Insight · 11 Nov 2026
 
 ### [How accessible are US small business websites? A study of 385 sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
 
-87% of 385 US small business homepages we tested had a serious or critical accessibility failure. The most common errors by industry, what each means, how to fix it and what the ADA says.
+Website accessibility is a problem on most US small business sites: 87% of 385 homepages we tested had a serious or critical failure, and dentists did worst at 96%. The common errors, how to fix each and what the ADA says.
 
 Read the post
 
@@ -41,7 +41,7 @@ Guide · 11 Nov 2026
 
 ### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-Paying an agency does not make the code yours. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 
@@ -51,7 +51,7 @@ Guide · 7 Nov 2026
 
 ### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-What do Shopify partners in India charge? We read 160 profiles in Shopify's Partner Directory and compared starting prices, tiers, reviews and experience for India-based and US-based partners.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 
@@ -71,7 +71,7 @@ Insight · 5 Nov 2026
 
 ### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
 
-20 of 37 Dubai agencies say they build Arabic websites; only 7 have an Arabic version of their own. What they charge, what Arabic adds to the price, and what a bilingual site needs.
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
 Read the post
 
@@ -81,7 +81,7 @@ Guide · 27 Oct 2026
 
 ### [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
 
-US agencies that publish prices start a monthly SEO plan at a median of $975; Indian agencies pricing in dollars start at $213. What that means, who owns the code, how to pay and how to start small.
+Outsourcing web development to India is a way to pay a fraction of US prices: US agencies that publish prices start monthly SEO at a median of $975, Indian agencies pricing in dollars at $213. Who owns the code, how to pay and how to start small.
 
 Read the guide
 
@@ -91,7 +91,7 @@ Guide · 25 Oct 2026
 
 ### [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
 
-The build price, then the running costs most quotes leave out: domain and hosting renewals, Shopify and gateway fees, the new UPI charge above ₹2,000, email and GST, with a two-year example.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
 Read the guide
 
@@ -101,7 +101,7 @@ Guide · 25 Oct 2026
 
 ### [What does a small business website cost in 2026?](https://ndcompany.in/blogs/small-business-website-cost)
 
-The build price, then the running costs: .com renewals, hosting after the introductory term, Shopify and card fees, business email and the ADA, with a two-year example in US dollars.
+A small business website is a one-off build plus yearly running costs. The build price, then .com renewals, hosting after the introductory term, store and card fees, email and the ADA, with a two-year example.
 
 Read the guide
 
@@ -111,22 +111,22 @@ Guide · 23 Oct 2026
 
 ### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
 
-Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
+A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 Read the guide
 
 ## Recently updated
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  4 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
-- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+  5 Dec 2026
 
 ## Trending tags
 
@@ -277,7 +277,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-05"
     },
     {
       "@type": "Blog",

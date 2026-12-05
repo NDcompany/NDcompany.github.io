@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/food-restaurant-logo-ideas"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-07T00:00:00+05:30"
-modified: "2026-12-04T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/food-restaurant-logo-ideas-16x9.png"
 ---
 
@@ -19,7 +19,7 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO
 
 Published 7 November 2026
 
-Updated 4 December 2026
+Updated 5 December 2026
 
 12 min read
 
@@ -39,9 +39,15 @@ Key takeaways
 
 According to Wikipedia's [list of the largest fast food restaurant chains](https://en.wikipedia.org/wiki/List_of_the_largest_fast_food_restaurant_chains), chains are ranked by number of locations. We went down that list in order, keeping the first 50 chains that have a logo on Wikidata. We downloaded each logo file from Wikimedia Commons on 7 November 2026. The colours were measured by software from the files. Everything else, meaning whether there is a symbol, a mascot, what the lettering style is and whether the name is spelled out, we judged by eye and recorded in a spreadsheet. The two sources quoted below, the W3C's WCAG 2.2 and WIPO's trademark page, were read again on 4 December 2026 and each quoted line was checked against its page.
 
+### Ethics
+
+We used only public sources: Wikipedia's list, Wikidata and the logo files on Wikimedia Commons, read through their public interfaces. We deleted our copies of the logo files after measuring them.
+
 ### Limitations of this study
 
 The limits matter. The Commons file is not always the chain's current logo: Taco Bell's file is an older sign, and Starbucks's is the wordmark without the siren. Chains that have no logo on Wikidata are missing, and Popeyes and Chipotle are two of them. Colour measuring gives the dominant colours, so a small accent can be missed. The sample is 50 large chains, most of them American, not the restaurants around the corner from you. We name the chains because they are public brands, and we show none of their logos.
+
+Fifty chains is a small sample, so read each share as an estimate for large chains like these. As 95% confidence intervals, worked out with the Wilson score method from the counts in our data: red in 31 of 50 logos (62%, 48% to 74%), red, orange or yellow in 38 (76%, 63% to 86%), lettering only in 34 (68%, 54% to 79%) and the name spelled out in 47 (94%, 84% to 98%). A gap of a few logos between two groups is within that margin.
 
 ## What colours do restaurant chain logos use?
 
@@ -262,6 +268,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Branding
 
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
+
+Branding
+
 Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
@@ -276,17 +292,7 @@ Guide · 23 Oct 2026
 
 ### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
 
-What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
-
-Read the guide
-
-Branding
-
-Guide · 23 Oct 2026
-
-### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
-
-Logo sizes for each platform, colour pairs that pass WCAG, font licences, Arabic and English type, voice rules, public examples from GOV.UK and the NHS, and a handover list.
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -358,7 +364,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-07T00:00:00+05:30",
-      "dateModified": "2026-12-04T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -386,7 +392,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Branding",
       "keywords": "Logos, Brand guidelines",
       "genre": "Insight",
-      "wordCount": 2555,
+      "wordCount": 2674,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

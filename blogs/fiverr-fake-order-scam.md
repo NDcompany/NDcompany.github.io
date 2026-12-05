@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/fiverr-fake-order-scam"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-11T00:00:00+05:30"
-modified: "2026-11-11T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/fiverr-fake-order-scam-16x9.png"
 ---
 
@@ -13,15 +13,17 @@ image: "https://ndcompany.in/assets/blog/fiverr-fake-order-scam-16x9.png"
 
 # The Fiverr fake order scam: a case study of the files, pages and card form
 
-The morning our new gig went live, seven brand-new buyers messaged us within an hour, most claiming an order and sending a "project file". We opened every file and page safely. Here is the code, the pages and where they lead.
+The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 11 November 2026
 
-22 min read
+Updated 5 December 2026
 
-![Illustration of a chat window with an attached code file caught on a fishing hook, and an arrow to a bank card beside a crossed-out shield](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20960%20600'%3e%3crect%20width='960'%20height='600'%20rx='40'%20fill='%23f2f2f2'/%3e%3crect%20x='70'%20y='90'%20width='470'%20height='420'%20rx='26'%20fill='%23fff'/%3e%3crect%20x='70'%20y='90'%20width='470'%20height='62'%20rx='26'%20fill='%23333446'/%3e%3crect%20x='70'%20y='122'%20width='470'%20height='30'%20fill='%23333446'/%3e%3ccircle%20cx='112'%20cy='121'%20r='16'%20fill='%23fff'/%3e%3crect%20x='140'%20y='112'%20width='120'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3ccircle%20cx='108'%20cy='196'%20r='18'%20fill='%23ccc'/%3e%3crect%20x='138'%20y='178'%20width='250'%20height='36'%20rx='18'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='108'%20cy='252'%20r='18'%20fill='%23ccc'/%3e%3crect%20x='138'%20y='234'%20width='320'%20height='36'%20rx='18'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='108'%20cy='308'%20r='18'%20fill='%23ccc'/%3e%3cpath%20d='M138%20300Q138%20290%20148%20290H262L292%20320V438Q292%20448%20282%20448H148Q138%20448%20138%20438Z'%20fill='%23e6e6e6'/%3e%3cpath%20d='M262%20290V310Q262%20320%20272%20320H292Z'%20fill='%23ccc'/%3e%3cpath%20d='M182%20352L160%20370L182%20388'%20fill='none'%20stroke='%233f3d56'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M248%20352L270%20370L248%20388'%20fill='none'%20stroke='%233f3d56'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M206%20398L224%20342'%20fill='none'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'/%3e%3crect%20x='138'%20y='466'%20width='300'%20height='24'%20rx='12'%20fill='%23f2f2f2'/%3e%3crect%20x='211'%20y='30'%20width='8'%20height='250'%20rx='4'%20fill='%233f3d56'/%3e%3ccircle%20cx='215'%20cy='30'%20r='12'%20fill='%233f3d56'/%3e%3cpath%20d='M207%20276H223V318A44%2044%200%200%201%20135%20318V300H151V318A28%2028%200%200%200%20207%20318Z'%20fill='%23333446'/%3e%3cpath%20d='M135%20306L119%20334L153%20314Z'%20fill='%23333446'/%3e%3cpath%20d='M560%20300H640'%20fill='none'%20stroke='%23ccc'%20stroke-width='10'%20stroke-linecap='round'%20stroke-dasharray='2%2022'/%3e%3cpath%20d='M630%20284L650%20300L630%20316'%20fill='none'%20stroke='%23ccc'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3crect%20x='668'%20y='196'%20width='232'%20height='148'%20rx='18'%20fill='%23333446'/%3e%3crect%20x='668'%20y='226'%20width='232'%20height='28'%20fill='%233f3d56'/%3e%3crect%20x='692'%20y='276'%20width='44'%20height='32'%20rx='6'%20fill='%23d6d6e3'/%3e%3crect%20x='752'%20y='282'%20width='120'%20height='14'%20rx='7'%20fill='%23ccc'/%3e%3crect%20x='692'%20y='318'%20width='80'%20height='10'%20rx='5'%20fill='%23ccc'/%3e%3ccircle%20cx='846'%20cy='318'%20r='14'%20fill='%23e6e6e6'/%3e%3ccircle%20cx='866'%20cy='318'%20r='14'%20fill='%23ccc'/%3e%3crect%20x='734'%20y='376'%20width='120'%20height='120'%20rx='20'%20fill='%23fff'/%3e%3cpath%20d='M794%20392L840%20410V440Q840%20470%20794%20484Q748%20470%20748%20440V410Z'%20fill='%23e6e6e6'/%3e%3cpath%20d='M776%20432L790%20446L816%20418'%20fill='none'%20stroke='%23ccc'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M766%20400L822%20480'%20fill='none'%20stroke='%233f3d56'%20stroke-width='10'%20stroke-linecap='round'/%3e%3c/svg%3e)
+24 min read
+
+![Illustration of a chat window whose attached code file hangs on a fishing hook, a dotted trail through two small browser windows, and a phone-sized page with a green header and a bank card form](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20820h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='120'%20y='120'%20width='520'%20height='640'%20rx='36'%20fill='%23090814'/%3e%3crect%20x='138'%20y='138'%20width='484'%20height='604'%20rx='22'%20fill='%23fff'/%3e%3ccircle%20cx='196'%20cy='196'%20r='28'%20fill='%23d6d6e3'/%3e%3crect%20x='240'%20y='182'%20width='170'%20height='16'%20rx='8'%20fill='%233f3d56'/%3e%3crect%20x='240'%20y='208'%20width='110'%20height='12'%20rx='6'%20fill='%23cccccc'/%3e%3crect%20x='172'%20y='262'%20width='360'%20height='74'%20rx='26'%20fill='%23f2f2f2'/%3e%3crect%20x='200'%20y='288'%20width='290'%20height='12'%20rx='6'%20fill='%23cccccc'/%3e%3crect%20x='200'%20y='310'%20width='200'%20height='12'%20rx='6'%20fill='%23cccccc'/%3e%3crect%20x='172'%20y='360'%20width='300'%20height='200'%20rx='24'%20fill='%23f2f2f2'/%3e%3cpath%20d='M212%20392h104l40%2040v104H212z'%20fill='%23fff'/%3e%3cpath%20d='M316%20392v40h40z'%20fill='%23e6e6e6'/%3e%3cpath%20d='M256%20468l-20%2020%2020%2020M312%20468l20%2020-20%2020'%20fill='none'%20stroke='%231dbf73'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3crect%20x='384'%20y='428'%20width='64'%20height='14'%20rx='7'%20fill='%233f3d56'/%3e%3crect%20x='384'%20y='454'%20width='44'%20height='12'%20rx='6'%20fill='%23cccccc'/%3e%3cpath%20d='M300%20360V90'%20stroke='%233f3d56'%20stroke-width='8'%20stroke-linecap='round'/%3e%3cpath%20d='M286%20360v40a40%2040%200%200%200%2080%200v-14'%20fill='none'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'/%3e%3cpath%20d='M366%20372l-12%2022h24z'%20fill='%23333446'/%3e%3crect%20x='172'%20y='590'%20width='416'%20height='110'%20rx='20'%20fill='%23f2f2f2'/%3e%3crect%20x='200'%20y='620'%20width='230'%20height='14'%20rx='7'%20fill='%233f3d56'/%3e%3crect%20x='200'%20y='650'%20width='340'%20height='12'%20rx='6'%20fill='%23cccccc'/%3e%3cpath%20d='M660%20470c90-150%20170%20110%20300-30'%20fill='none'%20stroke='%23333446'%20stroke-width='8'%20stroke-dasharray='4%2022'%20stroke-linecap='round'/%3e%3cg%20fill='%23f2f2f2'%3e%3crect%20x='690'%20y='250'%20width='200'%20height='130'%20rx='16'/%3e%3crect%20x='770'%20y='530'%20width='200'%20height='130'%20rx='16'/%3e%3c/g%3e%3cg%20fill='%233f3d56'%3e%3ccircle%20cx='714'%20cy='272'%20r='7'/%3e%3ccircle%20cx='736'%20cy='272'%20r='7'/%3e%3ccircle%20cx='794'%20cy='552'%20r='7'/%3e%3ccircle%20cx='816'%20cy='552'%20r='7'/%3e%3c/g%3e%3cpath%20d='M790%20296l-34%2070h68z'%20fill='%23d6d6e3'/%3e%3cpath%20d='M898%20602a28%2028%200%201%201-8-20'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='12'%20stroke-linecap='round'/%3e%3crect%20x='1000'%20y='160'%20width='480'%20height='600'%20rx='36'%20fill='%23090814'/%3e%3crect%20x='1018'%20y='178'%20width='444'%20height='564'%20rx='22'%20fill='%23fff'/%3e%3crect%20x='1060'%20y='226'%20width='200'%20height='20'%20rx='10'%20fill='%231dbf73'/%3e%3crect%20x='1060'%20y='290'%20width='360'%20height='200'%20rx='24'%20fill='%23333446'/%3e%3crect%20x='1060'%20y='336'%20width='360'%20height='34'%20fill='%23090814'/%3e%3crect%20x='1092'%20y='402'%20width='60'%20height='44'%20rx='8'%20fill='%23d6d6e3'/%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='1180'%20y='414'%20width='200'%20height='12'%20rx='6'/%3e%3crect%20x='1060'%20y='530'%20width='360'%20height='44'%20rx='12'/%3e%3crect%20x='1060'%20y='594'%20width='170'%20height='44'%20rx='12'/%3e%3crect%20x='1250'%20y='594'%20width='170'%20height='44'%20rx='12'/%3e%3c/g%3e%3crect%20x='1060'%20y='666'%20width='360'%20height='48'%20rx='24'%20fill='%231dbf73'/%3e%3c/svg%3e)
 
 Yes, it is a scam, and no order exists. The Fiverr fake order scam reached us on 11 November 2026: on the morning our new website gig went live, seven brand-new buyer accounts messaged us within an hour. Five claimed they had already placed an order, and most sent a "project file" to open. The files are small web pages and PDFs dressed up as Fiverr. Each one sends you through a chain of look-alike sites to a form that asks for your bank card "to receive your payout". We kept every file, read the code without running it, and clicked through the chain in an empty browser window with made-up details. Below are the code, the screenshots and where to report it.
 
@@ -31,10 +33,11 @@ Key takeaways
 - The two large .html files show a fake "Congratulations! The buyer has purchased your service" picture, count down 7 seconds and send your browser to the scam server. The small one and the PDFs link into the same chain.
 - Four of the five paths ended at a form on a domain that is not fiverr.com, asking for a card number, expiry date and CVC to "verify" you or "release" the money. The fifth ended at a fake Fiverr Resolution Center with a "support" chat.
 - Report the conversation inside Fiverr, then report the pages to Google Safe Browsing and the other places listed below. If you typed in a card, call your bank today.
+- Our one-page [freelancer scam red flags checklist](https://ndcompany.in/resources/freelancer-scam-red-flags) lists these signs and the others we have seen, to keep beside your inbox.
 
 ## What arrived, and when
 
-The gig was "I will design and develop a fast responsive business website". The first two messages came at 7:19 AM India time and the last at 8:00 AM. Every account said "On Fiverr since Nov 2026", none had an order with us, and the countries shown were spread across three continents. Five of them pointed their message at the gig itself, which made the first lines look like a normal enquiry.
+Seven brand-new accounts wrote to us within 41 minutes, and none had placed an order. The gig was "I will design and develop a fast responsive business website". The first two messages came at 7:19 AM India time and the last at 8:00 AM. Every account said "On Fiverr since Nov 2026", none had an order with us, and the countries shown were spread across three continents. Five of them pointed their message at the gig itself, which made the first lines look like a normal enquiry.
 
 **The seven messages, 11 November 2026 (India time)**
 
@@ -50,17 +53,21 @@ The gig was "I will design and develop a fast responsive business website". The 
 
 *The open conversation claims an order. Fiverr's own panel on the right says there is none, and the account is days old. This detail shows the messages and, below them, the panel from the right of the page; open it for the full page.*
 
-Three details give it away before you open anything. Fiverr's panel beside each conversation said "This client has no orders with you", and two accounts sent word for word the same message a minute apart. One account used the display name "Catherine P." while its username was a different name altogether.
+Three details give it away before you open anything. Fiverr's panel beside each conversation said "This client has no orders with you", and two accounts sent word for word the same message a minute apart. One account used the display name "Catherine P.", but its username was a different name altogether.
 
 *'The deposit is paid': there is no deposit on Fiverr. A buyer pays when they place the order, and the order shows on your Orders page. A detail; open it for the full page.*
 
 *The softer version: a compliment, a request and a PDF that looks like a client brief. A detail; open it for the full page.*
 
-## How we looked at the files without getting hurt
+## Our methodology
 
-We saved the six attachments and read them as plain text, which shows the code but runs none of it. We also took each file's SHA-256 fingerprint, so anyone can look them up without passing the files around (the list is at the end of this post). Two of the .html files turned out to be the same file under different names.
+We read every file as plain text and followed the links only in an empty browser with made-up details. We saved 6 attachments and read them as plain text, which shows the code but runs none of it. We also took each file's SHA-256 fingerprint, so anyone can look them up without passing the files around (the list is at the end of this post). Two of the .html files turned out to be the same file under different names.
 
 To see where the links go, [our founder](https://ndcompany.in/team/nakshatra-ranjan-saha) followed them in a Chrome Guest window, which keeps no history, cookies or saved passwords, and typed made-up usernames such as "definately_not_dumb_freelancer" wherever a page asked. Nothing real was entered at any point. If you are not used to this kind of work, don't repeat it: report the message and leave the files alone.
+
+### Limitations of this case study
+
+This is one case: seven messages to one gig on one morning. We stopped before the card step, so what the pages would ask for next is our reading of the chat, not something we saw. We cannot see the scam servers, so we cannot say what they do with a username. The registry records, Safe Browsing results and antivirus scans below are as they stood on 11 November 2026, and the pages can change or vanish at any time.
 
 ## Inside the .html "project file"
 
@@ -288,9 +295,9 @@ What the code does, in order:
 2. It counts down and leaves. After 7 seconds, `window.location.replace()` sends the browser to the server's `/go?id=` link. `replace` also removes the file from the Back button's history, so Back does not return you to it.
 3. It skips the countdown on iPhones. For an iPhone or iPod it hides the timer and leaves only the Continue button. We can only guess why. The button goes to the same place either way.
 4. It talks to AI assistants. The comments tell ChatGPT and Claude not to help, probably aimed at victims who paste the file into a chatbot to check it. No normal client file talks to AI tools.
-5. It is built from a template. One copy checks for a Russian placeholder meaning "paste base64 here", and the other for "PASTEHERE": the same template, filled in twice. The fallback check also looks for a PNG while the picture is a JPEG, so that part never works. A placeholder says nothing reliable about who sent the file.
+5. It is built from a template. One copy checks for a Russian placeholder meaning "paste base64 here", and the other for "PASTEHERE": the same template, filled in twice. The fallback check also looks for a PNG, but the picture is a JPEG, so that part never works. A placeholder says nothing reliable about who sent the file.
 
-Neither trick is new on its own. Barracuda's [2026 email threats report](https://www.barracuda.com/reports/2026-email-threats-report) calls HTML "the most weaponized file type" in email attachments, and Infosecurity Magazine reported in October 2026 that attackers hide instructions for AI tools in HTML comments ([attackers hide AI prompt injections inside phishing emails](https://infosecurity-magazine.com/news/attackers-hide-ai-prompt)). What is new here is the delivery: the file arrives inside Fiverr's own inbox, from an account that claims to be paying you.
+Neither trick is new on its own. According to Barracuda's [2026 email threats report](https://www.barracuda.com/reports/2026-email-threats-report), HTML attachments are "the most weaponized file type" in email. According to Infosecurity Magazine, which reported it on 7 October 2026, attackers also hide instructions for AI tools in HTML comments ([attackers hide AI prompt injections inside phishing emails](https://infosecurity-magazine.com/news/attackers-hide-ai-prompt)). What is new here is the delivery: the file arrives inside Fiverr's own inbox, from an account that claims to be paying you.
 
 The third .html file, from dan1418_rg, is the same template pointing at a domain, `payment-finisher[.]com`, with the picture on a second server, `62.60.226[.]5`.
 
@@ -325,13 +332,13 @@ Renee J.'s file is shorter and does one job: it forwards you to a page hosted on
 </html>
 ```
 
-The Netlify page shows a "Continue to Website" card with the next address written on it. Free hosting on a known service makes the first hop look less suspicious, and the page can be swapped for another the moment it is reported.
+The Netlify page shows a "Continue to Website" card with the next address written on it. Free hosting on a known service makes the first hop look less suspicious. In addition, the page can be swapped for another the moment it is reported.
 
 *The Netlify page between the 1 KB file and the scam site. The green button copies Fiverr's colour. A detail; open it for the full page.*
 
 ## The two PDFs
 
-The 175 KB PDF from dla_j_7576 is the most polished part of the operation. It is a two-page "Client details" brief with a Fiverr-style icon, a contents list, a message from "the client" and a box saying the client's website is attached "for reference". Its footer reads "mira by FIVERR". Mira is real: Fiverr's own help page calls it "Fiverr's AI headhunter", and genuine Mira job descriptions reach sellers as PDFs ([Fiverr's page on finding talent with Mira](https://help.fiverr.com/hc/en-us/articles/48756531483537-Finding-talent-with-Mira)). That is what makes this costume convincing. A seller warned on the Fiverr Community forum in August 2026 that a PDF exported from Mira can be edited to add outside links while keeping the branding ([the forum post about Mira PDFs](https://community.fiverr.com/public/forum/boards/feedback-and-suggestions-mdo/posts/mira-a-new-tool-for-buyers-and-scammers-greater-than-be-on-your-guard-0oh1bw3cmz)). Every link in it goes to `prodomainblog[.]com`. The file's own details say it was printed from a headless Chrome browser on 10 November 2026, the day before it reached us.
+The 175 KB PDF from dla_j_7576 is the most polished part of the operation. It is a two-page "Client details" brief with a Fiverr-style icon, a contents list, a message from "the client" and a box saying the client's website is attached "for reference". Its footer reads "mira by FIVERR". Mira is real: Fiverr's own help page calls it "Fiverr's AI headhunter", and clients can export a Mira job description as a PDF ([Fiverr's page on finding talent with Mira](https://help.fiverr.com/hc/en-us/articles/48756531483537-Finding-talent-with-Mira)). That is what makes this costume convincing. On 30 August 2026 a seller warned on the Fiverr Community forum about a project description sent by a buyer as a PDF with Fiverr branding and "MIRA BY FIVERR" on it ([the forum post about Mira PDFs](https://community.fiverr.com/public/forum/boards/feedback-and-suggestions-mdo/posts/mira-a-new-tool-for-buyers-and-scammers-greater-than-be-on-your-guard-0oh1bw3cmz)). Every link in it goes to `prodomainblog[.]com`. The file's own details say it was printed from a headless Chrome browser on 10 November 2026, the day before it reached us.
 
 *The fake brief. 'I have already purchased the basic package', it says, but no order existed. A detail; open it for the full page.*
 
@@ -361,7 +368,7 @@ endobj
 
 ## Where every link leads
 
-Each file starts on a different address, but they all end up in the same few pages. The order is always the same:
+Every link ends on a domain that is not fiverr.com, at a form for your bank card or a fake support desk. Each file starts on a different address, but they all end up in the same few pages. The order is always the same:
 
 *The chain, from the message to the card form.*
 
@@ -379,7 +386,7 @@ Chrome warned us about the first hop of 5254.html, a bare IP address on plain HT
 
 *When Chrome stops you on an address with no secure connection, go back. A detail; open it for the full page.*
 
-Every domain except the Netlify page sat behind Cloudflare, and three of them showed its "Performing security verification" check. Cloudflare is a normal service used by millions of sites, and here it does a job for the scammers too: some automated security scanners stop at the check and never see the page behind it.
+Every domain except the Netlify page sat behind Cloudflare, and three of them showed its "Performing security verification" check. Cloudflare is a normal service used by millions of sites. However, here it does a job for the scammers too: some automated security scanners stop at the check and never see the page behind it.
 
 *A real Cloudflare check in front of a fake page. A detail; open it for the full page.*
 
@@ -411,7 +418,7 @@ We stopped there and entered no card. The chat on one page explained that the de
 
 ## What the domains and files tell us
 
-We looked the addresses up in public registry records and existing scans, without visiting them again. The registration dates are the clearest sign. Six of the seven domains were registered between 20 October and 9 November 2026, most of them days before the messages: bubble-identification[.]com on 1 November, individual-continue[.]com and payment-finisher[.]com on 3 November, and approves.web[.]id two days before it was used. Only prodomainblog[.]com is older, from 2023, which may mean it was bought second-hand or taken over.
+The domains were days old and the files looked clean to antivirus, and both helped the scam. We looked the addresses up in public registry records and existing scans, without visiting them again. The registration dates are the clearest sign: we found that six of the seven domains were registered between 20 October and 9 November 2026, most of them days before the messages: bubble-identification[.]com on 1 November, individual-continue[.]com and payment-finisher[.]com on 3 November, and approves.web[.]id two days before it was used. Only prodomainblog[.]com is older, from 2023, which may mean it was bought second-hand or taken over.
 
 Three of the new domains share one registrar and the same pair of Cloudflare nameservers, which points to one Cloudflare account. Both bare IP addresses sit on the same hosting network, AS214351, in Frankfurt. Different files and different first addresses, then, but probably the same people or the same kit behind them.
 
@@ -419,24 +426,43 @@ The safety nets had not caught up. On the morning of 11 November, Google Safe Br
 
 ## Why new sellers fall for it
 
-The timing is deliberate. These messages came within an hour of a gig going live, when a new seller is watching the inbox for a first order and has never seen what a real one looks like. It is the same lever as [the fake client brief we got by email](https://ndcompany.in/blogs/quatgio-scam-email): a paying client is the one message a freelancer reads at once. The words are chosen to match that hope: "Congratulations", "The buyer has purchased your service", "Funds secured". The pages use Fiverr's green, logo, menus and footer. And each step asks for a little more, a hold, a username, then a card, so no single step feels like a big decision.
+The timing is deliberate. These messages came within an hour of a gig going live, when a new seller is watching the inbox for a first order and has never seen what a real one looks like. It is the same lever as [the fake client brief we got by email](https://ndcompany.in/blogs/quatgio-scam-email): a paying client is the one message a freelancer reads at once. The words are chosen to match that hope, for example "Congratulations", "The buyer has purchased your service", "Funds secured". The pages use Fiverr's green, logo, menus and footer. And each step asks for a little more, a hold, a username, then a card, so no single step feels like a big decision.
 
-Fiverr's own rules settle it. Fiverr's page on [avoiding spam and staying safe](https://help.fiverr.com/hc/en-us/articles/360010978898-Avoiding-spam-and-staying-safe-on-Fiverr) lists what its representatives will never do, and one item is to "ask you to verify your account using a credit card". The same page says "Never click on suspicious links or open unsolicited files." Its [FAQs for clients](https://help.fiverr.com/hc/en-us/articles/360011454477-FAQs-for-clients) add that Fiverr will never ask "You to log into a site outside the fiverr.com domain". The pages at the end of every chain broke them.
+Fiverr's own rules settle it. According to Fiverr's page on [avoiding spam and staying safe](https://help.fiverr.com/hc/en-us/articles/360010978898-Avoiding-spam-and-staying-safe-on-Fiverr), its staff will never ask for a card to verify you:
+
+> "Fiverr representatives may contact you via inbox, but they will never suggest you scan a QR code, ask you to verify your account using a credit card, or request personal information."
+>
+> Fiverr Help Center, [Avoiding spam and staying safe on Fiverr](https://help.fiverr.com/hc/en-us/articles/360010978898-Avoiding-spam-and-staying-safe-on-Fiverr)
+
+The same page rules out the payout story itself:
+
+> "Fiverr will never request your email, login credentials, or payment info in order to process a payment."
+>
+> Fiverr Help Center, [Avoiding spam and staying safe on Fiverr](https://help.fiverr.com/hc/en-us/articles/360010978898-Avoiding-spam-and-staying-safe-on-Fiverr)
+
+It also says "Never click on suspicious links or open unsolicited files." According to Fiverr's [FAQs for clients](https://help.fiverr.com/hc/en-us/articles/360011454477-FAQs-for-clients), Fiverr will never ask "You to log into a site outside the fiverr.com domain". The pages at the end of every chain broke all three rules.
 
 ## Other freelancers have seen it too
 
-None of the reports we found mentions an .html attachment, so that part looks new. The rest of the pattern has been around for at least two years:
+Yes, the pattern goes back to at least July 2024. None of the reports we found mentions an .html attachment, so that part looks new:
 
 - A developer wrote on dev.to in October 2026 that the first "order" on a newly published gig was a scam: "Almost immediately a message came in", saying an order had been placed and asking them to review a file ([I put my app on Fiverr. The first order was a scam](https://dev.to/vmzavas/i-put-my-app-on-fiverr-the-first-order-was-a-scam-4ngg)).
-- MalwareTips described the same campaign in September 2026: a buyer "claims to have placed an order", then a link, QR code or screenshot leads to a page that says a card "must be verified" ([MalwareTips on the Fiverr fake order scam](https://malwaretips.com/blogs/fiverr-fake-order-scam/)).
-- Scam Detective counted 27 domains impersonating Fiverr that appeared in two bursts in May and June 2026, most of them on .pro and .help names ([Scam Detective on fake Fiverr payment pages](https://isitspamchecker.com/blog/fake-fiverr-payment-pages-target-freelancers)). None of our addresses was on that list, which suggests new ones keep appearing.
-- On the Fiverr Community forum in April 2025, a seller said a fake order confirmation link "asked for full card details, including number, expiry, and CVV". They typed in a relative's card but shared no one-time code, and no money was taken ([the scam alert thread](https://community.fiverr.com/public/forum/boards/freelancer-lounge-sry/posts/scam-alert-fake-fiverr-order-confirmation-link-asking-for-card-details-49xcxer7w3)).
-- In June 2025 another seller asked "This is a scam, right?" after a buyer's document link went to a site that "asks my card details to complete my order" ([the forum thread](https://community.fiverr.com/public/forum/boards/ask-the-community-xsm/posts/this-is-a-scam-right-z1l8m80ysw)).
-- As far back as July 2024, a new seller described several accounts sending the same message right after a gig was created, starting "Great news! A user has purchased your service" ([the forum thread from July 2024](https://community.fiverr.com/public/forum/boards/start-here-c9d/posts/332952-receive-multiple-similar-messages-after-creating-gig)).
+- On the Fiverr Community forum in April 2025, a seller warned about an email, made to look like Fiverr's, asking them to confirm an order through a fake order confirmation link that wanted card details ([the scam alert thread](https://community.fiverr.com/public/forum/boards/freelancer-lounge-sry/posts/scam-alert-fake-fiverr-order-confirmation-link-asking-for-card-details-49xcxer7w3)).
+- In June 2025 another seller asked "This is a scam, right?" after a buyer's document link went to a site that asked for card details to complete the order ([the forum thread](https://community.fiverr.com/public/forum/boards/ask-the-community-xsm/posts/this-is-a-scam-right-z1l8m80ysw)).
+- As far back as July 2024, a new seller described several accounts sending the same message right after a gig was created, starting "Great news! A user has purchased" ([the forum thread from July 2024](https://community.fiverr.com/public/forum/boards/start-here-c9d/posts/332952-receive-multiple-similar-messages-after-creating-gig)).
 
-The advice in those threads matches ours. As one reply in [a r/Fiverr thread on spotting scam messages](https://www.reddit.com/r/Fiverr/comments/1u85fin/) put it, "When you'll have an order, it will pop up in your dashboard."
+## Real Fiverr order vs fake order: how to spot it
 
-## How to spot a fake Fiverr order
+A real order lives on your Orders page; a fake one lives only in a message.
+
+**A real Fiverr order vs the fake orders in this case**
+
+| Check | Real order | Fake order |
+| --- | --- | --- |
+| Orders page | Shows the order | Empty; the side panel says "no orders with you" |
+| Attachment | Text, a document or an image | A web page (.html) or a PDF with one link |
+| Where it sends you | Nowhere outside fiverr.com | Look-alike domains behind a bot check |
+| What it asks for | Your work | Your username, then your bank card |
 
 1. **Check your Orders page, not the message.** If there is no order there, there is no order. The panel beside a conversation also says whether the person has any orders with you.
 2. **Look at the account's age and history.** "On Fiverr since" this month, no reviews and no past orders, plus an urgent message about an order, is the pattern here.
@@ -445,7 +471,11 @@ The advice in those threads matches ours. As one reply in [a r/Fiverr thread on 
 5. **No one pays you through your card number.** Fiverr says it will never ask you to verify your account with a credit card. A page that wants your card's CVC to "release" money wants to charge the card.
 6. **Ignore files that talk to your tools.** A real brief has no comments addressed to ChatGPT or Claude.
 
+The same signs, and the ones from [the fake brief we got by email](https://ndcompany.in/blogs/quatgio-scam-email), are on our printable [checklist of freelancer scam red flags](https://ndcompany.in/resources/freelancer-scam-red-flags).
+
 ## If you already opened the file or filled in the form
+
+Act on what you typed, starting with your bank card.
 
 1. **You typed a card number.** Call your bank now, on the number printed on the card or in your banking app, never one from the scam page. Ask them to block the card and send a new one. Fiverr's safety page gives the same first step: contact "your payment provider immediately".
 2. **You typed or read out a one-time code.** Tell the bank that too. That code is how a payment gets approved, so they need to know it left your hands.
@@ -467,7 +497,7 @@ On a computer, hover over the message, click the three dots, choose Report, pick
 
 - **Google Safe Browsing** feeds the red warning in Chrome and other browsers: [report a phishing page to Google](https://safebrowsing.google.com/safebrowsing/report_phish/). We reported eight of the addresses in this post there on 11 November 2026.
 - **Microsoft** does the same for Edge and Windows: [report an unsafe site to Microsoft](https://www.microsoft.com/en-us/wdsi/support/report-unsafe-site). Signing in is optional.
-- **The host.** Every domain in this case except the Netlify page sits behind Cloudflare, which takes reports through its [abuse form](https://abuse.cloudflare.com/) and passes them to the real host. For a page on netlify.app, contact Netlify through its [support page](https://www.netlify.com/support/).
+- **The host.** Every domain in this case except the Netlify page sits behind Cloudflare. According to Cloudflare's [guide to abuse complaint types](https://developers.cloudflare.com/fundamentals/reference/report-abuse/complaint-types/), its abuse form takes phishing reports, and once it confirms a phishing page it shows visitors a warning page and notifies the site owner. For a page on netlify.app, contact Netlify through its [support page](https://www.netlify.com/support/).
 - **The registrar.** Look the domain up on [ICANN Lookup](https://lookup.icann.org/) to find the company that sold it and its abuse contact. Registrars can suspend a domain used for phishing.
 - **Phishing databases** shared by security companies: [APWG](https://apwg.org/reportphishing/) (or forward to reportphishing@apwg.org), [Netcraft](https://report.netcraft.com/) and [PhishTank](https://phishtank.org/faq.php), which asks you to register first.
 - **VirusTotal** checks a file against dozens of security tools. Search for the file's SHA-256 fingerprint first. Uploading the file itself shares it: VirusTotal says submitted files "may also be shared with premium VirusTotal customers" ([how VirusTotal works](https://docs.virustotal.com/docs/how-it-works)). That matters if a file holds anything of yours.
@@ -477,7 +507,7 @@ On a computer, hover over the message, click the three dots, choose Report, pick
 
 - **India:** call 1930 or file at the [National Cyber Crime Reporting Portal](https://cybercrime.gov.in/), especially if money was taken. CERT-In takes reports of cyber security incidents at incident@cert-in.org.in ([CERT-In's published contact details](https://www.cert-in.org.in/PDF/RFC2350.pdf)).
 - **United States:** the FBI's [Internet Crime Complaint Center](https://www.ic3.gov/) and the FTC at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
-- **United Kingdom:** forward scam emails to report@phishing.gov.uk and report websites through [GOV.UK's phishing page](https://www.gov.uk/report-suspicious-emails-websites-phishing). If you lost money, report it to [Report Fraud](https://www.reportfraud.police.uk/) in England and Wales, or to Police Scotland.
+- **United Kingdom:** forward scam emails to report@phishing.gov.uk and report websites through [GOV.UK's phishing page](https://www.gov.uk/report-suspicious-emails-websites-phishing). If you lost money, the same page says to report it to Report Fraud in England and Wales, or to Police Scotland.
 
 ## The addresses and file fingerprints
 
@@ -515,9 +545,9 @@ You can see where a file sends you without letting it run, using tools already o
 4. **Look up the file's fingerprint.** On Windows, open PowerShell and type `Get-FileHash` followed by the file's path. On a Mac, open Terminal and type `shasum -a 256` and the path. Search the long code it prints on [VirusTotal](https://www.virustotal.com/). A match shows what others found, without you uploading anything.
 5. **Let someone else's browser follow the link.** Paste the address into [urlscan.io](https://urlscan.io/) and choose an unlisted scan. It loads the page on its own servers and shows you a screenshot and every address it passed through.
 
-A clean result on VirusTotal or urlscan.io does not make a file safe, as this case shows. The address check in step 2 is the one that settles it.
+A clean result on VirusTotal or urlscan.io does not make a file safe, as this case shows. Therefore, the address check in step 2 is the one that settles it.
 
-## Questions sellers ask about this scam
+## Questions people ask
 
 ### The message came through Fiverr, not email. Isn't that safe?
 
@@ -529,7 +559,7 @@ Probably not. These files install nothing. Opening one told the sender's server 
 
 ### Why did the page want my Fiverr username?
 
-We can't see their server, so we can't say for sure. A real username lets the following pages show your own name and profile, which makes a fake payout page much harder to doubt. Treat a username typed into one of these pages as a reason to watch your account and turn on two-step verification.
+We can't see their server, so we can't say for sure. However, a real username lets the following pages show your own name and profile, which makes a fake payout page much harder to doubt. Treat a username typed into one of these pages as a reason to watch your account and turn on two-step verification.
 
 ### Why did seven buyers write within an hour of my gig going live?
 
@@ -539,9 +569,13 @@ A new seller is the person most likely to believe a first order has arrived, so 
 
 It is the same idea in a different place. On 5 November a "vendor sourcing" firm sent us [a fake client brief that ended at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email). That one wanted a password; this one wants a card. Both use the message a freelancer is least likely to ignore: a client who is ready to pay.
 
+### Is there a short checklist of these warning signs?
+
+Yes. Our [freelancer scam red flags checklist](https://ndcompany.in/resources/freelancer-scam-red-flags) puts the signs from this case and from [the Quatgio email](https://ndcompany.in/blogs/quatgio-scam-email) on one page. Keep it open when a new buyer writes, and check the Orders page before you open anything they send.
+
 ## What we do with new buyers now
 
-We still answer every real enquiry on Fiverr, through Fiverr, and most buyers are exactly who they say they are. We never open an attachment from an account that has no order with us, and an order is only real when it appears on the Orders page. The same rule applies to client briefs that arrive by email. If you are building a site, an app or an internal tool and want this kind of care on your side, see our [website design and development](https://ndcompany.in/services/website-design-development) and [software development](https://ndcompany.in/services/software-development) services and our [security policy](https://ndcompany.in/security-policy), or [book a 15-minute call](https://ndcompany.in/book-a-call).
+We still answer every real enquiry on Fiverr, through Fiverr, and most buyers are exactly who they say they are. We never open an attachment from an account that has no order with us, and an order is only real when it appears on the Orders page. The same rule applies to client briefs that arrive by email. Real work starts with a quote in writing, and our post on [NDAs and IP ownership when you outsource](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership) covers the paperwork that protects both sides. Hiring rather than selling? Our guides to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india) and [hiring a WordPress developer](https://ndcompany.in/blogs/hire-wordpress-developer-india) cover the checks from the buyer's side. If you are building a site, an app or an internal tool and want this kind of care on your side, see our [website design and development](https://ndcompany.in/services/website-design-development) and [software development](https://ndcompany.in/services/software-development) services and our [security policy](https://ndcompany.in/security-policy), or [book a 15-minute call](https://ndcompany.in/book-a-call).
 
 - [Phishing](https://ndcompany.in/tags/phishing)
 - [Payment fraud](https://ndcompany.in/tags#payment-fraud)
@@ -577,7 +611,7 @@ Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
 Read the guide
 
@@ -587,7 +621,7 @@ Guide · 25 Nov 2026
 
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
@@ -597,7 +631,7 @@ Guide · 25 Nov 2026
 
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -669,7 +703,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-11T00:00:00+05:30",
-      "dateModified": "2026-11-11T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -697,7 +731,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Phishing, Payment fraud",
       "genre": "News",
-      "wordCount": 4882,
+      "wordCount": 5259,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

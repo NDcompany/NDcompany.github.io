@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/brand-style-guide"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-23T00:00:00+05:30"
-modified: "2026-11-17T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/brand-style-guide-16x9.png"
 ---
 
@@ -13,89 +13,102 @@ image: "https://ndcompany.in/assets/blog/brand-style-guide-16x9.png"
 
 # What goes into a brand style guide, and how to use one
 
-Logo sizes for each platform, colour pairs that pass WCAG, font licences, Arabic and English type, voice rules, public examples from GOV.UK and the NHS, and a handover list.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 23 October 2026
 
-Updated 17 November 2026
+Updated 5 December 2026
 
-16 min read
+17 min read
 
-![Illustration of a person choosing colours from a row of swatches](https://ndcompany.in/assets/brand-style-guide-CEFxGspI.svg)
+![Illustration of an open brand guide with a logo mark on one page and colour swatches and type samples on the other, beside a phone showing a square icon and a pencil](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3cpath%20d='M180%20200q310-50%20560%2020v560q-250-70-560-20z'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'%20stroke-linejoin='round'/%3e%3cpath%20d='M1300%20200q-310-50-560%2020v560q250-70%20560-20z'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'%20stroke-linejoin='round'/%3e%3ccircle%20cx='400'%20cy='380'%20r='90'%20fill='%23333446'/%3e%3crect%20x='365'%20y='345'%20width='70'%20height='70'%20rx='10'%20fill='%23f4b400'/%3e%3cpath%20d='M285%20560h230M285%20620h300M285%20680h190'%20stroke='%23d6d6e3'%20stroke-width='18'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='820'%20y='290'%20width='110'%20height='110'%20rx='14'%20fill='%23333446'/%3e%3crect%20x='960'%20y='290'%20width='110'%20height='110'%20rx='14'%20fill='%23e76f51'/%3e%3crect%20x='1100'%20y='290'%20width='110'%20height='110'%20rx='14'%20fill='%232a9d8f'/%3e%3cpath%20d='M820%20460h390M820%20520h300'%20stroke='%23d6d6e3'%20stroke-width='18'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='820'%20y='580'%20width='180'%20height='110'%20rx='12'%20fill='%23333446'/%3e%3cpath%20d='M850%20635h120'%20stroke='%23ffffff'%20stroke-width='16'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='1030'%20y='580'%20width='180'%20height='110'%20rx='12'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M1060%20635h120'%20stroke='%23333446'%20stroke-width='16'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='1360'%20y='330'%20width='170'%20height='320'%20rx='30'%20fill='%23333446'/%3e%3crect%20x='1380'%20y='370'%20width='130'%20height='240'%20rx='12'%20fill='%23f2f2f2'/%3e%3crect%20x='1410'%20y='420'%20width='70'%20height='70'%20rx='12'%20fill='%23333446'/%3e%3crect%20x='1428'%20y='438'%20width='34'%20height='34'%20rx='6'%20fill='%23f4b400'/%3e%3cpath%20d='M1405%20540h80M1405%20575h55'%20stroke='%23d6d6e3'%20stroke-width='12'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M200%20760l60-140%2030%2012-60%20140z'%20fill='%23e76f51'%20stroke='%23333446'%20stroke-width='6'%20stroke-linejoin='round'/%3e%3c/svg%3e)
 
-A brand style guide (also called brand guidelines or a brand book) tells anyone making something for your business how to use your logo, colours, fonts, images and words, so the work looks and sounds like you without a call to check. It covers logo versions and clear space, colour values for screen and print, type, imagery, voice and templates. A useful one also records what people get stuck on: the sizes platforms show your logo at, which colour pairs are readable as text, each font's licence and where the files live. You use it by sending it with every brief to a freelancer, printer or agency and checking the finished work against it.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. It lets a freelancer, printer or agency make something that looks and sounds like your business without calling you to check. You use it by sending it with every brief and checking the finished work against it before you approve anything.
+
+A useful guide goes further than the logo and palette. It records the sizes platforms show your logo at, which colour pairs are readable as text, each font's licence and where the files live.
 
 Key takeaways
 
 - Write rules people can follow without asking you: exact files, colour codes, font names and templates.
 - Approve only text colour pairs that pass [WCAG's contrast minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): 4.5:1, or 3:1 for large text. The logo is exempt; text colours set by brand guidelines are not.
-- Make a square icon version of the logo: Facebook [crops Page profile pictures to a circle](https://www.facebook.com/help/125379114252045), and YouTube [renders channel pictures at 98 x 98 px](https://support.google.com/youtube/answer/10456525).
-- Record each font's source and licence, name fallbacks, and if you publish in Arabic, pick the Arabic font as deliberately as the Latin one.
+- Make a square icon version of the logo: Google wants a [square favicon](https://developers.google.com/search/docs/appearance/favicon-in-search), and YouTube [renders channel pictures at 98 x 98 px](https://support.google.com/youtube/answer/10456525).
+- Record each font's source and licence, name fallbacks, and pick an Arabic font as carefully as the Latin one if you publish in Arabic.
 - Keep one dated version at one link, with one owner, and get the logo's copyright assigned to you in writing.
 
 ## What is a brand style guide?
 
-Identity work settles the logo, palette and fonts; the guide is the written half that travels with the files, so those decisions survive when a new freelancer, printer, developer or employee picks them up. Our piece on [the difference between a logo and a brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity) explains where one ends and the other begins.
+A brand style guide is the written half of a brand identity. Identity work settles the logo, palette and fonts; the guide travels with the files so those choices survive when a new freelancer, printer, developer or employee picks them up. Our piece on [the difference between a logo and a brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity) explains where one ends and the other begins.
 
 Test each page with one question: could someone follow it without asking you? "Use our blue" fails. "Use #1F3A5F for text on white" passes.
 
-### Where the 23% revenue figure comes from
+### Where the revenue figure comes from
 
-You may have read that consistent branding raises revenue by 23%. The figure comes from a [2016 survey report by Demand Metric and Lucidpress](https://d2slcw3kip6qmk.cloudfront.net/marketing/press/webinar/The-Impact-of-Brand-Consistency-Report-New_Cover.pdf). Respondents who said off-brand material went out at least sometimes were asked to estimate how much revenue would rise if their brand were always consistent; answers ran from 5 to 50 percent and averaged 23. The survey had 234 qualified responses, mostly from B2B or mixed businesses, and its 23% is an average of guesses, not a measured result. We make no revenue claim for a guide. What we expect from one is fewer repeated questions and a standard to check work against.
+The often repeated 23% figure is an average of guesses, not a measured result. It comes from a [2016 survey report by Demand Metric and Lucidpress](https://d2slcw3kip6qmk.cloudfront.net/marketing/press/webinar/The-Impact-of-Brand-Consistency-Report-New_Cover.pdf), where organisations with brand consistency problems estimated how much revenue would rise if their brand were always presented consistently. The report counts 234 qualified responses.
+
+We make no revenue claim for a guide. What we expect from one is fewer repeated questions and a standard to check work against.
 
 ## What do public style guides show?
 
-Governments, health services and software companies publish their rules, which makes them good models. We read four on 17 November 2026 and note only what each page says.
+Public style guides show that good rules name exact values and say where each one applies. Governments, health services and software companies publish theirs, which makes them good models. We read four on 5 December 2026 and note only what each page says.
 
-- The UK's [GOV.UK Design System colour page](https://design-system.service.gov.uk/styles/colour/) says "Always use the GOV.UK colour palette," and tells teams not to copy hex values, so the palette can change in one place. It also names colours by job (focus, error, success) and says to use each only in its context.
-- The same system's [typeface page](https://design-system.service.gov.uk/styles/typeface/) says services on the service.gov.uk subdomain must use the GDS Transport font, while services publicly available on other subdomains use an alternative typeface. A font rule can depend on where the work appears.
+- The UK's [GOV.UK Design System colour page](https://design-system.service.gov.uk/styles/colour/) tells teams not to copy hex values, so the palette can change in one place. It names colours by job, such as focus, error and success.
+- The same system's [typeface page](https://design-system.service.gov.uk/styles/typeface/) says services on the service.gov.uk subdomain must use the GDS Transport font, and services publicly available on other subdomains use an alternative typeface. A font rule can depend on where the work appears.
 - The [NHS service manual's colour page](https://service-manual.nhs.uk/design-system/styles/colour) lists named colours such as blue (#005eb8) and admits "Not all combinations from our colour palette meet the minimum contrast." A guide should say which pairs are safe, not only list the palette.
-- In the US, the [U.S. Web Design System](https://designsystem.digital.gov/design-tokens/color/overview/) gives each colour family grades and a rule of thumb: a grade difference of 50 or more gives AA contrast. Its page says "The baseline AA contrast standard is 4.5:1 for most text."
+- The [U.S. Web Design System](https://designsystem.digital.gov/design-tokens/color/overview/) grades each colour from 0 (white) to 100 (black) and calls the difference between two grades the "magic number": 50 or more gives WCAG 2.0 AA contrast.
 
-Mailchimp's [public voice and tone guide](https://styleguide.mailchimp.com/voice-and-tone/) does the same job for words, and we come back to it below. None of these is a template for a small business, but each turns a taste into a rule someone else can apply.
+> "Always use the GOV.UK colour palette."
+>
+> GOV.UK Design System, [Colour](https://design-system.service.gov.uk/styles/colour/)
+
+None of these is a template for a small business, but each turns a taste into a rule someone else can apply.
 
 ## Logo rules, and the sizes platforms show your logo at
 
-Show each approved version and when to use it: primary, stacked or compact, a square icon (the symbol or monogram alone), one-colour and reversed. Define clear space with part of the logo, such as the height of one letter, so it scales. Set a minimum size in millimetres for print and pixels for screens, check it on a phone, and name the version that takes over below it. Show misuse as crossed-out pictures: stretched, recoloured, shadowed, on a busy photo. If you want to know which file goes where, our guide to [logo file types](https://ndcompany.in/blogs/logo-file-types) covers it, and our [logo design service includes stacked and icon-only versions](https://ndcompany.in/services/logo-design).
+The logo pages should show every approved version and say when to use each one: primary, stacked or compact, a square icon (the symbol or monogram alone), one colour and reversed.
+
+Define clear space with part of the logo, such as the height of one letter, so it scales. Set a minimum size in millimetres for print and pixels for screens, check it on a phone, and name the version that takes over below it. Show misuse as crossed-out pictures: stretched, recoloured, shadowed, on a busy photo. Our [logo design service includes stacked and icon-only versions](https://ndcompany.in/services/logo-design).
 
 ### Where your logo appears online
 
-Most places that show your logo online use a small square, and Facebook crops it to a circle. These figures come from each platform's own documentation, read on 17 November 2026. They change, so date your copy too.
+Most places that show your logo online use a small square. These figures come from each platform's own documentation, read on 5 December 2026. They change, so date your copy too.
 
-**Logo and image sizes by platform, checked 17 November 2026**
+**Logo and image sizes by platform, checked 5 December 2026**
 
 | Where | What the platform asks for |
 | --- | --- |
-| [Google Search favicon](https://developers.google.com/search/docs/appearance/favicon-in-search) | Square (1:1), at least 8 x 8 px; larger than 48 x 48 px recommended |
-| [Google organisation logo](https://developers.google.com/search/docs/appearance/structured-data/organization) | At least 112 x 112 px, and it should look right on a purely white background |
-| [Facebook Page](https://www.facebook.com/help/125379114252045) | Cropped to a circle; shown at 176 x 176 px on computers, 196 x 196 px on smartphones and 36 x 36 px on most feature phones; upload 320 x 320 px |
-| [YouTube channel](https://support.google.com/youtube/answer/10456525) | Profile picture renders at 98 x 98 px; banner at least 2048 x 1152 px, with text and logos inside 1235 x 338 px |
-| [LinkedIn Page](https://www.linkedin.com/help/linkedin/answer/a563309/image-specifications-for-your-linkedin-pages-and-career-pages) | Logo 400 x 400 px recommended (268 x 268 px minimum), shown on light and dark backgrounds; a transparent logo sits on white |
-| [Links shared on Facebook](https://developers.facebook.com/documentation/sharing/webmasters/images) | 1200 x 630 px for high-resolution screens; 600 x 315 px is the recommended minimum, both at 1.91:1 |
+| Google Search favicon | [Square (1:1), at least 8 x 8 px; larger than 48 x 48 px recommended](https://developers.google.com/search/docs/appearance/favicon-in-search) |
+| Google organisation logo | [At least 112 x 112 px, and it should look right on a purely white background](https://developers.google.com/search/docs/appearance/structured-data/organization) |
+| YouTube channel | [Profile picture renders at 98 x 98 px; banner at least 2048 x 1152 px, with text and logos inside 1235 x 338 px](https://support.google.com/youtube/answer/10456525) |
+| LinkedIn Page | [Logo 400 x 400 px recommended (268 x 268 px minimum), shown on light and dark backgrounds; a transparent logo sits on white](https://www.linkedin.com/help/linkedin/answer/a563309/image-specifications-for-your-linkedin-pages-and-career-pages) |
+| Links shared on Facebook | [1200 x 630 px for high-resolution screens; 600 x 315 px is the recommended minimum, both at 1.91:1](https://developers.facebook.com/documentation/sharing/webmasters/images) |
 
-So the guide needs a square icon that still reads inside a small circle, and logo versions tested on white and on dark, because LinkedIn and Google choose the background.
+So the guide needs a square icon that still reads at 98 px, and logo versions tested on white and on dark, because LinkedIn and Google choose the background.
 
 ## Colour: exact values, print matches and contrast pairs
 
-List each colour in HEX and RGB for screens, CMYK for print and a Pantone reference for spot colours, with rough proportions, so nobody builds a poster out of the accent. Screen, CMYK and spot colours never match exactly, so record which paper each print colour was chosen for, and ask for a printed proof before a large run. Our [gym promotion creative for Iron Nerve Fitness](https://ndcompany.in/projects/iron-nerve-fitness) uses only the red, white and black of the gym's badge, apart from the photo.
+The colour pages should give each colour in HEX and RGB for screens, CMYK for print and a Pantone reference for spot colours, with rough proportions, so nobody builds a poster out of the accent.
+
+Screen, CMYK and spot colours never match exactly, so record which paper each print colour was chosen for, and ask for a printed proof before a large run. Our [gym promotion creative for Iron Nerve Fitness](https://ndcompany.in/projects/iron-nerve-fitness) uses only the red, white and black of the gym's badge, apart from the photo.
 
 ### Approved text and background pairs
 
-[WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), the W3C's accessibility guidelines, asks for a contrast ratio of at least 4.5:1 between text and its background, and 3:1 for large text, which it defines as at least 18 point (24 px) or 14 point bold (about 18.7 px). Ratios are not rounded, so 4.499:1 fails. Text in a logo or brand name has no contrast requirement. W3C's explanation of the criterion adds:
+Text needs a contrast ratio of at least 4.5:1 against its background, and large text 3:1, according to [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), the W3C's accessibility guidelines. Large means at least 18 point, or 14 point bold. Text in a logo or brand name has no contrast requirement, but W3C's explanation of the criterion closes the obvious loophole:
 
 > "Beyond logos and logotypes, text that has insufficient contrast due to corporate identity or brand guidelines is not exempted from the requirements of this criterion."
 >
 > W3C, [Understanding Success Criterion 1.4.3: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)
 
-Stand-alone icons, and the parts of a control that show where it is and what state it is in, need [3:1 against neighbouring colours](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). A logo is exempt only where its low contrast comes from your brand guidelines, and W3C suggests using a higher-contrast logo variant when the logo works as a button. That is one more reason to keep a reversed version in the guide.
+Stand-alone icons, and the parts of a control that show where it is and what state it is in, need [3:1 against neighbouring colours](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). The same page says computed ratios are not rounded, so 2.999:1 fails 3:1.
 
-Most home pages miss the text rule. WebAIM's scan of the top one million home pages found low-contrast text on [83.9% of them in February 2026](https://webaim.org/projects/million/), with 34 distinct instances per page on average.
+When a logo works as a link or button, W3C suggests a variant of the logo with enough contrast. That is one more reason to keep a reversed version in the guide.
 
-Home pages with low-contrast text, 2019 to 2026
+Most home pages miss the text rule. Low-contrast text was found on [83.9% of the top one million home pages in February 2026](https://webaim.org/projects/million/), according to WebAIM's annual scan, up from 79.1% in 2025.
 
-**Home pages with low-contrast text, 2019 to 2026**
+Home pages with low-contrast text
+
+**Home pages with low-contrast text**
 
 | Period | Value (%) |
 | --- | --- |
@@ -108,9 +121,9 @@ Home pages with low-contrast text, 2019 to 2026
 | 2025 | 79.1 |
 | 2026 | 83.9 |
 
-*Share of the top one million home pages where WebAIM's automated scan found text below the WCAG 2 AA contrast thresholds. The 2026 scan ran in February 2026. Source: [WebAIM, The WebAIM Million, 2026 report](https://webaim.org/projects/million/).*
+*Share of the top one million home pages where WebAIM's automated scan found text below the WCAG 2 AA contrast thresholds, 2019 to 2026. The 2026 scan ran in February 2026. Source: [WebAIM, The WebAIM Million, 2026 report](https://webaim.org/projects/million/).*
 
-The share has not fallen below 79% in eight years of scans, and it rose again in 2026. Settle it once, in the guide: test each pair with a tool such as [WebAIM's contrast checker](https://webaim.org/resources/contrastchecker/) and list the results.
+Settle it once, in the guide. Test each pair with a tool such as [WebAIM's contrast checker](https://webaim.org/resources/contrastchecker/) and list the results, as in this example.
 
 **Example pairs (sample colours, ratios from the WCAG 2.2 formula)**
 
@@ -123,76 +136,97 @@ The share has not fallen below 79% in eight years of scans, and it rose again in
 
 ### Never use colour as the only signal
 
-WCAG also says [colour must not be the only visual means](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) of conveying information. About [1 in 12 men have colour vision deficiency](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness), according to the US National Eye Institute, and the most common type makes red and green hard to tell apart. Turn that into rules in the guide: mark errors with words or an icon as well as red, underline links in body text, label chart lines directly, and never show a sale price by colour alone.
+WCAG says [colour must not be the only visual means](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html) of conveying information. About [1 in 12 men have colour vision deficiency](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness), according to the US National Eye Institute, and the most common type makes red and green hard to tell apart.
+
+Turn that into rules in the guide: mark errors with words or an icon as well as red, underline links in body text, label chart lines directly, and never show a sale price by colour alone.
 
 ## Fonts: names, licences and fallbacks
 
-Name each typeface and weight, and set sizes for headings, body text and captions, with a minimum body size checked on a phone.
+The type pages should name each typeface and weight, and set sizes for headings, body text and captions, with a minimum body size checked on a phone.
 
 ### Write down each font's licence
 
-A font is software, and its licence decides where you may use it. In HTTP Archive's [Web Almanac 2025](https://almanac.httparchive.org/en/2025/fonts), 64% of desktop pages and 65% of mobile pages used at least one font under the SIL Open Font License (OFL), and about half of pages had at least one font with a blank or unrecognised licence field. That does not make those fonts unlicensed: the field in the file was empty or not one the crawl recognised.
+A font is software, and its licence decides where you may use it. In HTTP Archive's [Web Almanac 2025](https://almanac.httparchive.org/en/2025/fonts), 64% of desktop pages and 65% of mobile pages used at least one font under the SIL Open Font License (OFL). The same chapter says about half of fonts don't name a licence in a form the crawl could read.
 
-Font licences found on mobile web pages, 2025
+Font licences on mobile pages, 2025
 
-**Font licences found on mobile web pages, 2025**
+**Font licences on mobile pages, 2025**
 
 | Category | Value (%) |
 | --- | --- |
 | SIL Open Font License | 65 |
-| Blank or unrecognised licence field | 50 |
-| Adobe licence | 4 |
-| Monotype licence | 4 |
+| Blank licence field | 50 |
+| Font Awesome | 13 |
+| Apache | 8 |
+| Adobe | 4 |
+| Monotype | 4 |
 
-*Share of mobile pages using at least one font under each licence, read from licence metadata inside font files; a page can count in several rows. A blank or unrecognised field does not mean the font is unlicensed. Source: [HTTP Archive, Web Almanac 2025, Fonts chapter](https://almanac.httparchive.org/en/2025/fonts).*
+*Share of mobile pages using at least one font under each licence, read from licence metadata inside font files; a page can count in several rows. A blank field does not mean the font is unlicensed. Source: [HTTP Archive, Web Almanac 2025, Fonts chapter](https://almanac.httparchive.org/en/2025/fonts).*
 
-Commercial licences are rarer: Adobe and Monotype each appear on about 4% of mobile pages. The [OFL's FAQ](https://openfontlicense.org/ofl-faq/) lists logos, posters and business cards among the uses it welcomes, and says you remain the author and copyright holder of the graphic you make with such a font. Even so, the [repository behind Google Fonts](https://github.com/google/fonts) advises: "It is important to always read the license for every font that you use." Record each font's source, licence, licence holder and the uses it covers (print, web, apps, documents).
+Commercial licences are rarer: Adobe and Monotype each appear on about 4% of mobile pages in the [same Almanac data](https://almanac.httparchive.org/en/2025/fonts). The [OFL's FAQ](https://openfontlicense.org/ofl-faq/) lists logos, posters and business cards among the uses it welcomes, with no extra licence needed.
+
+> "It is important to always read the license for every font that you use."
+>
+> Google Fonts, [the google/fonts repository](https://github.com/google/fonts)
+
+Record each font's source, licence, licence holder and the uses it covers: print, web, apps and documents.
 
 ### Name the fallbacks
 
-Not every computer or app has your fonts. Word and PowerPoint can [embed fonts in a file](https://support.microsoft.com/en-us/office/fonts/benefits-of-embedding-custom-fonts), but Microsoft notes that font makers set embedding permissions, from non-embeddable to installable, so check the setting and name a system font for other apps. On the website, [web.dev advises](https://web.dev/learn/css/typography) naming at least one generic font family; `sans-serif` appears on [about 89% of desktop and mobile pages](https://almanac.httparchive.org/en/2025/fonts). Swapping from a fallback to the web font [can cause layout shifts](https://web.dev/articles/font-best-practices), web.dev notes, and the CSS `size-adjust` descriptor helps reduce them. Our [Core Web Vitals explainer](https://ndcompany.in/blogs/core-web-vitals-explained) covers why that matters.
+Every font in the guide needs a named fallback, because not every computer or app has your fonts. Word and PowerPoint can [embed fonts in a file](https://support.microsoft.com/en-us/office/fonts/benefits-of-embedding-custom-fonts), but Microsoft notes that font makers set embedding options, from non-embeddable to installable, so check the setting and name a system font for other apps.
+
+On the website, [web.dev advises](https://web.dev/learn/css/typography) naming at least one generic font family. The generic `sans-serif` appears on [about 89% of desktop and mobile pages](https://almanac.httparchive.org/en/2025/fonts). Swapping from a fallback to the web font [can cause layout shifts](https://web.dev/articles/font-best-practices), web.dev notes, and the CSS `size-adjust` descriptor helps reduce them. Our [Core Web Vitals explainer](https://ndcompany.in/blogs/core-web-vitals-explained) covers why that matters.
 
 ### Arabic and English type in one brand
 
-If you sell to Arabic readers, as many businesses in the UAE do, a font chosen for English will not cover Arabic script, and the guide needs a second typeface and its own rules. We read these notes on 17 November 2026; they are a starting list for your designer, not a full Arabic typography guide.
+A brand that sells to Arabic readers needs a second typeface and its own rules, because a font chosen for English will not cover Arabic script. These notes are a starting list for your designer, not a full Arabic typography guide.
 
 - Do not copy the Latin letter-spacing rule. The W3C's [Arabic Layout Requirements](https://www.w3.org/TR/alreq/) say that moving two joined characters closer or further apart "creates undesirable results."
-- Numbers read left to right, even inside Arabic text, according to the same document. Say in the guide which numeral style you use on prices and phone numbers, and that the team keeps it the same everywhere.
-- On the web, the W3C advises [setting the base direction with the dir attribute](https://www.w3.org/International/questions/qa-html-dir) and never with CSS. A brand name written in English inside an Arabic sentence can display in the wrong order unless it is [wrapped in markup that sets its direction](https://www.w3.org/International/articles/inline-bidi-markup/), so tell developers to do that.
-- Decide how the business name appears in each script and keep it. For Google, [the Business Profile name rules](https://support.google.com/business/answer/3038177) do not allow the same name listed in two scripts, such as a Latin name followed by a slash and its translation, so choose one form for the listing.
+- Numbers, even Arabic numbers, are written left to right, according to the same document. Say in the guide which numeral style you use on prices and phone numbers, and keep it the same everywhere.
+- On the web, the W3C advises [setting the base direction with the dir attribute](https://www.w3.org/International/questions/qa-html-dir), not with CSS. A brand name written in English inside an Arabic sentence can display in the wrong order unless it is [wrapped in markup that sets its direction](https://www.w3.org/International/articles/inline-bidi-markup/), so tell developers to do that.
+- Decide how the business name appears in each script and keep it.
 - Show the logo's Arabic version, if it has one, with its own clear space and minimum size, and test it at the platform sizes above.
 
-The wider planning questions for a two-language site are in our study of [Arabic websites in Dubai](https://ndcompany.in/blogs/bilingual-websites-dubai), and the [UAE page](https://ndcompany.in/locations/uae) says how we work with clients there.
+Our [UAE page](https://ndcompany.in/locations/uae) explains how we work with businesses there.
 
 ## Imagery and icons
 
-Describe the photos you want (subjects, light, colour treatment, crops) and whether stock is allowed. Pick one icon set, note its style (outlined or filled, line weight, corners) and show approved and rejected examples, since mixed sets look patched together. An icon that carries meaning on its own, such as a phone icon on a call button with no text label, needs [3:1 contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) too.
+The imagery pages should describe the photos you want (subjects, light, colour treatment, crops) and say whether stock is allowed. Pick one icon set, note its style (outlined or filled, line weight, corners) and show approved and rejected examples, since mixed sets look patched together.
+
+An icon that carries meaning on its own, such as a phone icon on a call button with no text label, needs [3:1 contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) too.
 
 ## Voice and house writing rules
 
-"Friendly" and "professional" mean something different to every writer, so use pairs and examples. Mailchimp's [published style guide](https://styleguide.mailchimp.com/voice-and-tone/) lists four voice traits (plainspoken, genuine, translators and dry humour), limits one of them with pairs ("weird but not inappropriate, smart but not snobbish") and separates voice from tone: "You have the same voice all the time, but your tone changes." Write three to five traits, give each a "but not" limit, and add an example to follow and one to avoid:
+Voice rules work when they use pairs and examples, because "friendly" and "professional" mean something different to every writer. Write three to five traits, give each a "but not" limit, and add an example to follow and one to avoid:
 
 - We write: "Your order ships tomorrow. We'll email you the tracking link."
 - We don't write: "We are delighted to inform you that your order is currently being processed for dispatch."
 
-Then set the house rules, starting with one exact form of your business name. Google Business Profile wants your [real-world name as used consistently on your storefront, website and stationery](https://support.google.com/business/answer/3038177). Its rules exclude taglines and trademark signs (it accepts "Burger King" but not "Burger King®") and words in full capitals ("Subway", not "SUBWAY"), and extra information in the name can get a profile suspended. If your logo is in capitals, say the name is still written in normal case; our [Google Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide) covers the other name rules.
+### Voice vs tone
+
+Voice stays fixed and tone changes with the moment. Mailchimp's [published style guide](https://styleguide.mailchimp.com/voice-and-tone/) lists its voice traits (plainspoken, genuine, translators, dry humour), limits one of them with pairs ("weird but not inappropriate, smart but not snobbish") and puts the difference in one line: "You have the same voice all the time, but your tone changes."
+
+### House rules, starting with your name
+
+The first house rule is one exact form of your business name. Google Business Profile wants your [real-world name as used consistently on your storefront, website and stationery](https://support.google.com/business/answer/3038177). Its rules exclude trademark signs (it accepts "Burger King" but not "Burger King®") and words in full capitals ("Subway", not "SUBWAY").
+
+If your logo is in capitals, say the name is still written in normal case. Our [Google Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide) covers the other name rules, and the [one-page Business Profile checklist](https://ndcompany.in/resources/google-business-profile-checklist) puts them on a single page.
 
 Add spelling (British or American), date format (day first or month first), how prices and phone numbers are written, and banned words. They matter most when others write for you, as in [content creation](https://ndcompany.in/services/content-creation).
 
 ## Templates and finished examples
 
-Make templates for what you produce most, with the platform sizes built in, so people start from a correct file rather than a blank page:
+Templates with the platform sizes built in let people start from a correct file instead of a blank page. Make them for what you produce most:
 
 - A YouTube banner at 2048 x 1152 px with the [1235 x 338 px safe area](https://support.google.com/youtube/answer/10456525) marked.
 - A [1200 x 630 px image](https://developers.facebook.com/documentation/sharing/webmasters/images) for shared links.
-- A Facebook cover with room for the profile picture, which [overlaps it by about 40 px on mobile](https://www.facebook.com/help/125379114252045).
 - A LinkedIn cover at 1512 x 256 px with key details [kept to the centre, away from the edges and especially the lower-right corner](https://www.linkedin.com/help/linkedin/answer/a563309/image-specifications-for-your-linkedin-pages-and-career-pages).
 
 Add letterhead, invoice, email signature, slides and post templates, then a page of finished examples, which answer questions the rules leave open. Whoever handles your [graphic design](https://ndcompany.in/services/graphic-design) or [social media management](https://ndcompany.in/services/social-media-management) works from these files.
 
 ## How long should a brand style guide be?
 
-Published advice runs from 2 to 80 pages: [Vistaprint](https://www.vistaprint.com/hub/how-to-create-a-brand-style-guide) says two to five can work well, a brand designer at [Figma](https://www.figma.com/resource-library/what-is-a-style-guide/) suggests keeping it to 25 to 35, and a creative director quoted by [Shopify](https://www.shopify.com/blog/brand-guidelines) puts a full guide at 15 to 80. In our view, the number of people making things for you should decide:
+A brand style guide should be as long as the number of people making things for you requires. Published advice runs from a few pages to 80: a brand designer quoted by [Figma](https://www.figma.com/resource-library/what-is-a-style-guide/) suggests 25 to 35 pages, and a creative director quoted by [Shopify](https://www.shopify.com/blog/brand-guidelines) puts a full guide at 15 to 80.
 
 **How much guide you need (our recommendation, not survey data)**
 
@@ -206,9 +240,11 @@ Whatever the size, open with a one-page quick reference: logo files, colour code
 
 ## How to use a brand style guide day to day
 
+You use the guide twice on every job: once in the brief and once when you check the work.
+
 ### Brief with it
 
-Send each brief with the guide's link, the quick reference and the right template, and name the version ("guide v2.1, March 2026") so an outdated PDF stands out. If an agency or freelancer works for you through a reseller, send the guide to them directly or through your account contact, and say who may approve a departure from it. Agencies that resell design work under their own name can find how we handle that on our [white-label design page](https://ndcompany.in/white-label/design).
+Send each brief with the guide's link, the quick reference and the right template, and name the version ("guide v2.1, March 2026") so an outdated PDF stands out. If someone works for you through a reseller, send the guide to them directly or through your account contact, and say who may approve a departure from it. Agencies that resell design work under their own name can see how we handle that on our [white-label design page](https://ndcompany.in/white-label/design).
 
 ### Check work against it
 
@@ -227,11 +263,13 @@ Before you approve anything, check:
 
 ### One owner, one current version
 
-One owner approves exceptions and logs them; if people keep asking for the same exception, change the rule. Put a version and date on the cover, add a "what changed" note, replace the file at the same link rather than emailing it, and update the templates too. Review the guide when the logo, a colour or a font changes, when you add a channel, when a mistake keeps coming back and when a platform changes its sizes.
+One owner approves exceptions and logs them; if people keep asking for the same exception, change the rule. Put a version and date on the cover, add a "what changed" note, replace the file at the same link instead of emailing it, and update the templates too.
+
+Review the guide when the logo, a colour or a font changes, when you add a channel, when a mistake keeps coming back and when a platform changes its sizes.
 
 ## Brand style guide checklist: what your designer should hand over
 
-Ask whoever designs your identity for:
+Your designer should hand over the files, the values and the rights. Ask for:
 
 - vector masters of every logo version (SVG, plus PDF or EPS)
 - transparent PNGs at your platform sizes, including the square icon
@@ -241,23 +279,29 @@ Ask whoever designs your identity for:
 - editable templates, and the guide as a PDF plus its source file
 - a written copyright assignment for the logo and artwork
 
-The last item deserves a sentence of its own. In the US, the [Copyright Office's circular on works made for hire](https://www.copyright.gov/circs/circ30.pdf) says the author is ordinarily the person who created the work, and that a commissioned work counts as made for hire only if it falls into one of nine listed categories and both sides sign a written agreement saying so. A logo does not obviously fit those categories. A transfer of ownership, by [section 204(a) of the Copyright Act](https://www.copyright.gov/title17/92chap2.html), has to be in writing and signed by the owner. Other countries, the UK, the UAE and the Netherlands included, set their own rules, so ask a lawyer to read the wording before you rely on it. In our [brand identity design](https://ndcompany.in/services/brand-identity-design) projects, ownership of the final deliverables named in the quote passes to you on full payment.
+The last item deserves a section of its own. In the US, the [Copyright Office's circular on works made for hire](https://www.copyright.gov/circs/circ30.pdf) says a commissioned work counts as made for hire only if it falls into one of nine listed categories and both sides sign a written agreement saying so. A logo does not obviously fit those categories.
+
+A transfer of ownership, by [section 204(a) of the Copyright Act](https://www.copyright.gov/title17/92chap2.html), has to be in writing and signed by the owner. Other countries set their own rules, so ask a lawyer to read the wording before you rely on it. If you hire a freelancer, our [freelancer red flags checklist](https://ndcompany.in/resources/freelancer-scam-red-flags) lists what to check first. In our [brand identity design](https://ndcompany.in/services/brand-identity-design) projects, ownership of the final deliverables named in the quote passes to you on full payment.
 
 Watch out
 
-Use ® only on a registered mark. The [USPTO](https://www.uspto.gov/trademarks/basics/what-trademark) says you can use ™ (or SM for services) even before you apply to register, but ® only after registration, and only for the goods or services in the registration. Other countries have their own rules on the symbol, so ask a trade mark attorney where you trade before printing it. Keep ® out of your Business Profile name as well.
+Use ® only on a registered mark. The [USPTO](https://www.uspto.gov/trademarks/basics/what-trademark) says you can use TM (or SM for services) even before you file to register, but ® only after registration, and only for the goods or services in the registration. Other countries have their own rules on the symbol, so ask a trade mark attorney where you trade before printing it. Keep ® out of your Business Profile name as well.
 
 ## Mistakes to avoid
 
+Most weak guides fail in the same few ways:
+
 - A voice described only in adjectives.
 - No list of approved text colour pairs.
-- No square icon, so circle crops cut the wordmark.
+- No square icon, so small square slots cut the wordmark.
 - Fonts with no licence record or fallback, and no Arabic font in a bilingual brand.
 - The guide emailed as an attachment, so old copies circulate.
 - A polished PDF with no templates.
 - Platform sizes copied from old articles, not the platforms' own pages.
 
 ## Where to start this week
+
+You can build the first version of a guide in six steps:
 
 1. Collect your best logo files, vector first, and check you have a square icon and a reversed version.
 2. List your colours in all four formats and test every text pair.
@@ -266,9 +310,39 @@ Use ® only on a registered mark. The [USPTO](https://www.uspto.gov/trademarks/b
 5. Make templates for the two or three things you produce most.
 6. Put everything behind one link, with a version number and date on the cover.
 
+## Our methodology
+
+We wrote this guide from the platforms' and standards bodies' own pages. On 5 December 2026 we fetched every page the post links to and checked each figure and quote against the page text. A figure we could no longer find there was removed. The contrast ratios in the example table are our own, computed with the WCAG 2.2 relative luminance formula.
+
+### Limitations of this guide
+
+Platform sizes change without notice, so the table is a snapshot of 5 December 2026. The legal notes describe US rules only and are not legal advice. The Web Almanac licence figures come from metadata inside font files, which is often blank, so they show which licences are declared, not which fonts are licensed.
+
 ## How we work on brand guidelines
 
-We are an agency based in India and we work with clients in the US, the UK, the Netherlands, the UAE and Australia. A [full branding project](https://ndcompany.in/services/full-branding-solutions) includes a style guide and its templates, and each font is listed with its licence source. Quotes are set in writing before work starts. If step one turns up missing logo versions, fix those first, and [talk to us about your guide](https://ndcompany.in/#contact) if you want help. There is more in our [branding articles](https://ndcompany.in/blogs/topic/branding).
+We are an agency based in India, working with clients in the USA, the Netherlands, Bangladesh and India. A [full branding project](https://ndcompany.in/services/full-branding-solutions) includes brand guidelines, a palette with print and screen values, and fonts that are licensed or free to use. Our [Sea Seven Fish brand identity](https://ndcompany.in/projects/sea-seven-fish) is one example. Quotes are set in writing before work starts. If step one turns up missing logo versions, fix those first, and [talk to us about your guide](https://ndcompany.in/#contact) if you want help. There is more in our [branding articles](https://ndcompany.in/blogs/topic/branding).
+
+## Questions people ask
+
+### Is a brand style guide the same as a brand book?
+
+Yes, in most use. Brand style guide, brand guidelines and brand book all name the document that sets the rules for your logo, colours, fonts, images and words.
+
+### Does a small business need a brand style guide?
+
+Yes, once anyone other than you makes things for the business. A one-page quick reference with logo files, colour codes and font names is enough for one freelancer.
+
+### What contrast should brand text colours have?
+
+At least 4.5:1 against the background, or 3:1 for large text, under [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html). Logos are exempt, but text coloured by brand guidelines is not, so test every pair.
+
+### What size should a logo be for social media?
+
+Square, and large enough for each platform: LinkedIn recommends [400 x 400 px](https://www.linkedin.com/help/linkedin/answer/a563309/image-specifications-for-your-linkedin-pages-and-career-pages) for a Page logo, and YouTube renders channel pictures at 98 x 98 px. Check each platform's own page before you export.
+
+### Who owns a logo a designer made for me?
+
+In the US the author is ordinarily the person who created the work, according to the [Copyright Office](https://www.copyright.gov/circs/circ30.pdf), and a transfer of ownership must be in writing and signed by the owner. Get the assignment in writing and have a lawyer check it where you trade.
 
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 - [Logos](https://ndcompany.in/tags/logos)
@@ -302,6 +376,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Branding
 
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
+
+Branding
+
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -317,16 +401,6 @@ Guide · 3 Nov 2026
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
-
-Branding
-
-Guide · 23 Oct 2026
-
-### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-
-What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -410,7 +484,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-23T00:00:00+05:30",
-      "dateModified": "2026-11-17T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -438,7 +512,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Branding",
       "keywords": "Brand guidelines, Logos, Web accessibility, Fonts",
       "genre": "Guide",
-      "wordCount": 3478,
+      "wordCount": 3645,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

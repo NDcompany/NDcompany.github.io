@@ -1,6 +1,6 @@
 ---
-title: "Company Branding & Full Branding Services, Kolkata | N&D Co."
-description: "Company branding for new businesses and rebrands in Kolkata, India and worldwide: logo, visual identity, brand guidelines and marketing materials by N&D Co."
+title: "Company Branding and Rebranding Services, Remote | N&D Co."
+description: "Company branding for new businesses and rebrands in the US, UK and UAE: logo, visual identity, brand guidelines and marketing materials, done remotely."
 url: "https://ndcompany.in/services/full-branding-solutions"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/full-branding-solutions.png"
 
 Brand identity and collateral
 
-# Full company branding for new businesses and rebrands
+# Company branding and rebranding for businesses in the US, UK and UAE
 
-We build complete brand systems for businesses that are starting out or replacing an identity that no longer fits. One project delivers the logo, color and type system, brand guidelines and the first set of marketing materials, so everything you print or post looks like it came from the same company.
+We build complete brand systems, working remotely from India, for businesses in the US, UK and UAE that are starting out or replacing an identity that no longer fits. One project delivers the logo, color and type system, brand guidelines and the first set of marketing materials, so everything you print or post looks like it came from the same company.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What are Full Branding Solutions?
 
-Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The [W3C contrast guidance in WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) asks for a contrast ratio of at least 4.5:1 for normal text, which applies to a brand palette used on stationery, social templates and the web alike. Registering the finished logo as a trademark is a separate step, and [WIPO](https://www.wipo.int/trademarks/en/) explains what a trademark is. For an example of the work, see [our case study of the Sea Seven Fish brand identity](https://ndcompany.in/projects/sea-seven-fish), with its seal, business cards and mockups.
+Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is an India-based team that works remotely with clients worldwide. The [W3C contrast guidance in WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) asks for a contrast ratio of at least 4.5:1 for normal text, which applies to a brand palette used on stationery, social templates and the web alike. Registering the finished logo as a trademark is a separate step, and [WIPO](https://www.wipo.int/trademarks/en/) explains what a trademark is. For an example of the work, see [our case study of the Sea Seven Fish brand identity](https://ndcompany.in/projects/sea-seven-fish), with its seal, business cards and mockups.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -179,7 +179,7 @@ Final files are delivered in organized folders with the guidelines PDF. A 7-day 
 
 ## Who this is for
 
-- New businesses in Kolkata, anywhere else in India, or anywhere in the world that need a complete identity before launch.
+- New businesses in the US, UK, UAE or anywhere else that need a complete identity before launch.
 - Established companies whose logo, website and print materials were made at different times and no longer match.
 - Product businesses that need packaging, labels and marketing materials designed together with the brand.
 - Founders who want one agency to handle branding and then carry it into a website and social media.
@@ -281,7 +281,7 @@ Guide · 23 Oct 2026
 
 ### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
 
-What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -302,7 +302,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/full-branding-solutions#service",
       "name": "Full Branding Solutions",
       "serviceType": "Full Branding Solutions",
-      "description": "Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The W3C contrast guidance in WCAG 2.2 asks for a contrast ratio of at least 4.5:1 for normal text, which applies to a brand palette used on stationery, social templates and the web alike. Registering the finished logo as a trademark is a separate step, and WIPO explains what a trademark is. For an example of the work, see our case study of the Sea Seven Fish brand identity, with its seal, business cards and mockups.",
+      "description": "Full Branding Solutions at N&D Co. is a complete brand identity service that covers logo design, color palette, typography, brand guidelines and marketing materials such as business cards, stationery, social media templates, print collateral and packaging. Every element is designed custom for the client rather than adapted from a template. The service is for new businesses, rebrands and companies whose current materials do not match each other. N&D Co. is an India-based team that works remotely with clients worldwide. The W3C contrast guidance in WCAG 2.2 asks for a contrast ratio of at least 4.5:1 for normal text, which applies to a brand palette used on stationery, social templates and the web alike. Registering the finished logo as a trademark is a separate step, and WIPO explains what a trademark is. For an example of the work, see our case study of the Sea Seven Fish brand identity, with its seal, business cards and mockups.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -343,8 +343,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/full-branding-solutions#webpage",
       "url": "https://ndcompany.in/services/full-branding-solutions",
-      "name": "Company Branding & Full Branding Services, Kolkata | N&D Co.",
-      "description": "Company branding for new businesses and rebrands in Kolkata, India and worldwide: logo, visual identity, brand guidelines and marketing materials by N&D Co.",
+      "name": "Company Branding and Rebranding Services, Remote | N&D Co.",
+      "description": "Company branding for new businesses and rebrands in the US, UK and UAE: logo, visual identity, brand guidelines and marketing materials, done remotely.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/plan-a-business-website"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-23T00:00:00+05:30"
-modified: "2026-11-17T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/plan-a-business-website-16x9.png"
 ---
 
@@ -13,33 +13,33 @@ image: "https://ndcompany.in/assets/blog/plan-a-business-website-16x9.png"
 
 # How to plan a business website before you hire anyone
 
-Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
+A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 23 October 2026
 
-Updated 17 November 2026
+Updated 5 December 2026
 
-16 min read
+20 min read
 
-![Illustration of a person at a desk sketching web page wireframes](https://ndcompany.in/assets/plan-a-business-website-DP3gdat7.svg)
+![Illustration of a one-page brief on a clipboard with a checklist, beside a phone-sized wireframe of a web page with one large call button and a key for the domain](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='170'%20y='140'%20width='460'%20height='620'%20rx='26'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='310'%20y='110'%20width='180'%20height='70'%20rx='18'%20fill='%23333446'/%3e%3cpath%20d='M240%20270l24%2024l44-48M240%20390l24%2024l44-48M240%20510l24%2024l44-48'%20stroke='%232a9d8f'%20stroke-width='12'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='250'%20y='620'%20width='40'%20height='40'%20rx='8'%20fill='none'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M350%20270h220M350%20300h150M350%20390h220M350%20420h170M350%20510h220M350%20540h130M350%20640h200'%20stroke='%23d6d6e3'%20stroke-width='16'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='760'%20y='120'%20width='320'%20height='640'%20rx='44'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M880%20150h80'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='800'%20y='200'%20width='240'%20height='140'%20rx='14'%20fill='%23e4e4e4'/%3e%3cpath%20d='M800%20380h240M800%20412h180M800%20444h210'%20stroke='%23d6d6e3'%20stroke-width='16'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='800'%20y='500'%20width='240'%20height='70'%20rx='35'%20fill='%232a9d8f'/%3e%3cpath%20d='M800%20620h110v90h-110zM930%20620h110v90h-110z'%20fill='%23e4e4e4'/%3e%3ccircle%20cx='1290'%20cy='470'%20r='80'%20fill='none'%20stroke='%23333446'%20stroke-width='22'/%3e%3ccircle%20cx='1290'%20cy='470'%20r='26'%20fill='%23e4e4e4'/%3e%3cpath%20d='M1350%20530l130%20130M1430%20610l40-40M1460%20640l30-30'%20stroke='%23333446'%20stroke-width='22'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
 
 To plan a business website before you hire anyone, settle six things on paper: the one action the site must get visitors to take, a phone-sized sketch of each page, the content only you can supply, the accounts that must stay in the business's name, the speed and accessibility targets, and what the site collects from visitors. Put them in a one-page brief and send it to every provider, so the quotes describe the same job.
 
 Key takeaways
 
-- In October 2026, [StatCounter](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide) put mobile at 59.9% of page views worldwide, 51.95% in the UK and 45.43% in the US. Check your own analytics, then sketch every page at phone width first.
+- In November 2026, [StatCounter](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide) put mobile at 60.9% of page views worldwide, 51.97% in the UK and 46.64% in the US. Check your own analytics, then sketch every page at phone width first.
 - In October 2026, 53% of websites gave visitors on phones good Core Web Vitals worldwide, 64% in the US and 68% in the UK ([HTTP Archive](https://httparchive.org/reports/techreport/comparison?tech=ALL,WordPress,Shopify,Wix,Squarespace,Webflow&geo=ALL&rank=ALL)). Write speed targets into the brief.
 - In February 2026, 95.9% of the top million home pages had accessibility failures that automated tools can detect ([WebAIM](https://webaim.org/projects/million/)). Ask for WCAG 2.2 level AA, and ask an adviser which accessibility law covers you.
 - Keep the domain, Search Console and Google Analytics in the business's name, and give your provider its own, limited access.
 - Send every provider the same written brief, so every quote prices the same job.
 
-We are an agency based in India that builds websites for clients abroad, so this is the brief we wish more clients arrived with. Nothing here is legal advice. Where a law or rule differs by country, we give the US and UK position first and say when to ask a lawyer.
+A business website is the one place online that the business fully controls: its own domain, its own pages and its own way for customers to get in touch. We are an agency based in India that builds websites for clients abroad, so this is the brief we wish more clients arrived with. Nothing here is legal advice. Where a law or rule differs by country, we give the US and UK position first and say when to ask a lawyer.
 
 ## Decide the one job the site must do
 
-Start with what you want visitors to do: call, send a message or an enquiry, book, buy, or visit the shop. Choose the one action that matters most and write it as a sentence, for example: "A visitor who needs a plumber in our area can call us from any page in one tap." Give secondary actions less space than the main one.
+The site's main job is the thing you most want visitors to do: call, send a message or an enquiry, book, buy, or visit the shop. Choose the one action that matters most and write it as a sentence, for example: "A visitor who needs a plumber in our area can call us from any page in one tap." Give secondary actions less space than the main one.
 
 Decide now how you will measure it. Google Analytics 4 can record it as a key event, its term for an action "particularly important to the success of your business" ([Google Analytics Help on key events](https://support.google.com/analytics/answer/13965727?hl=en)). Ask for key events for sent forms, taps on the phone number and any messaging button, and purchases, all set up before launch.
 
@@ -47,21 +47,21 @@ If customers use WhatsApp, a link is `https://wa.me/` followed by the full numbe
 
 ## Plan for the phone your customers use
 
-The mix of phones and computers depends on where your customers are. In October 2026 [StatCounter](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide) recorded 59.9% of worldwide page views from mobile phones, against 51.95% in the [United Kingdom](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-kingdom). In the [United States](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-states-of-america) desktop was still ahead, at 52.4%, with mobile on 45.43%.
+Phones are the main device in most markets, but the mix depends on where your customers are. According to [StatCounter](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide), 60.9% of worldwide page views in November 2026 came from mobile phones, against 51.97% in the [United Kingdom](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-kingdom). In the [United States](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-states-of-america) desktop was still ahead, at 51.19%, with mobile on 46.64%.
 
-Share of web page views by device, October 2026
+Share of web page views by device, November 2026
 
-**Share of web page views by device, October 2026**
+**Share of web page views by device, November 2026**
 
 | Category | Mobile (%) | Desktop (%) | Tablet (%) |
 | --- | --- | --- | --- |
-| Worldwide | 59.9 | 38.5 | 1.6 |
-| United Kingdom | 52 | 43.7 | 4.4 |
-| United States | 45.4 | 52.4 | 2.2 |
+| Worldwide | 60.9 | 37.5 | 1.6 |
+| United Kingdom | 52 | 43.6 | 4.4 |
+| United States | 46.6 | 51.2 | 2.2 |
 
-*Share of page views by device type in the month, measured across StatCounter's member sites. Your own site's mix can differ a lot, so read the device report in your analytics once the site has visitors. Source: [StatCounter Global Stats, desktop vs mobile vs tablet market share, October 2026](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide).*
+*Share of page views by device type in the month, measured across StatCounter's member sites. Your own site's mix can differ a lot, so read the device report in your analytics once the site has visitors. Source: [StatCounter Global Stats, desktop vs mobile vs tablet market share, November 2026](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/worldwide).*
 
-Even where desktop leads, nearly half of visits come from phones. Google also uses the mobile version of a site's content for indexing and ranking, and recommends responsive design as the easiest pattern to maintain. It will not load content that needs a swipe, click or typing to appear ([Google Search Central on mobile-first indexing](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing)). Put these lines in the brief:
+Even where desktop leads, however, nearly half of visits come from phones. Google also uses the mobile version of a site's content for indexing and ranking, and recommends responsive design as the easiest pattern to maintain. It will not load content that needs a swipe, click or typing to appear ([Google Search Central on mobile-first indexing](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing)). Put these lines in the brief:
 
 - Design every page at phone width first, then widen it.
 - Keep the main action on the first screen of the phone layout.
@@ -70,7 +70,7 @@ Even where desktop leads, nearly half of visits come from phones. Google also us
 
 ## Sketch the page list and a rough wireframe of each page
 
-A typical page list for a service business:
+A typical page list for a service business has six entries:
 
 **Pages a business website usually needs**
 
@@ -91,7 +91,7 @@ If you are replacing an old site, list every current URL and map each one to its
 
 ## Gather the content only you can supply
 
-Collect your words, photos and files before design starts. Our [website design and development](https://ndcompany.in/services/website-design-development) page says delays usually come from waiting on content, and that a typical site takes from 1 to 6 weeks depending on its size.
+Content is the part only you can supply, so collect your words, photos and files before design starts. Our [website design and development](https://ndcompany.in/services/website-design-development) page says delays usually come from waiting on content, and that a typical site takes from 1 to 6 weeks depending on its size.
 
 ### Copy notes
 
@@ -103,7 +103,7 @@ Use your own photos of the premises, products and finished work, shot in dayligh
 
 ### Logo and brand files
 
-Find the vector logo files (SVG, EPS, AI or PDF), colour codes and font names; a logo copied from social media blurs when enlarged. Our guide to [logo file formats](https://ndcompany.in/blogs/logo-file-types) says which one a website needs. If the logo is all you have, read [what a brand identity includes beyond the logo](https://ndcompany.in/blogs/logo-vs-brand-identity) and [what goes into a brand style guide](https://ndcompany.in/blogs/brand-style-guide).
+Find the vector logo files (SVG, EPS, AI or PDF), colour codes and font names; a logo copied from social media, for instance, blurs when enlarged. A website needs the SVG or a large PNG with a transparent background; our [logo design](https://ndcompany.in/services/logo-design) handovers include editable vector files in AI, EPS, SVG and PDF for this reason. If the logo is all you have, read [what a brand identity includes beyond the logo](https://ndcompany.in/blogs/logo-vs-brand-identity) and [what goes into a brand style guide](https://ndcompany.in/blogs/brand-style-guide).
 
 ### Forms and privacy
 
@@ -113,7 +113,7 @@ An enquiry form collects personal data: a name, an email address, often a phone 
 
 Whoever is named as the registrant holds the domain, so register it in the business's name with a business email address and keep the registrar login yourself.
 
-For .com and other ICANN-governed domains, the registrar must give the registrant the transfer code "within five (5) calendar days of your request", and changing the registrant's name, organisation or email address can block a move to another registrar for 60 days ([ICANN name holder FAQ](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en)). Country domains such as .co.uk, .nl or .ae have their own registries and rules, so ask your registrar how a transfer works before you need one.
+For .com and other ICANN-governed domains, the registrar must give the registrant the transfer code "within five (5) calendar days of your request". Changing the registrant's name, organisation or email address can block a move to another registrar for 60 days ([ICANN name holder FAQ](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en)). Country domains such as .co.uk, .nl or .ae have their own registries and rules, so ask your registrar how a transfer works before you need one.
 
 Watch out
 
@@ -132,13 +132,13 @@ Then settle who owns each account:
 | Google Analytics 4 | The business, as Administrator | Editor: controls property settings but cannot manage users ([Google Analytics Help on access roles](https://support.google.com/analytics/answer/9305587?hl=en)) |
 | Payment gateway | The business, so money settles to its bank | Test access during the build |
 
-In Search Console only property owners can add or remove users and change permissions, and a property needs at least one verified owner ([Search Console Help](https://support.google.com/webmasters/answer/7687615?hl=en)), so verify the business as an owner yourself. Our [guide to access for developers and agencies](https://ndcompany.in/blogs/agency-access-guide) lists the right role in each tool and how to take access back.
+In Search Console only property owners can add or remove users and change permissions, and a property needs at least one verified owner ([Search Console Help](https://support.google.com/webmasters/answer/7687615?hl=en)). So verify the business as an owner yourself. Give each provider its own login with the lowest role that does the job, and remove it when the work ends.
 
-## Which website platform should a small business choose?
+## WordPress vs Shopify vs Wix: which platform should a small business choose?
 
-When we read [W3Techs](https://w3techs.com/technologies/overview/content_management) on 17 November 2026, WordPress was on 38.5% of all websites, Shopify on 5.5%, Wix on 4.2%, Squarespace on 2.4% and Webflow on 0.8%.
+According to [W3Techs](https://w3techs.com/technologies/overview/content_management), read on 5 December 2026, WordPress runs 38.2% of all websites, Shopify 5.5%, Wix 4.1%, Squarespace 2.4% and Webflow 0.8%.
 
-Popularity does not settle it. Who will update the site and whether you sell online matter more. Speed on real phones also varies by platform:
+Popularity, however, does not settle it. Who will update the site and whether you sell online matter more. Speed on real phones also varies by platform:
 
 Websites with good Core Web Vitals on phones, October 2026
 
@@ -166,13 +166,13 @@ Worldwide, 77% of Shopify sites and 81% of Wix sites had good Core Web Vitals on
 | Shopify | Online stores with little technical upkeep | Plan fee, apps, and payment processing fees | The owner login and an app list |
 | Custom code | Features no platform covers, such as a booking flow tied to your own systems | Hosting, and a developer for each change | Source code, repository access, documentation |
 
-For an online store, [our e-commerce service](https://ndcompany.in/services/ecommerce-solutions) includes a short written comparison of Shopify, WooCommerce and a custom build, with our recommendation. What each option costs to run is in [what a small business website costs](https://ndcompany.in/blogs/small-business-website-cost), at each provider's own prices.
+For an online store, [our e-commerce service](https://ndcompany.in/services/ecommerce-solutions) includes a short written comparison of Shopify, WooCommerce and a custom build, with our recommendation. Check what each option costs to run on each provider's own pricing page on the day you decide, since plan prices change.
 
 ## Write speed and accessibility targets into the brief
 
-Google's thresholds for good Core Web Vitals are Largest Contentful Paint (LCP) within 2.5 seconds, Interaction to Next Paint (INP) of 200 milliseconds or less and Cumulative Layout Shift (CLS) of 0.1 or less, at the 75th percentile of page loads, on mobile and desktop separately ([web.dev](https://web.dev/articles/vitals)). Our guide explains [what LCP, INP and CLS measure](https://ndcompany.in/blogs/core-web-vitals-explained).
+Google's thresholds for good Core Web Vitals are Largest Contentful Paint (LCP) within 2.5 seconds, Interaction to Next Paint (INP) of 200 milliseconds or less and Cumulative Layout Shift (CLS) of 0.1 or less. Each is measured at the 75th percentile of page loads, on mobile and desktop separately ([web.dev](https://web.dev/articles/vitals)). Our guide explains [what LCP, INP and CLS measure](https://ndcompany.in/blogs/core-web-vitals-explained).
 
-A new site has no real-user data yet: PageSpeed Insights notes that a page may lack it if it "has been recently published" ([PageSpeed Insights documentation](https://developers.google.com/speed/docs/insights/v5/about)). Before launch, ask for a lab test in PageSpeed Insights, which runs Lighthouse on a simulated load, and a check on a real phone. Lighthouse cannot measure INP because it loads pages without a user, so Total Blocking Time (TBT) stands in for it ([web.dev](https://web.dev/articles/vitals)).
+A new site has no real-user data yet: PageSpeed Insights notes that a page may lack it if it "has been recently published" ([PageSpeed Insights documentation](https://developers.google.com/speed/docs/insights/v5/about)). Before launch, therefore, ask for a lab test in PageSpeed Insights, which runs Lighthouse on a simulated load, and a check on a real phone. Lighthouse cannot measure INP because it loads pages without a user, so Total Blocking Time (TBT) stands in for it ([web.dev](https://web.dev/articles/vitals)).
 
 For accessibility, WebAIM's February 2026 test of the top million home pages found automatically detectable WCAG failures on 95.9% of them, with an average of 56.1 errors per page ([The WebAIM Million 2026](https://webaim.org/projects/million/)).
 
@@ -183,15 +183,15 @@ Most common accessibility failures on the top million home pages, 2026
 | Category | Value (%) |
 | --- | --- |
 | Low contrast text | 83.9 |
-| Missing alternative text for images | 53.1 |
-| Missing form input labels | 51 |
+| Missing alt text | 53.1 |
+| Missing form labels | 51 |
 | Empty links | 46.3 |
 | Empty buttons | 30.6 |
-| Missing document language | 13.5 |
+| Missing page language | 13.5 |
 
 *Share of the top 1,000,000 home pages with each failure, found by the WAVE engine in February 2026. Automated tools cannot detect every failure. Source: [WebAIM, The WebAIM Million 2026](https://webaim.org/projects/million/).*
 
-These six failures made up 96% of all the errors WebAIM found, so name them in the brief. Ask for WCAG 2.2 level AA, including:
+These six failures made up 96% of all the errors [WebAIM found](https://webaim.org/projects/million/), so name them in the brief. Ask for WCAG 2.2 level AA, including:
 
 - Text contrast of at least 4.5:1, or 3:1 for large text ([W3C](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html))
 - Alt text for every image that carries information
@@ -200,22 +200,24 @@ These six failures made up 96% of all the errors WebAIM found, so name them in t
 - Tap targets of at least 24 by 24 CSS pixels
 - The page language set in the code
 
-We tested 385 US small business home pages and found these same problems; the results are in [our accessibility study](https://ndcompany.in/blogs/small-business-website-accessibility-study).
-
 ## Does a private business website have to be accessible?
 
-Often yes, but the rule depends on where you trade and who your customers are. We read the sources below on 17 November 2026. None of this is legal advice.
+Often yes: the duty is real in the US, the UK and the EU, but the rule depends on where you trade and who your customers are. We read the sources below on 17 November 2026 and the US page again on 5 December 2026. None of this is legal advice. According to the US Department of Justice's [web guidance on ADA.gov](https://www.ada.gov/resources/web-guidance/), businesses open to the public are covered online as well as in person:
 
-- United States. The Department of Justice says the ADA's requirements apply to the goods and services of businesses open to the public, "including those offered on the web". It also says it has no regulation setting detailed web standards, and names WCAG as helpful guidance ([ADA.gov web guidance](https://www.ada.gov/resources/web-guidance/)). A separate rule covers state and local governments.
-- United Kingdom. The Equality Act 2010 requires reasonable adjustments for disabled customers. The Equality and Human Rights Commission's draft code of practice for services, published on GOV.UK in 2026, says the obligation "also applies to the provision of services on a website" ([GOV.UK code of practice](https://www.gov.uk/government/publications/equality-act-2010-code-of-practice-for-services-public-functions-and-associations-2026/equality-act-2010-draft-code-of-practice-for-services-public-functions-and-associations-2026)). Public sector bodies also have a fixed standard, WCAG 2.2 AA, under their own regulations, and GOV.UK notes that bodies exempt from those regulations still have to make reasonable adjustments ([GOV.UK guidance for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)).
-- European Union. The European Accessibility Act applies to the services it lists, including e-commerce services, provided to consumers after 28 June 2025, and exempts microenterprises providing services: fewer than 10 people and a turnover or balance sheet total of at most EUR 2 million ([Directive (EU) 2019/882 on EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882)). Each member state, the Netherlands included, writes it into its own law, so ask an adviser whether your shop is in scope.
+> "For these reasons, the Department has consistently taken the position that the ADA's requirements apply to all the goods, services, privileges, or activities offered by public accommodations, including those offered on the web."
+>
+> US Department of Justice, [Guidance on Web Accessibility and the ADA](https://www.ada.gov/resources/web-guidance/)
+
+- United States. The same guidance says the Department has no regulation setting detailed web standards for businesses, and names WCAG as helpful guidance ([ADA.gov web guidance](https://www.ada.gov/resources/web-guidance/)). A separate rule covers state and local governments.
+- United Kingdom. The Equality Act 2010 requires reasonable adjustments for disabled customers. The Equality and Human Rights Commission's draft code of practice for services, published on GOV.UK in 2026, says the obligation "also applies to the provision of services on a website" ([GOV.UK code of practice](https://www.gov.uk/government/publications/equality-act-2010-code-of-practice-for-services-public-functions-and-associations-2026/equality-act-2010-draft-code-of-practice-for-services-public-functions-and-associations-2026)). Public sector bodies also have a fixed standard, WCAG 2.2 AA, under their own regulations. GOV.UK notes that bodies exempt from those regulations still have to make reasonable adjustments ([GOV.UK guidance for public sector bodies](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps)).
+- European Union. The European Accessibility Act applies to the services it lists, including e-commerce services, provided to consumers after 28 June 2025. It exempts microenterprises providing services: fewer than 10 people and a turnover or balance sheet total of at most EUR 2 million ([Directive (EU) 2019/882 on EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882)). Each member state, the Netherlands included, writes it into its own law, so ask an adviser whether your shop is in scope.
 - Australia, the UAE and most other countries have their own laws. We did not research them for this guide, so ask a local adviser.
 
-A fixed target in the brief protects you under every one of these. Put the level you want, WCAG 2.2 AA, in writing, so it is built in from the start rather than fixed after a complaint.
+A fixed target in the brief protects you under every one of these. Put the level you want, WCAG 2.2 AA, in writing. As a result, it is built in from the start rather than fixed after a complaint.
 
 ## What do you have to tell visitors about their data?
 
-Any site with a contact form, a booking tool, a shop or analytics collects personal data, so plan for it. Again, ask an adviser what applies to your business.
+Any site with a contact form, a booking tool, a shop or analytics collects personal data, so you have duties to the people it collects from. Again, ask an adviser what applies to your business.
 
 - United States. The FTC tells small businesses to honour the privacy promises they make: "reread your privacy policy to make sure you're honoring the promises you've pledged" ([FTC privacy and security guidance](https://www.ftc.gov/business-guidance/privacy-security)). Its guide to protecting personal information says to "keep only what you need" ([FTC guide for business](https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business)).
 - United Kingdom. GOV.UK tells businesses that they must tell people who they are and how they will use their information, and that people have rights to see, correct or delete their data ([GOV.UK data protection guidance](https://www.gov.uk/data-protection-your-business)). It also says businesses must tell the Information Commissioner's Office how they use personal information.
@@ -227,7 +229,7 @@ In the brief, ask the provider to list every tool that sets cookies or sends vis
 
 ## How to choose a web designer: check past work first
 
-Ask each web designer, developer or agency on your list for two or three live sites they built. Try the main action on your own phone, then run each address through [PageSpeed Insights](https://pagespeed.web.dev/) and WebAIM's [WAVE](https://wave.webaim.org/) checker. If those sites fail, ask why.
+Past work is the best evidence of what a provider will build. Ask each web designer, developer or agency on your list for two or three live sites they built. Try the main action on your own phone, then run each address through [PageSpeed Insights](https://pagespeed.web.dev/) and WebAIM's [WAVE](https://wave.webaim.org/) checker. If those sites fail, ask why.
 
 Google's questions to ask an SEO include examples of past work and whether they will share every change they make to your site ([Google Search Central on whether you need SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). For a website, also ask:
 
@@ -238,13 +240,19 @@ Google's questions to ask an SEO include examples of past work and whether they 
 5. Which yearly costs will we pay directly?
 6. Which accessibility level will you build to, and how will you show it?
 
-Be wary of anyone who guarantees rankings, because [Google says](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) "No one can guarantee a #1 ranking on Google." The same page calls a redesign or a new site a good time to hire for SEO, so bring [SEO help](https://ndcompany.in/services/seo-services) in while you plan, not after launch.
+Be wary if anyone promises you a ranking. According to Google's page [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo), the rule is simple:
+
+> ["No one can guarantee a #1 ranking on Google."](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+>
+> Google Search Central, [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+
+The same page calls a redesign or a new site a good time to hire for SEO, so bring [SEO help](https://ndcompany.in/services/seo-services) in at the planning stage, not after launch.
 
 If the provider is overseas, compare how they work as well as what they charge: time zones, who you speak to, and where the contract is governed.
 
 ## Put scope, ownership and handover in writing
 
-Before work starts, get a written agreement that covers:
+The agreement should be in writing and signed before work starts. It should cover:
 
 - The scope: pages, features, and who supplies copy and photos
 - How many review rounds are included, and what counts as a new request
@@ -253,19 +261,19 @@ Before work starts, get a written agreement that covers:
 - Support after launch, and what it costs after that
 - A handover list: logins, source files, licences for themes, plugins, fonts and photos, and documentation
 
-Who owns finished work depends on the contract and on the law that governs it, and the rules differ between the US, the UK, the Netherlands and India. Our guide to [NDAs, IP and ownership when you outsource](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership) explains the main differences. Have a lawyer read any contract before you sign it.
+Who owns finished work depends on the contract and on the law that governs it. The rules differ between the US, the UK, the Netherlands and India, so name the work and the rights in the contract rather than relying on a general "you own it". Have a lawyer read any contract before you sign it.
 
 Our own [website projects](https://ndcompany.in/services/website-design-development) start with a scoping call, then a quote set in writing before work starts. Typical projects include two to three revision rounds, and at launch we deploy to your domain and hand over logins and source files, with a 7-day support window. Ownership of the final deliverables named in your quote passes to you on full payment.
 
 ## Budget for the build and for every year after
 
-Price follows scope: the number of pages, whether the site needs e-commerce or a content management system, how much custom functionality it involves, and whether the copy needs writing. Ask every provider to price design, build, content, running costs and support separately, in the currency you will pay in.
+Price is set by scope: the number of pages, whether the site needs e-commerce or a content management system, how much custom functionality it involves, and whether the copy needs writing. Ask every provider to price design, build, content, running costs and support separately, in the currency you will pay in.
 
-Add the yearly costs as well: domain renewal, hosting or plan fees, paid themes, plugins or apps, payment fees and updates. On the online stores we build, you pay platform, domain, hosting and payment gateway fees directly to those providers, outside our quote. Providers' own prices change, so check them on the day; the [website cost guide](https://ndcompany.in/blogs/small-business-website-cost) shows where each one stood when we read it.
+Add the yearly costs as well: domain renewal, hosting or plan fees, paid themes, plugins or apps, payment fees and updates. On the online stores we build, you pay platform, domain, hosting and payment gateway fees directly to those providers, outside our quote. Providers' own prices change, so check them on the day. Our own starting prices for a website, in your currency, are on our [pricing page](https://ndcompany.in/pricing).
 
 ## Website brief template: a one-page brief you can copy
 
-Fill this in, attach your wireframes and send the same copy to every provider.
+This brief is the one page every provider should get. Fill it in, attach your wireframes and send the same copy to every provider.
 
 ```plaintext
 WEBSITE BRIEF: [business name, contact]
@@ -298,6 +306,8 @@ WEBSITE BRIEF: [business name, contact]
 
 ## Mistakes that cost time later
 
+These eight mistakes are slow to undo once the site is live:
+
 1. Letting a developer register the domain in their own name
 2. Approving desktop mockups only
 3. Designing around placeholder text
@@ -309,15 +319,47 @@ WEBSITE BRIEF: [business name, contact]
 
 ## Where to start
 
+Five steps are enough to start this week:
+
 1. Write the one-sentence goal and its key events.
 2. Check whose name is on your domain, Search Console and Google Analytics.
 3. Sketch the home page and one service page at phone width.
 4. Start a folder for copy notes, photos, logo files and reviews.
 5. Fill in the brief and send it to every provider on your list.
 
+## Our methodology
+
+This guide is built from primary sources, each linked where it is used. They are Google's own documentation for search, Search Console and Analytics; web.dev for Core Web Vitals; ICANN for domain transfers; W3C for WCAG 2.2; ADA.gov, GOV.UK, EUR-Lex and the FTC for the legal duties; and three public datasets. We first wrote it on 23 October 2026 and read the sources again on 17 November and 5 December 2026. On 5 December we moved the device figures to StatCounter's November 2026 data and the platform shares to W3Techs on that day. The Core Web Vitals figures are HTTP Archive's October 2026 release, its latest on 5 December, and the accessibility figures are the WebAIM Million of February 2026, its latest edition.
+
+### Limitations of this guide
+
+Each dataset measures something narrower than "websites". StatCounter counts page views on the sites that run its tracker, so your own customers can differ a lot. HTTP Archive counts sites with enough Chrome visits to have real-user data, which leaves out many small sites. WebAIM tests home pages only, with automated checks that miss some failures. The legal sections cover the US, the UK and the EU as we read them, not other countries, and none of it is legal advice.
+
 ## How we work with clients abroad
 
-N&D Co. is a brand and growth agency based in India. We build websites for clients in the [United States](https://ndcompany.in/locations/usa) and the [Netherlands](https://ndcompany.in/locations/netherlands), among other countries, and take enquiries from the [UAE](https://ndcompany.in/locations/uae) too. If we are on your list, [send us your brief](https://ndcompany.in/#contact) and we will answer it point by point. There are more guides on our [websites topic page](https://ndcompany.in/blogs/topic/websites).
+N&D Co. is a brand and growth agency based in [Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata), India. We build websites for clients in the [United States](https://ndcompany.in/locations/usa) and the [Netherlands](https://ndcompany.in/locations/netherlands), among other countries, and take enquiries from the [UAE](https://ndcompany.in/locations/uae) and the [UK](https://ndcompany.in/locations/uk) too. If we are on your list, [send us your brief](https://ndcompany.in/#contact) and we will answer it point by point. There are more guides on our [websites topic page](https://ndcompany.in/blogs/topic/websites).
+
+## Questions people ask
+
+### What pages does a business website need?
+
+Most service businesses should have a home page, one page per service, an about page, a contact page, an FAQ, and a privacy policy and terms. Give a service its own page when people search for it separately, and make sure the contact details match your Google Business Profile.
+
+### What should I do before hiring a web designer?
+
+Write down the one action the site must get visitors to take, sketch each page at phone width, gather your own copy notes and photos, and check that the domain is in the business's name. Then send every provider the same one-page brief.
+
+### Who should own my business website's domain?
+
+The business. Register it in the business's name with a business email address and keep the registrar login yourself. If a developer registered it in their own name, move it before the build starts, because getting it back later depends on their cooperation.
+
+### Is WordPress, Shopify or Wix better for a small business?
+
+It depends on who will update the site and whether you sell online. WordPress suits sites your staff edit often, Shopify suits online stores, and Wix or Squarespace suit small sites the owner edits alone. Ask each provider why they recommend one for your case.
+
+### Does my business website need to be accessible?
+
+In many places, yes. US guidance says the ADA covers what businesses open to the public offer on the web, and the UK's Equality Act requires reasonable adjustments. Ask for WCAG 2.2 level AA in the brief, and ask an adviser which law applies to you.
 
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
@@ -365,7 +407,7 @@ Guide · 25 Nov 2026
 
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
-What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
 Read the guide
 
@@ -375,7 +417,7 @@ Guide · 20 Nov 2026
 
 ### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-A free Blogger store with an Order on WhatsApp button and a product code on every piece: the setup we built for a solo jewellery maker, step by step.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
@@ -459,7 +501,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-23T00:00:00+05:30",
-      "dateModified": "2026-11-17T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -487,7 +529,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "Website planning, Working with an agency, Core Web Vitals, Web accessibility",
       "genre": "Guide",
-      "wordCount": 3610,
+      "wordCount": 4310,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

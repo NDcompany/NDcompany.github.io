@@ -1,6 +1,6 @@
 ---
-title: "SEO Company in Kolkata: SEO Services & Packages | N&D Co."
-description: "SEO company in Kolkata for businesses in India and worldwide: technical, on-page and local SEO with a monthly report and a written quote before work starts."
+title: "SEO Services for US, UK and UAE Small Businesses | N&D Co."
+description: "Technical, on-page and local SEO from an India-based team for small businesses in the US, UK and UAE, with a monthly report and a written quote first."
 url: "https://ndcompany.in/services/seo-services"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/seo-services.png"
 
 Search engine optimization
 
-# SEO services in Kolkata for businesses in India and worldwide
+# SEO services for small businesses in the US, UK and UAE
 
-We are an SEO agency in Kolkata doing technical, on-page and off-page SEO for businesses that want more visitors from Google search rather than from paid ads alone. The work runs monthly: fixing crawl and speed problems, writing and improving pages for the searches your customers make, and reporting what changed.
+We are an SEO team in India doing technical, on-page and off-page SEO for small businesses in the US, UK and UAE that want more visitors from Google search than paid ads alone bring. The work runs monthly: fixing crawl and speed problems, writing and improving pages for the searches your customers make, and reporting what changed.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata SEO page](https://ndcompany.in/l
 
 ## What are SEO Services?
 
-SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The [Google Search Central guide to hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says no one can guarantee a number one ranking, which is why we report on what moved and promise no position. The [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) and the [Google Business Profile help page on local ranking](https://support.google.com/business/answer/7091?hl=en) cover the on-page and local listing work, and our post on [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) sets out what Google says and what we saw in our own first weeks.
+SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is an India-based team that works remotely with clients worldwide. The [Google Search Central guide to hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) says no one can guarantee a number one ranking, which is why we report on what moved and promise no position. The [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) and the [Google Business Profile help page on local ranking](https://support.google.com/business/answer/7091?hl=en) cover the on-page and local listing work, and our post on [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) sets out what Google says and what we saw in our own first weeks.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -183,10 +183,10 @@ At the end of each month you get the work log, ranking and traffic data, and the
 
 ## Who this is for
 
-- Businesses in Kolkata, across India and worldwide whose website gets little or no traffic from Google.
+- Businesses in the US, UK, UAE and elsewhere whose website gets little or no traffic from Google.
 - Companies spending on ads that want organic search to carry part of the load.
 - Local service providers who want to appear in map results and "near me" searches.
-- Businesses in the US, Europe and elsewhere looking for an SEO agency in India, with monthly reports in English and prices in US dollars.
+- Businesses in the US, UK, UAE and elsewhere that want to outsource SEO to an India-based team, with monthly reports in English.
 - Site owners who have paid for SEO before and never received a clear report of what was changed.
 - Agencies that resell this work under their own name: see our [white label SEO](https://ndcompany.in/white-label/seo) page.
 
@@ -216,9 +216,13 @@ Technical SEO makes sure Google can crawl, index and load your pages: speed, mob
 
 No. Google decides rankings, and they move with competitors and algorithm updates, so nobody can promise a position. Our terms say this plainly. What we commit to is the agreed monthly scope of work and a report on what changed.
 
-**Do you do local SEO for Kolkata businesses?**
+**Do you do local SEO?**
 
-Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site. It is part of the off-page scope for any business that serves a physical area, in Kolkata, anywhere else in India, or anywhere else in the world.
+Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site. It is part of the off-page scope for any business that serves a physical area, in any city or country we can read the local search results for.
+
+**Can we talk during US hours?**
+
+Yes. Our founder takes calls with the US East Coast from 6:30 to 8:30 PM IST, Monday to Friday, which is 8:00 to 10:00 AM in New York in winter and 9:00 to 11:00 AM in summer. Between calls we send written updates and the monthly report.
 
 ## Who you will work with
 
@@ -324,7 +328,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -345,7 +349,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/seo-services#service",
       "name": "SEO Services",
       "serviceType": "SEO Services",
-      "description": "SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. The Google Search Central guide to hiring an SEO says no one can guarantee a number one ranking, which is why we report on what moved and promise no position. The Google SEO starter guide and the Google Business Profile help page on local ranking cover the on-page and local listing work, and our post on how long SEO takes sets out what Google says and what we saw in our own first weeks.",
+      "description": "SEO Services at N&D Co. is a monthly search engine optimization service that covers technical SEO (crawling, indexing, page speed and site structure), on-page SEO (keyword research, page titles, content and internal links) and off-page SEO (link building and local listings such as Google Business Profile). The service is for businesses that want organic search traffic to their website and a report each month showing what was done and what changed. N&D Co. is an India-based team that works remotely with clients worldwide. The Google Search Central guide to hiring an SEO says no one can guarantee a number one ranking, which is why we report on what moved and promise no position. The Google SEO starter guide and the Google Business Profile help page on local ranking cover the on-page and local listing work, and our post on how long SEO takes sets out what Google says and what we saw in our own first weeks.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -386,8 +390,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/seo-services#webpage",
       "url": "https://ndcompany.in/services/seo-services",
-      "name": "SEO Company in Kolkata: SEO Services & Packages | N&D Co.",
-      "description": "SEO company in Kolkata for businesses in India and worldwide: technical, on-page and local SEO with a monthly report and a written quote before work starts.",
+      "name": "SEO Services for US, UK and UAE Small Businesses | N&D Co.",
+      "description": "Technical, on-page and local SEO from an India-based team for small businesses in the US, UK and UAE, with a monthly report and a written quote first.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

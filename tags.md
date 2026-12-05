@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,73 +13,77 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 5 December 2026
+Updated 6 December 2026
 
 ## Working with an agency
 
-21 posts
+22 posts
 
 Hiring a designer, developer or agency: what to ask before you pay, what to put in writing and how to keep ownership of your domain, accounts and files.
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-  27 Nov 2026
+  5 Dec 2026
 - [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-  25 Nov 2026
+  5 Dec 2026
 - [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-  25 Nov 2026
+  1 Dec 2026
 - [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
-  25 Nov 2026
+  1 Dec 2026
 - [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
   4 Dec 2026
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
-  30 Nov 2026
+  5 Dec 2026
 - [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
-  11 Nov 2026
+  5 Dec 2026
 - [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
-  11 Nov 2026
+  5 Dec 2026
 - [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
-  7 Nov 2026
+  5 Dec 2026
 - [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+  5 Dec 2026
 - [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
-  6 Nov 2026
+  5 Dec 2026
 - [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
-  5 Nov 2026
+  5 Dec 2026
 - [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
-  5 Nov 2026
+  5 Dec 2026
 - [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
   4 Dec 2026
 - [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
   4 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
-  14 Nov 2026
+  5 Dec 2026
 - [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
-  7 Nov 2026
+  5 Dec 2026
 - [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
-  24 Nov 2026
+  5 Dec 2026
 - [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
-  17 Nov 2026
+  5 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-  17 Nov 2026
+  5 Dec 2026
 - [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
-  4 Dec 2026
+  5 Dec 2026
 
 [Everything tagged Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 
 ## Logos
 
-4 posts, 9 projects
+5 posts, 9 projects
 
 The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print.
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
-  4 Dec 2026
+  5 Dec 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
   4 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-  17 Nov 2026
+  5 Dec 2026
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
-  17 Nov 2026
+  5 Dec 2026
 
 - [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
   Software
@@ -109,25 +113,25 @@ The logo versions, file formats and sizes a business needs, from a square icon t
 What a website costs to build and run: design and development, domains, hosting, store platforms, payment fees and tax, with the published prices behind each figure.
 
 - [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-  25 Nov 2026
+  5 Dec 2026
 - [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
-  25 Nov 2026
+  1 Dec 2026
 - [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
-  20 Nov 2026
+  1 Dec 2026
 - [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
-  7 Nov 2026
+  5 Dec 2026
 - [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+  5 Dec 2026
 - [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
-  5 Nov 2026
+  5 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
-  14 Nov 2026
+  5 Dec 2026
 - [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
-  7 Nov 2026
+  5 Dec 2026
 - [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
-  24 Nov 2026
+  5 Dec 2026
 - [What does a small business website cost in 2026?](https://ndcompany.in/blogs/small-business-website-cost)
-  25 Oct 2026
+  5 Dec 2026
 
 - [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
   Websites
@@ -175,19 +179,19 @@ Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings 
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
   4 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  2 Dec 2026
+  5 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  1 Dec 2026
+  5 Dec 2026
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  30 Nov 2026
+  5 Dec 2026
 - [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-  14 Nov 2026
+  5 Dec 2026
 - [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  6 Nov 2026
+  5 Dec 2026
 - [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
-  30 Oct 2026
+  1 Dec 2026
 - [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  14 Nov 2026
+  5 Dec 2026
 - [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
   4 Dec 2026
 
@@ -200,23 +204,23 @@ Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings 
 Decisions to settle before anyone designs or builds your site: its one job, its pages, the content you supply, the platform and a written brief.
 
 - [How accessible are US small business websites? A study of 385 sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
-  11 Nov 2026
+  5 Dec 2026
 - [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
-  11 Nov 2026
+  5 Dec 2026
 - [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
-  7 Nov 2026
+  5 Dec 2026
 - [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+  5 Dec 2026
 - [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
-  5 Nov 2026
+  5 Dec 2026
 - [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
-  7 Nov 2026
+  5 Dec 2026
 - [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
-  24 Nov 2026
+  5 Dec 2026
 - [What does a small business website cost in 2026?](https://ndcompany.in/blogs/small-business-website-cost)
-  25 Oct 2026
+  5 Dec 2026
 - [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
-  17 Nov 2026
+  5 Dec 2026
 
 [Everything tagged Website planning](https://ndcompany.in/tags/website-planning)
 
@@ -251,13 +255,13 @@ Social media posts, ad creatives and posters for dishes, offers, events and memb
 Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
 
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
-  4 Dec 2026
+  5 Dec 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
   4 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-  17 Nov 2026
+  5 Dec 2026
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
-  17 Nov 2026
+  5 Dec 2026
 
 - [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
   Websites
@@ -275,13 +279,13 @@ How Google measures loading, response to taps and clicks, and layout shifts on r
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
   4 Dec 2026
 - [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
-  30 Oct 2026
+  1 Dec 2026
 - [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  14 Nov 2026
+  5 Dec 2026
 - [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
   4 Dec 2026
 - [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
-  17 Nov 2026
+  5 Dec 2026
 - [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
   4 Dec 2026
 
@@ -294,13 +298,13 @@ How Google measures loading, response to taps and clicks, and layout shifts on r
 Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work.
 
 - [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  30 Nov 2026
+  5 Dec 2026
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  30 Nov 2026
+  5 Dec 2026
 - [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
-  6 Nov 2026
+  5 Dec 2026
 - [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  6 Nov 2026
+  5 Dec 2026
 - [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
   4 Dec 2026
 - [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
@@ -317,15 +321,15 @@ What an SEO audit checks on a website, how its findings are ranked and scored, a
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  30 Nov 2026
+  5 Dec 2026
 - [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
-  11 Nov 2026
+  5 Dec 2026
 - [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
   4 Dec 2026
 - [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
-  28 Oct 2026
+  5 Dec 2026
 - [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  14 Nov 2026
+  5 Dec 2026
 
 [Everything tagged SEO audits](https://ndcompany.in/tags/seo-audits)
 
@@ -336,13 +340,13 @@ What an SEO audit checks on a website, how its findings are ranked and scored, a
 Showing up when people nearby search for what you sell, and the relevance, distance and prominence that Google weighs when it ranks local results.
 
 - [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
-  30 Oct 2026
+  5 Dec 2026
 - [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
-  30 Oct 2026
+  1 Dec 2026
 - [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
-  28 Oct 2026
+  5 Dec 2026
 - [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
-  4 Dec 2026
+  5 Dec 2026
 
 - [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
   Software
@@ -356,15 +360,15 @@ Showing up when people nearby search for what you sell, and the relevance, dista
 WCAG in plain words: contrast ratios for text, alt text, labelled form fields and tap targets, and how to write them into a website brief or a style guide.
 
 - [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-  25 Nov 2026
+  5 Dec 2026
 - [How accessible are US small business websites? A study of 385 sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
-  11 Nov 2026
+  5 Dec 2026
 - [What does a small business website cost in 2026?](https://ndcompany.in/blogs/small-business-website-cost)
-  25 Oct 2026
+  5 Dec 2026
 - [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
-  17 Nov 2026
+  5 Dec 2026
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
-  17 Nov 2026
+  5 Dec 2026
 
 [Everything tagged Web accessibility](https://ndcompany.in/tags/web-accessibility)
 
@@ -377,11 +381,11 @@ How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages,
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
   4 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  2 Dec 2026
+  5 Dec 2026
 - [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-  14 Nov 2026
+  5 Dec 2026
 - [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  6 Nov 2026
+  5 Dec 2026
 
 [Everything tagged AI search](https://ndcompany.in/tags/ai-search)
 
@@ -392,11 +396,11 @@ How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages,
 Claiming, verifying and keeping your free Google listing accurate on Search and Maps, from categories and hours to suspensions and appeals.
 
 - [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
-  30 Oct 2026
+  5 Dec 2026
 - [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
-  28 Oct 2026
+  5 Dec 2026
 - [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
-  4 Dec 2026
+  5 Dec 2026
 
 [Everything tagged Google Business Profile](https://ndcompany.in/tags/google-business-profile)
 
@@ -407,7 +411,7 @@ Claiming, verifying and keeping your free Google listing accurate on Search and 
 Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.
 
 - [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
-  25 Nov 2026
+  1 Dec 2026
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
   4 Dec 2026
 
@@ -423,11 +427,11 @@ Google and Meta ads for small businesses: what to advertise, how conversions and
 Fake sign-in pages, fake orders and fake client briefs built to take passwords or card details, how to spot them and where to report them.
 
 - [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-  25 Nov 2026
+  1 Dec 2026
 - [The Fiverr fake order scam: a case study of the files, pages and card form](https://ndcompany.in/blogs/fiverr-fake-order-scam)
-  11 Nov 2026
+  5 Dec 2026
 - [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
-  5 Nov 2026
+  5 Dec 2026
 
 [Everything tagged Phishing](https://ndcompany.in/tags/phishing)
 
@@ -438,11 +442,11 @@ Fake sign-in pages, fake orders and fake client briefs built to take passwords o
 Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
 
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  1 Dec 2026
+  5 Dec 2026
 - [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
   4 Dec 2026
 - [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
-  5 Nov 2026
+  5 Dec 2026
 
 [Everything tagged Website security](https://ndcompany.in/tags/website-security)
 
@@ -453,7 +457,7 @@ Hacked sites, phishing pages planted on real domains, scam emails aimed at busin
 Publishing on Google Play and the App Store: developer accounts and fees, D-U-N-S numbers, review rules, yearly update requirements and the commission on digital sales.
 
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
-  30 Nov 2026
+  5 Dec 2026
 - [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
   4 Dec 2026
 
@@ -464,7 +468,7 @@ Publishing on Google Play and the App Store: developer accounts and fees, D-U-N-
 Google's free Blogger platform used for more than a blog: custom themes, labels as collections, pages, robots.txt settings and its limits.
 
 - [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
-  20 Nov 2026
+  1 Dec 2026
 
 - [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
   Websites
@@ -498,9 +502,9 @@ Software that fills standard documents, such as affidavits and declarations, fro
 Asking customers for reviews, replying to them and reporting the ones that break Google's policies, plus the requests and rewards those policies forbid.
 
 - [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
-  30 Oct 2026
+  5 Dec 2026
 - [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
-  4 Dec 2026
+  5 Dec 2026
 
 ## Payment fraud
 
@@ -509,9 +513,20 @@ Asking customers for reviews, replying to them and reporting the ones that break
 Fake payout, verification and checkout pages that collect card numbers and one-time codes, and what to do with your bank when a card has been typed into one.
 
 - [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-  25 Nov 2026
+  1 Dec 2026
 - [The Fiverr fake order scam: a case study of the files, pages and card form](https://ndcompany.in/blogs/fiverr-fake-order-scam)
-  11 Nov 2026
+  5 Dec 2026
+
+## Trade marks
+
+2 posts
+
+Protecting a business name or logo as a trade mark: classes and fees, searching the register before final artwork, and when to use the ® symbol.
+
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
+- [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+  5 Dec 2026
 
 ## WhatsApp orders
 
@@ -520,7 +535,7 @@ Fake payout, verification and checkout pages that collect card numbers and one-t
 Taking orders in a WhatsApp chat instead of a checkout: click-to-chat links with the message already typed, product codes and what the seller still has to handle by hand.
 
 - [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
-  20 Nov 2026
+  1 Dec 2026
 
 - [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
   Websites
@@ -541,7 +556,7 @@ Software that keeps everything about a case in one record, from intake and docum
 Buying and judging written content: blog posts and web copy, prices per post, AI use, sources, revisions and who owns the words after payment.
 
 - [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-  27 Nov 2026
+  5 Dec 2026
 
 ## Data management
 
@@ -568,7 +583,7 @@ Small Windows programs that repeat mouse and keyboard steps for you, with one ke
 Naming brand fonts with their licences, choosing fallbacks for documents and websites, and picking matching fonts for Hindi, Bengali and other scripts.
 
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
-  17 Nov 2026
+  5 Dec 2026
 
 ## Microsoft Excel
 
@@ -586,7 +601,7 @@ Spreadsheet chores in Excel that a small tool can take over: supplier price list
 Payment gateways, checkout methods and payouts for an online store: what each provider asks of a business before it can take cards.
 
 - [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
-  25 Nov 2026
+  1 Dec 2026
 
 ## Property portals
 
@@ -596,15 +611,6 @@ Websites and web apps for listing and finding property: locality pages, maps, ch
 
 - [Property marketplace web app for Gharonix](https://ndcompany.in/projects/gharonix)
   Software
-
-## Trade marks
-
-1 post
-
-Protecting a business name or logo as a trade mark: classes and fees, searching the register before final artwork, and when to use the ® symbol.
-
-- [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-  17 Nov 2026
 
 ## YouTube thumbnails
 
@@ -790,62 +796,62 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 25,
+            "name": "Trade marks",
+            "url": "https://ndcompany.in/tags#trade-marks"
+          },
+          {
+            "@type": "ListItem",
+            "position": 26,
             "name": "WhatsApp orders",
             "url": "https://ndcompany.in/tags#whatsapp-orders"
           },
           {
             "@type": "ListItem",
-            "position": 26,
+            "position": 27,
             "name": "Case management",
             "url": "https://ndcompany.in/tags#case-management"
           },
           {
             "@type": "ListItem",
-            "position": 27,
+            "position": 28,
             "name": "Content writing",
             "url": "https://ndcompany.in/tags#content-writing"
           },
           {
             "@type": "ListItem",
-            "position": 28,
+            "position": 29,
             "name": "Data management",
             "url": "https://ndcompany.in/tags#data-management"
           },
           {
             "@type": "ListItem",
-            "position": 29,
+            "position": 30,
             "name": "Desktop automation",
             "url": "https://ndcompany.in/tags#desktop-automation"
           },
           {
             "@type": "ListItem",
-            "position": 30,
+            "position": 31,
             "name": "Fonts",
             "url": "https://ndcompany.in/tags#fonts"
           },
           {
             "@type": "ListItem",
-            "position": 31,
+            "position": 32,
             "name": "Microsoft Excel",
             "url": "https://ndcompany.in/tags#microsoft-excel"
           },
           {
             "@type": "ListItem",
-            "position": 32,
+            "position": 33,
             "name": "Online payments",
             "url": "https://ndcompany.in/tags#online-payments"
           },
           {
             "@type": "ListItem",
-            "position": 33,
+            "position": 34,
             "name": "Property portals",
             "url": "https://ndcompany.in/tags#property-portals"
-          },
-          {
-            "@type": "ListItem",
-            "position": 34,
-            "name": "Trade marks",
-            "url": "https://ndcompany.in/tags#trade-marks"
           },
           {
             "@type": "ListItem",
@@ -861,7 +867,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "BreadcrumbList",

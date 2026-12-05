@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/uae-online-store-payments"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-25T00:00:00+05:30"
-modified: "2026-11-25T00:00:00+05:30"
+modified: "2026-12-01T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/uae-online-store-payments-16x9.png"
 ---
 
@@ -13,13 +13,15 @@ image: "https://ndcompany.in/assets/blog/uae-online-store-payments-16x9.png"
 
 # How to take card payments on a UAE online store, with or without a trade licence
 
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 25 November 2026
 
-13 min read
+Updated 1 December 2026
+
+15 min read
 
 ![Illustration of a card machine with a bank card in its slot and the dirham sign on its screen, beside a licence with a gold seal and a stack of gold coins showing the dirham sign](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='224'%20y='264'%20width='320'%20height='440'%20rx='16'%20fill='%23dfdfe0'/%3e%3crect%20x='210'%20y='250'%20width='320'%20height='440'%20rx='16'%20fill='%23ffffff'/%3e%3crect%20x='244'%20y='286'%20width='180'%20height='26'%20rx='10'%20fill='%23333446'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='244'%20y='342'%20width='250'%20height='14'%20rx='7'/%3e%3crect%20x='244'%20y='372'%20width='220'%20height='14'%20rx='7'/%3e%3crect%20x='244'%20y='402'%20width='240'%20height='14'%20rx='7'/%3e%3crect%20x='244'%20y='432'%20width='180'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='244'%20y='490'%20width='110'%20height='14'%20rx='7'%20fill='%233f3d56'/%3e%3cpath%20d='M412%20636l-16%2074%2032-18%2024%2026%208-66z'%20fill='%23b8893a'/%3e%3cpath%20d='M468%20636l16%2074-32-18-24%2026-8-66z'%20fill='%23b8893a'/%3e%3ccircle%20cx='440'%20cy='600'%20r='56'%20fill='%23d4a84b'/%3e%3ccircle%20cx='440'%20cy='600'%20r='40'%20fill='%23b8893a'/%3e%3cpath%20d='M418%20602l16%2016%2030-34'%20fill='none'%20stroke='%23ffffff'%20stroke-width='12'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3crect%20x='700'%20y='150'%20width='220'%20height='150'%20rx='16'%20fill='%23333446'/%3e%3crect%20x='726'%20y='182'%20width='48'%20height='38'%20rx='7'%20fill='%23d4a84b'/%3e%3crect%20x='650'%20y='262'%20width='320'%20height='550'%20rx='44'%20fill='%233f3d56'/%3e%3crect%20x='690'%20y='310'%20width='240'%20height='150'%20rx='14'%20fill='%23ffffff'/%3e%3cg%20transform='translate(750%20385)%20scale(.5)'%20fill='%23090814'%3e%3cpath%20d='M-34-60h24a60%2060%200%200%201%200%20120h-24zM-16-42v84h6a42%2042%200%200%200%200-84z'%20fill-rule='evenodd'/%3e%3crect%20x='-62'%20y='-24'%20width='124'%20height='12'%20rx='4'/%3e%3crect%20x='-62'%20y='10'%20width='124'%20height='12'%20rx='4'/%3e%3c/g%3e%3crect%20x='800'%20y='366'%20width='100'%20height='20'%20rx='10'%20fill='%23333446'/%3e%3crect%20x='800'%20y='398'%20width='70'%20height='14'%20rx='7'%20fill='%23cccccc'/%3e%3cg%20fill='%23d6d6e3'%3e%3crect%20x='700'%20y='500'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='780'%20y='500'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='860'%20y='500'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='700'%20y='562'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='780'%20y='562'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='860'%20y='562'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='700'%20y='624'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='780'%20y='624'%20width='60'%20height='44'%20rx='12'/%3e%3crect%20x='860'%20y='624'%20width='60'%20height='44'%20rx='12'/%3e%3c/g%3e%3crect%20x='700'%20y='690'%20width='220'%20height='56'%20rx='16'%20fill='%23d4a84b'/%3e%3cpath%20d='M786%20718l16%2016%2034-34'%20fill='none'%20stroke='%23ffffff'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20fill='%23b8893a'%3e%3crect%20x='1100'%20y='778'%20width='210'%20height='34'%20rx='17'/%3e%3crect%20x='1110'%20y='742'%20width='210'%20height='34'%20rx='17'/%3e%3crect%20x='1096'%20y='706'%20width='210'%20height='34'%20rx='17'/%3e%3crect%20x='1106'%20y='670'%20width='210'%20height='34'%20rx='17'/%3e%3c/g%3e%3cg%20fill='%23d4a84b'%3e%3crect%20x='1100'%20y='778'%20width='210'%20height='26'%20rx='13'/%3e%3crect%20x='1110'%20y='742'%20width='210'%20height='26'%20rx='13'/%3e%3crect%20x='1096'%20y='706'%20width='210'%20height='26'%20rx='13'/%3e%3crect%20x='1106'%20y='670'%20width='210'%20height='26'%20rx='13'/%3e%3c/g%3e%3ccircle%20cx='1400'%20cy='682'%20r='130'%20fill='%23b8893a'/%3e%3ccircle%20cx='1400'%20cy='682'%20r='108'%20fill='%23d4a84b'/%3e%3cg%20transform='translate(1400%20682)%20scale(1.1)'%20fill='%23ffffff'%3e%3cpath%20d='M-34-60h24a60%2060%200%200%201%200%20120h-24zM-16-42v84h6a42%2042%200%200%200%200-84z'%20fill-rule='evenodd'/%3e%3crect%20x='-62'%20y='-24'%20width='124'%20height='12'%20rx='4'/%3e%3crect%20x='-62'%20y='10'%20width='124'%20height='12'%20rx='4'/%3e%3c/g%3e%3c/svg%3e)
 
@@ -50,8 +52,8 @@ Shopify keeps a list of payment providers by country. For the UAE on 16 November
 | Provider | On Shopify's UAE list | What it asks for | Wallets named | Published fee |
 | --- | --- | --- | --- | --- |
 | Shopify Payments | Yes | UAE trade licence or freelancer permit, Emirates ID (passport if you live abroad), UAE bank account in AED | Apple Pay, Google Pay, Shop Pay | Depends on your Shopify plan |
-| Stripe | Yes | Trade licence or freelancer permit issued in the UAE; no individuals without one | "Digital wallets", none named | 2.9% + AED 1.00, +1% foreign cards, +1% conversion |
-| Ziina | Yes | Emirates ID to start; trade licence to verify and raise limits | Apple Pay and Google Pay, but no Apple Pay on Shopify | 2.6% + AED 1, +1.5% international cards |
+| Stripe | Yes | Trade licence or freelancer permit issued in the UAE; no individuals without one | "Digital wallets", none named | Fee: 2.9% + AED 1.00, +1% foreign cards, +1% conversion |
+| Ziina | Yes | Emirates ID to start; trade licence to verify and raise limits | Apple Pay and Google Pay, but no Apple Pay on Shopify | Fee: 2.6% + AED 1, +1.5% international cards |
 | Telr | Yes | Trade licence, owner's passport and visa, MOA or similar, bank statement or bank letter | Apple Pay | Monthly plans on its UAE pricing page |
 | Amazon Payment Services | Yes | Trade licence or commercial registration, corporate bank account, a website open for review | Apple Pay | Rates shown only as images |
 | Tap Payments | Yes | Not published; payouts go to a UAE business bank account | Apple Pay, Google Pay, Samsung Pay | Not published |
@@ -64,13 +66,25 @@ Fees change, and a gateway may quote you a different rate, so treat these as a s
 
 ### Shopify Payments
 
-Two of the threads we read, from early 2025, say Shopify Payments was not available in the UAE. Shopify's [list of Shopify Payments countries](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) now includes it. Its [UAE requirements page](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/united-arab-emirates/requirements) says the licence or permit "must be issued in the UAE and display the full legal company name". The bank account must be a UAE account in dirhams with an IBAN that starts with AE: a business account for an LLC or free zone LLC, a personal one in your own name for a sole establishment. If you live outside the UAE you can give your passport number instead of an Emirates ID, which helps founders who run a free zone company from abroad.
+Two of the threads we read, from early 2025, say Shopify Payments was not available in the UAE. Shopify's [list of Shopify Payments countries](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries) now includes it. According to its [UAE requirements page](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/united-arab-emirates/requirements), the licence is the first thing it checks:
+
+> "A trade license or freelancer permit must be issued in the UAE and display the full legal company name, company registration number, business address, and who your managers are."
+>
+> Shopify Help Center, [Bank account and personal information requirements for Shopify Payments in the United Arab Emirates](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/united-arab-emirates/requirements)
+
+The bank account must be a UAE account in dirhams with an IBAN that starts with AE: a business account for an LLC or free zone LLC, a personal one in your own name for a sole establishment. If you live outside the UAE you can give your passport number instead of an Emirates ID, which helps founders who run a free zone company from abroad.
 
 Payouts are in dirhams on every plan, with US dollars available through multi-currency payouts, according to Shopify's [UAE payouts page](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/united-arab-emirates/payouts). Settlement takes at least 5 business days, new stores may wait longer, and the minimum payout is AED 20. If you are still planning the store itself, our [Shopify page](https://ndcompany.in/shopify-marketing) explains how we set stores up for owners in the UAE and abroad.
 
 ### Stripe
 
-Stripe is the gateway most first-time sellers try. Its help page on [business types for a UAE account](https://support.stripe.com/questions/selecting-a-business-type-for-a-uae-account) is direct: "We don't currently support individuals without a trade license/permit." The licence or permit has to be issued in the UAE. Its [UAE pricing page](https://stripe.com/en-ae/pricing) lists 2.9% + AED 1.00 for domestic cards, 1% more for cards issued outside the UAE and 1% more when currency conversion is needed.
+Stripe is the gateway most first-time sellers try, and its help page on [business types for a UAE account](https://support.stripe.com/questions/selecting-a-business-type-for-a-uae-account) is direct about who it accepts:
+
+> "You also must have a trade license or freelancer permit issued in the UAE to be able to use Stripe. We don't currently support individuals without a trade license/permit or NGOs, non-profits or government organisations."
+>
+> Stripe Support, [Selecting a Business Type for a UAE account](https://support.stripe.com/questions/selecting-a-business-type-for-a-uae-account)
+
+Stripe's [UAE pricing page](https://stripe.com/en-ae/pricing) lists 2.9% + AED 1.00 for domestic cards, 1% more for cards issued outside the UAE and 1% more when currency conversion is needed.
 
 ### Telr, Amazon Payment Services and Tap
 
@@ -96,6 +110,8 @@ It depends on the emirate and on whether you set up on the mainland or in a free
 - Free zones: licences from the free zone authority, such as Dubai CommerCity, Masdar City, Sharjah Media City, RAKEZ or Ajman Free Zone. The portal says free zone companies can operate in the zone and internationally, and may need a local distributor or other approvals to sell directly on the mainland.
 
 The same page says every e-commerce licence needs approval, or a no-objection certificate, from the Telecommunications and Digital Government Regulatory Authority (TDRA). Older reports differ on who may hold an eTrader licence, and we could not open the Invest in Dubai page that would settle it, so ask the Department of Economy and Tourism whether you qualify before you apply.
+
+### Trade licence vs freelancer permit
 
 Freelancer permits are a different document. The u.ae [work permits page](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits) describes the Ministry of Human Resources and Emiratisation's freelance permit as one "issued to individuals who wish to engage in freelance work independently". Shopify Payments and Stripe both accept a freelancer permit, but a permit for freelance services may not cover running a shop. Ask the issuing authority whether selling goods or digital products online is within your permitted activity.
 
@@ -135,7 +151,7 @@ If your store also needs Arabic, our guide to [bilingual Arabic and English webs
 2. Have your Emirates ID ready, or your passport if you live outside the UAE and the provider accepts it.
 3. Open a UAE bank account in dirhams with an IBAN starting AE, in the business name for a company, and keep a recent statement or a bank letter.
 4. For a company, have the MOA or share certificate and the details of everyone named as owner or manager on the licence.
-5. Finish the website before you apply: real products and prices in AED, delivery and refund terms, a privacy policy and contact details, because reviewers open it. If someone else builds it, our [Shopify development guide](https://ndcompany.in/blogs/shopify-development-india) explains how to give a developer access to your store.
+5. Finish the website before you apply: real products and prices in AED, delivery and refund terms, a privacy policy and contact details, because reviewers open it. If someone else builds it, our [Shopify development guide](https://ndcompany.in/blogs/shopify-development-india) explains how to give a developer access to your store, and our guide to [how much access to give an agency](https://ndcompany.in/blogs/agency-access-guide) lists the exact role on each platform.
 6. Decide where your buyers are. For GCC buyers, ask each shortlisted gateway about mada cards, Apple Pay and payouts in other currencies, in writing.
 7. In Shopify, check Settings, Payments for the providers offered to your store, and compare the gateway fee plus any Shopify third-party fee.
 8. Track your taxable sales against the AED 375,000 VAT threshold from your first order.
@@ -144,6 +160,36 @@ If your store also needs Arabic, our guide to [bilingual Arabic and English webs
 ## How N&D Co. can help
 
 We do not set up companies or give legal or tax advice, so the licence and VAT steps are yours or your adviser's. We build and set up online stores, including the payment provider, checkout and order emails once your gateway account is approved, and we test the whole path from cart to payout. Our [e-commerce service](https://ndcompany.in/services/ecommerce-solutions) covers Shopify and custom stores, and our [Shopify page](https://ndcompany.in/shopify-marketing) covers SEO and ads for stores once they are live. Our [guide to hiring a Shopify developer in India](https://ndcompany.in/blogs/shopify-development-india) lists what to ask before you hire anyone, us included. Read how quotes, calls and payments work for UAE clients on our [page for Dubai and the UAE](https://ndcompany.in/locations/uae). Every quote is set in writing before work starts.
+
+## Questions people ask
+
+### Does Shopify Payments work in the UAE?
+
+Yes. The UAE is on [Shopify's list of Shopify Payments countries](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries). You need a trade licence or freelancer permit issued in the UAE, an Emirates ID (or a passport if you live abroad) and a UAE bank account in dirhams with an IBAN starting AE.
+
+### Can I use Stripe in the UAE without a trade licence?
+
+No. Stripe says it does not support individuals without a trade licence or permit issued in the UAE. With one, its [UAE pricing page](https://stripe.com/en-ae/pricing) lists 2.9% + AED 1.00 for domestic cards, plus 1% for cards issued abroad.
+
+### Is a freelancer permit enough to run an online shop?
+
+Not always. Shopify Payments and Stripe both accept a freelancer permit, but a permit for freelance services may not cover selling goods or digital products. Ask the authority that issued it whether online selling is within your permitted activity before you build the store around it.
+
+### When does a UAE online store have to register for VAT?
+
+When taxable supplies and imports pass AED 375,000 over the past 12 months, or are expected to within 30 days, according to the [Federal Tax Authority's VAT registration page](https://tax.gov.ae/en/services/vat.registration.aspx). Voluntary registration opens above AED 187,500.
+
+### Can Saudi buyers pay a UAE store with a mada card?
+
+Usually, through the card's Visa or Mastercard side. [Checkout.com's documentation](https://www.checkout.com/docs/payments/add-payment-methods/mada) says co-branded mada cards work as debit cards outside Saudi Arabia. Ask your gateway in writing whether it processes them from a UAE account and inside Apple Pay.
+
+## Our methodology
+
+We started from the questions UAE store owners ask on Shopify's community forum, then answered each one from primary sources only. On 16 November 2026 we read the pages of ten payment providers, Shopify's help centre and the UAE government sites (u.ae, Dubai.ae, the Federal Tax Authority and the Central Bank of the UAE). Two providers, N-Genius and PayPal, refused our requests, so their rows say "Not checked". The table records what each provider publishes. We checked the two quotations above against their pages again on 1 December 2026.
+
+### Limitations of this guide
+
+Gateways change their rules and fees, and a provider may ask you for more, or less, than it publishes. Two of the ten providers could not be checked at all, and Amazon Payment Services shows its rates only as images. The eTrader eligibility question is also open: we could not open the Invest in Dubai page that would settle it. Despite those gaps, the pattern held for every provider we could read: a licence first, then payments. This is general information, not legal or tax advice. Once your store is live, expect cold emails offering to fix it; our guide to [checking a "Shopify expert" email](https://ndcompany.in/blogs/shopify-expert-email-offers) shows how to sort real partners from scams.
 
 - [Online payments](https://ndcompany.in/tags#online-payments)
 - [Website costs](https://ndcompany.in/tags/website-costs)
@@ -179,7 +225,7 @@ Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
 Read the guide
 
@@ -189,7 +235,7 @@ Guide · 25 Nov 2026
 
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -271,7 +317,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-25T00:00:00+05:30",
-      "dateModified": "2026-11-25T00:00:00+05:30",
+      "dateModified": "2026-12-01T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -299,7 +345,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Online payments, Website costs",
       "genre": "Guide",
-      "wordCount": 2831,
+      "wordCount": 3393,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

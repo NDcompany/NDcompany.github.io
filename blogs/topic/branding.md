@@ -3,7 +3,7 @@ title: "Branding tips and guides: logos and identity | N&D Co."
 description: "Branding tips and guides from N&D Co.: what separates a logo from a brand identity, which files you should receive, and what a brand style guide needs."
 url: "https://ndcompany.in/blogs/topic/branding"
 type: "CollectionPage"
-modified: "2026-12-04"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/topic-branding.png"
 ---
 
@@ -13,9 +13,19 @@ Topic
 
 Brand identity work in plain words: what a logo does and does not cover, what a full identity includes, and how a style guide keeps everything consistent once it exists.
 
-Updated 4 December 2026
+Updated 6 December 2026
 
 ## Latest posts
+
+Branding
+
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
 
 Branding
 
@@ -43,7 +53,7 @@ Guide · 23 Oct 2026
 
 ### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
 
-What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -53,22 +63,22 @@ Guide · 23 Oct 2026
 
 ### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
 
-Logo sizes for each platform, colour pairs that pass WCAG, font licences, Arabic and English type, voice rules, public examples from GOV.UK and the NHS, and a handover list.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
 
 ## Recently updated
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  4 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
-- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+  5 Dec 2026
 
 ## Trending tags
 
@@ -160,24 +170,30 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How much does a logo cost? What 319 US designers charge",
+            "url": "https://ndcompany.in/blogs/logo-design-cost"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
             "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Logo file types and formats: which to use where",
             "url": "https://ndcompany.in/blogs/logo-file-types"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Logo vs brand identity: what you are paying for",
             "url": "https://ndcompany.in/blogs/logo-vs-brand-identity"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "What goes into a brand style guide, and how to use one",
             "url": "https://ndcompany.in/blogs/brand-style-guide"
           }
@@ -189,7 +205,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "Blog",

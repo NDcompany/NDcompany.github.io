@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/outsource-content-writing-india"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-27T00:00:00+05:30"
-modified: "2026-11-27T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/outsource-content-writing-india-16x9.png"
 ---
 
@@ -13,13 +13,15 @@ image: "https://ndcompany.in/assets/blog/outsource-content-writing-india-16x9.pn
 
 # Outsourcing content writing to India: what 21 agency websites tell a buyer
 
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 27 November 2026
 
-9 min read
+Updated 5 December 2026
+
+11 min read
 
 ![Illustration of a written page under a magnifying glass with a tick, its source lines marked with a link, beside price tags hanging at different heights and a checklist with one box left empty](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='190'%20y='110'%20width='660'%20height='690'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='210'%20y='130'%20width='620'%20height='650'%20rx='12'%20fill='%23ffffff'/%3e%3crect%20x='260'%20y='180'%20width='420'%20height='34'%20rx='17'%20fill='%23333446'/%3e%3crect%20x='260'%20y='230'%20width='300'%20height='20'%20rx='10'%20fill='%23cccccc'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='260'%20y='300'%20width='520'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='334'%20width='480'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='368'%20width='500'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='476'%20width='520'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='510'%20width='440'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='544'%20width='510'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='652'%20width='470'%20height='16'%20rx='8'/%3e%3crect%20x='260'%20y='686'%20width='380'%20height='16'%20rx='8'/%3e%3c/g%3e%3crect%20x='260'%20y='408'%20width='300'%20height='20'%20rx='10'%20fill='%23e0a33b'/%3e%3cg%20fill='none'%20stroke='%23333446'%20stroke-width='10'%3e%3crect%20x='584'%20y='402'%20width='56'%20height='32'%20rx='16'/%3e%3crect%20x='620'%20y='402'%20width='56'%20height='32'%20rx='16'/%3e%3c/g%3e%3crect%20x='260'%20y='592'%20width='380'%20height='20'%20rx='10'%20fill='%23e0a33b'/%3e%3cpath%20d='M640%20160a104%20104%200%201%200%20208%200a104%20104%200%201%200-208%200zM664%20160a80%2080%200%201%200%20160%200a80%2080%200%201%200-160%200z'%20fill='%233f3d56'%20fill-rule='evenodd'/%3e%3cpath%20d='M816%20236l20-20%2086%2086-20%2020z'%20fill='%233f3d56'/%3e%3cpath%20d='M706%20160l26%2026%2052-52'%20stroke='%233fa66b'%20stroke-width='18'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3cpath%20d='M1000%20130h480'%20stroke='%233f3d56'%20stroke-width='8'%20stroke-linecap='round'/%3e%3cpath%20d='M1080%20134v90M1240%20134v150M1400%20134v60'%20stroke='%23cccccc'%20stroke-width='4'/%3e%3cg%20fill='%23e0a33b'%3e%3cpath%20d='M1040%20224h80l20%2030-20%2030h-80z'/%3e%3cpath%20d='M1200%20284h80l20%2030-20%2030h-80z'/%3e%3cpath%20d='M1360%20194h80l20%2030-20%2030h-80z'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='1058'%20cy='254'%20r='8'/%3e%3ccircle%20cx='1218'%20cy='314'%20r='8'/%3e%3ccircle%20cx='1378'%20cy='224'%20r='8'/%3e%3c/g%3e%3crect%20x='1020'%20y='430'%20width='440'%20height='370'%20rx='20'%20fill='%23f2f2f2'/%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='1060'%20y='474'%20width='40'%20height='40'%20rx='8'/%3e%3crect%20x='1060'%20y='554'%20width='40'%20height='40'%20rx='8'/%3e%3crect%20x='1060'%20y='714'%20width='40'%20height='40'%20rx='8'/%3e%3c/g%3e%3crect%20x='1060'%20y='634'%20width='40'%20height='40'%20rx='8'%20fill='none'%20stroke='%23cccccc'%20stroke-width='6'/%3e%3cg%20stroke='%23ffffff'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'%3e%3cpath%20d='M1069%20494l8%208%2015-17'/%3e%3cpath%20d='M1069%20574l8%208%2015-17'/%3e%3cpath%20d='M1069%20734l8%208%2015-17'/%3e%3c/g%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='1124'%20y='484'%20width='280'%20height='20'%20rx='10'/%3e%3crect%20x='1124'%20y='564'%20width='240'%20height='20'%20rx='10'/%3e%3crect%20x='1124'%20y='644'%20width='300'%20height='20'%20rx='10'/%3e%3crect%20x='1124'%20y='724'%20width='220'%20height='20'%20rx='10'/%3e%3c/g%3e%3c/svg%3e)
 
@@ -35,17 +37,25 @@ Key takeaways
 
 This is the writing version of a question we have already looked at for code. If you are weighing India for a website or software as well, start with our guide to [outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india).
 
-## How we did the study
+## Our methodology
 
-We used [Semrush's Agency Partners list for content marketing in India](https://agencies.semrush.com/list/content-marketing/india/) as it showed on 27 November 2026. It has one page of 26 profiles. We left out one profile that belongs to a single consultant, not an agency, which leaves 25. Semrush's [content production list for India](https://agencies.semrush.com/list/content-production/india/) has 17 profiles, and 15 of them were already on the first list, so it added 2. That makes 27 agencies. Two of them show an address outside India on Semrush, but describe themselves as Indian or give an Indian address on their own sites, so we kept them.
+Our study is a reading of 27 agency websites. We used [Semrush's Agency Partners list for content marketing in India](https://agencies.semrush.com/list/content-marketing/india/) as it showed on 27 November 2026. It has one page of 26 profiles. We left out one profile that belongs to a single consultant, not an agency, which leaves 25. Semrush's [content production list for India](https://agencies.semrush.com/list/content-production/india/) has 17 profiles, and 15 of them were already on the first list, so it added 2. That makes 27 agencies. Two of them show an address outside India on Semrush, but describe themselves as Indian or give an Indian address on their own sites, so we kept them.
 
 For each agency we read its own website only: the content writing, copywriting and blog pages, pricing, FAQs, about pages and terms. We copied each claim word for word with the page it came from, and checked every quote in this post against the live page on the same day. Of the 27, 21 sell content writing, though at two of them it is a single line on a broader marketing page. The other 6 sell branding, software or marketing strategy without writing. The figures below are out of those 21.
 
-The study records what agencies say about themselves. It does not measure how well they write, and an agency that says nothing about ownership may still hand it over without trouble. It covers one directory, not every agency in India. We do not name any agency, and the rows in our data file are numbered, not named.
+### Ethics
+
+We read only public pages that each agency publishes for buyers, by hand, one site at a time. We sent no enquiries, filled in no forms and asked for no quotes under a false name. We do not name any agency in this post, and the rows in our data file are numbered, not named.
+
+### Limitations of this data
+
+The study records what agencies say about themselves. It does not measure how well they write, and an agency that says nothing about ownership may still hand it over without trouble. It covers one directory, not every agency in India, and the agencies Semrush lists may not be typical of the rest. In addition, 21 agencies is a small group, so each count carries a wide margin.
+
+The 95% confidence intervals, worked out with the Wilson score method from the counts in our CSV, show how wide. 19.0% of the 21 publish a price (7.7% to 40.0%). 38.1% say how they use AI (20.8% to 59.1%), 14.3% say who owns the content (5.0% to 34.6%) and 9.5% name their English (2.7% to 28.9%). None offers a sample, which is still consistent with up to 15.5% of agencies like these doing so. 90.5% include SEO work (71.1% to 97.3%).
 
 ## What do Indian content agencies publish about themselves?
 
-Mostly the SEO extras. 19 of the 21 say their writing comes with keyword research, meta titles or internal links. The things a buyer abroad needs to compare two agencies are far rarer.
+Mostly the SEO extras. 19 of the 21 say their writing comes with keyword research, meta titles or internal links. The things a buyer abroad needs to compare two agencies are far rarer: 4 publish a price, 4 a delivery time, 3 say who owns the work and 2 name their English.
 
 What 21 Indian agencies that sell content writing say on their own websites, number of agencies
 
@@ -53,26 +63,26 @@ What 21 Indian agencies that sell content writing say on their own websites, num
 
 | Category | Value |
 | --- | --- |
-| Include SEO work with the writing | 19 |
-| Say how they use AI, or that they do not | 8 |
-| Mention revisions | 7 |
-| Mention sources or expert review | 6 |
-| Mention a plagiarism check | 5 |
-| Publish a price for writing | 4 |
-| State a delivery time | 3 |
-| Say who owns the content | 3 |
-| Say which English they write | 2 |
-| Offer a sample or trial piece | 0 |
+| SEO work included | 19 |
+| AI use stated | 8 |
+| Revisions mentioned | 7 |
+| Sources or review | 6 |
+| Plagiarism check | 5 |
+| Price published | 4 |
+| Delivery time stated | 4 |
+| Ownership stated | 3 |
+| English variant stated | 2 |
+| Sample or trial | 0 |
 
-*21 agencies that sell content writing, from Semrush's content marketing and content production lists for India. Each is described by its own website. Source: N&D Co. survey of 27 agency websites, 27 November 2026.*
+*21 agencies that sell content writing, from Semrush's content marketing and content production lists for India. Each is described by its own website. 'Sources or review' means sources or expert review mentioned; 'AI use stated' includes saying AI is not used. Source: N&D Co. survey of 27 agency websites, 27 November 2026.*
 
 Read the bottom of the chart first. A price, a delivery time, the English variant, ownership and a sample are what you need to compare two offers, and each is published by 4 agencies or fewer. You will get them only by asking, so the second half of this post is a list of what to ask.
 
 ## How much does content writing from India cost?
 
-The published prices are too few to give a typical rate. Here is all of them:
+The published prices are too few to give a typical rate, since only 4 of 21 agencies publish one. Here is all of them, as they appeared on 27 November 2026:
 
-**Every content writing price published by the 21 agencies, as shown on 27 November 2026**
+**Every content writing price published by the 21 agencies in our sample, as shown on 27 November 2026**
 
 | Agency | Price as published | What it covers |
 | --- | --- | --- |
@@ -81,35 +91,51 @@ The published prices are too few to give a typical rate. Here is all of them:
 | C | From $299 a month | A custom package; no volumes given |
 | D | $4,500 to $8,000, $9,500 to $16,000 and $17,500 to $24,000+ a month | Enterprise B2B content, from 6 to 8 long pieces a month up to 25+ |
 
-At a word rate of $0.02 to $0.06, a 1,500-word blog post would cost $30 to $90 before any extras. That is our arithmetic, not a quote from the agency. The monthly packages are harder to compare, because they bundle different lengths and extras: agency B's plans count 500-word blog posts and 700-word articles together with guest posts and press releases.
+At a word rate of $0.02 to $0.06, a 1,500-word blog post would cost $30 to $90 before any extras. That is our arithmetic, not a quote from the agency. The monthly packages are harder to compare, because they bundle different lengths and extras: agency B's plans count 500-word blog posts and 700-word articles together with guest posts and press releases. For example, its $150 plan and agency C's $299 start may buy very different amounts of writing.
 
 When you ask for quotes, ask each agency for the same thing: the price of one post of a stated length, with the research, the editing and the number of revisions spelled out. Then you are comparing like with like.
 
 ## Do Indian content agencies use AI?
 
-Some do, some say they do not, and most do not say. 8 of the 21 address it, and their positions run the full range. One says its content is "100% human written" and uses AI only as a reference. Another says it does not use AI to write at all. Another sells two products side by side, an AI-assisted draft edited by a writer and a fully human one. One says AI drafts are used for speed, but you will never receive "raw, unreviewed AI output". And one says AI-generated content "can be delivered with or without humanization".
+Some do, some say they do not, and most do not say. 8 of the 21 in our sample address it, and their positions run the full range. One says its content is "100% human written" and uses AI only as a reference. Another says it does not use AI to write at all. Another sells two products side by side, an AI-assisted draft edited by a writer and a fully human one. One says AI drafts are used for speed, but you will never receive "raw, unreviewed AI output". And one says AI-generated content "can be delivered with or without humanization".
 
-Google does not object to AI as such. Its [guidance on AI-generated content](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content) says it focuses on the quality of content, not how it is produced, and that using AI mainly to manipulate rankings breaks its spam policies. So the real question is not "AI or no AI". It is who checks the facts, who adds what only your business knows, and whether you are told which process you are paying for. Agree your rule in writing, whatever it is. If your pages also need to be quoted by AI assistants, our guide to [writing content AI search can cite](https://ndcompany.in/blogs/optimize-content-for-llms) covers what helps.
+### AI-assisted vs human-written content
+
+Google does not object to AI as such. According to [Google Search Central's 2023 guidance on AI-generated content](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content), using AI mainly to manipulate rankings breaks its spam policies, but the method of writing is not what it ranks. In its own words:
+
+> Our focus on the quality of content, rather than how content is produced, is a useful guide that has helped us deliver reliable, high quality results to users for years.
+>
+> Google Search Central Blog, Google Search's guidance about AI-generated content
+
+So ask who checks the facts, who adds what only your business knows, and whether you are told which process you are paying for. Agree your rule in writing, whatever it is. If your pages also need to be quoted by AI assistants, our guide to [writing content AI search can cite](https://ndcompany.in/blogs/optimize-content-for-llms) covers what helps.
 
 ## Will they write US or UK English?
 
 Only 2 of the 21 say. One promises native English-speaking writers, and one has a desk for British English and another for Canadian English. The rest are silent, which does not mean they cannot do it, only that you have to ask.
 
-The difference is more than color or colour. Dates, units, currency, legal terms and even common words differ between US, UK and Australian readers. Name your market in the brief, ask for a style sheet that records the choice, and check the first piece for the small things: date formats, spelling of the same word across pages and whether prices carry the right symbol.
+The difference is more than color or colour. Dates, units, currency, legal terms and even common words differ between US, UK and Australian readers. Name your market in the brief, ask for a style sheet that records the choice, and check the first piece for the small things: date formats, spelling of the same word across pages and whether prices carry the right symbol. Our [page for UK clients](https://ndcompany.in/locations/uk) shows how we handle British English for buyers there.
 
 ## Who owns the content after you pay?
 
 18 of the 21 agencies do not say. Of the 3 that do, two say the client owns the content (one of them only once every fee is paid), and the third says in its terms that its content stays its own intellectual property "unless otherwise agreed", with a limited licence for the client. One of the two that promise ownership says so on its blog writing page, but its terms of use speak only of web design and code. Read the terms, not only the sales page.
 
-Indian law makes this matter. Under the [Copyright Act, 1957](https://copyright.gov.in/Documents/Copyright_Act_1957.pdf), the agency is normally the first owner of what its employed writers produce (section 17), and a transfer to you has to be in writing (section 19). If the assignment states no period, the Act reads it as five years; if it names no territory, it presumes India. A line such as "all rights pass to the client on payment" can leave a business in London or New York with less than it thinks. We explain the clauses to ask for, and the US and UK rules, in [outsourcing, NDAs and who owns the work](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership). It is not legal advice, so have a lawyer in your own country read the contract.
+Indian law makes this matter. According to the [Copyright Act, 1957](https://www.wipo.int/wipolex/en/legislation/details/22949), the agency is normally the first owner of what its employed writers produce (section 17), and a transfer to you has to be in writing (section 19). The Act then fills in what a short contract leaves out:
+
+> If the period of assignment is not stated, it shall be deemed to be five years from the date of assignment.
+>
+> Copyright Act, 1957, section 19(5)
+
+According to section 19(6) of the [same Act](https://www.wipo.int/wipolex/en/legislation/details/22949), an assignment that names no territory is presumed to cover India only. As a result, a line such as "all rights pass to the client on payment" can leave a business in London or New York with less than it thinks. We explain the clauses to ask for, and the US and UK rules, in [outsourcing, NDAs and who owns the work](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership). It is not legal advice, so have a lawyer in your own country read the contract.
 
 ## Can you see a sample first?
 
-Not from the websites. None of the 21 offers a sample or a trial piece, and one says it will share past work but does "not offer free demos/sample content writing". That is a fair position: a custom sample is real work. But it means you should judge an agency on writing you can check.
+Not from the websites. None of the 21 offers a sample or a trial piece, and one says it will share past work but does "not offer free demos/sample content writing". That is a fair position: a custom sample is real work. However, it means you should judge an agency on writing you can check.
 
-Ask for three published pieces in a field close to yours, with the live links. Read one closely: does it answer the question in its title early, are its numbers linked to a source, and would someone in your trade find a mistake? Then commission one paid piece before a monthly plan. One post costs little next to six months of the wrong writer.
+Ask for three published pieces in a field close to yours, with the live links. Read one closely: does it answer the question in its title early, are its numbers linked to a source, and would someone in your trade find a mistake? Then commission one paid piece before a monthly plan. One post costs little next to six months of the wrong writer. If a freelancer rather than an agency offers you work, our list of [freelancer scam red flags](https://ndcompany.in/resources/freelancer-scam-red-flags) covers what to check first.
 
 ## What should you put in writing before you hire?
+
+Most of these terms are missing from the websites, so agree these ten points in writing before work starts.
 
 1. Price per piece and length. The price of one post of a stated word count, and what a month includes.
 2. Research and sources. Whether every figure and claim links to where it came from, and who checks them.
@@ -123,6 +149,28 @@ Ask for three published pieces in a field close to yours, with the live links. R
 10. Access. If the agency publishes for you, its own named login on your site, never yours.
 
 If you use an agency for SEO as well as writing, the same questions apply to the rest of the work. We ran similar checks on SEO firms in [how to choose an SEO agency in India](https://ndcompany.in/blogs/choose-seo-agency-india).
+
+## Questions people ask
+
+### How much does it cost to outsource content writing to India?
+
+Few agencies say. In our November 2026 sample, 4 of 21 published a price: one charged $0.02 to $0.06 a word, two sold monthly packages from $150 and $299, and one enterprise firm started at $4,500 a month. Ask for the price of one post of a set length.
+
+### Do Indian content agencies use AI to write?
+
+Some do. 8 of the 21 agencies in our sample addressed it, from "100% human written" to AI drafts sold with or without editing. 13 said nothing. Ask which process you are paying for and who checks the facts, and put the answer in the contract.
+
+### Who owns content written by an Indian agency?
+
+Under India's Copyright Act the agency usually owns it first, and only a signed written assignment moves it to you. An assignment that names no period lasts five years and one that names no territory covers India, so state both.
+
+### Can Indian writers write in US or UK English?
+
+Many can, but only 2 of the 21 agencies we read said which English they write. Name your market in the brief, ask for a style sheet and check the first piece for spelling, dates, units and currency before you approve a monthly plan.
+
+### Will an agency write a free sample?
+
+Not usually. None of the 21 offered a free sample or trial piece, and one said so outright. Ask for three published pieces in your field instead, then pay for one piece before you commit to a monthly plan.
 
 ## The data
 
@@ -172,7 +220,7 @@ Guide · 25 Nov 2026
 
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
@@ -182,7 +230,7 @@ Guide · 25 Nov 2026
 
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -264,7 +312,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-27T00:00:00+05:30",
-      "dateModified": "2026-11-27T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -292,7 +340,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Content writing, Working with an agency",
       "genre": "Guide",
-      "wordCount": 1894,
+      "wordCount": 2507,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

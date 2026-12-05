@@ -1,6 +1,6 @@
 ---
-title: "Digital Marketing Company in Kolkata | N&D Co."
-description: "Digital marketing company in Kolkata: Google and Meta ads, email campaigns and a monthly performance report, for businesses across India and worldwide."
+title: "Google and Meta Ads Management for Small Business | N&D Co."
+description: "Google and Meta ads, email campaigns and a monthly performance report for small businesses in the US, UK and UAE, run remotely by one India-based team."
 url: "https://ndcompany.in/services/digital-marketing"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/digital-marketing.png"
 
 Paid media and reporting
 
-# Digital marketing and performance marketing in Kolkata
+# Digital marketing and performance marketing for businesses in the US, UK and UAE
 
-We plan and run paid campaigns on Google Ads and Meta, write and send email campaigns, and report every month on what the spend produced. The service is for businesses across India and worldwide that want one team handling ads, email, tracking and reporting instead of separate vendors.
+We plan and run paid campaigns on Google Ads and Meta, write and send email campaigns, and report every month on what the spend produced, working from India for businesses in the US, UK and UAE. The service suits businesses that want one team handling ads, email, tracking and reporting instead of separate vendors.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Digital Marketing & Performance Marketing?
 
-Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform. Google explains [conversion measurement in Google Ads](https://support.google.com/google-ads/answer/1722022?hl=en), and Meta documents the [Meta Pixel](https://developers.facebook.com/docs/meta-pixel) that records website actions for its ads. See our [marketing and design work for a Kolkata food venture](https://ndcompany.in/projects/wafflerys) for campaigns we have run.
+Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is an India-based brand and growth agency that works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform. Google explains [conversion measurement in Google Ads](https://support.google.com/google-ads/answer/1722022?hl=en), and Meta documents the [Meta Pixel](https://developers.facebook.com/docs/meta-pixel) that records website actions for its ads. See our [marketing and design work for a Kolkata food venture](https://ndcompany.in/projects/wafflerys) for campaigns we have run.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -174,7 +174,7 @@ At the end of every month you receive the report and a short call to walk throug
 
 ## Who this is for
 
-- Businesses of any size in Kolkata, across India and worldwide that want leads from paid search and social ads.
+- Businesses of any size in the US, UK, UAE and elsewhere that want leads from paid search and social ads.
 - Online stores and D2C (direct-to-consumer) brands that need someone to run product campaigns and report on cost per order.
 - Service businesses such as clinics, coaching institutes, real estate agencies and professional firms that depend on a steady flow of leads.
 - Founders who have run ads themselves and want to hand the account to a team that reports back every month.
@@ -314,7 +314,7 @@ Guide · 25 Nov 2026
 
 ### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
 
-ROAS is revenue divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+ROAS is the revenue an ad platform credits, divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
 
 Read the guide
 
@@ -334,7 +334,7 @@ News · 17 Nov 2026
 
 ### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
+A core update is a broad change to how Google ranks pages; the November 2026 one ran from 10 to 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
 Read the post
 
@@ -355,7 +355,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/digital-marketing#service",
       "name": "Digital Marketing & Performance Marketing",
       "serviceType": "Digital Marketing & Performance Marketing",
-      "description": "Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, and works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform. Google explains conversion measurement in Google Ads, and Meta documents the Meta Pixel that records website actions for its ads. See our marketing and design work for a Kolkata food venture for campaigns we have run.",
+      "description": "Digital Marketing & Performance Marketing at N&D Co. is a paid-media and measurement service for businesses that want leads or sales from online channels. It includes campaign setup and management on Google Ads and Meta, social media marketing, email marketing campaigns, conversion tracking, and a monthly performance report. N&D Co. is an India-based brand and growth agency that works with businesses worldwide remotely. Ad spend is paid by the client directly to the advertising platform. Google explains conversion measurement in Google Ads, and Meta documents the Meta Pixel that records website actions for its ads. See our marketing and design work for a Kolkata food venture for campaigns we have run.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -396,8 +396,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/digital-marketing#webpage",
       "url": "https://ndcompany.in/services/digital-marketing",
-      "name": "Digital Marketing Company in Kolkata | N&D Co.",
-      "description": "Digital marketing company in Kolkata: Google and Meta ads, email campaigns and a monthly performance report, for businesses across India and worldwide.",
+      "name": "Google and Meta Ads Management for Small Business | N&D Co.",
+      "description": "Google and Meta ads, email campaigns and a monthly performance report for small businesses in the US, UK and UAE, run remotely by one India-based team.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

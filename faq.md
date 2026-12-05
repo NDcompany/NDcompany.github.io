@@ -77,7 +77,7 @@ Not right now. You can send your CV and a few work samples to hello@ndcompany.in
 
 [FAQ](https://ndcompany.in/#faq)
 
-**How much does a website cost in Kolkata? Website Design & Development**
+**How much does a website cost? Website Design & Development**
 
 It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. [See the terms of service](https://ndcompany.in/terms).
 
@@ -128,6 +128,18 @@ Both, depending on the project. WordPress or another CMS fits sites where you wi
 **Will my website be mobile friendly? Website Design & Development**
 
 Yes. Every site is designed mobile-first and tested on phones before launch. Responsive layout is part of the standard scope on every project.
+
+[Home](https://ndcompany.in/)
+
+[Services](https://ndcompany.in/services)
+
+[Website Design & Development](https://ndcompany.in/services/website-design-development#svc-faq)
+
+**Can we talk during US hours? Website Design & Development**
+
+Yes. Our founder takes calls with the US East Coast from 6:30 to 8:30 PM IST, Monday to Friday, which is 8:00 to 10:00 AM in New York in winter and 9:00 to 11:00 AM in summer.
+
+[Read the full answer on the Website Design & Development page](https://ndcompany.in/services/website-design-development#svc-faq)
 
 [Home](https://ndcompany.in/)
 
@@ -219,9 +231,21 @@ No. Google decides rankings, and they move with competitors and algorithm update
 
 [SEO Services](https://ndcompany.in/services/seo-services#svc-faq)
 
-**Do you do local SEO for Kolkata businesses? SEO Services**
+**Do you do local SEO? SEO Services**
 
 Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site.
+
+[Read the full answer on the SEO Services page](https://ndcompany.in/services/seo-services#svc-faq)
+
+[Home](https://ndcompany.in/)
+
+[Services](https://ndcompany.in/services)
+
+[SEO Services](https://ndcompany.in/services/seo-services#svc-faq)
+
+**Can we talk during US hours? SEO Services**
+
+Yes. Our founder takes calls with the US East Coast from 6:30 to 8:30 PM IST, Monday to Friday, which is 8:00 to 10:00 AM in New York in winter and 9:00 to 11:00 AM in summer.
 
 [Read the full answer on the SEO Services page](https://ndcompany.in/services/seo-services#svc-faq)
 
@@ -625,7 +649,7 @@ A Starter store usually launches 2 to 3 weeks after kickoff, a Growth store 3 to
 
 **What do I need to provide to start? E-commerce Solutions**
 
-Your product list with names, prices, variants and descriptions (a spreadsheet is fine), product photos, your GST details for invoicing, and your business bank account for the payment gateway KYC.
+Your product list with names, prices, variants and descriptions (a spreadsheet is fine), product photos, your tax registration details for invoicing, and your business bank account for the payment gat…
 
 [Read the full answer on the E-commerce Solutions page](https://ndcompany.in/services/ecommerce-solutions#svc-faq)
 
@@ -647,9 +671,33 @@ Shopify suits most single-brand stores that want low maintenance and accept a mo
 
 [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions#svc-faq)
 
+**Can you set up payments for a store selling in the UAE, the US or the UK? E-commerce Solutions**
+
+Yes. For sales abroad we connect Stripe, PayPal or another gateway that covers your market and your business type, and test a live payment before launch. [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments).
+
+[Read the full answer on the E-commerce Solutions page](https://ndcompany.in/services/ecommerce-solutions#svc-faq)
+
+[Home](https://ndcompany.in/)
+
+[Services](https://ndcompany.in/services)
+
+[E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions#svc-faq)
+
 **Can you integrate Indian payment gateways and cash on delivery? E-commerce Solutions**
 
 Yes. We integrate Razorpay, PhonePe Payment Gateway, Paytm Payment Gateway and other Indian gateways for UPI, cards, net banking and wallets, and set up cash on delivery with any rules you need, such…
+
+[Read the full answer on the E-commerce Solutions page](https://ndcompany.in/services/ecommerce-solutions#svc-faq)
+
+[Home](https://ndcompany.in/)
+
+[Services](https://ndcompany.in/services)
+
+[E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions#svc-faq)
+
+**Can a team in India build my Shopify store? E-commerce Solutions**
+
+Yes. We build and launch stores remotely, and the platform subscription is paid by you directly to Shopify. [Shopify development in India: what partners charge](https://ndcompany.in/blogs/shopify-development-india).
 
 [Read the full answer on the E-commerce Solutions page](https://ndcompany.in/services/ecommerce-solutions#svc-faq)
 
@@ -793,7 +841,7 @@ Fewer than you think. Most small businesses do well on one or two platforms wher
 
 **Will you reply to comments and messages on my behalf? Social Media Management**
 
-Yes, during our working hours, Monday to Saturday, 9:00 AM to 6:00 PM IST.
+Yes, during our working hours, Monday to Saturday, 9:00 AM to 6:00 PM IST (7:30 AM to 4:30 PM in the UAE).
 
 [Read the full answer on the Social Media Management page](https://ndcompany.in/services/social-media-management#svc-faq)
 
@@ -856,6 +904,16 @@ For a shoot: access to the location, the people who will appear on camera, any p
 Yes. Phone footage works for reels and social ads if it is steady and reasonably lit. We will tell you plainly if a clip is unusable and suggest a reshoot or a cut to graphics instead.
 
 [Read the full answer on the Video Production & Editing page](https://ndcompany.in/services/video-production-editing#svc-faq)
+
+[Home](https://ndcompany.in/)
+
+[Services](https://ndcompany.in/services)
+
+[Video Production & Editing](https://ndcompany.in/services/video-production-editing#svc-faq)
+
+**Do you film outside Kolkata? Video Production & Editing**
+
+No. We film only in and around Kolkata. For clients elsewhere we edit the footage you send, and we make motion graphics and animation that need no footage at all.
 
 [Home](https://ndcompany.in/)
 
@@ -1080,6 +1138,18 @@ Blog posts and web copy come as editable Google Docs or Word files with headings
 **Do you write in US or UK English? Content Creation**
 
 Either, or Indian English. Tell us your readers and we follow their spelling and conventions in every piece, and note the choice in your style sheet.
+
+[Home](https://ndcompany.in/)
+
+[Services](https://ndcompany.in/services)
+
+[Content Creation](https://ndcompany.in/services/content-creation#svc-faq)
+
+**Why outsource content writing to India? Content Creation**
+
+Mostly for cost and a steady monthly calendar. What makes it work is the same as with a local writer: a clear brief, a style sheet, sources for every claim and an editor before delivery. [Outsourcing content writing to India](https://ndcompany.in/blogs/outsource-content-writing-india).
+
+[Read the full answer on the Content Creation page](https://ndcompany.in/services/content-creation#svc-faq)
 
 [Home](https://ndcompany.in/)
 

@@ -51,6 +51,12 @@ Page speed tuning, product schema markup, clean URLs, and titles and description
 
 Ad creatives, social media posts and banners for sales and launches, in every platform size.
 
+## Shopify marketing for sellers in the US, UK and UAE
+
+You do not need to be in India to hire us. We work remotely from Kolkata with Shopify sellers in India and abroad, in English, with written updates and calls arranged across time zones. For a store that sells in the US, the UK or the UAE, we set up payments with Stripe or PayPal and track purchases as conversions in your own ad accounts. Clients abroad get a written quote before work starts and pay by PayPal, through Wise or by bank transfer.
+
+[See our e-commerce solutions service](https://ndcompany.in/services/ecommerce-solutions)
+
 ## What a client says about our marketing
 
 Recommends

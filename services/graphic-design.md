@@ -1,6 +1,6 @@
 ---
-title: "Graphic Design Services & Brochure Design, Kolkata | N&D Co."
-description: "Graphic design services from a Kolkata agency: brochures, social media posts, posters, business cards and packaging, print-ready, for businesses worldwide."
+title: "Graphic Design Services for Small Businesses | N&D Co."
+description: "Brochures, social media posts, posters, business cards and packaging for small businesses in the US, UK and UAE: print-ready and editable files you keep."
 url: "https://ndcompany.in/services/graphic-design"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/graphic-design.png"
 
 Print and digital design
 
-# Graphic design services and brochure design in Kolkata
+# Graphic design services for small businesses in the US, UK and UAE
 
-We are a graphic design agency in Kolkata. We design the graphics a business puts in front of people every day: social media posts, posters, business cards, brochures, ad creatives and packaging. Every piece is built on your brand assets and delivered as print-ready and editable files you keep.
+We are a graphic design team in India designing the graphics a business puts in front of people every day: social media posts, posters, business cards, brochures, ad creatives and packaging. Every piece is built on your brand assets and delivered as print-ready and editable files you keep.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Graphic Design?
 
-Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. Ad platforms publish their own size and file rules, such as the [Google Ads uploaded display ad specifications](https://support.google.com/google-ads/answer/1722096?hl=en) and the [Meta image ad guide](https://www.facebook.com/business/ads-guide/image), and we deliver ad creatives to them. Our [food social media posts and ad creatives](https://ndcompany.in/projects/food-poster-series) show a set of this work.
+Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is an India-based team that works with businesses worldwide. Ad platforms publish their own size and file rules, such as the [Google Ads uploaded display ad specifications](https://support.google.com/google-ads/answer/1722096?hl=en) and the [Meta image ad guide](https://www.facebook.com/business/ads-guide/image), and we deliver ad creatives to them. Our [food social media posts and ad creatives](https://ndcompany.in/projects/food-poster-series) show a set of this work.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -166,7 +166,7 @@ After the balance is paid we deliver print-ready PDFs, web-ready PNG or JPG file
 
 ## Who this is for
 
-- Businesses of any size in Kolkata, across India and worldwide that need a steady supply of posters, social posts and print pieces without hiring a designer.
+- Businesses of any size in the US, UK, UAE and elsewhere that need a steady supply of posters, social posts and print pieces without hiring a designer.
 - Startups with a logo but nothing else that need business cards, a one-page profile and social templates before launch.
 - Marketing teams with more requests than in-house capacity that want a designer who follows their brand guidelines.
 - Businesses comparing graphic design companies that want one agency for both print and social media work, instead of a different freelancer for each job.
@@ -317,7 +317,7 @@ Guide · 23 Oct 2026
 
 ### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
 
-Logo sizes for each platform, colour pairs that pass WCAG, font licences, Arabic and English type, voice rules, public examples from GOV.UK and the NHS, and a handover list.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
 
@@ -338,7 +338,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/graphic-design#service",
       "name": "Graphic Design",
       "serviceType": "Graphic Design",
-      "description": "Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. Ad platforms publish their own size and file rules, such as the Google Ads uploaded display ad specifications and the Meta image ad guide, and we deliver ad creatives to them. Our food social media posts and ad creatives show a set of this work.",
+      "description": "Graphic Design at N&D Co. is a custom design service for the printed and digital materials a business uses to market itself. It includes social media graphics, posters and banners, ad creatives, business cards and stationery, brochures and print collateral, and packaging and label design. It is for businesses and marketing teams that need consistent visuals without a full-time designer, and every file matches the client's existing brand identity. N&D Co. is an India-based team that works with businesses worldwide. Ad platforms publish their own size and file rules, such as the Google Ads uploaded display ad specifications and the Meta image ad guide, and we deliver ad creatives to them. Our food social media posts and ad creatives show a set of this work.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -379,8 +379,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/graphic-design#webpage",
       "url": "https://ndcompany.in/services/graphic-design",
-      "name": "Graphic Design Services & Brochure Design, Kolkata | N&D Co.",
-      "description": "Graphic design services from a Kolkata agency: brochures, social media posts, posters, business cards and packaging, print-ready, for businesses worldwide.",
+      "name": "Graphic Design Services for Small Businesses | N&D Co.",
+      "description": "Brochures, social media posts, posters, business cards and packaging for small businesses in the US, UK and UAE: print-ready and editable files you keep.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

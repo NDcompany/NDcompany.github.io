@@ -3,7 +3,7 @@ title: "Free SEO, branding and business tools | N&D Co."
 description: "Free tools that run in your browser: an on-page SEO checker, AI crawler checker, restaurant schema, palette contrast, style guides, invoices and more."
 url: "https://ndcompany.in/tools"
 type: "CollectionPage"
-modified: "2026-12-03"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/tools.png"
 ---
 
@@ -13,7 +13,7 @@ Free tools
 
 Check a page for on-page SEO, see which AI crawlers your robots.txt lets in, write schema markup for a restaurant, test your brand colors for contrast, make a one-page style guide, estimate what a website costs, make an invoice or turn images into one PDF. The tools are free, need no account and run in your browser.
 
-Updated 3 December 2026
+Updated 4 December 2026
 
 [See the tools](https://ndcompany.in/tools#tools-all)
 
@@ -213,7 +213,7 @@ Our team handles SEO, websites, design and marketing for businesses in India and
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-03"
+      "dateModified": "2026-12-04"
     },
     {
       "@type": "BreadcrumbList",

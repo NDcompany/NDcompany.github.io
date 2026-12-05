@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/kolkata-small-business-websites"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-30T00:00:00+05:30"
-modified: "2026-10-30T00:00:00+05:30"
+modified: "2026-12-01T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/kolkata-small-business-websites-16x9.png"
 ---
 
@@ -13,22 +13,24 @@ image: "https://ndcompany.in/assets/blog/kolkata-small-business-websites-16x9.pn
 
 # How healthy are Kolkata small-business websites? We checked 901 businesses
 
-52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and only 13% of working sites score 90 or more on mobile speed. What we found and what to fix first.
+52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 30 October 2026
 
-7 min read
+Updated 1 December 2026
 
-![Illustration of a food truck serving a customer at its counter](https://ndcompany.in/assets/kolkata-small-business-websites-7KDsVArs.svg)
+10 min read
+
+![Illustration of three small shopfronts under map pins, beside a phone showing a broken link and a speed gauge pointing to the middle](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3cg%20fill='%23e6e6e6'%3e%3crect%20x='110'%20y='470'%20width='250'%20height='342'/%3e%3crect%20x='390'%20y='430'%20width='250'%20height='382'/%3e%3crect%20x='670'%20y='490'%20width='250'%20height='322'/%3e%3c/g%3e%3cg%20fill='%233f3d56'%3e%3cpath%20d='M96%20470h278l-20%2062H116z'/%3e%3cpath%20d='M656%20490h278l-20%2062H676z'/%3e%3c/g%3e%3cpath%20d='M376%20430h278l-20%2062H396z'%20fill='%23333446'/%3e%3cg%20fill='%23ffffff'%3e%3crect%20x='140'%20y='560'%20width='90'%20height='80'%20rx='6'/%3e%3crect%20x='420'%20y='530'%20width='90'%20height='80'%20rx='6'/%3e%3crect%20x='700'%20y='580'%20width='90'%20height='80'%20rx='6'/%3e%3c/g%3e%3cg%20fill='%23d6d6e3'%3e%3crect%20x='260'%20y='660'%20width='70'%20height='152'/%3e%3crect%20x='540'%20y='660'%20width='70'%20height='152'/%3e%3crect%20x='820'%20y='680'%20width='70'%20height='132'/%3e%3c/g%3e%3cg%20fill='%23ea4335'%3e%3cpath%20d='M235%20390c-40-46-60-80-60-110a60%2060%200%200%201%20120%200c0%2030-20%2064-60%20110z'/%3e%3cpath%20d='M795%20410c-40-46-60-80-60-110a60%2060%200%200%201%20120%200c0%2030-20%2064-60%20110z'/%3e%3c/g%3e%3cpath%20d='M515%20350c-40-46-60-80-60-110a60%2060%200%200%201%20120%200c0%2030-20%2064-60%20110z'%20fill='%23cacaca'/%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='235'%20cy='280'%20r='22'/%3e%3ccircle%20cx='515'%20cy='240'%20r='22'/%3e%3ccircle%20cx='795'%20cy='300'%20r='22'/%3e%3c/g%3e%3crect%20x='1060'%20y='110'%20width='400'%20height='690'%20rx='46'%20fill='%233f3d56'/%3e%3crect%20x='1084'%20y='150'%20width='352'%20height='610'%20rx='26'%20fill='%23ffffff'/%3e%3cg%20fill='none'%20stroke-linecap='round'%3e%3cpath%20d='M1150%20330a110%20110%200%200%201%20220%200'%20stroke='%23e6e6e6'%20stroke-width='30'/%3e%3cpath%20d='M1150%20330a110%20110%200%200%201%2055-95'%20stroke='%23ea4335'%20stroke-width='30'/%3e%3cpath%20d='M1205%20235a110%20110%200%200%201%20110%200'%20stroke='%23f5b301'%20stroke-width='30'/%3e%3cpath%20d='M1260%20330l18-92'%20stroke='%23333446'%20stroke-width='12'/%3e%3c/g%3e%3ccircle%20cx='1260'%20cy='330'%20r='16'%20fill='%23333446'/%3e%3cg%20fill='none'%20stroke='%23333446'%20stroke-width='18'%20stroke-linecap='round'%3e%3cpath%20d='M1236%20500l-34%2034a40%2040%200%200%201-56-56l34-34'/%3e%3cpath%20d='M1284%20452l34-34a40%2040%200%200%201%2056%2056l-34%2034'/%3e%3c/g%3e%3cg%20stroke='%23ea4335'%20stroke-width='10'%20stroke-linecap='round'%3e%3cpath%20d='M1238%20438l-12-22M1282%20514l12%2022M1222%20470h-24M1298%20482h24'/%3e%3c/g%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='1124'%20y='630'%20width='272'%20height='16'%20rx='8'/%3e%3crect%20x='1124'%20y='664'%20width='200'%20height='16'%20rx='8'/%3e%3c/g%3e%3c/svg%3e)
 
 About half of Kolkata's small businesses have no website. On 30 October 2026 we took 901 businesses listed on Google Maps in Kolkata across 14 kinds of business, from restaurants and clinics to chartered accountants, and 471 of them (52%) listed no website at all. We then checked every website the rest listed. More than one link in ten was dead, only 30% of the working sites carry the structured data that tells Google they are a local business, and the median mobile PageSpeed score was 61 out of 100.
 
 Key takeaways
 
 - 52% of the 901 Kolkata businesses we looked at list no website on Google Maps. Clinics (89%), boutiques (73%) and schools (71%) are the least likely to have one; chartered accountants and real estate agents (21%) the most likely.
-- 40 of the 379 website links (11%) were dead: 27 domains no longer exist, 7 had broken security certificates and 5 led to a missing page.
+- 40 of the 379 website links (11%) were dead: 27 domains no longer exist, 7 had broken security certificates and 6 led to a missing page or another error.
 - Of the 316 working websites, 91% use HTTPS and 95% are set up for phones, but 32% have no meta description and 32% no main heading.
 - Only 30% mark themselves up as a local business for Google, the structured data that helps Search show an address, hours and phone number.
 - The median mobile PageSpeed score was 61. Only 13% scored 90 or more, and only 26% of the sites Google has real-visitor data for pass Core Web Vitals.
@@ -81,7 +83,11 @@ A dead link on a Maps profile is worse than no link. A customer who taps it sees
 
 ## Do Kolkata business websites get the basics right?
 
-Mostly on security and phones, less on what search engines read first. Of the 316 working sites, 91% load over HTTPS and 79% send visitors from the old http:// address to the secure one. 95% set a mobile viewport, so they are built to fit a phone screen. The gaps are in the page's own text: 32% have no meta description, the summary Google may show under the title in results ([Google's guide to snippets](https://developers.google.com/search/docs/appearance/snippet)), and 32% have no main heading (H1).
+Mostly on security and phones, less on what search engines read first. Of the 316 working sites, 91% load over HTTPS and 79% send visitors from the old http:// address to the secure one. 95% set a mobile viewport, so they are built to fit a phone screen. The gaps are in the page's own text: 32% have no meta description and 32% have no main heading (H1). A meta description is the short summary Google may show under the title in results, and according to [Google's guide to meta descriptions](https://developers.google.com/search/docs/appearance/snippet), it should tell the searcher what the page is about:
+
+> "A meta description tag generally informs and interests users with a short, relevant summary of what a particular page is about."
+>
+> Google Search Central, [How to write meta descriptions](https://developers.google.com/search/docs/appearance/snippet)
 
 Kolkata business websites missing each basic, homepage only
 
@@ -89,21 +95,25 @@ Kolkata business websites missing each basic, homepage only
 
 | Category | Value (%) |
 | --- | --- |
-| No local business structured data | 70 |
+| No LocalBusiness markup | 70 |
 | No meta description | 32 |
 | No main heading (H1) | 32 |
 | No HTTPS | 9 |
-| Not set up for phones (no viewport) | 5 |
+| No mobile viewport | 5 |
 
 *Homepage only. HTTPS counts the page the homepage address ends up on; a mobile viewport is the viewport meta tag that fits the page to a phone screen. Source: N&D Co. check of 316 working Kolkata business websites, 30 October 2026.*
 
-The biggest gap is structured data. Only 30% of the sites mark themselves up as a local business, and 55% carry any structured data at all. Local business markup is how a site tells Google its name, address, opening hours and phone number in a form Search can read without guessing ([Google's local business documentation](https://developers.google.com/search/docs/appearance/structured-data/local-business)). Seven sites had a `noindex` tag on their homepage, which asks search engines to leave the page out of results ([Google on noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing)). On a business homepage it is usually a leftover from the build.
+The biggest gap is structured data. Only 30% of the sites mark themselves up as a local business, and 55% carry any structured data at all. According to [Google's local business documentation](https://developers.google.com/search/docs/appearance/structured-data/local-business), this markup is how a site tells Google its name, address, opening hours and phone number in a form Search can read without guessing. Seven sites had a `noindex` tag on their homepage, which asks search engines to leave the page out of results ([Google on noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing)). On a business homepage it is usually a leftover from the build.
 
 Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers each of these, and [RankGuru](https://ndcompany.in/tools/rankguru), our free checker, tests a page for them in your browser.
 
 ## How fast are Kolkata business websites on phones?
 
-Slower than they should be. PageSpeed Insights scored 301 of the working sites on its mobile test. The median score was 61. Google's own bands call 90 to 100 good, 50 to 89 needs improvement and 0 to 49 poor ([Lighthouse performance scoring](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring)):
+Slower than they should be. PageSpeed Insights scored 301 of the working sites on its mobile test. The median score was 61. According to [Google's Lighthouse performance scoring guide](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring), 90 to 100 is good, 50 to 89 needs improvement and 0 to 49 is poor. The same guide sets the target:
+
+> "To provide a good user experience, sites should strive to have a good score (90-100)."
+>
+> Chrome for Developers, [Lighthouse performance scoring](https://developer.chrome.com/docs/lighthouse/performance/performance-scoring)
 
 Mobile PageSpeed scores of Kolkata business websites
 
@@ -111,11 +121,13 @@ Mobile PageSpeed scores of Kolkata business websites
 
 | Period | Value (%) |
 | --- | --- |
-| Poor (0 to 49) | 24 |
-| Needs improvement (50 to 89) | 63 |
-| Good (90 to 100) | 13 |
+| Poor (0-49) | 24 |
+| Needs improvement (50-89) | 63 |
+| Good (90-100) | 13 |
 
 *301 websites. The score is a lab test on a simulated mid-range phone and varies a few points from run to run. Source: PageSpeed Insights mobile tests run by N&D Co., 30 October 2026.*
+
+### Lab score vs real-visitor data
 
 The lab score is a simulation. What Google measures for its page experience signals is how fast the site is for real visitors in Chrome, the Core Web Vitals ([web.dev on Core Web Vitals](https://web.dev/articles/vitals)). Google only has that data for sites with enough traffic: 94 of ours. Of those, 26% pass all three measures. Our [Core Web Vitals guide](https://ndcompany.in/blogs/core-web-vitals-explained) explains each one and what usually fixes it.
 
@@ -132,7 +144,7 @@ Four kinds of business gave us more than 40 working websites each, enough to com
 | Real estate agents | 45 | 62% | 84% | 31% | 60 |
 | Coaching centres | 42 | 79% | 79% | 40% | 55 |
 
-Chartered accountants are the kind of business most likely to have a website and the least likely to have a complete one: fewer than half have a meta description or a main heading, and only 9% use local business markup. Coaching centres are the reverse: they have the most meta descriptions and local business markup of the four, but the slowest sites. The other ten kinds of business had too few working websites (3 to 19 each) to compare fairly, so they are part of the city-wide figures above.
+In our study, chartered accountants are the kind of business most likely to have a website and the least likely to have a complete one: fewer than half have a meta description or a main heading, and only 9% use local business markup. Coaching centres are the reverse: they have the most meta descriptions and local business markup of the four, but the slowest sites. The other ten kinds of business had too few working websites (3 to 19 each) to compare fairly, so they are part of the city-wide figures above.
 
 ## What should a Kolkata business fix first?
 
@@ -146,13 +158,43 @@ In order of effort against effect:
 
 If you have no website yet, our guide to [what a website costs in India](https://ndcompany.in/blogs/website-cost-india) covers the build and the yearly costs, and our [local SEO audit checklist](https://ndcompany.in/blogs/local-seo-audit) covers the rest of being found nearby. For a full check of your own site, our [free SEO audit](https://ndcompany.in/blogs/free-seo-audit-how-it-works) reads it the way this study did, and more. Restaurants and cafes, the kinds of business least likely to have a site, have their own page on [restaurant marketing](https://ndcompany.in/restaurant-marketing).
 
-## How we collected the data
+## Questions people ask
+
+### How many Kolkata small businesses have a website?
+
+In our sample of 901 businesses on Google Maps on 30 October 2026, 430 (48%) listed a website and 471 (52%) listed none. Of the 379 different addresses listed, 316 led to a working website we could check.
+
+### Which Kolkata businesses are least likely to have a website?
+
+Places people walk into. In our sample, 89% of clinics, 73% of boutiques, 71% of schools and 67% of restaurants listed no website. Professional firms were the opposite: only 21% of chartered accountants and real estate agents listed none.
+
+### What is a good mobile PageSpeed score?
+
+Google's Lighthouse calls 90 to 100 good, 50 to 89 needs improvement and 0 to 49 poor. In our study, only 13% of the 301 Kolkata sites we tested scored 90 or more on mobile, and the median was 61, in the middle band.
+
+### Is a Google Business Profile enough without a website?
+
+It helps people find you, but the profile belongs to Google. A website is the one place online the business controls, and it is where the profile's website link sends a customer who wants more than the address. A dead link there is worse than none.
+
+### What should a small business fix first on its website?
+
+Start with the website link on your Google Business Profile: 11% of the links in our sample were dead. Then renew the domain and certificate, add a meta description and one clear H1, and add local business markup that matches the profile.
+
+## Our methodology
 
 On 30 October 2026 we collected public Google Maps listings with a third-party data service for 14 searches in Kolkata: restaurants, cafes, clinics, dentists, hotels, schools, coaching centres, gyms, salons, retail shops, boutiques, real estate agents, interior designers and chartered accountants. We took up to 70 open businesses per search, 901 in all, and kept only each listing's kind of business and its website field; no names, phone numbers, addresses or reviews were kept, and the raw listings were deleted the same day.
 
 We then fetched each website's homepage with our own checker, recorded whether it used HTTPS, a mobile viewport, a title, a meta description, a main heading, structured data and a `noindex` tag, and ran Google's PageSpeed Insights mobile test on it through Google's API ([about PageSpeed Insights](https://developers.google.com/speed/docs/insights/v5/about)). Core Web Vitals come from the same API, which reports Google's real-visitor data where it has enough. Three sites picked at random were checked again with a separate fetch, and the results matched. We left pages on other platforms out of the website figures and counted sites that refused automated visits as working but unchecked.
 
-The limits: Google Maps lists the more prominent businesses first, so very small businesses are under-counted, and so are businesses that are not on Maps at all. The sample is a snapshot of one day, the lab speed score varies a few points between runs, and we checked homepages only. Kinds of business with few working websites are reported only in the city-wide figures. We name no business: the point is the city, not any one owner.
+### Ethics
+
+We used only public information: the listings anyone can see on Google Maps and the public homepages they link to. From each listing we kept only its kind of business and its website field, and we deleted the raw listings the same day. We read homepages only, and a site that refused our automated visit was counted as working but left unchecked. No business is named in this post or in the CSV.
+
+### Limitations of this data
+
+Google Maps lists the more prominent businesses first, so very small businesses are under-counted, and so are businesses that are not on Maps at all. The sample is a snapshot of one day, the lab speed score varies a few points between runs, and we checked homepages only. Kinds of business with few working websites are reported only in the city-wide figures. We name no business: the point is the city, not any one owner.
+
+Each share is also an estimate from a sample, with a margin of error. As 95% confidence intervals, worked out with the Wilson score method from the counts in [our CSV](https://ndcompany.in/assets/data/kolkata-websites-2026.csv), no website was listed for 52.3% of the 901 businesses (49.0% to 55.5%), 10.6% of the 379 website addresses were dead or unreachable (7.8% to 14.1%), and 25.5% of the 94 sites with real-visitor data pass Core Web Vitals (17.8% to 35.2%). The CSV gives the other shares as whole percentages and the speed scores as a median only, so we give no interval for those. These intervals cover sampling error only, not the limits above.
 
 ## Download the data
 
@@ -209,7 +251,7 @@ Guide · 25 Nov 2026
 
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
-What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
 Read the guide
 
@@ -219,7 +261,7 @@ Guide · 20 Nov 2026
 
 ### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-A free Blogger store with an Order on WhatsApp button and a product code on every piece: the setup we built for a solo jewellery maker, step by step.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
@@ -291,7 +333,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-30T00:00:00+05:30",
-      "dateModified": "2026-10-30T00:00:00+05:30",
+      "dateModified": "2026-12-01T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -319,7 +361,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "Local SEO, Core Web Vitals, Technical SEO",
       "genre": "Insight",
-      "wordCount": 1565,
+      "wordCount": 2090,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

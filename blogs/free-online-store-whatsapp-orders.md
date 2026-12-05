@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/free-online-store-whatsapp-orders"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-20T00:00:00+05:30"
-modified: "2026-11-20T00:00:00+05:30"
+modified: "2026-12-01T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/free-online-store-whatsapp-orders-16x9.png"
 ---
 
@@ -13,13 +13,15 @@ image: "https://ndcompany.in/assets/blog/free-online-store-whatsapp-orders-16x9.
 
 # How to run a free online store that takes orders on WhatsApp
 
-A free Blogger store with an Order on WhatsApp button and a product code on every piece: the setup we built for a solo jewellery maker, step by step.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 20 November 2026
 
-11 min read
+Updated 1 December 2026
+
+13 min read
 
 ![Illustration of a laptop showing an online store with a row of necklaces, beside a phone showing one necklace and a green order button, with a chat bubble reading SA-005](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTYwIDApIj48cGF0aCBkPSJNMTgwIDgxMmMtNi05MCAxMC0xNjAgNDAtMjEwIDYgNzAtOCAxNTAtMzAgMjEweiIgZmlsbD0iIzMzMzQ0NiIvPjxwYXRoIGQ9Ik0xOTYgODEyYzIyLTcwIDYwLTExMiAxMDgtMTMwLTMwIDUyLTU4IDk4LTk2IDEzMHoiIGZpbGw9IiMzZjNkNTYiLz48cGF0aCBkPSJNMTY4IDgxMmMtMzAtNjAtNzAtOTItMTIwLTEwNCAyNiA0NiA2MiA4MiAxMDggMTA0eiIgZmlsbD0iI2Q2ZDZlMyIvPjwvZz48cGF0aCBkPSJNODAgODEyaDE0NDAiIHN0cm9rZT0iI2U2ZTZlNiIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIi8+PHJlY3QgeD0iMjEwIiB5PSIyMTAiIHdpZHRoPSI4NDAiIGhlaWdodD0iNTIwIiByeD0iMjIiIGZpbGw9IiMwOTA4MTQiLz48cmVjdCB4PSIyMzIiIHk9IjIzMiIgd2lkdGg9Ijc5NiIgaGVpZ2h0PSI0NzYiIHJ4PSI4IiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMjMyIiB5PSIyMzIiIHdpZHRoPSI3OTYiIGhlaWdodD0iNDgiIGZpbGw9IiNmMmYyZjIiLz48Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjciIGZpbGw9IiNjY2NjY2MiLz48Y2lyY2xlIGN4PSIyODAiIGN5PSIyNTYiIHI9IjciIGZpbGw9IiNjY2NjY2MiLz48Y2lyY2xlIGN4PSIzMDQiIGN5PSIyNTYiIHI9IjciIGZpbGw9IiNjY2NjY2MiLz48cmVjdCB4PSIyMzIiIHk9IjI4MCIgd2lkdGg9Ijc5NiIgaGVpZ2h0PSIxNjAiIGZpbGw9IiMzMzM0NDYiLz48cGF0aCBkPSJNNTYwIDMzMGM0MC0yNCAxMDAtMjQgMTQwIDAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI4IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSI1NjAiIHk9IjM1MiIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSI1OTAiIHk9IjM3OCIgd2lkdGg9IjgwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2Q2ZDZlMyIvPjxnIGZpbGw9IiNmMmYyZjIiPjxyZWN0IHg9IjI2MiIgeT0iNDY2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEwIi8+PHJlY3QgeD0iNDUyIiB5PSI0NjYiIHdpZHRoPSIxNjgiIGhlaWdodD0iMTY4IiByeD0iMTAiLz48cmVjdCB4PSI2NDIiIHk9IjQ2NiIgd2lkdGg9IjE2OCIgaGVpZ2h0PSIxNjgiIHJ4PSIxMCIvPjxyZWN0IHg9IjgzMiIgeT0iNDY2IiB3aWR0aD0iMTY4IiBoZWlnaHQ9IjE2OCIgcng9IjEwIi8+PC9nPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2JkODUzMCIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0yOTYgNTIwYzIwIDUwIDgwIDUwIDEwMCAwIi8+PHBhdGggZD0iTTQ4NiA1MTJjMTQgNjIgODYgNjIgMTAwIDAiLz48cGF0aCBkPSJNNjc2IDUyNGMyMiA0MiA3OCA0MiAxMDAgMCIvPjxwYXRoIGQ9Ik04NjYgNTE2YzE4IDU0IDgyIDU0IDEwMCAwIi8+PC9nPjxnIGZpbGw9IiMzMzM0NDYiPjxjaXJjbGUgY3g9IjM0NiIgY3k9IjU3MiIgcj0iMTAiLz48Y2lyY2xlIGN4PSI1MzYiIGN5PSI1NzQiIHI9IjEwIi8+PGNpcmNsZSBjeD0iNzI2IiBjeT0iNTY2IiByPSIxMCIvPjxjaXJjbGUgY3g9IjkxNiIgY3k9IjU3MiIgcj0iMTAiLz48L2c+PGcgZmlsbD0iI2RmZGZlMCI+PHJlY3QgeD0iMjYyIiB5PSI2NTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAiIHJ4PSI1Ii8+PHJlY3QgeD0iNDUyIiB5PSI2NTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAiIHJ4PSI1Ii8+PHJlY3QgeD0iNjQyIiB5PSI2NTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAiIHJ4PSI1Ii8+PHJlY3QgeD0iODMyIiB5PSI2NTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAiIHJ4PSI1Ii8+PC9nPjxyZWN0IHg9IjE2MCIgeT0iNzMwIiB3aWR0aD0iOTQwIiBoZWlnaHQ9IjI2IiByeD0iMTMiIGZpbGw9IiMzZjNkNTYiLz48cmVjdCB4PSI1NjAiIHk9IjczMCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiNkNmQ2ZTMiLz48cmVjdCB4PSI5ODAiIHk9IjI1MCIgd2lkdGg9IjMwMCIgaGVpZ2h0PSI1ODAiIHJ4PSI0MCIgZmlsbD0iIzA5MDgxNCIvPjxyZWN0IHg9Ijk5NiIgeT0iMjY2IiB3aWR0aD0iMjY4IiBoZWlnaHQ9IjU0OCIgcng9IjI4IiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMTA5MCIgeT0iMjc4IiB3aWR0aD0iODAiIGhlaWdodD0iMTgiIHJ4PSI5IiBmaWxsPSIjMDkwODE0Ii8+PHJlY3QgeD0iMTAxNiIgeT0iMzE0IiB3aWR0aD0iMjI4IiBoZWlnaHQ9IjIyOCIgcng9IjEyIiBmaWxsPSIjZjJmMmYyIi8+PHBhdGggZD0iTTEwNjAgMzgwYzI2IDEwMCAxNDYgMTAwIDE3MiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiZDg1MzAiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTYgMCkiLz48Y2lyY2xlIGN4PSIxMTMwIiBjeT0iNDY4IiByPSIxNiIgZmlsbD0iIzMzMzQ0NiIvPjxjaXJjbGUgY3g9IjExMzAiIGN5PSI0OTYiIHI9IjYiIGZpbGw9IiNiZDg1MzAiLz48cmVjdCB4PSIxMDE2IiB5PSI1NjIiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTQiIHJ4PSI3IiBmaWxsPSIjMzMzNDQ2Ii8+PHJlY3QgeD0iMTAxNiIgeT0iNTg4IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2RmZGZlMCIvPjxyZWN0IHg9IjEwMTYiIHk9IjYxMiIgd2lkdGg9IjExMCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiMwOTA4MTQiLz48cmVjdCB4PSIxMDE2IiB5PSI2NzIiIHdpZHRoPSIyMjgiIGhlaWdodD0iNTIiIHJ4PSIyNiIgZmlsbD0iIzI1ZDM2NiIvPjxjaXJjbGUgY3g9IjEwNTgiIGN5PSI2OTgiIHI9IjEzIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxyZWN0IHg9IjEwODIiIHk9IjY5MiIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiNmZmZmZmYiLz48cmVjdCB4PSIxMDE2IiB5PSI3NDAiIHdpZHRoPSIyMjgiIGhlaWdodD0iMTAiIHJ4PSI1IiBmaWxsPSIjZGZkZmUwIi8+PHJlY3QgeD0iMTAxNiIgeT0iNzYwIiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjEwIiByeD0iNSIgZmlsbD0iI2RmZGZlMCIvPjxwYXRoIGQ9Ik0xMTgwIDEyMGgzMDBhMjQgMjQgMCAwIDEgMjQgMjR2OTJhMjQgMjQgMCAwIDEtMjQgMjRoLTI2MmwtMzQgMzB2LTMwaC00YTI0IDI0IDAgMCAxLTI0LTI0di05MmEyNCAyNCAwIDAgMSAyNC0yNHoiIGZpbGw9IiNkY2Y4YzYiLz48dGV4dCB4PSIxMjE0IiB5PSIyMDAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjU0IiBmaWxsPSIjMDkwODE0Ij5TQS0wMDU8L3RleHQ+PHBhdGggZD0iTTE0MjQgMjE0bDEwIDEwIDIwLTI0TTE0NDAgMjIybDQgMiAyMC0yNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzRiN2YxIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMzkwIDgxMmgxMjB2LTk2YTYwIDYwIDAgMCAwLTEyMCAweiIgZmlsbD0iIzMzMzQ0NiIvPjxwYXRoIGQ9Ik0xNDA4IDcxNmE0MiA0MiAwIDAgMSA4NCAwIiBmaWxsPSJub25lIiBzdHJva2U9IiNiZDg1MzAiIHN0cm9rZS13aWR0aD0iNiIvPjxyZWN0IHg9IjEzODAiIHk9Ijc5MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIyMiIgcng9IjYiIGZpbGw9IiMzZjNkNTYiLz48L3N2Zz4K)
 
@@ -60,9 +62,9 @@ We checked each platform's own pricing page on 20 November 2026. Prices change b
 | Option | Published price | A year, before payment fees |
 | --- | --- | --- |
 | Blogger and WhatsApp | Free | ₹0 |
-| [Squarespace Basic, India](https://www.squarespace.com/pricing) | ₹630 a month billed yearly, plus a 2% commerce fee | ₹7,560, plus 2% of sales |
+| [Squarespace Basic, India](https://www.squarespace.com/pricing) | ₹630 a month billed yearly, plus a 2% commerce fee | [₹7,560, plus 2% of sales](https://www.squarespace.com/pricing) |
 | [Shopify Basic, India](https://www.shopify.com/in/pricing) | ₹1,499 a month billed yearly | ₹17,988 |
-| [Etsy](https://help.etsy.com/hc/en-us/articles/360035902374-Etsy-Fee-Basics) | $0.20 a listing, renewed every four months, and 6.5% of each sale | About $25 to keep 42 listings live, plus 6.5% of every order |
+| [Etsy](https://help.etsy.com/hc/en-us/articles/360035902374-Etsy-Fee-Basics) | [$0.20 a listing, renewed every four months, and 6.5% of each sale](https://help.etsy.com/hc/en-us/articles/360035902374-Etsy-Fee-Basics) | [About $25 to keep 42 listings live, plus 6.5% of every order](https://help.etsy.com/hc/en-us/articles/360035902374-Etsy-Fee-Basics) |
 
 Yearly plan cost for a small store in India
 
@@ -108,7 +110,7 @@ Sitemap: https://yourstore.blogspot.com/sitemap.xml
 Sitemap: https://yourstore.blogspot.com/sitemap-pages.xml
 ```
 
-The Allow line for /search/label/ comes first and is more specific, so search engines may crawl the label pages while the search results pages stay blocked.
+The Allow line for /search/label/ comes first and is more specific, so search engines may crawl the label pages and the search results pages stay blocked.
 
 ## Step 2: give every product a code
 
@@ -118,10 +120,16 @@ The code is what makes WhatsApp orders work for a one person business. A buyer m
 
 ## Step 3: add an Order on WhatsApp button with the message typed in
 
-WhatsApp documents the link format: `https://wa.me/`, then your full number in international format with no plus sign, zeros, brackets or dashes, then `?text=` and your message, URL-encoded ([WhatsApp Help Center](https://faq.whatsapp.com/5913398998672934/?locale=en_US)). URL-encoded means spaces become %20 and commas %2C. Put the code, the product's name, a question and the page's address in the message. Here is a button for a made-up product and a US number:
+A click-to-chat link is a web address that opens a WhatsApp chat with your number. According to [the WhatsApp Help Center's page on click to chat](https://faq.whatsapp.com/5913398998672934/?locale=en_US), the format is `https://wa.me/`, then your full number in international format with no plus sign, then `?text=` and your message, URL-encoded. The same page is strict about the number:
+
+> "Omit any zeroes, brackets, or dashes when adding the phone number in international format."
+>
+> WhatsApp Help Center, [How to use click to chat](https://faq.whatsapp.com/5913398998672934/?locale=en_US)
+
+URL-encoded means spaces become %20 and commas %2C. Put the code, the product's name, a question and the page's address in the message. Here is a button for a made-up product and a US number:
 
 ```html
-<a href="https://wa.me/15551234567?text=Hi%2C%20I%20would%20like%20to%20order%20AB-012%20Blue%20silk%20scarf.%20Is%20it%20available%3F%20https%3A%2F%2Fyourstore.blogspot.com%2F2026%2F11%2Fblue-silk-scarf-ab-012.html"
+<a href="https://wa.me/15551234567?text=Hi%2C%20I%20would%20like%20to%20order%20the%20Blue%20silk%20scarf%2C%20code%20AB-012.%20Is%20it%20available%3F%20https%3A%2F%2Fyourstore.blogspot.com%2F2026%2F11%2Fblue-silk-scarf-ab-012.html"
    target="_blank" rel="noopener">Order on WhatsApp</a>
 ```
 
@@ -135,7 +143,7 @@ Write a How to order page that says what happens after the tap: the message open
 
 ## Step 4: host product photos for free
 
-If you add products by hand, upload photos in the Blogger editor and you are done. We published Sokher Alankar's 42 products through Blogger's API, which cannot upload images, so we put the photos in a public GitHub repository and served them through jsDelivr, a free CDN that says it has "no bandwidth limits" and is "completely free to use" ([jsDelivr](https://www.jsdelivr.com/)). Each address points at a fixed commit, so a replaced photo can never show an old copy from a cache. GitHub recommends keeping files small, under 1 MB each ([GitHub Docs](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits)), which product photos should be anyway.
+If you add products by hand, upload photos in the Blogger editor and you are done. We published Sokher Alankar's 42 products through Blogger's API, which cannot upload images, so we put the photos in a public GitHub repository and served them through jsDelivr, a free CDN. According to [jsDelivr's About page](https://www.jsdelivr.com/about), it has "no bandwidth limits" and is "completely free to use". Each address points at a fixed commit, so a replaced photo can never show an old copy from a cache. GitHub recommends keeping files small, under 1 MB each ([GitHub Docs](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits)), which product photos should be anyway.
 
 Whichever way you host them, resize before uploading. A photo straight off a phone is usually several megabytes, and a product page needs a square image around 1,200 pixels wide. Smaller files make the store faster on a phone, which is where most buyers will see it.
 
@@ -146,8 +154,14 @@ Beyond the robots.txt fix, a few settings decide whether Google can show your pi
 - **Titles that say what the piece is.** "Pink and black thread choker with stud earrings and bangle" beats "Rani". Put the poetic name in the description.
 - **Search descriptions.** Turn them on under Settings, Meta tags, then write one for each post in the editor's sidebar.
 - **A unique description on every product.** The same paragraph pasted on 40 pages makes 40 thin pages. Say what the piece is made of, what comes in the set and what to wear it with.
-- **No fake product markup.** Google's product rich results need a price, a review or a rating ([Google Search Central](https://developers.google.com/search/docs/appearance/structured-data/product-snippet)). If you share prices in the chat, leave Product structured data out rather than invent an offer.
+- **No fake product markup.** According to [Google Search Central's product snippet guide](https://developers.google.com/search/docs/appearance/structured-data/product-snippet), product rich results need a price, a review or a rating. If you share prices in the chat, leave Product structured data out rather than invent an offer (the rule quoted below).
 - **Search Console.** Add the blog in [Google Search Console](https://search.google.com/search-console) and submit the sitemap, so you see what Google indexes.
+
+An offer you made up for the markup would also break Google's general rules for structured data, which say plainly:
+
+> "Don't mark up content that is not visible to readers of the page."
+>
+> Google Search Central, [General structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies)
 
 Then write for the people who search before they buy. Sokher Alankar's journal answers questions like how to care for fabric and jute jewellery and what a hasli necklace is. Each guide links to the pieces it mentions. Our [guide to planning a business website](https://ndcompany.in/blogs/plan-a-business-website) covers the same thinking for a larger site.
 
@@ -156,17 +170,17 @@ Then write for the people who search before they buy. Sokher Alankar's journal a
 The store's job ends when the chat opens. Yours starts there, and a little structure saves hours:
 
 - Save quick replies in WhatsApp Business for price, delivery times, payment methods and care, so each answer is one tap.
-- Label chats by stage (new enquiry, awaiting payment, to ship, delivered) so nothing slips while you are making the next piece.
+- Label chats by stage (new enquiry, awaiting payment, to ship, delivered) so nothing slips when you are busy making the next piece.
 - Send a written bill. Our free [invoice generator](https://ndcompany.in/tools/invoice-generator) makes a PDF invoice or quote in the browser, and for rupee invoices it can add a UPI QR code.
 - Agree delivery and returns in writing in the chat, and put the same terms on your How to order page.
 
-## WhatsApp catalogue or a website: which do you need?
+## WhatsApp catalogue vs a website: which do you need?
 
 Both, if you can. WhatsApp Business has a [catalogue](https://blog.whatsapp.com/introducing-catalogs-for-small-businesses) where you can list items with a price, description and product code, and it is the easiest way to show pieces to someone already chatting with you. But it lives inside the app. Google does not show it to a stranger searching for handmade cowrie necklaces, and it is clumsy to share on Instagram or in an email. A website page can be found, shared and linked from anywhere, and its button brings the buyer back into the same chat. Use the same codes in both.
 
 ## What a free store cannot do
 
-- No checkout, so no payment while you sleep. Every sale needs a reply from you.
+- No checkout, so no payment as you sleep. Every sale needs a reply from you.
 - No stock count. When a piece sells, edit or unpublish its post yourself.
 - A blogspot.com address until you buy a domain. That looks fine to most buyers but less established to some.
 - Blogger adds ?m=1 to addresses on phones and redirects to them, which costs a fraction of a second on the first page a visitor opens. No theme can remove it.
@@ -197,6 +211,18 @@ Not to start. A blogspot.com address works, and Blogger lets you connect a custo
 ### Can I sell online without a website?
 
 Yes, through Instagram, a WhatsApp catalogue or a marketplace. A free website adds the part those cannot: pages that Google can show to people who have never heard of you.
+
+### Is the WhatsApp Business app free?
+
+Yes. [WhatsApp's own help page](https://faq.whatsapp.com/641572844337957/?locale=en_US) calls WhatsApp Business a free-to-download app. It includes a business profile, quick replies and labels for chats, which are the tools step 6 uses to keep each order moving from first message to delivery.
+
+## Our methodology
+
+This guide comes from our own client work: we built the Sokher Alankar store, its theme and its 42 product posts, and every setting and link above is what runs on the live store. We read the Shopify, Squarespace and Etsy pricing pages on 20 November 2026, as they were served to us in India. The enquiry figures, 10 to 12 a month before and 15 to 20 in the first five days, are the maker's own count, which she shared with us. The PageSpeed Insights scores are from Google's tool run on the store's home page.
+
+### Limitations of this data
+
+It is one store, run by one maker, measured over five days of launch. A launch week brings attention a normal week may not, so the enquiry count is an early signal, not a forecast, and nobody audited it. Platform prices also differ by country and change often, so check the pricing pages for your own country. However, the setup itself does not depend on any of those numbers: the free parts stay free, and the trade-off (no checkout, no stock count) stays the same.
 
 - [WhatsApp orders](https://ndcompany.in/tags#whatsapp-orders)
 - [Blogger](https://ndcompany.in/tags#blogger)
@@ -243,7 +269,7 @@ Guide · 25 Nov 2026
 
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
-What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
 Read the guide
 
@@ -253,7 +279,7 @@ Insight · 11 Nov 2026
 
 ### [How accessible are US small business websites? A study of 385 sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
 
-87% of 385 US small business homepages we tested had a serious or critical accessibility failure. The most common errors by industry, what each means, how to fix it and what the ADA says.
+Website accessibility is a problem on most US small business sites: 87% of 385 homepages we tested had a serious or critical failure, and dentists did worst at 96%. The common errors, how to fix each and what the ADA says.
 
 Read the post
 
@@ -325,7 +351,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-20T00:00:00+05:30",
-      "dateModified": "2026-11-20T00:00:00+05:30",
+      "dateModified": "2026-12-01T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -353,7 +379,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "WhatsApp orders, Blogger, Website costs",
       "genre": "Guide",
-      "wordCount": 2481,
+      "wordCount": 2812,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

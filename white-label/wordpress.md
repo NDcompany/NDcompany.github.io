@@ -1,6 +1,6 @@
 ---
-title: "White Label WordPress Development in India | N&D Co."
-description: "White label WordPress development from India for agencies: sites and WooCommerce stores built to your brief, unbranded, your NDA signed, USD prices."
+title: "White Label WordPress Development from India | N&D Co."
+description: "White label WordPress development services from India for US and UK agencies: sites and WooCommerce stores built to your brief, unbranded, your NDA signed."
 url: "https://ndcompany.in/white-label/wordpress"
 type: "Service"
 modified: "2026-12-05"
@@ -9,7 +9,7 @@ image: "https://ndcompany.in/assets/share/white-label-wordpress.png"
 
 White label WordPress
 
-# White label WordPress development for agencies, from India
+# White label WordPress development services from India for agencies
 
 We build WordPress sites and WooCommerce stores for your clients under your agency's name, with the theme, plugins and editor roles set up. No credit in the footer, the code or the admin panel, and we never contact your client.
 
@@ -128,6 +128,10 @@ A 7-day support window covers minor corrections and technical issues in the deli
 
 We are in Barrackpore, Kolkata, India. We keep part of our evening for calls in US mornings and send written updates between calls.
 
+**Do you work with agencies in the US and the UK?**
+
+Yes. Agencies abroad get the same terms: unbranded work, your NDA signed after review, no contact with your client and prices in US dollars. US agencies can plan calls in US mornings. For a UK agency, we agree call times and written updates when you brief us.
+
 **How do we compare WordPress developers in India?**
 
 We read the websites of 30 Indian web development agencies and recorded what each publishes about rates, code ownership, NDAs, support after launch and time zone overlap. Most leave ownership unsaid, so put it in the contract. [Read how to hire a WordPress developer in India](https://ndcompany.in/blogs/hire-wordpress-developer-india).
@@ -147,7 +151,7 @@ Send the brief and your NDA, and we will reply with questions or a written quote
     {
       "@type": "Service",
       "@id": "https://ndcompany.in/white-label/wordpress#service",
-      "name": "White label WordPress development for agencies, from India",
+      "name": "White label WordPress development services from India for agencies",
       "serviceType": "White label WordPress",
       "description": "We build WordPress sites and WooCommerce stores for your clients under your agency's name, with the theme, plugins and editor roles set up. No credit in the footer, the code or the admin panel, and we never contact your client.",
       "provider": {
@@ -198,8 +202,8 @@ Send the brief and your NDA, and we will reply with questions or a written quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/white-label/wordpress#webpage",
       "url": "https://ndcompany.in/white-label/wordpress",
-      "name": "White Label WordPress Development in India | N&D Co.",
-      "description": "White label WordPress development from India for agencies: sites and WooCommerce stores built to your brief, unbranded, your NDA signed, USD prices.",
+      "name": "White Label WordPress Development from India | N&D Co.",
+      "description": "White label WordPress development services from India for US and UK agencies: sites and WooCommerce stores built to your brief, unbranded, your NDA signed.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

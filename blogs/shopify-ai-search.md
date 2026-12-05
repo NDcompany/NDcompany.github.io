@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/shopify-ai-search"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-12-02T00:00:00+05:30"
-modified: "2026-12-02T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/shopify-ai-search-16x9.png"
 ---
 
@@ -13,13 +13,15 @@ image: "https://ndcompany.in/assets/blog/shopify-ai-search-16x9.png"
 
 # Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 2 December 2026
 
-15 min read
+Updated 5 December 2026
+
+16 min read
 
 ![Illustration of a chat window where a question gets an answer with two product cards, beside a green shopping bag marked with a sparkle](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cg%20transform='translate(-60%200)'%3e%3cpath%20d='M180%20812c-6-90%2010-160%2040-210%206%2070-8%20150-30%20210z'%20fill='%23333446'/%3e%3cpath%20d='M196%20812c22-70%2060-112%20108-130-30%2052-58%2098-96%20130z'%20fill='%233f3d56'/%3e%3cpath%20d='M168%20812c-30-60-70-92-120-104%2026%2046%2062%2082%20108%20104z'%20fill='%23d6d6e3'/%3e%3c/g%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='200'%20y='140'%20width='820'%20height='620'%20rx='36'%20fill='%23090814'/%3e%3crect%20x='218'%20y='158'%20width='784'%20height='584'%20rx='22'%20fill='%23ffffff'/%3e%3ccircle%20cx='270'%20cy='204'%20r='26'%20fill='%23333446'/%3e%3cpath%20d='M270%20188q0%2016%2016%2016q-16%200-16%2016q0-16-16-16q16%200%2016-16z'%20fill='%23ffffff'/%3e%3crect%20x='310'%20y='196'%20width='160'%20height='18'%20rx='9'%20fill='%233f3d56'/%3e%3crect%20x='600'%20y='254'%20width='360'%20height='84'%20rx='30'%20fill='%23333446'/%3e%3crect%20x='632'%20y='280'%20width='280'%20height='14'%20rx='7'%20fill='%23ffffff'/%3e%3crect%20x='632'%20y='306'%20width='180'%20height='12'%20rx='6'%20fill='%23d6d6e3'/%3e%3cpath%20d='M256%20374q0%2026%2026%2026q-26%200-26%2026q0-26-26-26q26%200%2026-26z'%20fill='%23333446'/%3e%3crect%20x='300'%20y='372'%20width='660'%20height='344'%20rx='28'%20fill='%23f2f2f2'/%3e%3crect%20x='336'%20y='402'%20width='520'%20height='14'%20rx='7'%20fill='%23cccccc'/%3e%3crect%20x='336'%20y='428'%20width='380'%20height='14'%20rx='7'%20fill='%23cccccc'/%3e%3crect%20x='336'%20y='468'%20width='290'%20height='216'%20rx='18'%20fill='%23ffffff'/%3e%3crect%20x='646'%20y='468'%20width='290'%20height='216'%20rx='18'%20fill='%23ffffff'/%3e%3crect%20x='352'%20y='484'%20width='258'%20height='120'%20rx='10'%20fill='%23e6e6e6'/%3e%3crect%20x='662'%20y='484'%20width='258'%20height='120'%20rx='10'%20fill='%23e6e6e6'/%3e%3crect%20x='460'%20y='498'%20width='42'%20height='18'%20rx='4'%20fill='%233f3d56'/%3e%3crect%20x='448'%20y='514'%20width='66'%20height='78'%20rx='16'%20fill='%23333446'/%3e%3cpath%20d='M752%20532h78l8%2060h-94z'%20fill='%2395bf47'/%3e%3cpath%20d='M774%20532v-10a17%2017%200%200%201%2034%200v10'%20fill='none'%20stroke='%2395bf47'%20stroke-width='7'/%3e%3cg%20fill='%23090814'%3e%3crect%20x='352'%20y='620'%20width='140'%20height='16'%20rx='8'/%3e%3crect%20x='662'%20y='620'%20width='140'%20height='16'%20rx='8'/%3e%3c/g%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='352'%20y='646'%20width='90'%20height='12'%20rx='6'/%3e%3crect%20x='662'%20y='646'%20width='90'%20height='12'%20rx='6'/%3e%3c/g%3e%3cg%20fill='%2395bf47'%3e%3ccircle%20cx='586'%20cy='640'%20r='20'/%3e%3ccircle%20cx='896'%20cy='640'%20r='20'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%3e%3crect%20x='577'%20y='637'%20width='18'%20height='6'%20rx='3'/%3e%3crect%20x='583'%20y='631'%20width='6'%20height='18'%20rx='3'/%3e%3crect%20x='887'%20y='637'%20width='18'%20height='6'%20rx='3'/%3e%3crect%20x='893'%20y='631'%20width='6'%20height='18'%20rx='3'/%3e%3c/g%3e%3cpath%20d='M1200%20482v-44a70%2070%200%200%201%20140%200v44'%20fill='none'%20stroke='%2395bf47'%20stroke-width='22'%20stroke-linecap='round'/%3e%3cpath%20d='M1110%20482h320l26%20330h-372z'%20fill='%2395bf47'/%3e%3cpath%20d='M1270%20576q0%2074%2074%2074q-74%200-74%2074q0-74-74-74q74%200%2074-74z'%20fill='%23ffffff'/%3e%3cpath%20d='M1110%20356q0%2024%2024%2024q-24%200-24%2024q0-24-24-24q24%200%2024-24z'%20fill='%23333446'/%3e%3cpath%20d='M1456%20320q0%2018%2018%2018q-18%200-18%2018q0-18-18-18q18%200%2018-18z'%20fill='%23333446'/%3e%3c/svg%3e)
 
@@ -89,11 +91,11 @@ The data travels through Shopify Catalog. Shopify Catalog is the feed that carri
 
 | Channel | You must sell to | How products are found | Where customers pay |
 | --- | --- | --- | --- |
-| [ChatGPT](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt) | Customers in the US (the store can be based elsewhere) | Shopify Catalog, nothing to set up | Your own store checkout, in ChatGPT's in-app browser or a new tab |
+| [ChatGPT](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt) | Customers in the US (the store can be based elsewhere) | Shopify Catalog, nothing to set up | In the chat through agentic checkout (on by default), or your own store checkout in ChatGPT's in-app browser or a new tab |
 | [Google AI Mode and Gemini](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/google) | Customers in the US, Canada or Australia | Google Merchant Center | A Shopify-powered checkout in the conversation, or your store if you turn that off |
 | [Microsoft Copilot](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/microsoft) | Customers in the US | Shopify Catalog, nothing to set up | Inside Copilot for US customers, or your store if you turn that off |
 
-Shopify says there are no fees for these channels beyond your usual payment processing. Take a store in the UK, the Netherlands or the UAE that does not sell to the US. ChatGPT and Copilot shopping through Shopify do not apply to it yet. An Australian store can use Google's channel. Every store can, however, still appear in ordinary AI search answers, which read the open web.
+For ChatGPT, Shopify's channel page says there are no fees beyond your standard payment processing fees. Take a store in the UK, the Netherlands or the UAE that does not sell to the US. ChatGPT and Copilot shopping through Shopify do not apply to it yet. An Australian store can use Google's channel. Every store can, however, still appear in ordinary AI search answers, which read the open web.
 
 According to Shopify's [Catalog requirements](https://help.shopify.com/en/manual/shopify-catalog/requirements), the store must be on the Starter plan or higher to be in Catalog at all. It must not be in private mode. Each product needs a price above 0, a title, at least one image and a product URL, and it must not be unlisted. The channel pages also ask for published terms, privacy and refund policies.
 
@@ -121,7 +123,7 @@ None of these companies publishes a ranking formula. What their own pages say co
 
 ### Pages crawlers can read
 
-A crawlable page is one that search crawlers can fetch and read. According to Google's [AI features page](https://developers.google.com/search/docs/appearance/ai-features), a page must be indexed to be a supporting link in AI Overviews or AI Mode. It must also be eligible to be shown with a snippet. There are no extra technical requirements. ChatGPT search needs OAI-SearchBot allowed. Standard Liquid themes send product text in the HTML; headless builds need checking. Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers the indexing checks.
+A crawlable page is one that search crawlers can fetch and read. According to Google's [AI features page](https://developers.google.com/search/docs/appearance/ai-features), a page must be indexed to be a supporting link in AI Overviews or AI Mode. It must also be eligible to be shown with a snippet. The same guide adds one setting. Search Console's [Search generative AI control](https://support.google.com/webmasters/answer/16908024) must include your site, which is the default for every property. ChatGPT search needs OAI-SearchBot allowed. Standard Liquid themes send product text in the HTML; headless builds need checking. Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers the indexing checks.
 
 ### Complete product data
 
@@ -142,7 +144,7 @@ No single report gives the whole picture, so use several and treat each number a
 1. Ask the assistants. Write 15 to 20 questions a buyer would ask in your category. One example is "best waterproof dog coat for a small breed in the UK". Ask them in ChatGPT, Gemini, Copilot and Perplexity once a month. Log if your store is named and which page is cited. Check that price, shipping and returns are right. In practice, answers vary between runs, so watch the trend.
 2. Open Sales channels, Agentic in Shopify. Shopify says it shows sales, orders, online store sessions and conversion for each AI channel.
 3. Check GA4's AI Assistant channel. According to Google's [GA4 channel definitions](https://support.google.com/analytics/answer/9756891), it covers visits from sources like ChatGPT, Gemini, Deepseek, Copilot or Grok. It leaves out Google's AI Overviews and AI Mode. Perplexity is not named in the page text; the full source list is a spreadsheet linked there.
-4. Open Search Console's [generative AI performance report](https://support.google.com/webmasters/answer/16984139). Google says it reached all websites as of 31 August 2026, though a site without enough impressions sees no data.
+4. Open Search Console's [generative AI performance report](https://support.google.com/webmasters/answer/16984139). Google says it reached all properties worldwide as of 31 August 2026.
 
 What about bot user agents in logs? A Community thread suggested looking for AI agents in store logs. Replies pointed out that Shopify merchants do not get raw server logs. Shopify's [bot filtering page](https://help.shopify.com/en/manual/intro-to-shopify/bots/bot-filtering) describes a different tool. Shopify labels each session human or bot. It leaves known bot sessions out of session reports by default, and it errs toward labelling sessions human. It does not say how AI agents are counted.
 
@@ -168,7 +170,7 @@ This checklist is the short version of everything above, in the order we would w
 
 ## Our methodology
 
-This guide is built from primary sources read on 16 November 2026. They are Shopify's official documentation, its changelog and help centre, OpenAI's merchant and crawler pages, and Google's guides. We tested one claim directly by opening `/llms.txt` on a large Shopify store. We also read the product templates of Dawn and Horizon on GitHub. The crawler figures come from our analysis of a separate study. In it we checked 4,564 small business websites on 14 November 2026. Community threads are quoted as merchants' experience, never as Shopify policy.
+This guide is built from primary sources read on 16 November 2026 and read again on 5 December 2026. They are Shopify's official documentation, its changelog and help centre, OpenAI's merchant and crawler pages, and Google's guides. The second reading changed three things: ChatGPT's agentic checkout, the fee statement (Shopify's ChatGPT page) and Search Console's new Search generative AI control. We tested one claim directly by opening `/llms.txt` on a large Shopify store. We also read the product templates of Dawn and Horizon on GitHub. The crawler figures come from our analysis of a separate study. In it we checked 4,564 small business websites on 14 November 2026. Community threads are quoted as merchants' experience, never as Shopify policy.
 
 ## Limitations of this guide
 
@@ -194,11 +196,11 @@ Open Sales channels, Agentic in Shopify admin. Shopify's management page describ
 
 ### Do Shopify's AI channels cost extra?
 
-Shopify says there are no fees for these channels beyond your usual payment processing. OpenAI's merchants page says there are no fees on purchases that start in ChatGPT. Neither company describes a way to pay for a better position.
+For ChatGPT, Shopify says there are no fees beyond your standard payment processing. OpenAI's merchants page says there are no fees on purchases that start in ChatGPT. Neither company describes a way to pay for a better position.
 
 ## How N&D Co. works with Shopify stores
 
-We are a brand and growth agency in Kolkata, India. We work with store owners in the US, the UK, the Netherlands, the UAE and elsewhere. Our [Shopify marketing](https://ndcompany.in/shopify-marketing) work starts with the checks above. That means crawler access, product data, Merchant Center and what AI channels can see. [SEO services](https://ndcompany.in/services/seo-services) cover the search side, and [ecommerce solutions](https://ndcompany.in/services/ecommerce-solutions) cover theme and product data fixes. Choosing who should build or rework the store? Our post on [Shopify development in India](https://ndcompany.in/blogs/shopify-development-india) compares what partners publish. Nobody can promise that an AI assistant will name your store, and we don't. Our quotes are set in writing before work starts.
+We are a brand and growth agency in Kolkata, India. We work with store owners in the US, [the UK](https://ndcompany.in/locations/uk), the Netherlands, the UAE and elsewhere. Our [Shopify marketing](https://ndcompany.in/shopify-marketing) work starts with the checks above. That means crawler access, product data, Merchant Center and what AI channels can see. [SEO services](https://ndcompany.in/services/seo-services) cover the search side, and [ecommerce solutions](https://ndcompany.in/services/ecommerce-solutions) cover theme and product data fixes. Choosing who should build or rework the store? Our post on [Shopify development in India](https://ndcompany.in/blogs/shopify-development-india) compares what partners publish. Nobody can promise that an AI assistant will name your store, and we don't. Our quotes are set in writing before work starts.
 
 - [AI search](https://ndcompany.in/tags/ai-search)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
@@ -254,7 +256,7 @@ Guide · 26 Nov 2026
 
 ### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
 
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
+SEO is a process of months, not weeks. What Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our relaunched site saw in its first three weeks.
 
 Read the guide
 
@@ -326,7 +328,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-12-02T00:00:00+05:30",
-      "dateModified": "2026-12-02T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -354,7 +356,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "AI search, Technical SEO",
       "genre": "Guide",
-      "wordCount": 3359,
+      "wordCount": 3410,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

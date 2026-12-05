@@ -312,6 +312,16 @@ No. Sea Seven Fish uses the identity, but photos of it in use are covered by a n
 
 Guides from our blogs on the same kind of work.
 
+Branding
+
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
+
 Marketing
 
 Tips · 11 Nov 2026
@@ -331,16 +341,6 @@ Insight · 7 Nov 2026
 A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
-
-Branding
-
-Guide · 3 Nov 2026
-
-### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-
-A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
 
 ## More projects
 

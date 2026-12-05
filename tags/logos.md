@@ -3,7 +3,7 @@ title: "Logos: posts and projects | N&D Co."
 description: "The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print."
 url: "https://ndcompany.in/tags/logos"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/tag-logos.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print.
 
-Updated 5 December 2026
+Updated 6 December 2026
 
 ## Logos: files, rights and what food chains do
 
@@ -24,6 +24,16 @@ Having the files is not the same as owning the logo. In India the copyright stay
 For ideas, the largest restaurant chains keep it plain: of the 50 with the most locations, 34 use lettering only, 47 spell out the full name and 31 include red ([our study of 50 chain logos](https://ndcompany.in/blogs/food-restaurant-logo-ideas)).
 
 ## Latest posts
+
+Branding
+
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
 
 Branding
 
@@ -51,7 +61,7 @@ Guide · 23 Oct 2026
 
 ### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
 
-What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -61,7 +71,7 @@ Guide · 23 Oct 2026
 
 ### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
 
-Logo sizes for each platform, colour pairs that pass WCAG, font licences, Arabic and English type, voice rules, public examples from GOV.UK and the NHS, and a handover list.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
 
@@ -161,16 +171,16 @@ See the project
 
 ## Recently updated
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  4 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
-- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+  5 Dec 2026
 
 ## Trending tags
 
@@ -262,78 +272,84 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How much does a logo cost? What 319 US designers charge",
+            "url": "https://ndcompany.in/blogs/logo-design-cost"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
             "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Logo file types and formats: which to use where",
             "url": "https://ndcompany.in/blogs/logo-file-types"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Logo vs brand identity: what you are paying for",
             "url": "https://ndcompany.in/blogs/logo-vs-brand-identity"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "What goes into a brand style guide, and how to use one",
             "url": "https://ndcompany.in/blogs/brand-style-guide"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "Property marketplace web app for Gharonix",
             "url": "https://ndcompany.in/projects/gharonix"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "Brand identity for Sea Seven Fish",
             "url": "https://ndcompany.in/projects/sea-seven-fish"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "Brand identity for Innovation Texture",
             "url": "https://ndcompany.in/projects/innovation-texture"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "Logo for Edli Delight",
             "url": "https://ndcompany.in/projects/edli-delight"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Logo for Koustav Kitchen",
             "url": "https://ndcompany.in/projects/koustav-kitchen"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "Logo for North East, a pub and bar",
             "url": "https://ndcompany.in/projects/north-east-pub-and-bar"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "Logo for Style & Co.",
             "url": "https://ndcompany.in/projects/style-and-co"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "Logo for Sunfresso",
             "url": "https://ndcompany.in/projects/sunfresso"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "Logo for Taste and Bite",
             "url": "https://ndcompany.in/projects/taste-and-bite"
           }
@@ -345,7 +361,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "Blog",

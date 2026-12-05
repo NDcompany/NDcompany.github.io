@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/google-core-update-november-2026"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-17T00:00:00+05:30"
-modified: "2026-11-30T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/google-core-update-november-2026-16x9.png"
 ---
 
@@ -13,42 +13,53 @@ image: "https://ndcompany.in/assets/blog/google-core-update-november-2026-16x9.p
 
 # Google's November 2026 core update is complete: what to do now
 
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
+A core update is a broad change to how Google ranks pages; the November 2026 one ran from 10 to 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 17 November 2026
 
-Updated 30 November 2026
+Updated 5 December 2026
 
-19 min read
+23 min read
 
-![Illustration of a monitor showing a rankings line that wobbles inside a shaded update window and then settles, beside a results list where one row moved up and one moved down, with a person looking at it](https://ndcompany.in/assets/google-core-update-november-2026-CHEKaShJ.svg)
+![Illustration of a timeline where a rankings line wobbles inside a shaded two-week window and then settles, followed by a dashed window for the next update, beside two bars comparing the week before and the week after](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='80'%20y='120'%20width='1000'%20height='560'%20rx='28'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='380'%20y='128'%20width='300'%20height='544'%20fill='%23f2f2f2'/%3e%3crect%20x='800'%20y='150'%20width='240'%20height='500'%20rx='10'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='6'%20stroke-dasharray='20%2014'/%3e%3cpath%20d='M130%20600h900M130%20480h900M130%20360h900M130%20240h900'%20stroke='%23e6e6e6'%20stroke-width='3'%20fill='none'/%3e%3cpath%20d='M130%20420l80-10l80%2015l90-5l40-150l40%20210l40-170l40%20200l40-120l40%2060l40-40l50%2010l90-20l100%205'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3ccircle%20cx='380'%20cy='420'%20r='16'%20fill='%234285f4'/%3e%3ccircle%20cx='680'%20cy='414'%20r='16'%20fill='%234285f4'/%3e%3cpath%20d='M380%20690v40M680%20690v40'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='1180'%20y='440'%20width='110'%20height='160'%20rx='12'%20fill='%23d6d6e3'/%3e%3crect%20x='1340'%20y='200'%20width='110'%20height='400'%20rx='12'%20fill='%234285f4'/%3e%3cpath%20d='M1150%20600h330'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
 
-Google's November 2026 core update is complete. It started on 10 November 2026, and Google marked the rollout complete on 24 November, about two weeks later. It applies to every country and language. Google has given no advice specific to it and has not said what it changes. For most sites the right move now is still to do nothing drastic: wait one more full week, then compare 25 November to 1 December with the week before 10 November in Search Console. We wrote this on 17 November, day 7 of the rollout, and added Google's completion notice on 24 November.
+Google's November 2026 core update is complete. It ran from 10 to 24 November 2026, 13 days and 20 hours by Google's own dashboard, and applies to every country and language. Google has given no advice specific to it and has not said what it changes. What to do now: compare 25 November to 1 December with 3 to 9 November in Search Console, before the next update lands, because Google has already preannounced a December 2026 core update. We wrote this on 17 November, day 7 of the rollout, added Google's completion notice on 24 November, and added our own before and after comparison and the December notice on 5 December.
 
 Key takeaways
 
-- Google marked the rollout complete on 24 November, about 14 days after it started. The three previous core updates in its history took 11 days 21 hours, 12 days 4 hours and 18 days 2 hours.
+- Google marked the rollout complete on 24 November, 13 days 20 hours after it started. The three previous core updates in its history took 11 days 21 hours, 12 days 4 hours and 18 days 2 hours ([Search Status Dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)).
+- A December 2026 core update was preannounced on 24 November and had not started when we checked on 5 December, so do your comparison now.
 - We read 51 pages about the update. 31 (61%) sell SEO, audits, recovery or a related tool, 30 (59%) carry advice or claims with no source, and none has data on which sites won or lost.
 - One of the 51 pages, a forum comment, links AI-written content to drops, with no data. Google's pages say quality matters, not how a page was made.
-- AI detectors misfire: one study found an average false-positive rate of 61.3% on essays by non-native English writers. Check facts, sources and first-hand content instead.
+- AI detectors misfire: [one study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/) found an average false-positive rate of 61.3% on essays by non-native English writers. Check facts, sources and first-hand content instead.
 - Published prices for a traffic-drop diagnosis in our sample run from $500 to $8,000 or more, and fixes are usually billed separately. Search Console costs nothing and answers the first question.
 
 ## What has Google said about the November 2026 core update?
 
-Very little, and all of it on the [Google Search Status Dashboard](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc), which we read on 17 November 2026. The incident opened at 10:06 US Pacific time on 10 November with one update: the core update "applies globally and to all languages" and the rollout "may take up to 2 weeks" to complete. That day it showed no end time, no "complete" label and no advice. A second update at 06:03 Pacific time on 24 November said "The rollout was complete as of November 24, 2026", again with no advice. The [ranking history on the same dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history) shows how long recent core updates took:
+Very little, and all of it on the [Google Search Status Dashboard](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc), which we read on 17 November and again on 5 December 2026. According to that incident page, the update began at 10:06 US Pacific time on 10 November with one notice: the core update "applies globally and to all languages" and the rollout "may take up to 2 weeks" to complete. A second notice at 06:03 Pacific time on 24 November said "The rollout was complete as of November 24, 2026", again with no advice. The page now gives the duration as 13 days, 19 hours and 57 minutes. The [ranking history on the same dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history) shows how long recent core updates took:
 
-**Core updates on Google's Search Status Dashboard, read 17 and 24 November 2026**
+**Core updates on Google's Search Status Dashboard, read 17 November and 5 December 2026**
 
 | Core update | Started | Duration shown |
 | --- | --- | --- |
-| November 2026 | 10 Nov 2026 | Marked complete 24 Nov 2026 (about 14 days) |
+| November 2026 | 10 Nov 2026 | 13 days 20 hours (complete 24 Nov 2026) |
 | May 2026 | 21 May 2026 | 11 days 21 hours |
 | March 2026 | 27 Mar 2026 | 12 days 4 hours |
 | December 2025 | 11 Dec 2025 | 18 days 2 hours |
 
 Trade press reports that Google's Search Central account on LinkedIn called this a regular update that improves how relevant content shows up for all types of sites. We did not open that post, and we found no statement about this update on any Google documentation page or the Search Central blog, so treat that line as reported, not confirmed.
+
+### Is there a December 2026 core update?
+
+Yes, announced but not yet started when we checked. One hour after it marked the November rollout complete, Google opened a new incident on the dashboard. According to [the December 2026 core update notice](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X), posted at 07:03 Pacific time on 24 November, the next update is already scheduled:
+
+> "This core update applies to all locations and languages where Google Search is available, and our guidance about general core updates applies. This update is scheduled to be released in December 2026."
+>
+> Google Search Status Dashboard, [December 2026 core update](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)
+
+The same notice says it focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalised results for people who have personalisation turned on. On 5 December the dashboard listed it as information only, with no rollout started. That matters for anyone still measuring November: once December begins, the two updates' effects blur together, so take your before and after numbers now.
 
 Google's general position is on its [core updates page](https://developers.google.com/search/docs/appearance/core-updates). Core updates are significant, broad changes to its search systems, made several times a year. They do not target specific sites or pages, and most sites may not notice one. A site that drops has not necessarily done anything wrong, because other pages may have been reassessed as better answers. The "helpful content" system has been part of the core ranking systems [since March 2024](https://developers.google.com/search/docs/appearance/ranking-systems-guide), so there is no separate helpful content update to recover from.
 
@@ -77,7 +88,7 @@ A lot, and mostly the same few lines. On 17 November we read 51 pages written ab
 - No page flatly contradicts Google, but some go past it. One says the two weeks are an estimate, not a limit. Another says the update especially affects content made to rank, which Google has not said. A third credits a three to six month recovery window to a Google engineer with no link.
 - Nobody has winners and losers data. Pages that name exposed groups (shops, affiliate sites, publishers) are guessing or describing earlier updates, and we found no study of this update from Amsive, SISTRIX, SE Ranking, Semrush, seoClarity or Similarweb on day 7.
 
-The community reports in that sample are few and mixed. On a [WebmasterWorld thread](https://www.webmasterworld.com/google/5134524.htm), one owner of a shop and a news site reported a large drop on 10 November, while another reported a minor uptick and a travel site saw better traffic but poor conversions. Search Engine Roundtable's [16 November report](https://www.seroundtable.com/google-november-2026-core-update-ranking-volatility-42543.html) quotes commenters at both ends, from a 10% weekend gain to a fall of more than 20% week over week.
+The community reports in that sample are few and mixed. On a [WebmasterWorld thread](https://www.webmasterworld.com/google/5134524.htm), one owner of a shop and a news site reported a large drop on 10 November; another reported a minor uptick and a travel site saw better traffic but poor conversions. Search Engine Roundtable's [16 November report](https://www.seroundtable.com/google-november-2026-core-update-ranking-volatility-42543.html) quotes commenters at both ends, from a 10% weekend gain to a fall of more than 20% week over week.
 
 ### What are site owners saying on Reddit?
 
@@ -104,16 +115,22 @@ Other things muddy any comparison this month. Google confirmed a logging error t
 
 ## Did my site drop because of the update?
 
-You cannot tell yet, and a drop on or after 10 November is not enough to blame the update. Google's page on [debugging drops in search traffic](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) lists other causes: server errors, a stray noindex tag or robots.txt block, a security problem, a manual action, seasonality and a site move. Rule those out first, then compare.
+You cannot tell yet, and a drop on or after 10 November is not enough to blame the update. Google's page on [debugging drops in search traffic](https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops) lists other causes: server errors, a stray noindex tag or robots.txt block, a security problem, a manual action, seasonality and a site move. Rule those out first, then compare. According to Google's [core updates page](https://developers.google.com/search/docs/appearance/core-updates), the comparison has a set timing:
 
-1. In Search Console, look for data anomalies and check the Manual actions and Security issues reports. Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers the common indexing faults.
+> "We recommend waiting at least a full week after a core update completes before analyzing your site in Search Console. After a week, try comparing this week with a week before the core update started rolling out; this way you'll be able to better pinpoint what exactly has changed."
+>
+> Google Search Central, [Google Search's core updates](https://developers.google.com/search/docs/appearance/core-updates)
+
+For this update that means 25 November to 1 December against 3 to 9 November. The steps:
+
+1. In Search Console, look for data anomalies and check the Manual actions and Security issues reports. Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers the common indexing faults, and a slow site is worth ruling out with our guide to [Core Web Vitals](https://ndcompany.in/blogs/core-web-vitals-explained).
 2. Set the date range to the last 16 months. If the same dip appears every year at this time, it is seasonal. Compare with the same weeks last year too, because the wait overlaps Black Friday.
-3. Wait for the rollout to be marked complete, then at least a full week. Compare that week with the week before 10 November.
+3. Wait for the rollout to be marked complete, then at least a full week. Compare that week with the week before 10 November. If you depend on Google Maps, check your Business Profile's own performance figures too, as our [local SEO audit](https://ndcompany.in/blogs/local-seo-audit) and [Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide) explain: local rankings move on their own.
 4. Use Compare, then sort Pages and Queries by the change in clicks. Break it down by country, device and search type, because Web, Images, Video and News move separately.
 5. Read impressions, clicks and average position together. If impressions and clicks both fell, look at your content and site. If only clicks fell, look at titles, snippets and rich results. Our [free on-page SEO checker](https://ndcompany.in/tools/rankguru) shows a page's title, description and headings as a search engine reads them.
 6. Judge the size of the move. Google's own examples treat a page falling from position 2 to 4 as small, and one falling from 4 to 29 as worth a deeper look.
 
-### What did our own Search Console show?
+### Our Search Console: the week before vs the week after
 
 Our own site is a worked example, and it shows why position alone misleads. ndcompany.in is young, live since 23 October 2026, so its numbers are small and say nothing about other sites. We also published new pages on the same days, with several deploys on 14 November, so we cannot credit the rise below to the update. It is correlation, not cause, and an early look because the rollout had not ended.
 
@@ -152,8 +169,12 @@ Daily impressions of ndcompany.in in Google web search, 27 October to 15 Novembe
 | --- | --- | --- | --- |
 | 27 Oct to 9 Nov (14 days) | 506, about 36 a day | 18 | 13.8 to 41.9 |
 | 11 to 15 Nov (5 days) | 791, about 158 a day | 6 | 56.1 to 64.5 |
+| 3 to 9 Nov, the week before (7 days) | 250, about 36 a day | 11 | 23.1 to 39.6 |
+| 25 Nov to 1 Dec, the week after (7 days) | 2,155, about 308 a day | 6 | 36.1 to 40.4 |
 
-We left out 10 November, the day the rollout began. Impressions rose about fourfold while clicks stayed near one a day, and the average position fell from the 14 to 42 range to 56 to 65. That is not a ranking loss. Google began showing more of our pages for more searches, mostly low on the results page, which pulls the average down while impressions climb. Looking at position alone, we would have called it a drop. This is why Google's advice is to read impressions, clicks and position together, per page and per query.
+We left out 10 November, the day the rollout began. During the rollout, impressions rose about fourfold, clicks stayed near one a day, and the average position fell from the 14 to 42 range to 56 to 65. That is not a ranking loss. Google began showing more of our pages for more searches, mostly low on the results page, and that pulls the average down as impressions climb. Looking at position alone, we would have called it a drop. This is why Google's advice is to read impressions, clicks and position together, per page and per query.
+
+The comparison Google recommends, read on 5 December, tells the same story at a larger size. In the week after the rollout our impressions were about 8.6 times the week before, the daily average position settled back near 40, and clicks went from 11 to 6. We published new posts and pages throughout those weeks, so we still cannot credit any of this to the update. For a young site, the honest reading is more visibility, no more visits yet, and a reminder that a handful of clicks a day moves by chance.
 
 ## What should you do, and what should you not do?
 
@@ -195,8 +216,8 @@ Not with a detector score. Detectors misfire in both directions, and the researc
 | --- | --- |
 | [Liang et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/) | An average 61.3% of 91 essays by non-native English writers were flagged as AI, and 19.8% were flagged by every detector tested. On essays by US eighth graders the detectors were near-perfect. |
 | [Weber-Wulff et al., 2023](https://arxiv.org/abs/2306.15666) | 12 public tools and 2 commercial systems were "neither accurate nor reliable". They mostly labelled text as human, and disguising AI text made them worse. |
-| [Turnitin, 2023](https://www.turnitin.ca/blog/understanding-the-false-positive-rate-for-sentences-of-our-ai-writing-detection-capability) | Its own sentence-level false-positive rate was around 4%, and 54% of wrongly flagged sentences sat next to real AI writing. It says to use highlights to start a conversation, not to draw a conclusion. |
-| [Karr et al., 2026 preprint](https://arxiv.org/abs/2608.11256) | Published abstracts from 2023 to 2025, unedited, were flagged 9% to 15% of the time, lightly AI-edited ones 38% to 80%, and AI rewrites passed through a "humanizer" tool under 4%. Not yet peer reviewed. |
+| [Turnitin, 2023](https://www.turnitin.ca/blog/understanding-the-false-positive-rate-for-sentences-of-our-ai-writing-detection-capability) | [Its own sentence-level false-positive rate](https://www.turnitin.ca/blog/understanding-the-false-positive-rate-for-sentences-of-our-ai-writing-detection-capability) was around 4%, and 54% of wrongly flagged sentences sat next to real AI writing. It says to use highlights to start a conversation, not to draw a conclusion. |
+| [Karr et al., 2026 preprint](https://arxiv.org/abs/2608.11256) | [Published abstracts from 2023 to 2025](https://arxiv.org/abs/2608.11256), unedited, were flagged 9% to 15% of the time, lightly AI-edited ones 38% to 80%, and AI rewrites passed through a "humanizer" tool under 4%. Not yet peer reviewed. |
 
 Three of these sources date from 2023, so they show a pattern of bias and error, not today's exact accuracy, and the 2026 preprint finds the same pattern. People do better than the tools in one study: in [a 2025 ACL paper](https://arxiv.org/abs/2501.15654), a majority vote of five annotators who often use AI tools misclassified 1 of 300 articles, beating most detectors. That took careful, experienced readers.
 
@@ -222,13 +243,13 @@ Less than most offers suggest, if you start with free data. Search Console is fr
 | Tool and plans | Monthly | Billed annually, per month |
 | --- | --- | --- |
 | [Semrush](https://www.semrush.com/prices/) SEO / Starter / Pro+ | $139 / $199 / $299 | $117.33 / $165.17 / $248.17 |
-| [Ahrefs](https://ahrefs.com/pricing) Starter / Lite / Standard / Advanced | $29 / $129 / $249 / $449, excluding tax | Page says up to 17% saved |
+| [Ahrefs](https://ahrefs.com/pricing) Starter / Lite / Standard / Advanced | $29 / $129 / $249 / $449, excluding tax | [Its pricing page](https://ahrefs.com/pricing) says up to 17% saved |
 | [SISTRIX](https://www.sistrix.com/pricing/) Start / Plus / Professional / Premium | EUR 119 / 239 / 419 / 799, plus taxes | Monthly cancellable |
 | [SE Ranking](https://seranking.com/subscription.html) Core / Growth | $129 / $279 | $103.20 / $223.20 |
 
 Paid diagnosis is a different order of cost. We read the published prices of 38 providers that list one on their own pages, found by search. It is a sample of the market, not the market, and we are not naming any provider. For one-off audits and recovery diagnostics, we took each provider's lowest published price for its headline audit and the median per market:
 
-**One-off audit or recovery diagnostic: lowest published price per provider, by market**
+**One-off audit or recovery diagnostic: lowest published price per provider, by market (source: the providers' own pages, 17 November 2026; see [our methodology](https://ndcompany.in/blogs/google-core-update-november-2026#how-we-did-this-study))**
 
 | Market | Providers | Entry prices, low to high | Median | Highest published |
 | --- | --- | --- | --- | --- |
@@ -240,7 +261,9 @@ Paid diagnosis is a different order of cost. We read the published prices of 38 
 
 Read these with care. Many pages show a dollar sign with no currency code, which we took as the market's own dollar. Some Australian and UK prices exclude GST or VAT, and some Dutch pages do not say whether btw is included. Several "from" prices are a floor, not what a mid-sized site pays. In the UAE, six more providers sell monthly SEO at AED 2,000 to 15,000 with an audit inside and no separate audit price.
 
-Only four providers publish a price for a named traffic-drop or recovery service. Those prices run from $500 for a short report to $8,000 or more for a full audit, and one UK recovery retainer starts at GBP 3,000 a month. The pages explain the gap only by depth and follow-up: the cheaper report covers a few URLs and has no call. Implementation is almost always billed separately, so settle whether you are buying a report, a call or the fixes before you compare prices.
+India was not in this sample. Our [SEO cost guide for India](https://ndcompany.in/blogs/seo-cost-india) covers what monthly SEO costs there, and our [SEO in Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata/seo) page has our own survey of what Kolkata agencies charge. Buyers in Britain can read how we work with UK clients on our [UK page](https://ndcompany.in/locations/uk).
+
+In [our sample](https://ndcompany.in/blogs/google-core-update-november-2026#how-we-did-this-study), only four providers publish a price for a named traffic-drop or recovery service. Those prices run from $500 for a short report to $8,000 or more for a full audit, and one UK recovery retainer starts at GBP 3,000 a month. The pages explain the gap only by depth and follow-up: the cheaper report covers a few URLs and has no call. Implementation is almost always billed separately, so settle whether you are buying a report, a call or the fixes before you compare prices.
 
 ## How do you judge a recovery offer?
 
@@ -256,19 +279,45 @@ Questions to ask before you pay anyone:
 4. What access do you need? Google's advice is read-only Search Console access for an audit, not write access.
 5. What are the refund and cancellation terms, in writing, and what do I keep: the report and the data?
 
-Before you spend, do the free first pass from the section above. Then you can judge whether an audit answers a question you still have.
+Before you spend, do the free first pass from the section above. Then you can judge whether an audit answers a question you still have. Our guide to [choosing an SEO agency](https://ndcompany.in/blogs/choose-seo-agency-india) has more questions to put to anyone offering ongoing work.
 
-## How we did this study
+## Our methodology
 
-We read everything on 17 November 2026, the seventh day of the rollout, using web search and automated page fetching. On 24 November we read Google's dashboard again and added its completion notice; everything else is as read on 17 November. For what Google says, we read Google's own pages: the dashboard, the core updates page, the helpful content guide, the spam policies, the AI guides, the debugging page, the rater guidelines and the "Do you need an SEO?" page.
+We read everything on 17 November 2026, the seventh day of the rollout, using web search and automated page fetching. On 24 November we read Google's dashboard again and added its completion notice. On 5 December we read the dashboard and the core updates page once more, added the December preannouncement, and pulled our own Search Console figures for the comparison weeks; everything else is as read on 17 November. For what Google says, we read Google's own pages: the dashboard, the core updates page, the helpful content guide, the spam policies, the AI guides, the debugging page, the rater guidelines and the "Do you need an SEO?" page.
 
 For what others say, we read 51 distinct pages. The search tool kept returning the same 25 to 30 pages for every query, so 51 is what the first week gave us. We sorted them into 28 sales blogs (agencies, tool vendors and hosts), 17 news pages, 3 community reports, 2 practitioners with data and 1 page of primary data, and recorded each page's claims, advice, sources and whether its site sells SEO, audits, recovery, a related tool or course, or runs an agency directory.
 
-We read the 11 Reddit threads about the update in r/SEO, r/bigseo and r/TechSEO through Reddit's API, read-only, and quote no usernames. The limits are real. We could not read posts on X, so no X post is used. More than a dozen pages refused our fetch or returned nothing, and we did not count them. We set aside eight pages about another update or year. No study of this update's winners and losers existed yet. The cost figures come from prices on providers' own pages on the same date; where a page refused our fetch we left the price out and estimated nothing. We did not sign up, log in or submit a form anywhere.
+We read the 11 Reddit threads about the update in r/SEO, r/bigseo and r/TechSEO through Reddit's API, read-only, and quote no usernames.
+
+### Limitations of this study
+
+The limits are real. We could not read posts on X, so no X post is used. More than a dozen pages refused our fetch or returned nothing, and we did not count them. We set aside eight pages about another update or year. No study of this update's winners and losers existed yet. The cost figures come from prices on providers' own pages on the same date; where a page refused our fetch we left the price out and estimated nothing. We did not sign up, log in or submit a form anywhere. Our own Search Console figures come from one young site that published new pages throughout, so they show how to read the report, not what the update did.
 
 ## How N&D Co. works
 
-We are an agency based in India that works with clients abroad. If you want a second pair of eyes on your site, our [free SEO audit](https://ndcompany.in/free-seo-audit) sends you a PDF report on your site, and [how the audit works](https://ndcompany.in/blogs/free-seo-audit-how-it-works) explains what it checks. Our [SEO services](https://ndcompany.in/services/seo-services) page describes the ongoing work, and agencies can read how our [white-label SEO](https://ndcompany.in/white-label/seo) works. We do not promise rankings or recovery, because nobody can. We will update this post when Google marks the rollout complete, and add our own Search Console numbers for the comparison week Google recommends.
+We are an agency based in India that works with clients abroad. If you want a second pair of eyes on your site, our [free SEO audit](https://ndcompany.in/free-seo-audit) sends you a PDF report on your site, and [how the audit works](https://ndcompany.in/blogs/free-seo-audit-how-it-works) explains what it checks. Our [SEO services](https://ndcompany.in/services/seo-services) page describes the ongoing work, and agencies can read how our [white-label SEO](https://ndcompany.in/white-label/seo) works. We do not promise rankings or recovery, because nobody can. When the December 2026 core update rolls out, we will cover it in a post of its own.
+
+## Questions people ask
+
+### When did the November 2026 core update start and finish?
+
+It started at 10:06 US Pacific time on 10 November 2026 and Google marked it complete at 06:03 Pacific on 24 November. Google's Search Status Dashboard gives the duration as 13 days, 19 hours and 57 minutes, inside the two weeks it first announced.
+
+### Is a December 2026 core update coming?
+
+Yes. Google preannounced it on 24 November and says it is scheduled for December 2026, for all locations and languages. When we checked on 5 December it had not started. Compare your November weeks before it does, or the two updates will be hard to tell apart.
+
+### How do I know if the core update hit my site?
+
+Rule out technical causes first: indexing errors, a manual action, a security issue, seasonality. Then compare 25 November to 1 December with 3 to 9 November in Search Console, sorted by the change in clicks, and read impressions, clicks and position together.
+
+### Did the November core update target AI content?
+
+Nothing we read shows it. Google has said nothing specific about this update, and its standing guidance says it judges the quality of content, not how it was made. Only one comment in our sample linked AI content to drops, with no figures.
+
+### How long does recovery from a core update take?
+
+Often months. Google says some changes show in days but its systems may need several months to confirm a site is helpful, and the gain may only appear at a later core update. Improve the site for readers and avoid quick fixes made for rankings.
 
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [SEO audits](https://ndcompany.in/tags/seo-audits)
@@ -324,7 +373,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -396,7 +445,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-17T00:00:00+05:30",
-      "dateModified": "2026-11-30T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -424,7 +473,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Google Search Console, SEO audits",
       "genre": "News",
-      "wordCount": 4176,
+      "wordCount": 5072,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

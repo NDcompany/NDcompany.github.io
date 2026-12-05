@@ -1,6 +1,6 @@
 ---
-title: "SEO Copywriting Agency & Content Writing Services | N&D Co."
-description: "SEO copywriting and content writing: blog posts, website copy, landing pages and product descriptions in US or UK English, every claim sourced."
+title: "SEO Content Writing in US or UK English | N&D Co."
+description: "SEO copywriting and content writing in US or UK English: blog posts, website copy, landing pages and product descriptions for businesses in the US, UK and UAE."
 url: "https://ndcompany.in/services/content-creation"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/content-creation.png"
 
 SEO and social content
 
-# SEO copywriting and content writing services for websites and social media
+# SEO copywriting and content writing for businesses in the US, UK and UAE
 
-We are a content marketing agency in Kolkata, India, writing for businesses in India and abroad. We write the blog posts, web pages, product descriptions and social captions your business needs each month, on a schedule agreed in advance. Every piece is researched, written to a keyword or campaign goal in US, UK or Indian English, edited and delivered ready to publish.
+We write the blog posts, web pages, product descriptions and social captions your business needs each month, in US, UK or Indian English, from India, on a schedule agreed in advance. Every piece is researched, written to a keyword or campaign goal, edited and delivered ready to publish.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Content Creation?
 
-Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is based in Barrackpore, Kolkata, and works with clients worldwide. Google asks for [people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), and its guide to [writing meta descriptions](https://developers.google.com/search/docs/appearance/snippet) is the basis for the meta text we deliver with each piece. Our [Sokher Alankar case study](https://ndcompany.in/projects/sokher-alankar) includes the product copy and 25 journal posts we wrote for a jewellery maker.
+Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is an India-based team that works with clients worldwide. Google asks for [people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), and its guide to [writing meta descriptions](https://developers.google.com/search/docs/appearance/snippet) is the basis for the meta text we deliver with each piece. Our [Sokher Alankar case study](https://ndcompany.in/projects/sokher-alankar) includes the product copy and 25 journal posts we wrote for a jewellery maker.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -37,7 +37,7 @@ Insight · 11 Nov 2026
 
 ### [How accessible are US small business websites? A study of 385 sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
 
-87% of 385 US small business homepages we tested had a serious or critical accessibility failure. The most common errors by industry, what each means, how to fix it and what the ADA says.
+Website accessibility is a problem on most US small business sites: 87% of 385 homepages we tested had a serious or critical failure, and dentists did worst at 96%. The common errors, how to fix each and what the ADA says.
 
 Read the post
 
@@ -47,7 +47,7 @@ News · 17 Nov 2026
 
 ### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
 
-Google's November 2026 core update finished on 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
+A core update is a broad change to how Google ranks pages; the November 2026 one ran from 10 to 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
 Read the post
 
@@ -57,7 +57,7 @@ News · 5 Nov 2026
 
 ### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
 
-A "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
+The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
 
 Read the post
 
@@ -214,7 +214,7 @@ You send notes in the document and we revise within the agreed rounds. Final fil
 
 ## Who this is for
 
-- Businesses in Kolkata, across India and worldwide with a website but nobody with time to write for it.
+- Businesses in the US, UK, UAE and elsewhere with a website but nobody with time to write for it.
 - Businesses in the US, UK, Europe and the UAE that want researched English content on a fixed calendar, quoted in writing before work starts.
 - E-commerce stores with hundreds of products that need descriptions written to one consistent format.
 - Service businesses running Google Ads or social campaigns that need landing pages and captions written to the campaign.
@@ -243,6 +243,10 @@ Blog posts and web copy come as editable Google Docs or Word files with headings
 **Do you write in US or UK English?**
 
 Either, or Indian English. Tell us your readers and we follow their spelling and conventions in every piece, and note the choice in your style sheet.
+
+**Why outsource content writing to India?**
+
+Mostly for cost and a steady monthly calendar. What makes it work is the same as with a local writer: a clear brief, a style sheet, sources for every claim and an editor before delivery. Our guide looks at what 21 agency websites tell a buyer. [Outsourcing content writing to India](https://ndcompany.in/blogs/outsource-content-writing-india).
 
 **Do you use AI to write?**
 
@@ -344,7 +348,7 @@ Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
 Read the guide
 
@@ -354,7 +358,7 @@ Guide · 30 Oct 2026
 
 ### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
 
-Optimizing for AI answers is still SEO. What each company states about its crawlers, and how a small business should set up robots.txt, content and measurement.
+LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
 
 Read the guide
 
@@ -364,7 +368,7 @@ Guide · 23 Oct 2026
 
 ### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
 
-Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
+A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 Read the guide
 
@@ -385,7 +389,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/content-creation#service",
       "name": "Content Creation",
       "serviceType": "Content Creation",
-      "description": "Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is based in Barrackpore, Kolkata, and works with clients worldwide. Google asks for people-first content, and its guide to writing meta descriptions is the basis for the meta text we deliver with each piece. Our Sokher Alankar case study includes the product copy and 25 journal posts we wrote for a jewellery maker.",
+      "description": "Content Creation at N&D Co. is a content marketing and writing service for the text a business publishes online. It includes SEO blog posts, website copy and landing pages, product descriptions, and captions for social media. Each piece is planned on a content calendar, written for a defined reader and search intent, and delivered as an editable document with headings, meta title and meta description. It is for businesses that need regular content without an in-house writer. N&D Co. is an India-based team that works with clients worldwide. Google asks for people-first content, and its guide to writing meta descriptions is the basis for the meta text we deliver with each piece. Our Sokher Alankar case study includes the product copy and 25 journal posts we wrote for a jewellery maker.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -426,8 +430,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/content-creation#webpage",
       "url": "https://ndcompany.in/services/content-creation",
-      "name": "SEO Copywriting Agency & Content Writing Services | N&D Co.",
-      "description": "SEO copywriting and content writing: blog posts, website copy, landing pages and product descriptions in US or UK English, every claim sourced.",
+      "name": "SEO Content Writing in US or UK English | N&D Co.",
+      "description": "SEO copywriting and content writing in US or UK English: blog posts, website copy, landing pages and product descriptions for businesses in the US, UK and UAE.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

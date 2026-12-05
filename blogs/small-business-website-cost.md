@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/small-business-website-cost"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-25T00:00:00+05:30"
-modified: "2026-10-25T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/small-business-website-cost-16x9.png"
 ---
 
@@ -13,31 +13,33 @@ image: "https://ndcompany.in/assets/blog/small-business-website-cost-16x9.png"
 
 # What does a small business website cost in 2026?
 
-The build price, then the running costs: .com renewals, hosting after the introductory term, Shopify and card fees, business email and the ADA, with a two-year example in US dollars.
+A small business website is a one-off build plus yearly running costs. The build price, then .com renewals, hosting after the introductory term, store and card fees, email and the ADA, with a two-year example.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 25 October 2026
 
-6 min read
+Updated 5 December 2026
 
-![Illustration of a computer screen showing a pricing page with three plan cards](https://ndcompany.in/assets/small-business-website-cost--1sb6m_1.svg)
+9 min read
 
-A small business website costs a one-off build plus yearly running costs. With us the build starts at $149 for a landing page or small brochure site, $299 for a multi-page business site on WordPress or another CMS, and $449 for an online store or web application. After that you pay for the domain (about $11 to $23 a year for a .com), hosting (about $10 to $14 a month once the introductory price ends), email if you want it, and card fees of roughly 2.9% plus 30 cents on each online sale.
+![Illustration of a shop front inside a browser window beside a long receipt and a stack of coins](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='110'%20y='150'%20width='760'%20height='560'%20rx='28'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M110%20220h760'%20stroke='%23333446'%20stroke-width='8'%20fill='none'/%3e%3ccircle%20cx='150'%20cy='185'%20r='10'%20fill='%23e76f51'/%3e%3ccircle%20cx='182'%20cy='185'%20r='10'%20fill='%23f4b400'/%3e%3ccircle%20cx='214'%20cy='185'%20r='10'%20fill='%232a9d8f'/%3e%3cpath%20d='M190%20300h600l-40%2080H230z'%20fill='%232a9d8f'%20stroke='%23333446'%20stroke-width='7'%20stroke-linejoin='round'/%3e%3cpath%20d='M290%20300l-20%2080M390%20300l-10%2080M490%20300v80M590%20300l10%2080M690%20300l20%2080'%20stroke='%23ffffff'%20stroke-width='10'%20fill='none'/%3e%3crect%20x='250'%20y='380'%20width='480'%20height='260'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='7'/%3e%3crect%20x='290'%20y='420'%20width='170'%20height='130'%20rx='10'%20fill='%23ffffff'%20stroke='%23d6d6e3'%20stroke-width='6'/%3e%3crect%20x='530'%20y='430'%20width='140'%20height='210'%20fill='%23333446'/%3e%3ccircle%20cx='645'%20cy='540'%20r='9'%20fill='%23f4b400'/%3e%3crect%20x='1000'%20y='120'%20width='330'%20height='600'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M1000%20720l40%2030l40-30l40%2030l40-30l40%2030l40-30l40%2030l50-30'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'%20stroke-linejoin='round'/%3e%3cpath%20d='M1050%20200h150M1050%20270h230M1050%20330h190M1050%20390h210M1050%20450h170M1050%20510h220'%20stroke='%23d6d6e3'%20stroke-width='18'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M1050%20600h230'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M1180%20650h100'%20stroke='%23e76f51'%20stroke-width='22'%20stroke-linecap='round'%20fill='none'/%3e%3cellipse%20cx='1440'%20cy='780'%20rx='80'%20ry='22'%20fill='%23f4b400'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M1360%20780v-30a80%2022%200%200%200%20160%200v30M1360%20750v-30a80%2022%200%200%200%20160%200v30'%20fill='%23f4b400'%20stroke='%23333446'%20stroke-width='6'/%3e%3cellipse%20cx='1440'%20cy='720'%20rx='80'%20ry='22'%20fill='%23f4b400'%20stroke='%23333446'%20stroke-width='6'/%3e%3c/svg%3e)
+
+A small business website costs a one-off build plus yearly running costs. With us the build starts at $149 for a landing page or small brochure site, $299 for a multi-page business site, and $449 for an online store or web application. After that you pay for the domain (about $12 to $23 a year for a .com) and hosting (about $11 a month once the introductory price ends). Email is extra if you want it, and an online store pays card fees of about 2.9% plus 30 cents a sale.
 
 Key takeaways
 
-- Build: $149, $299 or from $449 with us, quoted in writing before work starts. Our [pricing page](https://ndcompany.in/pricing) lists every service in US dollars.
-- A .com costs about $11 a year at registrars that price it flat; $0.01 offers need a 3-year term and renew at $19.99 to $22.99.
-- Introductory hosting prices need 36 to 48 months paid upfront and renew at two to four times the price.
-- Stripe and Shopify Payments both charge 2.9% plus 30 cents on a standard online card payment.
+- Build: $149, $299 or from $449 with us, quoted in writing before work starts. Our [pricing page](https://ndcompany.in/pricing) lists every service's starting price.
+- A .com costs about $12 a year at a registrar that prices it flat. $0.01 offers need a 3-year term and renew at $19.99 to $22.99.
+- Introductory hosting prices need up to 48 months paid upfront, and entry plans renew at about four to six times the price.
+- Shopify Payments charges 2.9% plus 30 cents on a standard online card payment on its Basic plan, according to [Shopify's fee guide](https://www.shopify.com/blog/credit-card-processing-fees).
 - The ADA covers the websites of businesses open to the public. There is no detailed federal technical standard for them, and the Department of Justice points to WCAG as guidance.
 
 ## What the build costs
 
-The build is the design and development work, paid once. These are our starting prices in US dollars, and your quote confirms the final price in writing before any work starts.
+The build is the design and development work, paid once: $149, $299 or from $449 with us. These are our starting prices in US dollars, and your quote confirms the final price in writing before any work starts.
 
-**Our website build prices in US dollars, October 2026**
+**Our website build prices in US dollars, December 2026**
 
 | Plan | Price | What it is | Delivery |
 | --- | --- | --- | --- |
@@ -47,26 +49,25 @@ The build is the design and development work, paid once. These are our starting 
 
 Stores with a large catalog have their own [e-commerce packages](https://ndcompany.in/services/ecommerce-solutions), from $239. What each website plan includes is listed on the [website design and development](https://ndcompany.in/services/website-design-development) page. We work with US businesses remotely from Kolkata, India; [working with us from the US](https://ndcompany.in/locations/usa) explains the time difference and payment.
 
-The build price moves most with the number of pages or products, who writes the content, and what the site must do beyond showing information. Planning those before you ask for quotes, as our guide to [planning a business website](https://ndcompany.in/blogs/plan-a-business-website) describes, makes quotes comparable.
+The build price moves most with the number of pages or products, who writes the content, and what the site must do beyond showing information. Plan those before you ask for quotes, as our guide to [planning a business website](https://ndcompany.in/blogs/plan-a-business-website) describes, and the quotes become comparable.
 
 ## Domain name
 
-Some registrars charge the same price every year; others advertise a first year for a cent and charge more at renewal.
+A .com costs about $12 a year where the price is flat, and $20 to $23 a year after a one-cent first year elsewhere. Some registrars charge the same price every year. Others advertise a first year for a cent and charge more at renewal.
 
-**.com prices, checked 25 October 2026**
+**.com prices, checked 5 December 2026**
 
 | Registrar | First year | Renewal, per year | Condition |
 | --- | --- | --- | --- |
-| [Porkbun](https://porkbun.com/products/domains) | $11.08 | $11.08 | "All prices include ICANN and any other fees" |
-| [Dynadot](https://www.dynadot.com/domain/pricing) | $10.88 | $10.88 | Same price to register, renew or transfer |
+| [Porkbun](https://porkbun.com/products/domains) | $11.81 | $11.81 | "All prices include ICANN and any other fees" |
 | [Hostinger](https://www.hostinger.com/domains) | $0.01 | $19.99 | Only with a 3-year term ($39.99 due today) |
-| [GoDaddy](https://www.godaddy.com/resources/skills/how-much-domain-name-cost) | $0.01 | $22.99 | Only with a 3-year registration, plus a $0.20 ICANN fee (GoDaddy's own article, May 2026) |
+| [GoDaddy](https://www.godaddy.com/resources/skills/how-much-domain-name-cost) | $0.01 | $22.99 | Only with a 3-year registration, plus a $0.20 ICANN fee (GoDaddy's own article, November 2026) |
 
-The $0.20 is ICANN's fee per domain-year, unchanged for its 2027 fiscal year ([ICANN registrar fees, FY27](https://itp.cdn.icann.org/en/files/communications/registrar-fee-approved-fy27-30-07-2026-en.pdf)). Register the domain in your business's name and keep the login yourself.
+The $0.20 is ICANN's fee per domain-year, unchanged for its 2027 fiscal year, according to [ICANN's notice of registrar fees for FY27](https://itp.cdn.icann.org/en/files/communications/registrar-fee-approved-fy27-30-07-2026-en.pdf). Register the domain in your business's name and keep the login yourself.
 
 ## Hosting: introductory prices and renewals
 
-The prices in hosting adverts are introductory. They need a long term paid upfront, and the plan then renews at a higher monthly price.
+Hosting costs about $11 a month for an entry plan once the introductory price ends. The prices in hosting adverts need a long term paid upfront, and the plan then renews at a higher monthly price.
 
 Entry hosting plans, US dollars per month
 
@@ -74,50 +75,68 @@ Entry hosting plans, US dollars per month
 
 | Period | Introductory price | Renewal price |
 | --- | --- | --- |
-| Hostinger Premium | 2.5 | 11 |
+| Hostinger Premium | 2 | 11 |
+| Hostinger Unlimited | 2.8 | 17 |
 | DreamHost Launch | 2.9 | 11 |
-| Bluehost Starter | 4 | 10 |
-| Bluehost Business | 7 | 14 |
+| DreamPress 1 | 15 | 20 |
 
-*Introductory terms: Hostinger 48 months paid upfront ($119.52), Bluehost 36 months, DreamHost the first year. Renewal prices as each page shows them. Source: Hostinger, DreamHost and Bluehost hosting pages, checked 25 October 2026.*
+*Introductory terms: Hostinger 48 months paid upfront ($95.52 for Premium, a Cyber Week price), DreamHost the first year. Renewal prices as each page shows them. Source: Hostinger and DreamHost hosting pages, checked 5 December 2026.*
 
-Sources: [Hostinger web hosting](https://www.hostinger.com/web-hosting), [DreamHost shared hosting](https://www.dreamhost.com/hosting/shared/) and [Bluehost shared hosting](https://www.bluehost.com/hosting/shared). Budget for the renewal price from the year the introductory term ends. Managed WordPress hosting costs more; DreamHost's DreamPress 1 is $14.99 a month in its first year and renews at $19.99.
+The figures come from [Hostinger web hosting](https://www.hostinger.com/web-hosting) and [DreamHost shared hosting](https://www.dreamhost.com/hosting/shared/). Budget for the renewal price from the year the introductory term ends. Managed WordPress hosting costs more: DreamHost's DreamPress 1 is $14.99 a month in its first year and renews at $19.99.
 
-## An online store
+## Shopify vs WooCommerce: what an online store adds
 
-Shopify's plans are $29, $79 and $299 a month paid yearly (Basic, Grow and Advanced), according to Shopify's own [guide to e-commerce website costs](https://www.shopify.com/blog/ecommerce-website-cost), or $39, $105 and $399 billed monthly ([Shopify on POS system costs](https://www.shopify.com/blog/pos-system-cost)). Shopify Payments charges 2.9% plus 30 cents per online card payment on Basic, 2.7% on Grow and 2.5% on Advanced ([Shopify on card processing fees](https://www.shopify.com/blog/credit-card-processing-fees)). Use another payment provider and Shopify adds 2%, 1% or 0.6% on top ([Shopify pricing](https://www.shopify.com/pricing)).
+An online store adds a platform fee on Shopify, or no platform fee but more hosting work on WooCommerce. According to Shopify's own [guide to e-commerce website costs](https://www.shopify.com/blog/ecommerce-website-cost), its plans are $29, $79 and $299 a month paid yearly (Basic, Grow and Advanced). Billed monthly they are $39, $105 and $399, as Shopify's article on [POS system costs](https://www.shopify.com/blog/pos-system-cost) lists.
 
-WooCommerce on WordPress has no platform fee: "Our core platform is free" ([WooCommerce on WordPress.org](https://wordpress.org/plugins/woocommerce/)). You pay for hosting that can carry a store, any paid extensions, and your payment provider's fees.
+Shopify Payments charges 2.9% plus 30 cents per online card payment on Basic, 2.7% on Grow and 2.5% on Advanced, according to [Shopify's guide to card processing fees](https://www.shopify.com/blog/credit-card-processing-fees). Use another payment provider and Shopify adds a fee on top, 2% on Basic, as its [pricing page](https://www.shopify.com/pricing) shows.
+
+WooCommerce on WordPress has no platform fee. Its WordPress.org listing says:
+
+> "Our core platform is free, flexible, and amplified by a global community."
+>
+> WooCommerce, [WooCommerce on WordPress.org](https://wordpress.org/plugins/woocommerce/)
+
+You pay for hosting that can carry a store, any paid extensions, and your payment provider's fees.
 
 ## Card fees
 
-**Standard online card fees, checked 25 October 2026**
+A standard online card payment costs about 2.9% plus 30 cents with most providers, and more on PayPal Checkout.
+
+**Standard online card fees in the US, checked 5 December 2026 (sources linked in each row)**
 
 | Provider | Online card payment | Notes |
 | --- | --- | --- |
-| [Stripe](https://stripe.com/pricing) | 2.9% + $0.30 | Plus 1.5% for international cards and 1% if currency conversion is needed; $15 per dispute |
+| [Stripe](https://www.shopify.com/blog/credit-card-processing-fees) | 2.9% + $0.30 | Domestic cards, as Shopify's fee comparison lists it; international cards cost more |
 | Shopify Payments (Basic) | 2.9% + $0.30 | Lower rates on the Grow and Advanced plans |
-| [Square](https://squareup.com/us/en/pricing) (free plan) | 3.3% + $0.30 | 2.9% + $0.30 on the paid Plus and Premium plans |
+| [Square](https://squareup.com/us/en/pricing) (free plan) | 3.3% + $0.30 | 2.9% + $0.30 on the paid Plus plan |
 | [PayPal Checkout](https://www.paypal.com/us/business/paypal-business-fees) | 3.49% + $0.49 | Card-only options: 2.99% standard and 2.89% advanced, each plus a fixed fee |
 
 ## The parts that are free
+
+The security certificate and the WordPress software cost nothing.
 
 - **SSL certificate.** Let's Encrypt gives "a trusted certificate at zero cost" to anyone who owns a domain ([about Let's Encrypt](https://letsencrypt.org/about/)), and most hosts install one for you.
 - **WordPress.** Free software, released under the GPLv2 or later ([WordPress licence](https://wordpress.org/about/license/)).
 
 ## Business email
 
-Google Workspace Business Starter is $8.40 per user per month on the flexible plan, which you can cancel at any time ([Google Workspace flexible plan](https://knowledge.workspace.google.com/admin/billing/flexible-plan)), or $7 per user per month with a one-year commitment, $84 a year ([Google's comparison of payment plans](https://knowledge.workspace.google.com/admin/billing/compare-flexible-and-annual-fixed-term-payment-plans)).
+Business email costs $7 to $8.40 per user a month with Google Workspace Business Starter. According to [Google's comparison of payment plans](https://knowledge.workspace.google.com/admin/billing/compare-flexible-and-annual-fixed-term-payment-plans), it is $8.40 per user per month on the flexible plan, which you can cancel at any time. With a one-year commitment it is $7 per user per month, $84 a year.
 
 ## Accessibility is part of the job
 
-The Department of Justice says "the ADA's requirements apply to all the goods, services, privileges, or activities offered by public accommodations, including those offered on the web." It also says it "does not have a regulation setting out detailed standards", that businesses "can currently choose how they will ensure" their sites are accessible, and it names the Web Content Accessibility Guidelines as existing technical standards that "provide helpful guidance" ([ADA.gov guidance on web accessibility](https://www.ada.gov/resources/web-guidance/)).
+A US business website open to the public falls under the ADA. The Department of Justice says "the ADA's requirements apply to all the goods, services, privileges, or activities offered by public accommodations, including those offered on the web" ([ADA.gov guidance on web accessibility](https://www.ada.gov/resources/web-guidance/)). The same page is clear that there is no fixed technical rule for businesses yet:
+
+> "The Department of Justice does not have a regulation setting out detailed standards, but the Department's longstanding interpretation of the general nondiscrimination and effective communication provisions applies to web accessibility."
+>
+> U.S. Department of Justice, [Guidance on Web Accessibility and the ADA](https://www.ada.gov/resources/web-guidance/)
+
+It adds that businesses "can currently choose how they will ensure" their sites are accessible. It names the Web Content Accessibility Guidelines as existing technical standards that "provide helpful guidance".
 
 For state and local governments there is a fixed standard: WCAG 2.1 level AA, due by 26 April 2027 for larger entities and 26 April 2028 for smaller ones ([ADA.gov fact sheet on the Title II web rule](https://www.ada.gov/resources/2024-03-08-web-rule/)). Put the level you want in your brief, so it is built in from the start rather than fixed afterwards.
 
 ## Example: a business website over two years
 
-Our Business plan with one Google Workspace user on the annual plan, using the published prices above. Year one includes hosting and a domain in our price; from year two you pay them at the provider's renewal rate.
+A business website with one email user costs $383 in year one and about $236 in year two. The example takes our Business plan with one Google Workspace user on the annual plan, at the published prices above. Year one includes hosting and a domain in our price; from year two you pay them at the provider's renewal rate.
 
 **A business website with one email user, first two years**
 
@@ -133,6 +152,8 @@ A store adds its platform fee (Shopify Basic is $348 a year at $29 a month paid 
 
 ## How to compare website quotes
 
+Compare quotes only once they describe the same work. Check these five things:
+
 - Check that every quote names the same pages, features and revision rounds.
 - Ask whether hosting, the domain and email are included, for how long, and what they renew at.
 - Ask for WCAG 2.1 or 2.2 level AA in writing.
@@ -140,6 +161,36 @@ A store adds its platform fee (Shopify Basic is $348 a year at $29 a month paid 
 - Get the price, the deliverables and the payment schedule in writing before you pay a deposit.
 
 Agencies that want to resell our work under their own name can see our [white label web development](https://ndcompany.in/white-label/web-development) prices. For your own site, the [pricing page](https://ndcompany.in/pricing) has every starting price, and a short brief gets you a written quote.
+
+## Our methodology
+
+Every third-party price here comes from the provider's own page, linked where it is used. We first checked them on 25 October 2026 and read every page again with a script on 5 December 2026. Where a figure had changed, we updated it: Porkbun's .com is now $11.81 and Hostinger's sale price is lower. Our own prices come from our service pages and are the US dollar prices a US visitor sees.
+
+### Limitations of this guide
+
+Hosting and domain prices change often, and many of the figures above are sale prices. Two pages could not be read again in US dollars from our location, so we removed them: Dynadot showed euros, and Bluehost refused our requests. Stripe's own pricing page sent us to its Indian page, so its US rate comes from Shopify's published comparison. Sales tax is left out, because it depends on your state.
+
+## Questions people ask
+
+### How much does a small business website cost in total?
+
+With our Business plan and one email user, about $383 in the first year and $236 a year after that. A simple landing page costs less to build ($149), and an online store adds its platform fee and card fees on each sale.
+
+### What are the yearly costs of a website?
+
+The yearly costs are the domain (about $12 to $23 for a .com), hosting (about $11 a month for an entry plan after the introductory price), business email if you want it, and any maintenance plan. An online store also pays its platform and card fees.
+
+### Why does hosting cost more after the first term?
+
+The advertised price is an introductory offer. It needs a long term paid upfront, up to 48 months at Hostinger, and the plan then renews at its regular monthly price, which was about four to six times higher on the entry plans we checked.
+
+### Is Shopify or WooCommerce cheaper for a small store?
+
+WooCommerce has no platform fee, so its running cost is mostly hosting, extensions and card fees. Shopify starts at $29 a month paid yearly but includes hosting and security. The cheaper one depends on how much store hosting and upkeep you would otherwise pay for.
+
+### Does a small business website have to meet the ADA?
+
+A business open to the public is covered by the ADA, and the Department of Justice applies it to websites. There is no detailed federal technical standard for businesses, so ask for WCAG 2.1 or 2.2 level AA in your quote.
 
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -186,7 +237,7 @@ Guide · 25 Nov 2026
 
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
-What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
 Read the guide
 
@@ -196,7 +247,7 @@ Guide · 20 Nov 2026
 
 ### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-A free Blogger store with an Order on WhatsApp button and a product code on every piece: the setup we built for a solo jewellery maker, step by step.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
@@ -268,7 +319,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-25T00:00:00+05:30",
-      "dateModified": "2026-10-25T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -296,7 +347,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Websites",
       "keywords": "Website costs, Website planning, Web accessibility",
       "genre": "Guide",
-      "wordCount": 1302,
+      "wordCount": 1935,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

@@ -3,7 +3,7 @@ title: "Working with an agency: posts and guides | N&D Co."
 description: "Hiring a designer, developer or agency: what to ask before you pay, what to put in writing and how to keep ownership of your domain, accounts and files."
 url: "https://ndcompany.in/tags/working-with-an-agency"
 type: "CollectionPage"
-modified: "2026-12-04"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/tag-working-with-an-agency.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Hiring a designer, developer or agency: what to ask before you pay, what to put in writing and how to keep ownership of your domain, accounts and files.
 
-Updated 4 December 2026
+Updated 6 December 2026
 
 ## What agency websites leave out
 
@@ -25,13 +25,23 @@ Not every enquiry is real. On 5 November 2026 an email offering us a web and SEO
 
 ## Latest posts
 
+Branding
+
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
+
 Business
 
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
 Read the guide
 
@@ -41,7 +51,7 @@ Guide · 25 Nov 2026
 
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
-What 16 white label WordPress providers publish about prices, staging, NDAs and plugin licences, plus the checks to run before you resell a site as your own.
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
 Read the guide
 
@@ -51,7 +61,7 @@ Guide · 25 Nov 2026
 
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -61,7 +71,7 @@ Guide · 25 Nov 2026
 
 ### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
 
-ROAS is revenue divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+ROAS is the revenue an ad platform credits, divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
 
 Read the guide
 
@@ -81,7 +91,7 @@ Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
-Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the costs after launch: store fees, backend, SMS, maps, commissions and yearly updates.
+App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 Read the guide
 
@@ -91,7 +101,7 @@ Guide · 11 Nov 2026
 
 ### [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
 
-We read 16 white label SEO provider websites. 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts. How the model works and what to put in writing.
+White label SEO is a service one company does and another sells under its own name. We read 16 provider websites: 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts.
 
 Read the guide
 
@@ -101,7 +111,7 @@ Guide · 11 Nov 2026
 
 ### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-Paying an agency does not make the code yours. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 
@@ -111,7 +121,7 @@ Guide · 7 Nov 2026
 
 ### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-What do Shopify partners in India charge? We read 160 profiles in Shopify's Partner Directory and compared starting prices, tiers, reviews and experience for India-based and US-based partners.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 
@@ -131,7 +141,7 @@ Guide · 6 Nov 2026
 
 ### [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
 
-Dollar prices, ranking promises, links sold by count, lock-in contracts and account ownership on 37 Indian SEO agency websites, with a checklist for your first call.
+Choosing an SEO agency in India is a matter of four checks on its own website: ranking promises, links sold by count, minimum terms and who owns your Google accounts. We read 37 agency websites to see how many pass.
 
 Read the guide
 
@@ -141,7 +151,7 @@ News · 5 Nov 2026
 
 ### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
 
-A "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
+The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
 
 Read the post
 
@@ -151,7 +161,7 @@ Insight · 5 Nov 2026
 
 ### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
 
-20 of 37 Dubai agencies say they build Arabic websites; only 7 have an Arabic version of their own. What they charge, what Arabic adds to the price, and what a bilingual site needs.
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
 Read the post
 
@@ -181,7 +191,7 @@ Insight · 29 Oct 2026
 
 ### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
 
-Only 35 of 101 agency websites we could read show any price. The rest of what we found: website builds from a median ₹15,000, SEO from ₹15,000 a month, and GST that almost nobody mentions.
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
 
 Read the post
 
@@ -191,7 +201,7 @@ Guide · 27 Oct 2026
 
 ### [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
 
-US agencies that publish prices start a monthly SEO plan at a median of $975; Indian agencies pricing in dollars start at $213. What that means, who owns the code, how to pay and how to start small.
+Outsourcing web development to India is a way to pay a fraction of US prices: US agencies that publish prices start monthly SEO at a median of $975, Indian agencies pricing in dollars at $213. Who owns the code, how to pay and how to start small.
 
 Read the guide
 
@@ -201,7 +211,7 @@ Guide · 25 Oct 2026
 
 ### [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
 
-The build price, then the running costs most quotes leave out: domain and hosting renewals, Shopify and gateway fees, the new UPI charge above ₹2,000, email and GST, with a two-year example.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
 Read the guide
 
@@ -211,7 +221,7 @@ Guide · 23 Oct 2026
 
 ### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
 
-Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
+A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 Read the guide
 
@@ -221,7 +231,7 @@ Guide · 23 Oct 2026
 
 ### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
 
-What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -237,16 +247,16 @@ Read the guide
 
 ## Recently updated
 
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+  6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  4 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
-- [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
-  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+  5 Dec 2026
 
 ## Trending tags
 
@@ -271,6 +281,30 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 If you would rather have the work done for you, these are the services that cover it.
 
+![CorelDRAW logo](https://ndcompany.in/assets/brands/coreldraw.svg)
+
+![Affinity Designer logo](https://ndcompany.in/assets/brands/affinityDesigner.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+### [Logo Design](https://ndcompany.in/services/logo-design)
+
+Logo concepts, refinement and lockups, delivered as vector files with the colors and typefaces to use them.
+
+Learn more
+
+![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
+
+![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
+
+![InVision logo](https://ndcompany.in/assets/brands/invision.svg)
+
+### [Brand Identity Design](https://ndcompany.in/services/brand-identity-design)
+
+A logo with its palette, typefaces and supporting graphics, written up in a guidelines document your team can follow.
+
+Learn more
+
 ![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
 
 ![Notion logo](https://ndcompany.in/assets/brands/notion.svg)
@@ -280,30 +314,6 @@ If you would rather have the work done for you, these are the services that cove
 ### [Content Creation](https://ndcompany.in/services/content-creation)
 
 SEO blog posts, website copy, product descriptions and social captions, planned in a content calendar.
-
-Learn more
-
-![Google logo](https://ndcompany.in/assets/brands/google.svg)
-
-![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
-
-![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
-
-### [SEO Services](https://ndcompany.in/services/seo-services)
-
-A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
-
-Learn more
-
-![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
-
-![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
-
-![React logo](https://ndcompany.in/assets/brands/react.svg)
-
-### [Website Design & Development](https://ndcompany.in/services/website-design-development)
-
-Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
@@ -338,126 +348,132 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How much does a logo cost? What 319 US designers charge",
+            "url": "https://ndcompany.in/blogs/logo-design-cost"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Outsourcing content writing to India: what 21 agency websites tell a buyer",
             "url": "https://ndcompany.in/blogs/outsource-content-writing-india"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "White label WordPress development: what 16 providers charge and how a build runs",
             "url": "https://ndcompany.in/blogs/white-label-wordpress-development"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Got an email from a \"Shopify expert\"? How to check it before you reply",
             "url": "https://ndcompany.in/blogs/shopify-expert-email-offers"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Your ads report shows a high return but you are losing money: how to check it",
             "url": "https://ndcompany.in/blogs/check-ads-agency-report"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How much access should you give a developer, SEO or ads agency?",
             "url": "https://ndcompany.in/blogs/agency-access-guide"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How much does app development cost in India? A guide for US and UK buyers",
             "url": "https://ndcompany.in/blogs/app-development-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "White label SEO explained: how agencies resell SEO safely",
             "url": "https://ndcompany.in/blogs/white-label-seo-explained"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "NDAs, IP and ownership when you outsource to an agency",
             "url": "https://ndcompany.in/blogs/outsourcing-nda-ip-ownership"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Shopify development in India: what partners charge, from Shopify's own directory",
             "url": "https://ndcompany.in/blogs/shopify-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "Hire a WordPress developer in India: what 30 agency websites show",
             "url": "https://ndcompany.in/blogs/hire-wordpress-developer-india"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "How to choose an SEO agency in India: what 37 agency websites show",
             "url": "https://ndcompany.in/blogs/choose-seo-agency-india"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "The Quatgio email: a fake client brief that ends at a fake Google sign-in",
             "url": "https://ndcompany.in/blogs/quatgio-scam-email"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs",
             "url": "https://ndcompany.in/blogs/bilingual-websites-dubai"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "name": "What do Google Play and the App Store require from a business app in 2026?",
             "url": "https://ndcompany.in/blogs/play-store-app-store-requirements"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "name": "How much does SEO cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/seo-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 17,
             "name": "What Indian agencies charge in 2026: prices from 108 agency websites",
             "url": "https://ndcompany.in/blogs/agency-prices-india"
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 18,
             "name": "How to outsource web development to India: costs, contracts and time zones",
             "url": "https://ndcompany.in/blogs/outsource-web-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 19,
             "name": "How much does a website cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/website-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 20,
             "name": "How to plan a business website before you hire anyone",
             "url": "https://ndcompany.in/blogs/plan-a-business-website"
           },
           {
             "@type": "ListItem",
-            "position": 20,
+            "position": 21,
             "name": "Logo vs brand identity: what you are paying for",
             "url": "https://ndcompany.in/blogs/logo-vs-brand-identity"
           },
           {
             "@type": "ListItem",
-            "position": 21,
+            "position": 22,
             "name": "Google Business Profile guide: setup, cost, suspensions and removal",
             "url": "https://ndcompany.in/blogs/google-business-profile-guide"
           }
@@ -469,7 +485,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "Blog",

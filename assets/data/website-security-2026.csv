@@ -79,3 +79,5 @@ sample,group,name,homepages,https,hsts_of_https,csp,frame_protection,no_security
 nl,all,all,13827,12641,3740,1781,3195,7668,417
 nl,platform,WordPress,7342,7023,1239,546,884,4963,211
 nl,platform,other or unknown,5730,4890,1922,1194,2168,2639,195
+nl,platform,Wix,456,456,455,1,1,0,0
+nl,platform,other named platforms (11),299,272,124,40,142,66,11

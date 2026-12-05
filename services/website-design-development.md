@@ -1,6 +1,6 @@
 ---
-title: "Website Design & Development Company in Kolkata | N&D Co."
-description: "Website design and development in Kolkata: custom business sites, e-commerce stores, WordPress and web apps, for clients in India and worldwide."
+title: "Hire a Web Design and Development Team in India | N&D Co."
+description: "Custom business sites, online stores and web apps built remotely from India for small businesses in the US, UK and UAE, with a written quote first."
 url: "https://ndcompany.in/services/website-design-development"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/website-design-development.png"
 
 Web design and development
 
-# Website design and development in Kolkata
+# Website design and development for small businesses in the US, UK and UAE
 
-We design and build custom websites for businesses that need a site to bring in leads, sell products or explain what they do. Each project covers design, development, content placement, mobile testing and launch, with a 7-day support window after handover.
+We are a web design and development team in India, building business sites, online stores and web apps remotely for owners in the US, UK and UAE. We design and build custom websites for businesses that need a site to bring in leads, sell products or explain what they do. Each project covers design, development, content placement, mobile testing and launch, with a 7-day support window after handover.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Website Design & Development?
 
-Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. Google uses the mobile version of a site for indexing and ranking, as the [Google Search Central mobile-first indexing guide](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) explains, and the [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) covers the page titles, headings and image alt text we handle during the build. Our [Gharonix case study](https://ndcompany.in/projects/gharonix) shows a web application we designed and built.
+Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is an India-based team that works remotely with clients worldwide. Google uses the mobile version of a site for indexing and ranking, as the [Google Search Central mobile-first indexing guide](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) explains, and the [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) covers the page titles, headings and image alt text we handle during the build. Our [Gharonix case study](https://ndcompany.in/projects/gharonix) shows a web application we designed and built.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -183,7 +183,7 @@ The site goes live on your domain. For seven days after delivery we fix minor co
 
 ## Who this is for
 
-- Businesses in Kolkata, elsewhere in India or anywhere in the world that have no website yet, or have one that does not work on mobile.
+- Businesses in the US, UK, UAE or anywhere else that have no website yet, or have one that does not work on mobile.
 - Shop owners who want to sell online through their own store instead of only through marketplaces.
 - Startups and professionals who need a landing page or a small site live before a launch date.
 - Companies that need a web application, such as a booking system or client portal, that off-the-shelf software does not cover.
@@ -191,7 +191,7 @@ The site goes live on your domain. For seven days after delivery we fix minor co
 
 ## Frequently asked questions
 
-**How much does a website cost in Kolkata?**
+**How much does a website cost?**
 
 It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
 
@@ -210,6 +210,10 @@ Both, depending on the project. WordPress or another CMS fits sites where you wi
 **Will my website be mobile friendly?**
 
 Yes. Every site is designed mobile-first and tested on phones before launch. Responsive layout is part of the standard scope on every project.
+
+**Can we talk during US hours?**
+
+Yes. Our founder takes calls with the US East Coast from 6:30 to 8:30 PM IST, Monday to Friday, which is 8:00 to 10:00 AM in New York in winter and 9:00 to 11:00 AM in summer. Between calls we send written updates.
 
 **Who owns the website after it is built?**
 
@@ -360,7 +364,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/website-design-development#service",
       "name": "Website Design & Development",
       "serviceType": "Website Design & Development",
-      "description": "Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is based in Barrackpore, Kolkata, West Bengal, and works remotely with clients worldwide. Google uses the mobile version of a site for indexing and ranking, as the Google Search Central mobile-first indexing guide explains, and the Google SEO starter guide covers the page titles, headings and image alt text we handle during the build. Our Gharonix case study shows a web application we designed and built.",
+      "description": "Website Design & Development at N&D Co. is a custom web design and build service that covers responsive business and corporate websites, e-commerce stores, WordPress and CMS sites, business landing pages and custom web applications. Every site is designed from scratch rather than from a template, works on phones and desktops, and has the on-page basics search engines need. The service is for businesses and independent professionals that need a site built or rebuilt. N&D Co. is an India-based team that works remotely with clients worldwide. Google uses the mobile version of a site for indexing and ranking, as the Google Search Central mobile-first indexing guide explains, and the Google SEO starter guide covers the page titles, headings and image alt text we handle during the build. Our Gharonix case study shows a web application we designed and built.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -401,8 +405,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/website-design-development#webpage",
       "url": "https://ndcompany.in/services/website-design-development",
-      "name": "Website Design & Development Company in Kolkata | N&D Co.",
-      "description": "Website design and development in Kolkata: custom business sites, e-commerce stores, WordPress and web apps, for clients in India and worldwide.",
+      "name": "Hire a Web Design and Development Team in India | N&D Co.",
+      "description": "Custom business sites, online stores and web apps built remotely from India for small businesses in the US, UK and UAE, with a written quote first.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

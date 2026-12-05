@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/how-long-does-seo-take"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-26T00:00:00+05:30"
-modified: "2026-11-30T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/how-long-does-seo-take-16x9.png"
 ---
 
@@ -13,48 +13,60 @@ image: "https://ndcompany.in/assets/blog/how-long-does-seo-take-16x9.png"
 
 # How long does SEO take? What Google says, and our own first weeks
 
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
+SEO is a process of months, not weeks. What Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our relaunched site saw in its first three weeks.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 26 November 2026
 
-Updated 30 November 2026
+Updated 5 December 2026
 
-9 min read
+11 min read
 
-![Illustration of a search results page with one green result and an arrow pointing up toward the top, beside an hourglass and a small sprout](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cg%20transform='translate(-60%200)'%3e%3cpath%20d='M180%20812c-6-90%2010-160%2040-210%206%2070-8%20150-30%20210z'%20fill='%23333446'/%3e%3cpath%20d='M196%20812c22-70%2060-112%20108-130-30%2052-58%2098-96%20130z'%20fill='%233f3d56'/%3e%3cpath%20d='M168%20812c-30-60-70-92-120-104%2026%2046%2062%2082%20108%20104z'%20fill='%23d6d6e3'/%3e%3c/g%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='180'%20y='150'%20width='820'%20height='590'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='200'%20y='170'%20width='780'%20height='550'%20rx='10'%20fill='%23ffffff'/%3e%3crect%20x='200'%20y='170'%20width='780'%20height='46'%20fill='%23f2f2f2'/%3e%3ccircle%20cx='226'%20cy='193'%20r='7'%20fill='%23cccccc'/%3e%3ccircle%20cx='250'%20cy='193'%20r='7'%20fill='%23cccccc'/%3e%3ccircle%20cx='274'%20cy='193'%20r='7'%20fill='%23cccccc'/%3e%3crect%20x='240'%20y='246'%20width='700'%20height='72'%20rx='36'%20fill='%23e6e6e6'/%3e%3crect%20x='290'%20y='274'%20width='300'%20height='16'%20rx='8'%20fill='%23cccccc'/%3e%3cpath%20d='M866%20278a22%2022%200%201%200%2044%200a22%2022%200%201%200-44%200zM876%20278a12%2012%200%201%200%2024%200a12%2012%200%201%200-24%200z'%20fill='%23333446'%20fill-rule='evenodd'/%3e%3cpath%20d='M898%20300l8-8%2022%2022-8%208z'%20fill='%23333446'/%3e%3cg%20fill='%23cccccc'%3e%3ccircle%20cx='262'%20cy='386'%20r='20'/%3e%3ccircle%20cx='262'%20cy='476'%20r='20'/%3e%3ccircle%20cx='262'%20cy='656'%20r='20'/%3e%3c/g%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='300'%20y='368'%20width='380'%20height='18'%20rx='9'/%3e%3crect%20x='300'%20y='458'%20width='340'%20height='18'%20rx='9'/%3e%3crect%20x='300'%20y='638'%20width='360'%20height='18'%20rx='9'/%3e%3c/g%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='300'%20y='396'%20width='240'%20height='12'%20rx='6'/%3e%3crect%20x='300'%20y='486'%20width='260'%20height='12'%20rx='6'/%3e%3crect%20x='300'%20y='666'%20width='220'%20height='12'%20rx='6'/%3e%3c/g%3e%3crect%20x='226'%20y='526'%20width='640'%20height='88'%20rx='16'%20fill='%233fa66b'/%3e%3ccircle%20cx='262'%20cy='570'%20r='20'%20fill='%23ffffff'/%3e%3crect%20x='300'%20y='548'%20width='380'%20height='18'%20rx='9'%20fill='%23ffffff'/%3e%3crect%20x='300'%20y='576'%20width='250'%20height='12'%20rx='6'%20fill='%23ffffff'/%3e%3crect%20x='906'%20y='420'%20width='20'%20height='190'%20rx='10'%20fill='%233fa66b'/%3e%3cpath%20d='M878%20436l38-56%2038%2056z'%20fill='%233fa66b'/%3e%3crect%20x='1120'%20y='252'%20width='300'%20height='34'%20rx='12'%20fill='%233f3d56'/%3e%3crect%20x='1120'%20y='778'%20width='300'%20height='34'%20rx='12'%20fill='%233f3d56'/%3e%3crect%20x='1136'%20y='286'%20width='16'%20height='492'%20fill='%233f3d56'/%3e%3crect%20x='1388'%20y='286'%20width='16'%20height='492'%20fill='%233f3d56'/%3e%3cpath%20d='M1170%20286h200c0%20130-80%20160-80%20222%200%2062%2080%2092%2080%20270h-200c0-178%2080-208%2080-270%200-62-80-92-80-222z'%20fill='%23e6e6e6'/%3e%3cpath%20d='M1214%20402h112c-14%2040-42%2058-56%2066-14-8-42-26-56-66z'%20fill='%23333446'/%3e%3crect%20x='1266'%20y='468'%20width='8'%20height='230'%20fill='%23333446'/%3e%3cpath%20d='M1180%20778c20-70%2060-96%2090-100%2030%204%2070%2030%2090%20100z'%20fill='%23333446'/%3e%3crect%20x='1494'%20y='700'%20width='10'%20height='112'%20rx='5'%20fill='%233fa66b'/%3e%3cpath%20d='M1498%20740c-40%200-70-24-76-60%2040%200%2070%2024%2076%2060z'%20fill='%233fa66b'/%3e%3cpath%20d='M1500%20712c40%200%2070-28%2072-66-40%202-68%2028-72%2066z'%20fill='%233fa66b'/%3e%3c/svg%3e)
+![Illustration of a monthly calendar with one day marked, beside a search results page where one result rises toward the top, and an hourglass](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='140'%20y='180'%20width='560'%20height='560'%20rx='28'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M140%20290h560'%20stroke='%23333446'%20stroke-width='8'%20fill='none'/%3e%3cpath%20d='M260%20150v80M580%20150v80'%20stroke='%23333446'%20stroke-width='16'%20stroke-linecap='round'%20fill='none'/%3e%3cg%20fill='%23d6d6e3'%3e%3crect%20x='190'%20y='330'%20width='100'%20height='100'%20rx='12'/%3e%3crect%20x='320'%20y='330'%20width='100'%20height='100'%20rx='12'/%3e%3crect%20x='450'%20y='330'%20width='100'%20height='100'%20rx='12'/%3e%3crect%20x='580'%20y='330'%20width='80'%20height='100'%20rx='12'/%3e%3crect%20x='190'%20y='460'%20width='100'%20height='100'%20rx='12'/%3e%3crect%20x='320'%20y='460'%20width='100'%20height='100'%20rx='12'/%3e%3crect%20x='450'%20y='460'%20width='100'%20height='100'%20rx='12'/%3e%3crect%20x='580'%20y='460'%20width='80'%20height='100'%20rx='12'/%3e%3crect%20x='190'%20y='590'%20width='100'%20height='100'%20rx='12'/%3e%3crect%20x='320'%20y='590'%20width='100'%20height='100'%20rx='12'/%3e%3c/g%3e%3crect%20x='450'%20y='590'%20width='100'%20height='100'%20rx='12'%20fill='%232a9d8f'/%3e%3crect%20x='820'%20y='160'%20width='660'%20height='600'%20rx='28'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='870'%20y='210'%20width='560'%20height='60'%20rx='30'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='1380'%20cy='240'%20r='14'%20fill='none'%20stroke='%23333446'%20stroke-width='6'/%3e%3cg%20fill='%23e6e6e6'%3e%3crect%20x='870'%20y='320'%20width='440'%20height='70'%20rx='12'/%3e%3crect%20x='870'%20y='420'%20width='400'%20height='70'%20rx='12'/%3e%3crect%20x='870'%20y='620'%20width='420'%20height='70'%20rx='12'/%3e%3c/g%3e%3crect%20x='870'%20y='520'%20width='460'%20height='70'%20rx='12'%20fill='%232a9d8f'/%3e%3cpath%20d='M1400%20600V360M1400%20360l-40%2050M1400%20360l40%2050'%20stroke='%23333446'%20stroke-width='14'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3cpath%20d='M1505%20525h70l-35%20130%2035%20130h-70l35-130z'%20fill='%23f4b400'%20stroke='%23333446'%20stroke-width='8'%20stroke-linejoin='round'/%3e%3cpath%20d='M1490%20520h100M1490%20790h100'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
 
-SEO takes months, not weeks. Google's own guide says "some changes might take effect in a few hours, others could take several months", and that crawling a page "can take anywhere from a few days to a few weeks". A new website spends its first weeks being found and indexed before it ranks for much at all: in an Ahrefs study of a million new pages, only 1.74% reached Google's top 10 within a year. Our own site, relaunched on 23 October 2026, shows what those first weeks look like, and we publish its Search Console numbers below.
+SEO takes months, not weeks. Google publishes no ranking timeline: its guides say crawling a page "can take anywhere from a few days to a few weeks" and that some changes "could take several months" to show. New pages rarely rank early either. In an [Ahrefs study of 1 million new URLs](https://ahrefs.com/blog/how-long-does-it-take-to-rank/), only 1.74% reached Google's top 10 within a year.
+
+Our own site, relaunched on 23 October 2026, shows what those first weeks look like, and we publish its Search Console numbers below.
 
 Key takeaways
 
-- Google publishes no timeline for ranking. Its documentation says crawling takes days to weeks, that indexing is not guaranteed, and that changes can take "several months" to show.
-- In our own first three weeks after relaunch, Google showed the site for searches other than our name 26, then 50, then 125 times a week. Almost all of those were at positions 60 to 90.
-- Ahrefs found the average page ranking first in Google is 5 years old, and only 13.7% of top 10 pages were under a year old.
-- After a core update, Google says to wait at least a full week after it finishes before you judge your site. Recent updates took 12 to 18 days to roll out.
-- No one can promise a time or a position. Google says "No one can guarantee a #1 ranking on Google."
+- Google publishes no timeline for ranking. Its documentation says crawling takes days to weeks, indexing is not guaranteed, and changes can take "several months" to show.
+- In our first three weeks after relaunch, Google showed our site for searches other than our name 26, then 50, then 125 times a week, mostly at positions 60 to 90.
+- The average page ranking first in Google is 5 years old, and only 13.7% of top 10 pages were under a year old, according to [Ahrefs](https://ahrefs.com/blog/how-long-does-it-take-to-rank/).
+- Google says to wait at least a full week after a core update finishes before you judge your site. Recent core updates took 12 to 18 days to roll out.
+- No one can promise a time or a position, and Google says so in plain words.
 
 ## What does Google say about how long SEO takes?
 
-Google never gives a single number, but its documentation sets out how long each step can take. These are its own words, read on 15 November 2026.
+Google never gives a single number for SEO, but its documentation says how long each step can take. These are its own words, read again on 5 December 2026.
 
-**Timing in Google's own documentation, checked 15 November 2026**
+**Timing in Google's own documentation, checked 5 December 2026**
 
 | Step | What Google says | Source |
 | --- | --- | --- |
 | Crawling a page | "Crawling can take anywhere from a few days to a few weeks." | [Ask Google to recrawl your URLs](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) |
 | A new site being crawled | "After a page URL is known, it can take some time (up to a few weeks) before Google crawls some or all of your site." | [Page indexing report help](https://support.google.com/webmasters/answer/7440203) |
 | Requesting indexing | "Indexing can take up to a week or two", and a request "does not guarantee that the page will appear in the Google Index." | [URL Inspection tool help](https://support.google.com/webmasters/answer/9012289) |
-| Seeing the effect of a change | "Some changes might take effect in a few hours, others could take several months." Wait "a few weeks" before judging your work. | [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) |
+| Seeing the effect of a change | Changes can take hours or months to show; wait "a few weeks" before judging your work. | [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) |
 | Search Console data | "Normally, however, collected data should be available in 2-3 days", and up to a week for a site newly added. | [Data anomalies in Search Console](https://support.google.com/webmasters/answer/96568) |
 | Recovering after a core update | Some changes show "in a few days", but it can take "several months" for Google's systems to judge a site again. | [Google's core updates guide](https://developers.google.com/search/docs/appearance/core-updates) |
 
-Two things in that table matter more than the numbers. Indexing is never promised: Google's page on how search works says "Indexing isn't guaranteed; not every page that Google processes will be indexed" ([How Google Search works](https://developers.google.com/search/docs/fundamentals/how-search-works)). And Google's page for people hiring an SEO no longer gives a duration at all. It tells you to ask the provider "What kind of results do you expect to see, and in what timeframe?" ([Google's "Do you need an SEO?" page](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). You will often read that Google says SEO takes "four months to a year". That line is not on Google's current pages, so we leave it out.
+The SEO Starter Guide puts the range in one sentence:
+
+> "Some changes might take effect in a few hours, others could take several months."
+>
+> Google Search Central, [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+
+Indexing is never promised either. "Indexing isn't guaranteed; not every page that Google processes will be indexed," according to Google's page on [how Google Search works](https://developers.google.com/search/docs/fundamentals/how-search-works).
+
+Google's page for people hiring an SEO gives no duration at all. It tells you to ask the provider "What kind of results do you expect to see, and in what timeframe?" ([Google's "Do you need an SEO?" page](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). You will often read that Google says SEO takes "four months to a year". That line is not on Google's current pages, so we leave it out.
 
 ## What did our own first weeks look like?
 
-We relaunched ndcompany.in as a new site on 23 October 2026, with new addresses for almost every page. The old site had earned 172 search queries in 16 months, nearly all of them people typing our name. Here is what Search Console showed in the first three full weeks of the new site, for searches that did not include our name.
+Our relaunched site was indexed fast but ranked low in its first three weeks. We relaunched ndcompany.in on 23 October 2026, with new addresses for almost every page. The old site had earned 172 search queries in 16 months, nearly all of them people typing our name.
+
+Here is what our Search Console showed in the first three full weeks of the new site, for searches that did not include our name.
 
 Impressions for searches without our name, ndcompany.in, first three weeks after relaunch
 
@@ -68,19 +80,25 @@ Impressions for searches without our name, ndcompany.in, first three weeks after
 
 *An impression is one appearance of a page in a search result. Weeks start on 23 October. Searches containing N&D, ndco or nd company are counted as our name and left out. Source: Google Search Console for ndcompany.in, 23 October to 12 November 2026.*
 
-Three things stand out. Google found the pages fast: 36 of the 39 pages we wrote for clients outside India were indexed within about three weeks, and the other three were either not live yet or discovered but not crawled. The searches grew each week, from 16 different searches without our name in week one to 34 in week three. But almost none of those impressions turned into visits, because most appeared at positions 60 to 90, on page six or later of the results. That is the normal state of a new site: Google knows the pages and tests them, but trusts them less than pages that have been around for years and have links pointing to them.
+Google found our pages fast: 36 of the 39 pages we wrote for clients outside India were indexed within about three weeks, and the other three were either not live yet or discovered but not crawled.
 
-We will update this section as the months pass, with the same measures, so you can see how a new site moves from being indexed to being found.
+Our searches grew each week, from 16 different searches without our name in week one to 34 in week three. But almost none of those impressions turned into visits, because most appeared at positions 60 to 90, on page six or later.
 
-## How long do new pages take to reach page one?
+That is the normal state of a new site. Google knows the pages and tests them, but trusts them less than pages that have been around for years and have links pointing to them. We will add later months to this section with the same measures.
 
-Ahrefs, an SEO tool company, measured this on its own crawl data ([Ahrefs: how long does it take to rank in Google](https://ahrefs.com/blog/how-long-does-it-take-to-rank/), May 2025). It took one million random URLs its crawler saw in September 2023 and checked whether any reached the top 10 for a search within a year. Only 1.74% did. A second sample of two million English pages with real content did better: 6.11% reached the top 10 within a year.
+## New pages vs established pages: how long to reach page one?
 
-The same study looked at the pages already in the top 10 for 1.3 million US searches. The page ranking first was 5 years old on average, 72.9% of top 10 pages were more than 3 years old, and only 13.7% were under a year old. Ahrefs dates each page from when its own crawler first saw it, and the keywords are US only, so read the figures as a guide rather than a rule. They still show why a new page rarely outranks an established one in its first months.
+New pages usually take more than a year to reach page one, if they reach it at all. Ahrefs, an SEO tool company, measured this on its own crawl data ([Ahrefs: how long does it take to rank in Google](https://ahrefs.com/blog/how-long-does-it-take-to-rank/), May 2025). It took 1 million random URLs its crawler saw in September 2023 and checked whether any reached the top 10 for a search within a year. Only 1.74% did.
+
+A second Ahrefs sample, 2 million English pages with real content first seen in October 2023, did better: 6.11% reached the top 10 within a year, according to the [same study](https://ahrefs.com/blog/how-long-does-it-take-to-rank/).
+
+The study also looked at the pages already in the top 10 for 1.3 million US searches. The page ranking first was 5 years old on average, 72.9% of top 10 pages were more than 3 years old, and only 13.7% were under a year old ([Ahrefs](https://ahrefs.com/blog/how-long-does-it-take-to-rank/)).
+
+Ahrefs dates each page from when its own crawler first saw it, and the keywords are US only, so read the figures as a guide, not a rule. They still show why a new page rarely outranks an established one in its first months.
 
 ## How do Google's core updates affect the timeline?
 
-Several times a year Google changes how it ranks pages across the board, in what it calls a core update. Each one takes days to roll out, and positions can move while it runs. Google's status dashboard lists how long the recent ones took.
+Core updates add one to three weeks of movement each time, several times a year. In a core update Google changes how it ranks pages across the board, and positions can move until it finishes. Google's status dashboard lists how long each one took.
 
 How long Google's recent core updates took to roll out, in days
 
@@ -93,46 +111,95 @@ How long Google's recent core updates took to roll out, in days
 | December 2025 | 18.1 |
 | March 2026 | 12.2 |
 | May 2026 | 11.9 |
+| November 2026 | 13.8 |
 
-*Days and hours as listed by Google, converted to days. The November 2026 core update started on 10 November and Google marked it complete on 24 November. Source: [Google Search Status Dashboard, ranking incident history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history).*
+*Days and hours as listed by Google, converted to days. A December 2026 core update began on 24 November 2026 and was still listed as rolling out on 5 December. Source: [Google Search Status Dashboard, ranking incident history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history).*
 
-Google's guidance is to "wait at least a full week after a core update completes before analyzing your site in Search Console" ([core updates guide](https://developers.google.com/search/docs/appearance/core-updates)). If you lost positions and improved the site, the same page says it can take "several months" for that to show, and that "If it's been a few months and you still haven't seen any effect, that could mean waiting until the next core update." So a fair test of SEO work spans at least one core update, and often two. Our guide to [Google's November 2026 core update](https://ndcompany.in/blogs/google-core-update-november-2026) shows how to check a drop in Search Console.
+Google's advice on timing is direct: "We recommend waiting at least a full week after a core update completes before analyzing your site in Search Console" ([core updates guide](https://developers.google.com/search/docs/appearance/core-updates)).
+
+If you lost positions and improved the site, the same page says it can take "several months" for that to show, and "If it's been a few months and you still haven't seen any effect, that could mean waiting until the next core update." So a fair test of SEO work spans at least one core update, and often two. Our guide to [Google's November 2026 core update](https://ndcompany.in/blogs/google-core-update-november-2026) shows how to check a drop in Search Console.
 
 ## What makes SEO faster?
 
-- **A site Google can crawl easily.** Clean internal links, a sitemap and pages that load fast. Google says a sitemap helps most when "Your site is new and has few external links to it" ([Google's sitemaps overview](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview)). Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers the rest.
-- **Quality and popularity.** Asked why a site took over six months to index, Google's Gary Illyes said "the most important one is the quality of the site, followed by its popularity on the internet" ([Google SEO office hours, May 2023](https://developers.google.com/search/help/office-hours/2023/may)). Popularity mostly means other sites linking to and mentioning yours.
-- **Searches with less competition.** A specific search ("white label SEO audit price") usually has fewer strong pages competing for it than a broad one ("SEO agency"), and so does a search in one town compared with a whole country. That is why our [local SEO audit](https://ndcompany.in/blogs/local-seo-audit) and [Google Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide) are where most small businesses should start.
-- **Pages that answer the search better than what ranks now.** Your own prices, your own process and your own results are things the pages already ranking cannot copy.
+SEO moves faster on a site Google can crawl easily, with less competition and better answers than what ranks now.
 
-Requesting indexing again and again does not help. Google says "requesting a recrawl multiple times for the same URL won't get it crawled any faster", and there is a daily limit on requests.
+- A site Google can crawl easily: clean internal links, a sitemap and pages that load fast. Google says a sitemap helps most when "Your site is new and has few external links to it" ([Google's sitemaps overview](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview)). Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers the rest.
+- Quality and popularity. Asked why a site took over six months to index, Google's Gary Illyes said "the most important one is the quality of the site, followed by its popularity on the internet" ([Google SEO office hours, May 2023](https://developers.google.com/search/help/office-hours/2023/may)). Popularity mostly means other sites linking to and mentioning yours.
+- Searches with less competition. A specific search ("white label SEO audit price") usually has fewer strong pages competing for it than a broad one ("SEO agency"), and so does a search in one town compared with a whole country. That is why our [local SEO audit](https://ndcompany.in/blogs/local-seo-audit) and [Business Profile checklist](https://ndcompany.in/resources/google-business-profile-checklist) are where most small businesses should start.
+- Pages that answer the search better than what ranks now. Your own prices, your own process and your own results are things the pages already ranking cannot copy.
+
+Requesting indexing again and again does not help. Google says "requesting a recrawl multiple times for the same URL won't get it crawled any faster", and there is a daily limit on requests ([Ask Google to recrawl your URLs](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl)).
 
 ## What makes SEO slower?
 
-- **Technical problems.** Pages blocked from crawling, wrong canonical tags, slow templates or broken redirects can stop pages being indexed at all. Search Console's Page indexing report shows "Discovered, currently not indexed" (found but not crawled yet) and "Crawled, currently not indexed", and Google adds: "Don't expect every URL on your site to be indexed."
-- **Many pages that say the same thing.** Near-copies of one page, such as a city page repeated with only the city name changed, give Google little reason to index or rank them.
-- **A spam problem.** Google's Duy Nguyen said that for algorithmic actions "it can take us several months to reevaluate your site again" ([Google SEO office hours, December 2022](https://developers.google.com/search/help/office-hours/2022/december)). Bought links and copied content slow everything down.
-- **A site move done badly.** On moving a site, Illyes said it "can be anywhere between a few days and many months, and it's usually faster for higher quality sites" ([Google SEO office hours, April 2023](https://developers.google.com/search/help/office-hours/2023/april)). Redirect every old address to its new one.
+SEO slows down when Google cannot index the pages, finds near-copies, sees spam or meets a badly handled site move.
+
+- Technical problems. Pages blocked from crawling, wrong canonical tags, slow templates or broken redirects can stop pages being indexed at all. Search Console's [Page indexing report](https://support.google.com/webmasters/answer/7440203) shows "Discovered, currently not indexed" and "Crawled, currently not indexed", and Google adds: "Don't expect every URL on your site to be indexed."
+- Many pages that say the same thing. Near-copies of one page, such as a city page repeated with only the city name changed, give Google little reason to index or rank them.
+- A spam problem. Google's Duy Nguyen said that for algorithmic actions "it can take us several months to reevaluate your site again" ([Google SEO office hours, December 2022](https://developers.google.com/search/help/office-hours/2022/december)). Bought links and copied content slow everything down.
+- A site move done badly. On moving a site, Illyes said it "can be anywhere between a few days and many months, and it's usually faster for higher quality sites" ([Google SEO office hours, April 2023](https://developers.google.com/search/help/office-hours/2023/april)). Redirect every old address to its new one.
 
 ## Should you trust an SEO who promises results by a date?
 
-No. Google's page on hiring an SEO is plain about it: "No one can guarantee a #1 ranking on Google", and "If they guarantee you that their changes will give you first place in search results, find someone else." It also warns about SEOs that "allege a 'special relationship' with Google, or advertise a 'priority submit' to Google" ([Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)). In our study of [37 Indian SEO agencies that sell abroad](https://ndcompany.in/blogs/choose-seo-agency-india), 8 promised a ranking position or "guaranteed results". A fair answer to "how long will it take?" names what will be done each month and what you should be able to see, not a date for page one.
+No. Google's page on hiring an SEO is plain about it:
+
+> "If they guarantee you that their changes will give you first place in search results, find someone else."
+>
+> Google Search Central, [Do you need an SEO?](https://developers.google.com/search/docs/fundamentals/do-i-need-seo)
+
+The same page says no one can guarantee a top ranking on Google, and warns about SEOs that claim a "special relationship" with Google or a "priority submit" to it.
+
+In our study of [37 Indian SEO agencies that sell abroad](https://ndcompany.in/blogs/choose-seo-agency-india), 8 promised a ranking position or "guaranteed results". A fair answer to "how long will it take?" names what will be done each month and what you can usually expect to see, not a date for page one.
 
 ## How do you tell whether SEO is working before rankings move?
 
-Look at Search Console in this order. Each step usually shows up before the next one.
+You can tell SEO is working from Search Console well before clicks arrive. Look at it in this order; each step usually shows up before the next one.
 
-1. **Indexed pages.** The Page indexing report: are the pages you care about indexed?
-2. **Impressions.** In the Performance report, how often your pages appear in results, whatever the position.
-3. **Searches without your name.** Filter out your brand. New searches appearing here mean Google is testing your pages for new topics.
-4. **Average position.** For the searches you want, is the position rising, even from 80 to 40?
-5. **Clicks, then enquiries and sales.** These come last, once pages reach the first page or two.
+1. Indexed pages. The Page indexing report: are the pages you care about indexed?
+2. Impressions. In the Performance report, how often your pages appear in results, whatever the position.
+3. Searches without your name. Filter out your brand. New searches appearing here mean Google is testing your pages for new topics.
+4. Average position. For the searches you want, is the position rising, even from 80 to 40?
+5. Clicks, then enquiries and sales. These come last, once pages reach the first page or two.
 
 Compare whole weeks or months, not single days: Google says "The newest data can be preliminary" and may still change ([Search Console Performance report help](https://support.google.com/webmasters/answer/7576553)). If you are paying for SEO, our guide to [what SEO costs](https://ndcompany.in/blogs/seo-cost-india) lists what a monthly fee should cover, and your report should show these five measures each month.
 
+## Our methodology
+
+We built this guide from Google's own documentation, Google's status dashboard, one published study and our own Search Console. On 5 December 2026 we fetched every page the post links to again and checked each quote and figure against the page text; one quote was corrected to Google's exact wording, and the November 2026 core update was added to the chart.
+
+Our Search Console figures cover 23 October to 12 November 2026, the first three full weeks after our relaunch. We left out every search containing N&D, ndco or nd company.
+
+### Limitations of this guide
+
+Our own figures come from one new site in its first three weeks, so they show the start of the curve, not where it ends. The Ahrefs study dates pages by its own crawler and uses US keywords only. Google's timings are ranges, not promises, and the dashboard lists only the updates Google chose to announce.
+
 ## How we handle SEO timelines
 
-Our [SEO service](https://ndcompany.in/services/seo-services) starts with an audit and runs month to month on a scope set in writing. Each monthly report shows the work done and the five measures above, and we do not promise a position or a date, for the reasons Google gives. If you want to know where your site stands first, our [free SEO audit](https://ndcompany.in/free-seo-audit) checks the technical basics that decide how fast Google can crawl and index it.
+Our [SEO service](https://ndcompany.in/services/seo-services) starts with an audit and runs month to month on a scope set in writing. Each monthly report shows the work done and the five measures above, and we do not promise a position or a date, for the reasons Google gives.
+
+If you are in Kolkata, our [Kolkata SEO page](https://ndcompany.in/locations/india/west-bengal/kolkata/seo) covers local prices and the monthly work. If you want to know where your site stands first, our [free SEO audit](https://ndcompany.in/free-seo-audit) checks the technical basics that decide how fast Google can crawl and index it.
+
+## Questions people ask
+
+### How long does SEO take for a new website?
+
+Expect weeks for indexing and months for rankings. Google says crawling can take a few days to a few weeks, and in [Ahrefs' study](https://ahrefs.com/blog/how-long-does-it-take-to-rank/) only 1.74% of new URLs reached the top 10 within a year.
+
+### Can SEO work in three months?
+
+For indexing, impressions and long, specific searches, often yes. For broad, competitive searches, three months is usually too short, because Google's own guidance says some changes take several months to show.
+
+### Does requesting indexing make SEO faster?
+
+Once, it can help a new page get crawled. Repeating it does not: Google says multiple requests for the same URL won't get it crawled any faster, and there is a daily limit.
+
+### How long should I wait after a core update?
+
+Google recommends waiting at least a full week after the update completes before analysing your site. Recent core updates took between about 12 and 18 days to roll out, so check the status dashboard for the end date first.
+
+### Can an SEO agency guarantee page one by a date?
+
+No. Google says no one can guarantee a top ranking and tells you to find someone else if they promise first place. A fair agency names the monthly work and the measures you should see.
 
 - [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
@@ -188,7 +255,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -248,7 +315,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-26T00:00:00+05:30",
-      "dateModified": "2026-11-30T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -276,7 +343,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Google Search Console, Technical SEO",
       "genre": "Guide",
-      "wordCount": 1885,
+      "wordCount": 2340,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

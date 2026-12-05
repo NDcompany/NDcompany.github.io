@@ -1,7 +1,7 @@
 section,item,count,base,share_percent,note
 sample,WordPress homepages,29005,76158,38.1,"random homepages read 28 and 29 November 2026 (N&D Co.)"
 sample,WordPress version visible,23028,29005,79.4,
-branch,7.1,15166,23028,65.9,"7 sites showing a number above 7.1 included"
+branch,7.1,15166,23028,65.9,"7 more sites showed a number above 7.1 and are in no branch row"
 branch,7.0,1017,23028,4.4,
 branch,6.9,1191,23028,5.2,
 branch,6.8,1220,23028,5.3,

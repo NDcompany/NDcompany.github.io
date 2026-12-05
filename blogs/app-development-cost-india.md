@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/app-development-cost-india"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-24T00:00:00+05:30"
-modified: "2026-11-30T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/app-development-cost-india-16x9.png"
 ---
 
@@ -13,28 +13,28 @@ image: "https://ndcompany.in/assets/blog/app-development-cost-india-16x9.png"
 
 # How much does app development cost in India? A guide for US and UK buyers
 
-Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the costs after launch: store fees, backend, SMS, maps, commissions and yearly updates.
+App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 24 November 2026
 
-Updated 30 November 2026
+Updated 5 December 2026
 
-14 min read
+17 min read
 
 ![Illustration of a phone full of app icons between an orange coin with a dollar sign, a pie chart with a slice taken out, and a cloud linked to a server](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCI+PHBhdGggZD0iTTgwIDgxMmgxNDQwIiBzdHJva2U9IiNlNmU2ZTYiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIvPjxnIGZpbGw9IiNkOTZhMTAiPjxyZWN0IHg9IjE0MCIgeT0iNzgyIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjMwIiByeD0iMTUiLz48cmVjdCB4PSIxNTAiIHk9Ijc1MCIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIzMCIgcng9IjE1Ii8+PHJlY3QgeD0iMTM2IiB5PSI3MTgiIHdpZHRoPSIxODAiIGhlaWdodD0iMzAiIHJ4PSIxNSIvPjwvZz48ZyBmaWxsPSIjZjU4MjIwIj48cmVjdCB4PSIxNDAiIHk9Ijc4MiIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIyMiIgcng9IjExIi8+PHJlY3QgeD0iMTUwIiB5PSI3NTAiIHdpZHRoPSIxODAiIGhlaWdodD0iMjIiIHJ4PSIxMSIvPjxyZWN0IHg9IjEzNiIgeT0iNzE4IiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjIyIiByeD0iMTEiLz48L2c+PGNpcmNsZSBjeD0iMzgwIiBjeT0iNjcyIiByPSIxNDAiIGZpbGw9IiNkOTZhMTAiLz48Y2lyY2xlIGN4PSIzODAiIGN5PSI2NzIiIHI9IjExNiIgZmlsbD0iI2Y1ODIyMCIvPjx0ZXh0IHg9IjM4MCIgeT0iNzI4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZm9udC1zaXplPSIxNjAiIGZpbGw9IiNmZmZmZmYiPiQ8L3RleHQ+PHJlY3QgeD0iNTYwIiB5PSIxMzAiIHdpZHRoPSIzMzAiIGhlaWdodD0iNjcwIiByeD0iNDgiIGZpbGw9IiMwOTA4MTQiLz48cmVjdCB4PSI1NzYiIHk9IjE0NiIgd2lkdGg9IjI5OCIgaGVpZ2h0PSI2MzgiIHJ4PSIzNCIgZmlsbD0iI2ZmZmZmZiIvPjxyZWN0IHg9IjY4MCIgeT0iMTU4IiB3aWR0aD0iOTAiIGhlaWdodD0iMjAiIHJ4PSIxMCIgZmlsbD0iIzA5MDgxNCIvPjxyZWN0IHg9IjYwMCIgeT0iMjA0IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE4IiByeD0iOSIgZmlsbD0iIzMzMzQ0NiIvPjxyZWN0IHg9IjYwMCIgeT0iMjMyIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI2RmZGZlMCIvPjxnIGZpbGw9IiMzMzM0NDYiPjxyZWN0IHg9IjYwMCIgeT0iMjcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIvPjxyZWN0IHg9Ijc3NCIgeT0iMzcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIvPjxyZWN0IHg9IjY4NyIgeT0iNTcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIvPjwvZz48ZyBmaWxsPSIjZDZkNmUzIj48cmVjdCB4PSI2ODciIHk9IjI3MiIgd2lkdGg9Ijc2IiBoZWlnaHQ9Ijc2IiByeD0iMjAiLz48cmVjdCB4PSI2MDAiIHk9IjM3MiIgd2lkdGg9Ijc2IiBoZWlnaHQ9Ijc2IiByeD0iMjAiLz48cmVjdCB4PSI3NzQiIHk9IjQ3MiIgd2lkdGg9Ijc2IiBoZWlnaHQ9Ijc2IiByeD0iMjAiLz48cmVjdCB4PSI2MDAiIHk9IjU3MiIgd2lkdGg9Ijc2IiBoZWlnaHQ9Ijc2IiByeD0iMjAiLz48L2c+PGcgZmlsbD0iIzNmM2Q1NiI+PHJlY3QgeD0iNjg3IiB5PSIzNzIiIHdpZHRoPSI3NiIgaGVpZ2h0PSI3NiIgcng9IjIwIi8+PHJlY3QgeD0iNjAwIiB5PSI0NzIiIHdpZHRoPSI3NiIgaGVpZ2h0PSI3NiIgcng9IjIwIi8+PHJlY3QgeD0iNzc0IiB5PSI1NzIiIHdpZHRoPSI3NiIgaGVpZ2h0PSI3NiIgcng9IjIwIi8+PC9nPjxyZWN0IHg9Ijc3NCIgeT0iMjcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIgZmlsbD0iI2Y1ODIyMCIvPjxyZWN0IHg9IjY4NyIgeT0iNDcyIiB3aWR0aD0iNzYiIGhlaWdodD0iNzYiIHJ4PSIyMCIgZmlsbD0iI2Y1ODIyMCIvPjxyZWN0IHg9IjYwMCIgeT0iNjkwIiB3aWR0aD0iMjUwIiBoZWlnaHQ9IjYwIiByeD0iMjIiIGZpbGw9IiNmMmYyZjIiLz48ZyBmaWxsPSIjY2NjY2NjIj48Y2lyY2xlIGN4PSI2NTAiIGN5PSI3MjAiIHI9IjEwIi8+PGNpcmNsZSBjeD0iNzI1IiBjeT0iNzIwIiByPSIxMCIvPjxjaXJjbGUgY3g9IjgwMCIgY3k9IjcyMCIgcj0iMTAiLz48L2c+PHBhdGggZD0iTTEzMDAgMzAwaDExMGExMTAgMTEwIDAgMSAxLTExMC0xMTB6IiBmaWxsPSIjMzMzNDQ2Ii8+PHBhdGggZD0iTTEzMTYgMjg0di0xMTBhMTEwIDExMCAwIDAgMSAxMTAgMTEweiIgZmlsbD0iI2Y1ODIyMCIvPjxnIGZpbGw9IiMzMzM0NDYiPjxjaXJjbGUgY3g9IjEyNTAiIGN5PSI1NjAiIHI9IjUwIi8+PGNpcmNsZSBjeD0iMTMyMCIgY3k9IjUzMCIgcj0iNzAiLz48Y2lyY2xlIGN4PSIxMzkwIiBjeT0iNTY1IiByPSI0NSIvPjxyZWN0IHg9IjEyMDAiIHk9IjU2MCIgd2lkdGg9IjI0MCIgaGVpZ2h0PSI1NSIgcng9IjI3Ii8+PC9nPjxyZWN0IHg9IjEzMTQiIHk9IjYxMiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjUwIiBmaWxsPSIjM2YzZDU2Ii8+PHJlY3QgeD0iMTIzMCIgeT0iNjYwIiB3aWR0aD0iMTgwIiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMzZjNkNTYiLz48cmVjdCB4PSIxMjMwIiB5PSI3NDIiIHdpZHRoPSIxODAiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzNmM2Q1NiIvPjxnIGZpbGw9IiNmNTgyMjAiPjxjaXJjbGUgY3g9IjEyNjQiIGN5PSI2OTIiIHI9IjEwIi8+PGNpcmNsZSBjeD0iMTI2NCIgY3k9Ijc3NCIgcj0iMTAiLz48L2c+PGcgZmlsbD0iI2ZmZmZmZiI+PHJlY3QgeD0iMTMwMCIgeT0iNjg2IiB3aWR0aD0iODQiIGhlaWdodD0iMTIiIHJ4PSI2Ii8+PHJlY3QgeD0iMTMwMCIgeT0iNzY4IiB3aWR0aD0iODQiIGhlaWdodD0iMTIiIHJ4PSI2Ii8+PC9nPjwvc3ZnPgo=)
 
-App development in India costs a few thousand US dollars for a first business app on Android and iOS, and more once an app has several kinds of user. Our own starting prices are $949 for a Starter app, $2,399 for a Business app and $5,599 for a custom app, each built once for both stores and set in writing before work starts. For comparison, the median US software developer earned $135,980 in May 2025. The build is not the whole bill, though. Store fees, a backend, text messages, maps and a yearly update all cost money after launch, and this guide lists each one with the page that sets its price.
+App development in India costs a few thousand US dollars for a first business app on Android and iOS, and more once an app has several kinds of user. Our own starting prices are $949 for a Starter app, $2,399 for a Business app and $5,599 for a custom app, each built once for both stores and set in writing before work starts. For comparison, the median US software developer earned $135,980 in May 2025, according to the [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm). The build is not the whole bill, though. Store fees, a backend, text messages, maps and a yearly update all cost money after launch, and this guide lists each one with the page that sets its price.
 
 Key takeaways
 
 - Our starting prices for clients abroad: Starter $949, Business $2,399, Custom from $5,599, and a care plan at $79 a month. Every quote is set in writing before work starts.
 - Other Indian agencies we read publish a wide range, from about ₹15,000 for a basic Android app to several hundred thousand rupees for a full business app, and many leave out store submission, the admin panel or hosting.
-- A US software developer's median pay was $135,980 a year in May 2025. A UK programmer or software developer working full time had a median of £59,863 in the 2026 provisional figures.
-- Budget for running costs as well: $99 a year to Apple, $25 once to Google, a backend that bills by use, SMS for phone sign-in and maps by request.
+- A US software developer's median pay was $135,980 a year in May 2025 ([BLS](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)). A UK programmer or software developer working full time had a median of £59,863 in the 2026 provisional figures ([ONS](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/occupation4digitsoc2010ashetable14)).
+- Budget for running costs as well: $99 a year to [Apple](https://developer.apple.com/programs/enroll/), $25 once to [Google](https://support.google.com/googleplay/android-developer/answer/6112435), a backend that bills by use, SMS for phone sign-in and maps by request.
 - Apple and Google take no commission on physical goods and real-world services, such as food orders or bookings. They do on digital items sold in the app.
-- Start the D-U-N-S number first. Google says it can take up to 30 days, and both stores need it for an organization account.
+- Start the D-U-N-S number first. [Google says](https://support.google.com/googleplay/android-developer/answer/13628312) it can take up to 30 days, and both stores need it for an organization account.
 
 ## How much does it cost to build an app in India?
 
@@ -67,23 +67,27 @@ The range is wide, and the low figures often leave things out. On 31 October 202
 
 Two things stood out when we read the pages. Several of the cheapest packages are Android only, so an iPhone app is a second price. And many pages leave out store submission, the admin panel, hosting or source code, or say nothing about them. Eight agencies put yearly maintenance at 15 to 20%, or 15 to 25%, of the build price. If you collect quotes from India, ask each one to list the same items: both platforms, the number of screens, the admin panel, the backend, store submission, support months and the code.
 
-## How does that compare with hiring a developer in the US or UK?
+## Agency project vs hiring a developer in the US or UK: how do the costs compare?
 
-Comparing an agency's project price with an employee's salary is not like for like, but it is the comparison most buyers make, so here are the official figures. The US Bureau of Labor Statistics reports that the median annual wage for software developers was $135,980 in May 2025. The lowest-paid 10% earned less than $82,460 and the highest-paid 10% more than $214,670.
+Comparing an agency's project price with an employee's salary is not like for like, but it is the comparison most buyers make, so here are the official figures. According to the [US Bureau of Labor Statistics' Occupational Outlook Handbook](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) (page last modified 30 November 2026), the lowest-paid 10% of software developers earned less than $82,460 and the highest-paid 10% more than $214,670.
 
-Annual wage of US software developers, May 2025, US dollars
+> "The median annual wage for software developers was $135,980 in May 2025."
+>
+> US Bureau of Labor Statistics, [Occupational Outlook Handbook, Software Developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm)
 
-**Annual wage of US software developers, May 2025, US dollars**
+Annual wage of US software developers, May 2025, US dollars (bottom 10% earned less, top 10% more)
+
+**Annual wage of US software developers, May 2025, US dollars (bottom 10% earned less, top 10% more)**
 
 | Category | Value |
 | --- | --- |
-| Lowest 10% earned less than | $82,460 |
+| Bottom 10% | $82,460 |
 | Median | $135,980 |
-| Highest 10% earned more than | $214,670 |
+| Top 10% | $214,670 |
 
 *Wages only. Employer costs such as benefits and payroll taxes come on top. Source: [US Bureau of Labor Statistics, Occupational Outlook Handbook, software developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm).*
 
-In the UK, the Office for National Statistics publishes pay by occupation in its Annual Survey of Hours and Earnings. For programmers and software development professionals working full time, the median gross annual pay was £59,863 in the 2026 provisional figures, which cover the tax year that ended on 5 April 2026. Those figures will be revised.
+In the UK, the Office for National Statistics publishes pay by occupation in its [Annual Survey of Hours and Earnings, table 14](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/occupation4digitsoc2010ashetable14). For programmers and software development professionals working full time, the median gross annual pay was £59,863 in the 2026 provisional figures, which cover the tax year that ended on 5 April 2026. Those figures will be revised.
 
 Gross annual pay of full-time UK programmers and software development professionals, 2026 provisional, pounds
 
@@ -139,7 +143,13 @@ We set up the backend in your own account, so these bills come to you directly a
 
 ## Do Apple and Google take a cut of your sales?
 
-Not if you sell physical goods or services used outside the app. Apple's [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) say in rule 3.1.3(e) that for "physical goods or services that will be consumed outside of the app", you must use payment methods other than in-app purchase, "such as Apple Pay or traditional credit card entry". Google's [Payments policy](https://support.google.com/googleplay/android-developer/answer/9858738) says its billing system must not be used for physical goods or physical services, and it names food delivery among them. A restaurant, shop or booking app pays its normal card gateway fees and nothing to the stores.
+Not if you sell physical goods or services used outside the app. Rule 3.1.3(e) of Apple's [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) covers them:
+
+> "If your app enables people to purchase physical goods or services that will be consumed outside of the app, you must use purchase methods other than in-app purchase to collect those payments, such as Apple Pay or traditional credit card entry."
+>
+> Apple, [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), 3.1.3(e)
+
+Google's [Payments policy](https://support.google.com/googleplay/android-developer/answer/9858738) says its billing system must not be used for physical goods or physical services, and it names food delivery among them. A restaurant, shop or booking app pays its normal card gateway fees and nothing to the stores.
 
 Digital items are different. Under rule 3.1.1, unlocking features or content, such as a subscription or premium content, must use Apple's in-app purchase. Apple's [App Store Small Business Program](https://developer.apple.com/app-store/small-business-program/) sets a commission of 15% for developers with up to 1 million USD in proceeds a year, and the standard rate applies above that. In the United States storefront, the guidelines let apps include buttons and external links to other ways to buy.
 
@@ -147,13 +157,13 @@ Google's [service fee page](https://support.google.com/googleplay/android-develo
 
 ## Why does an app need updates every year?
 
-Because the stores keep raising their minimum requirements, and an app that stands still slowly drops out. Google's [target API level rule](https://developer.android.com/google/play/requirements/target-sdk) says that from 31 August 2026, new apps and app updates must target Android 16 (API level 36). Existing apps must target at least Android 15 (API level 35) to stay available to new users on newer phones. Apple's [upcoming requirements page](https://developer.apple.com/news/upcoming-requirements/) says that since 28 April 2026, apps uploaded to App Store Connect must be built with Xcode 26 or later.
+Because the stores keep raising their minimum requirements, and an app that stands still slowly drops out. Google's [target API level rule](https://developer.android.com/google/play/requirements/target-sdk) says that from 31 August 2026, new apps and app updates must target Android 16 (API level 36). Existing apps must target at least Android 15 (API level 35) to stay available to new users on newer phones. According to Apple's [upcoming requirements page](https://developer.apple.com/news/upcoming-requirements/), apps uploaded to App Store Connect must be built with Xcode 26 or later since 28 April 2026, and iPhone and iPad apps must target iOS 13 or later since 9 September 2026. When we read both pages again on 5 December 2026, neither listed a newer deadline.
 
 Both rules move every year. Meeting them usually means updating the app's libraries, testing on new phones and submitting again. This is the work our care plan covers, alongside bug fixes and backups. Without a plan, budget a few days of developer time each year for it.
 
 ## How long does it take, and what holds it up?
 
-The build takes 4 to 12 weeks in our tiers. The paperwork can add more if it starts late. Both stores need a D-U-N-S number before a company can open an organization account. Google's [help page on D-U-N-S numbers](https://support.google.com/googleplay/android-developer/answer/13628312) says getting one "can take up to 30 days". Apple's [D-U-N-S help page](https://developer.apple.com/help/account/membership/D-U-N-S/) says to allow up to 5 business days for the number when you request it through Apple, plus up to 2 business days for Apple to receive it. Apple notes that Dun & Bradstreet may already have given your company a number, so look it up before you apply.
+The build takes 4 to 12 weeks in our tiers. The paperwork can add more if it starts late. Both stores need a D-U-N-S number before a company can open an organization account. According to Google's [help page on D-U-N-S numbers](https://support.google.com/googleplay/android-developer/answer/13628312), getting one "can take up to 30 days". Apple's [D-U-N-S help page](https://developer.apple.com/help/account/membership/D-U-N-S/) says to allow up to 5 business days for the number when you request it through Apple, plus up to 2 business days for Apple to receive it. Apple notes that Dun & Bradstreet may already have given your company a number, so look it up before you apply.
 
 If you publish under a personal Google account instead, Google's [testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465) apply: accounts created after 13 November 2023 must run a closed test with at least 12 testers for at least 14 days before the app can go public. Apple says on its [App Review page](https://developer.apple.com/distribute/app-review/) that it typically reviews at least 50% of submissions in under 24 hours and 90% in under 48 hours. Our guide to [what Google Play and the App Store require](https://ndcompany.in/blogs/play-store-app-store-requirements) walks through every step, from the accounts to the privacy forms.
 
@@ -195,11 +205,41 @@ Nothing in the app, the code comments, the admin panel or the store listing name
 
 The app is published in your client's own Google Play and App Store accounts, never in ours or yours. Your client opens and owns both accounts, and you invite us with a team role under a name and an email address on your agency's domain. We build custom apps only. Apple's [App Review Guideline 4.2.6](https://developer.apple.com/app-store/review/guidelines/#4.2.6) says apps made from a commercialized template or app generation service will be rejected unless the provider of the app's content submits them, so we do not sell one template app to many clients.
 
-Our agreement is with your agency, so you pay our invoices on the terms in your quote, whether or not your client has paid you. On full payment, ownership of the final deliverables named in your quote passes to your agency. Our [terms of service](https://ndcompany.in/terms) also stop us from approaching or knowingly taking work from a client you introduced, while we work with you and for 12 months after our last project for you. Our page on [white label work for agencies](https://ndcompany.in/white-label) lists every service with its agency price.
+Our agreement is with your agency, so you pay our invoices on the terms in your quote, whether or not your client has paid you. On full payment, ownership of the final deliverables named in your quote passes to your agency. Our [terms of service](https://ndcompany.in/terms) also stop us from approaching or knowingly taking work from a client you introduced, during our work with you and for 12 months after our last project for you. Our page on [white label work for agencies](https://ndcompany.in/white-label) lists every service with its agency price.
+
+## Our methodology
+
+Our own prices come from our [mobile app development](https://ndcompany.in/services/mobile-app-development) page, in US dollars as set for clients abroad. On 31 October 2026 we read the app development pages and cost guides of 22 Indian agencies, 7 of them in Kolkata, and noted each published price and what it included. The US and UK pay figures come from the Bureau of Labor Statistics and the Office for National Statistics. We first checked the store fees, commission rules, update deadlines and running costs on 22 November 2026, each on the page linked beside it. On 5 December 2026 we read the BLS page, both stores' requirement pages and Apple's review guidelines again and updated what had changed.
+
+### Limitations of this guide
+
+The agency figures are asking prices from 22 websites, not a sample of India's market and not prices anyone paid. We did not check them with the agencies. A salary and a project price measure different things, so the comparison between them is rough. We found no official pay figures for app developers in India. Store fees, commissions and deadlines change, often more than once a year, so read each linked page on the day you set a budget.
+
+## Questions people ask
+
+### How much does a simple app cost to build in India?
+
+With us, a Starter app for both Android and iOS starts at $949 for clients abroad, with up to 8 screens and store submission included. Among the 22 Indian agencies we read, the cheapest packages were often Android only, so compare what each price covers before you compare the prices.
+
+### Is one app for Android and iOS cheaper than two?
+
+Usually, yes. A cross-platform framework such as React Native builds both apps from one codebase, so most of the work is done once. Two native apps, Kotlin for Android and Swift for iOS, mean two builds, and we quote them separately for that reason.
+
+### What does an app cost to run each year?
+
+At least [Apple's $99 yearly membership](https://developer.apple.com/programs/enroll/), plus a backend billed by use, SMS for phone sign-in, map requests and updates. Google charges a one-time fee instead of a yearly one. Our care plan for updates, fixes and backups is $79 a month.
+
+### Do Apple and Google take a cut of my orders?
+
+Not for physical goods or services used outside the app, such as food orders or bookings: those go through your normal card gateway. Digital items sold in the app pay a commission, which [Apple's Small Business Program](https://developer.apple.com/app-store/small-business-program/) sets at 15% for smaller developers.
+
+### How long does it take to get an app into the stores?
+
+Our builds take 4 to 12 weeks by tier. Start the D-U-N-S number early, since [Google says it can take up to 30 days](https://support.google.com/googleplay/android-developer/answer/13628312). Store review itself is usually quick: Apple says it reviews most submissions within a day or two.
 
 ## How we build apps
 
-We are a brand and growth agency in Barrackpore, Kolkata, and we build Android and iOS apps for businesses in the US, the UK, Europe and India. Mobile app development is new for us, so we have no client results to show. What we can offer is a published price, a written scope, test builds on your phone as we go, and accounts that stay in your name. If you have an app in mind, the [mobile app development page](https://ndcompany.in/services/mobile-app-development) explains how to get a quote.
+We are a brand and growth agency in Barrackpore, [Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata), and we build Android and iOS apps for businesses in India and abroad. Our [page for UK businesses](https://ndcompany.in/locations/uk) covers how we work with clients there. Mobile app development is new for us, so we have no client results to show. What we can offer is a published price, a written scope, test builds on your phone as we go, and accounts that stay in your name. If you have an app in mind, the [mobile app development page](https://ndcompany.in/services/mobile-app-development) explains how to get a quote.
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [App stores](https://ndcompany.in/tags#app-stores)
@@ -235,7 +275,7 @@ Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
-We read the websites of 27 agencies on Semrush's India content lists. Of the 21 that sell writing, 4 publish a price, 3 mention ownership and none offers a sample, so here is what to ask.
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
 Read the guide
 
@@ -245,7 +285,7 @@ Guide · 25 Nov 2026
 
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
@@ -255,7 +295,7 @@ Guide · 25 Nov 2026
 
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -327,7 +367,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-24T00:00:00+05:30",
-      "dateModified": "2026-11-30T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -355,7 +395,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Working with an agency, App stores",
       "genre": "Guide",
-      "wordCount": 3179,
+      "wordCount": 3761,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

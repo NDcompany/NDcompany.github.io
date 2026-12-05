@@ -4,7 +4,7 @@ description: "Save a picture as a PDF for free. Turn JPEG, PNG and WebP images i
 url: "https://ndcompany.in/tools/image-to-pdf"
 type: "WebPage"
 published: "2026-10-07"
-modified: "2026-10-27"
+modified: "2026-12-04"
 image: "https://ndcompany.in/assets/share/image-to-pdf.png"
 ---
 
@@ -14,7 +14,7 @@ Free tool
 
 Add your photos or scans, put them in order, choose the page size and margin, and download them as one PDF. The conversion happens in your browser, so your images are never uploaded anywhere.
 
-Updated 27 October 2026
+Updated 4 December 2026
 
 Drop images here, or
 
@@ -77,6 +77,14 @@ No. The converter works in any current browser on a phone, tablet or computer, w
 **Are my images uploaded?**
 
 No. Your browser reads the images and builds the PDF on your device. Nothing is sent to N&D Co. or anyone else.
+
+**Can I convert an image to PDF in my browser without uploading it?**
+
+Yes. Your browser opens each image, draws it onto a page and builds the PDF on your own device. The converter sends no request with your files, so they never leave your phone or computer.
+
+**Does it work on an iPhone with no sign-up?**
+
+Yes. Open this page in Safari on your iPhone, tap the box, pick photos from your library, put them in order and tap Create PDF. There is no sign-up and no app, and the photos stay on your iPhone.
 
 **Which image types can I use?**
 
@@ -166,7 +174,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "isAccessibleForFree": true,
       "inLanguage": "en-IN",
       "datePublished": "2026-10-07",
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-04",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/image-to-pdf.png",

@@ -1,6 +1,6 @@
 ---
-title: "Shopify & E-commerce Website Development, Kolkata | N&D Co."
-description: "A Shopify development company in India, based in Kolkata: Shopify, WooCommerce or custom stores with payment gateways, for sellers in India and worldwide."
+title: "Shopify and E-commerce Development from India | N&D Co."
+description: "Shopify, WooCommerce or custom online stores with payment gateways, built remotely from India for sellers in the US, UK and UAE, with a written quote first."
 url: "https://ndcompany.in/services/ecommerce-solutions"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/ecommerce-solutions.png"
 
 Online store development
 
-# Shopify and e-commerce website development in Kolkata, for sellers across India and worldwide
+# Shopify and e-commerce store development for sellers in the US, UK and UAE
 
-We build online stores that take orders, payments and shipping details without manual work: catalog, checkout, payment gateway and order management set up and tested before launch. The store runs on Shopify, WooCommerce or a custom build, chosen for your catalog size and how you fulfill orders.
+We build online stores from India that take orders, payments and shipping details without manual work, for sellers in the US, UK and UAE: catalog, checkout, payment gateway and order management set up and tested before launch. The store runs on Shopify, WooCommerce or a custom build, chosen for your catalog size and how you fulfill orders.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What are E-commerce Solutions?
 
-E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Razorpay or another Indian gateway), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is based in Barrackpore, Kolkata, and works remotely with sellers worldwide. The Google Search Central page on [product structured data](https://developers.google.com/search/docs/appearance/structured-data/product) describes the markup behind the product schema we add, and each gateway is set up from the provider documentation, such as [Stripe payments](https://docs.stripe.com/payments) or [Razorpay payments](https://razorpay.com/docs/payments/). Our guide to a [free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders) shows how a small store can run.
+E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Stripe, PayPal, Razorpay or the gateway your market uses), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is an India-based team that works remotely with sellers worldwide. The Google Search Central page on [product structured data](https://developers.google.com/search/docs/appearance/structured-data/product) describes the markup behind the product schema we add, and each gateway is set up from the provider documentation, such as [Stripe payments](https://docs.stripe.com/payments) or [Razorpay payments](https://razorpay.com/docs/payments/). Our guide to a [free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders) shows how a small store can run.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -181,7 +181,7 @@ A 7-day post-delivery support window for corrections, then optional maintenance 
 
 ## Who this is for
 
-- Retailers and D2C brands in India and worldwide taking orders through Instagram or WhatsApp who want a store that handles checkout and payment.
+- Retailers and D2C brands in the US, UK, UAE and elsewhere taking orders through Instagram or WhatsApp who want a store that handles checkout and payment.
 - Wholesalers and manufacturers that want a catalog with account-based pricing for their dealers.
 - Businesses selling on a marketplace who want their own storefront and their own customer data.
 - Existing store owners whose site is slow, hard to update or losing orders at checkout.
@@ -199,15 +199,23 @@ A Starter store usually launches 2 to 3 weeks after kickoff, a Growth store 3 to
 
 **What do I need to provide to start?**
 
-Your product list with names, prices, variants and descriptions (a spreadsheet is fine), product photos, your GST details for invoicing, and your business bank account for the payment gateway KYC. If you already have a domain, logo or brand guidelines, share those too. We handle everything else.
+Your product list with names, prices, variants and descriptions (a spreadsheet is fine), product photos, your tax registration details for invoicing, and your business bank account for the payment gateway KYC. If you already have a domain, logo or brand guidelines, share those too. We handle everything else.
 
 **Should I use Shopify, WooCommerce or a custom store?**
 
 Shopify suits most single-brand stores that want low maintenance and accept a monthly platform fee. WooCommerce suits businesses already on WordPress or that want to control the hosting. A custom build is for catalogs, pricing rules or workflows the platforms cannot express, such as a multi-vendor marketplace or a dealer portal. We recommend one in writing after discovery.
 
+**Can you set up payments for a store selling in the UAE, the US or the UK?**
+
+Yes. For sales abroad we connect Stripe, PayPal or another gateway that covers your market and your business type, and test a live payment before launch. Which gateways accept you depends on your business registration, and the gateway makes that decision, not us. [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments).
+
 **Can you integrate Indian payment gateways and cash on delivery?**
 
 Yes. We integrate Razorpay, PhonePe Payment Gateway, Paytm Payment Gateway and other Indian gateways for UPI, cards, net banking and wallets, and set up cash on delivery with any rules you need, such as a maximum order value. Gateway accounts are opened in your business name so settlements go straight to you.
+
+**Can a team in India build my Shopify store?**
+
+Yes. We build and launch stores remotely, and the platform subscription is paid by you directly to Shopify. Our guide looks at what Shopify partners in India charge, taken from the Shopify partner directory. [Shopify development in India: what partners charge](https://ndcompany.in/blogs/shopify-development-india).
 
 **Do you manage the store after launch?**
 
@@ -271,7 +279,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -281,7 +289,7 @@ Guide · 25 Nov 2026
 
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
-Shopify Payments, Stripe and most UAE gateways ask for a trade licence. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
@@ -291,7 +299,7 @@ Guide · 25 Nov 2026
 
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-New Shopify stores get cold offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -312,7 +320,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/ecommerce-solutions#service",
       "name": "E-commerce Solutions",
       "serviceType": "E-commerce Solutions",
-      "description": "E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Razorpay or another Indian gateway), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is based in Barrackpore, Kolkata, and works remotely with sellers worldwide. The Google Search Central page on product structured data describes the markup behind the product schema we add, and each gateway is set up from the provider documentation, such as Stripe payments or Razorpay payments. Our guide to a free online store that takes orders on WhatsApp shows how a small store can run.",
+      "description": "E-commerce Solutions at N&D Co. is the design, build and launch of online stores for businesses that sell physical or digital products. The service includes store design, product catalog setup, payment gateway integration (Stripe, PayPal, Razorpay or the gateway your market uses), shipping and tax configuration, order management, and speed and search optimization of the finished store. Stores are built on Shopify, WooCommerce or as custom applications, depending on the catalog and budget. N&D Co. is an India-based team that works remotely with sellers worldwide. The Google Search Central page on product structured data describes the markup behind the product schema we add, and each gateway is set up from the provider documentation, such as Stripe payments or Razorpay payments. Our guide to a free online store that takes orders on WhatsApp shows how a small store can run.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -353,8 +361,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/ecommerce-solutions#webpage",
       "url": "https://ndcompany.in/services/ecommerce-solutions",
-      "name": "Shopify & E-commerce Website Development, Kolkata | N&D Co.",
-      "description": "A Shopify development company in India, based in Kolkata: Shopify, WooCommerce or custom stores with payment gateways, for sellers in India and worldwide.",
+      "name": "Shopify and E-commerce Development from India | N&D Co.",
+      "description": "Shopify, WooCommerce or custom online stores with payment gateways, built remotely from India for sellers in the US, UK and UAE, with a written quote first.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

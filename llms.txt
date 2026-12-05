@@ -37,6 +37,7 @@ Every page below is also available as Markdown: add .md to its address (https://
 ## Blogs
 
 - [Blogs](https://ndcompany.in/blogs): Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.
+- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost): We read the logo packages 319 US designers publish: the cheapest has a median of $129, half start between $55 and $497. What they include and who owns it.
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links): How to find broken links on your website free, with no page limit: a full crawl of our own site, what it found, and the false alarms to ignore.
 - [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps): Is React bad for SEO? How our client-rendered React site sends crawlable HTML and scores 100 on Lighthouse, and what React sites score on phones.
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search): What Shopify already does for AI search, why llms.txt redirects stopped working, how products reach ChatGPT and Gemini, and how to check your visibility.
@@ -168,6 +169,7 @@ Subjects shared by the blogs and the projects; each tag page lists both.
 ## Company
 
 - [Home](https://ndcompany.in/): agency overview, selected work, client reviews, FAQ and how to reach us.
+- [Research](https://ndcompany.in/research): Every study N&D Co. has run on websites, agencies and prices: headline figures, sample sizes, free CSV data under CC BY 4.0 and how to cite each one.
 - [Frequently asked questions](https://ndcompany.in/faq): every question and answer in one searchable place, across general topics and every service.
 - [Pricing](https://ndcompany.in/pricing): starting prices for every service in Indian rupees and US dollars, what changes the price, and payment and GST basics.
 - [Restaurant marketing](https://ndcompany.in/restaurant-marketing): logos, social media and reels, ads, menus and websites for restaurants, cafes, bars and cloud kitchens, with our food and drink work and its clients' reviews.
@@ -190,6 +192,8 @@ Subjects shared by the blogs and the projects; each tag page lists both.
 - [Security policy](https://ndcompany.in/security-policy): how the site runs, what waits for your consent, how client data is handled and how to report a problem.
 - [Free SEO audit](https://ndcompany.in/free-seo-audit): get a free SEO audit report of your homepage and up to nine more pages, emailed as a PDF within 5 working days.
 - [Free SEO audit conditions](https://ndcompany.in/free-seo-audit-conditions): what the free SEO audit covers, who can ask, when the report arrives and the offer that comes with it.
+- [Google Business Profile checklist](https://ndcompany.in/resources/google-business-profile-checklist): one page to set up, verify and keep a Google Business Profile in order, from our full guide.
+- [Freelancer scam red flags](https://ndcompany.in/resources/freelancer-scam-red-flags): eleven checks before you open a file, book a call or type a code, from a fake Fiverr order and a fake client email.
 - [Book a call](https://ndcompany.in/book-a-call): pick a time for a free 15-minute call about your website, your audit or a project.
 - [About N&D Co.](https://ndcompany.in/about): who we are, how we work, where our clients are and who runs the agency.
 - [Client reviews](https://ndcompany.in/reviews): every review clients have left us on Google and Facebook, as they wrote them, each linked to the project or service it is about.
@@ -216,3 +220,4 @@ Subjects shared by the blogs and the projects; each tag page lists both.
 - [SEO Roosendaal](https://ndcompany.in/nl/seo-roosendaal): SEO voor bedrijven in Roosendaal met klanten aan beide kanten van de grens: audit, on-page SEO, Nederlandse content en een maandrapport, vanaf € 199 per maand.
 - [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven): Engelse teksten laten schrijven voor je website en blog: 4 Engelse SEO-artikelen per maand vanaf € 189, in Brits of Amerikaans Engels, met bronnen.
 - [Herroepingsrecht](https://ndcompany.in/nl/herroepingsrecht): bedenktijd van 14 dagen voor particulieren en het modelformulier voor herroeping.
+- [Hoe veilig zijn Nederlandse websites? Wat 13.827 .nl-homepages laten zien](https://ndcompany.in/nl/blogs/beveiliging-nederlandse-websites): We lazen 13.827 .nl-homepages in 2026: 91% gebruikt HTTPS, maar 56% stuurt geen beveiligingsheaders mee, net als 2 op de 3 WordPress-sites. Wat los je eerst op?

@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/google-business-profile-guide"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-23T00:00:00+05:30"
-modified: "2026-12-04T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/google-business-profile-guide-16x9.png"
 ---
 
@@ -19,7 +19,7 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO
 
 Published 23 October 2026
 
-Updated 4 December 2026
+Updated 5 December 2026
 
 27 min read
 
@@ -244,7 +244,7 @@ Share of 76,158 homepages with each Google place signal
 
 *A homepage can have several signals. Links counted: maps.google, google.com/maps and its country versions, maps.app.goo.gl, goo.gl/maps, g.page and g.co/kgs. Structured data counted: JSON-LD of the type LocalBusiness or any of its schema.org subtypes. Source: N&D Co. study of 76,158 homepages, crawled 28 to 29 November 2026.*
 
-8,796 homepages (11.5%) had some link to the business on Google. It came through a Maps link, a review link, an embedded map or a Maps address in their structured data. Two in three of those only linked out and did not embed a map. Only 614 (0.8%) gave visitors the direct review link. Yet owners get that link from the Ask for reviews button on their profile, as the section on asking for reviews explains.
+8,796 homepages (11.5%) had some link to the business on Google. It came through a Maps link, a review link, an embedded map or a Maps address in their structured data. 2,521 homepages (3.3%) embedded a Google map. Only 614 (0.8%) gave visitors the direct review link. Yet owners get that link from the Ask for reviews button on their profile, as the section on asking for reviews explains.
 
 **Homepages with a Google place signal or LocalBusiness data, by country domain**
 
@@ -258,7 +258,7 @@ Share of 76,158 homepages with each Google place signal
 | .de | 2,236 | 7.0% | 6.4% |
 | All 76,158 | 76,158 | 11.5% | 12.6% |
 
-In our sample, Australian domains linked their place on Google most often, and German ones least. The website platform, in particular, mattered more than the country. Wix homepages carried LocalBusiness data far more often (45.1%) than WordPress ones (7.5%). But WordPress homepages linked to Google Maps more often (16.0% compared to 6.6% on Wix).
+In our sample, Australian domains showed a Google place signal most often, and German ones least. The website platform, in particular, mattered more than the country. Wix homepages carried LocalBusiness data far more often (45.1%) than WordPress ones (7.5%). But WordPress homepages showed a Google place signal more often (16.0% compared to 6.6% on Wix).
 
 The structured data was often thin. Of the 9,632 homepages with LocalBusiness data, 92.9% gave an address and 75.9% a phone number. Only 35.0% gave opening hours, and 28.4% map coordinates. Google's [local business structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) requires the address. It asks for coordinates with at least 5 decimal places, the hours and a phone number with its country code. 5.9% also marked up a star rating or reviews. For local businesses, Google's review snippet rules [only accept these from sites that review other businesses](https://developers.google.com/search/docs/appearance/structured-data/review-snippet), not from a business about itself.
 
@@ -268,9 +268,15 @@ So put the Maps link and the review link on your website, where customers look f
 
 The homepages come from our study of one in 40 registered domains in Common Crawl's December 2025 crawl. We read them again with our own crawler. Our analysis counted links and iframes in the HTML and JSON-LD structured data. We did not request anything from Google. We tested the counts by re-reading 20 of the sites on 30 November. We found they matched the page on 18 of the 19 that answered. The 19th had a Maps address inside a configuration line, not a link, which we rightly left out.
 
+### Ethics
+
+We read only public homepages, one request each, and ran no scripts on them. ShoutingToad ran with its default settings, so it obeyed each site's robots.txt and named itself in its user agent. Our CSV holds totals by platform and country domain only, so no site is named.
+
 ### Limitations of this data
 
 The shares are a floor, not a measure of local businesses alone. The sample includes brands, blogs and online shops with no premises. Phone links and microdata were not counted, although both can carry the same details. One more caveat: the sample has no .nl domains, so it says nothing about Dutch sites. Despite that, the gaps between platforms, such as Wix and WordPress, are wide enough to act on.
+
+The 95% confidence intervals, worked out with the Wilson score method from the counts in our CSV, are narrow. 11.5% of homepages showed a Google place signal (11.3% to 11.8%), 8.8% linked to Google Maps (8.6% to 9.0%) and 0.8% gave the review link (0.7% to 0.9%). LocalBusiness data appeared on 45.1% of Wix homepages (44.1% to 46.1%) against 7.5% of WordPress ones (7.2% to 7.8%). A Google place signal appeared on 16.0% of WordPress homepages (15.6% to 16.4%) against 6.6% on Wix (6.1% to 7.1%).
 
 ## Bing Places and Apple Business Connect
 
@@ -437,7 +443,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -509,7 +515,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-23T00:00:00+05:30",
-      "dateModified": "2026-12-04T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -537,7 +543,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Google Business Profile, Local SEO, Online reviews, Working with an agency",
       "genre": "Guide",
-      "wordCount": 5842,
+      "wordCount": 5971,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

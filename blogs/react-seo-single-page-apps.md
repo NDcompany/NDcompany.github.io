@@ -29,11 +29,11 @@ Key takeaways
 
 - Google runs JavaScript in a headless Chromium after it crawls a page. A page waits in a queue for a few seconds or longer. Google itself says server-side rendering or prerendering is still a great idea because not all bots can run JavaScript.
 - A plain single-page app is fine behind a login or for a tool nobody searches for. Pages you want found need their text, title, canonical and robots tag in the HTML the server sends.
-- In October 2026, 44% of React sites passed Core Web Vitals on phones worldwide, against 53% of all websites. Angular sites passed least often, at 17%.
+- In October 2026, [HTTP Archive](https://httparchive.org/reports/techreport/tech?tech=ALL,React,Next.js,Gatsby,Vue.js,Nuxt.js,Angular&geo=ALL&rank=ALL) showed 44% of React sites passing Core Web Vitals on phones worldwide, against 53% of all websites. Angular sites passed least often, at 17%.
 - We kept our site client-rendered and added a prerender step. A real Chrome saves each route as HTML at build time, and the build stops if a page's canonical or robots tag is wrong.
 - Most of our speed work went into keeping the app's own code out of the first paint. Loading it after the first paint took our mobile Lighthouse score from 89 to 100.
 
-This post is for founders and developers who already have a React, Vue or Angular site, or are about to build one. React is the most common of the three: in October 2026 it was on 15% of the websites HTTP Archive tested on phones. If you want the wider list first, our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers crawling, indexing and sitemaps for any kind of site.
+This post is for founders and developers who already have a React, Vue or Angular site, or are about to build one (our guide on [how to plan a business website](https://ndcompany.in/blogs/plan-a-business-website) helps before you pick a framework). React is the most common of the three: in October 2026 it was on 15% of the websites HTTP Archive tested on phones. If you want the wider list first, our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers crawling, indexing and sitemaps for any kind of site.
 
 ## How Google handles a JavaScript site
 
@@ -143,7 +143,7 @@ We measured 70 to 95 milliseconds for the first layout of a long page on a deskt
 
 The route list is the single source for both jobs. It drives the snapshots and also writes the sitemaps, so a page cannot be in one and missing from the other. Each address gets a `lastmod` from the date its source file last changed in git, or for a post the date it was last really updated. We leave out `priority` and `changefreq`, which Google's [guide to building a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) says it ignores.
 
-Markdown is a plain text format that AI tools read easily. Since 21 October 2026 the same pass also saves a Markdown copy of each indexable page's main content, linked from the page's head. It also writes one file with the full text of our content pages. That is for AI tools and agents that read text rather than pages. If you are weighing whether to let AI crawlers in at all, our [study of which sites block AI crawlers](https://ndcompany.in/blogs/ai-crawler-blocking-study) shows what other sites decided.
+Markdown is a plain text format that AI tools read easily. Since 21 October 2026 the same pass also saves a Markdown copy of each indexable page's main content, linked from the page's head. It also writes one file with the full text of our content pages. That is for AI tools and agents that read text rather than pages, and our guide on [how to optimize content for LLMs](https://ndcompany.in/blogs/optimize-content-for-llms) covers the writing side. If you are weighing whether to let AI crawlers in at all, our [study of which sites block AI crawlers](https://ndcompany.in/blogs/ai-crawler-blocking-study) shows what other sites decided.
 
 ### 8. Lock the scripts down
 
@@ -200,7 +200,7 @@ Yes. According to Google Search Central, Googlebot queues every page that answer
 
 ### Next.js vs a plain React app: which is better for SEO?
 
-Next.js renders pages on the server or at build time, so crawlers get HTML without extra work. A plain React app needs a prerender step to match it. Speed is a separate question: in October 2026, 37% of Next.js sites passed Core Web Vitals on phones worldwide, against 44% of React sites.
+Next.js renders pages on the server or at build time, so crawlers get HTML without extra work. A plain React app needs a prerender step to match it. Speed is a separate question: in October 2026, [HTTP Archive](https://httparchive.org/reports/techreport/tech?tech=ALL,React,Next.js,Gatsby,Vue.js,Nuxt.js,Angular&geo=ALL&rank=ALL) showed 37% of Next.js sites passing Core Web Vitals on phones worldwide, against 44% of React sites.
 
 ### Do AI crawlers run JavaScript?
 
@@ -259,7 +259,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -269,7 +269,7 @@ Guide · 26 Nov 2026
 
 ### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
 
-SEO takes months, not weeks. Here is what Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our own new site saw in its first three weeks.
+SEO is a process of months, not weeks. What Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our relaunched site saw in its first three weeks.
 
 Read the guide
 
@@ -369,7 +369,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Technical SEO, Core Web Vitals, AI search",
       "genre": "Guide",
-      "wordCount": 3418,
+      "wordCount": 3453,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

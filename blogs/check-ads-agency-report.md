@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/check-ads-agency-report"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-25T00:00:00+05:30"
-modified: "2026-11-25T00:00:00+05:30"
+modified: "2026-12-01T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/check-ads-agency-report-16x9.png"
 ---
 
@@ -13,17 +13,19 @@ image: "https://ndcompany.in/assets/blog/check-ads-agency-report-16x9.png"
 
 # Your ads report shows a high return but you are losing money: how to check it
 
-ROAS is revenue divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+ROAS is the revenue an ad platform credits, divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 25 November 2026
 
-8 min read
+Updated 1 December 2026
+
+10 min read
 
 ![Illustration of a monitor showing rising columns and a green arrow going up, beside a shop receipt whose total a magnifying glass shows with a red arrow going down](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='180'%20y='160'%20width='760'%20height='500'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='202'%20y='182'%20width='716'%20height='456'%20rx='8'%20fill='%23ffffff'/%3e%3crect%20x='520'%20y='660'%20width='80'%20height='130'%20fill='%233f3d56'/%3e%3crect%20x='440'%20y='790'%20width='240'%20height='22'%20rx='8'%20fill='%233f3d56'/%3e%3cg%20fill='%23f2f2f2'%3e%3crect%20x='240'%20y='210'%20width='180'%20height='60'%20rx='10'/%3e%3crect%20x='440'%20y='210'%20width='180'%20height='60'%20rx='10'/%3e%3c/g%3e%3crect%20x='260'%20y='232'%20width='110'%20height='16'%20rx='8'%20fill='%23333446'/%3e%3crect%20x='460'%20y='232'%20width='80'%20height='16'%20rx='8'%20fill='%233f3d56'/%3e%3crect%20x='260'%20y='590'%20width='620'%20height='6'%20rx='3'%20fill='%23cccccc'/%3e%3cg%20fill='%23333446'%3e%3crect%20x='280'%20y='520'%20width='64'%20height='70'%20rx='6'/%3e%3crect%20x='380'%20y='480'%20width='64'%20height='110'%20rx='6'/%3e%3crect%20x='480'%20y='430'%20width='64'%20height='160'%20rx='6'/%3e%3crect%20x='580'%20y='380'%20width='64'%20height='210'%20rx='6'/%3e%3crect%20x='680'%20y='330'%20width='64'%20height='260'%20rx='6'/%3e%3crect%20x='780'%20y='290'%20width='64'%20height='300'%20rx='6'/%3e%3c/g%3e%3cpath%20d='M290%20486l170-80%20110%2020%20240-150'%20fill='none'%20stroke='%232fa36b'%20stroke-width='14'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M858%20245l-30%2060-38-52z'%20fill='%232fa36b'/%3e%3cpath%20d='M1040%20220h300v520l-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20z'%20fill='%23dfdfe0'%20transform='translate(14%2014)'/%3e%3cpath%20d='M1040%20220h300v520l-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20-25%2020-25-20z'%20fill='%23ffffff'/%3e%3crect%20x='1080'%20y='256'%20width='220'%20height='40'%20rx='8'%20fill='%23333446'/%3e%3crect%20x='1130'%20y='312'%20width='120'%20height='10'%20rx='5'%20fill='%23cccccc'/%3e%3cg%20fill='%23dfdfe0'%3e%3crect%20x='1080'%20y='350'%20width='140'%20height='14'%20rx='7'/%3e%3crect%20x='1080'%20y='386'%20width='110'%20height='14'%20rx='7'/%3e%3crect%20x='1080'%20y='422'%20width='130'%20height='14'%20rx='7'/%3e%3crect%20x='1080'%20y='458'%20width='100'%20height='14'%20rx='7'/%3e%3c/g%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='1250'%20y='350'%20width='50'%20height='14'%20rx='7'/%3e%3crect%20x='1250'%20y='386'%20width='50'%20height='14'%20rx='7'/%3e%3crect%20x='1250'%20y='422'%20width='50'%20height='14'%20rx='7'/%3e%3crect%20x='1250'%20y='458'%20width='50'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='1080'%20y='494'%20width='220'%20height='4'%20rx='2'%20fill='%23cccccc'/%3e%3crect%20x='1080'%20y='514'%20width='100'%20height='20'%20rx='10'%20fill='%23090814'/%3e%3crect%20x='1240'%20y='514'%20width='60'%20height='20'%20rx='10'%20fill='%23e5484d'/%3e%3cpath%20d='M1146%20640a84%2084%200%201%200%20168%200a84%2084%200%201%200-168%200zM1164%20640a66%2066%200%201%200%20132%200a66%2066%200%201%200-132%200z'%20fill='%233f3d56'%20fill-rule='evenodd'/%3e%3cpath%20d='M1284%20704l20-20%2098%2098-20%2020z'%20fill='%233f3d56'/%3e%3crect%20x='1218'%20y='592'%20width='24'%20height='52'%20rx='4'%20fill='%23e5484d'/%3e%3cpath%20d='M1196%20638h68l-34%2044z'%20fill='%23e5484d'/%3e%3c/svg%3e)
 
-An ads report can show a high return while your business loses money, because the ROAS in Google Ads and Meta Ads Manager is revenue divided by ad cost, counted by each platform's own rules. It leaves out your product costs, it credits sales up to 30 days after a click, it can include modelled and view-through sales, and two platforms can both claim the same order. To check a report, compare the platform's sales with your own orders for the same dates, work out the return you need to break even on your margin, and look at how the conversions are counted. This guide shows how, from Google's and Meta's own documentation, read on 15 November 2026.
+An ads report can show a high return and your business can still lose money, because the ROAS in Google Ads and Meta Ads Manager is revenue divided by ad cost, counted by each platform's own rules. It leaves out your product costs, it credits sales up to 30 days after a click, it can include modelled and view-through sales, and two platforms can both claim the same order. To check a report, compare the platform's sales with your own orders for the same dates, work out the return you need to break even on your margin, and look at how the conversions are counted. This guide shows how, from Google's and Meta's own documentation, read on 15 November 2026.
 
 Key takeaways
 
@@ -60,15 +62,21 @@ Google Ads counts a conversion within a window after the ad interaction. For cli
 
 ### Each platform counts the same sale
 
-Shopify puts it simply: "Each platform credits sales by using its own rules", and in its example of a customer who clicked an email and a Google ad, "each platform can count the same sale" ([Shopify help: marketing performance](https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/marketing-performance)). Add up the sales Google, Meta and your email tool each claim, and the total can be larger than your shop's real sales.
+Attribution is the set of rules a platform uses to decide which ad gets credit for a sale, and every platform has its own. According to [Shopify's help page on measuring marketing performance](https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/marketing-performance), that is exactly how one order turns into two:
+
+> "Each platform credits sales by using its own rules. For example, if a customer clicks both your email and your Google ad before they buy, then each platform can count the same sale."
+>
+> Shopify Help Center, [Measuring marketing performance](https://help.shopify.com/en/manual/promoting-marketing/analyze-marketing/marketing-performance)
+
+Add up the sales Google, Meta and your email tool each claim, and the total can be larger than your shop's real sales.
 
 ### Some sales are estimated
 
 Both platforms model sales they cannot observe. Google says modelled conversions "estimate conversions that Google is unable to observe directly", and "Many cross-device conversions are also modeled" ([Google Ads help: modeled conversions](https://support.google.com/google-ads/answer/10081327?hl=en)). Meta says "statistical modelling may be used to account for some events, as well as for the values assigned to those events." Modelling is not wrong, but it means the report is partly an estimate.
 
-### The dates do not line up
+### Google Ads vs Analytics: the dates do not line up
 
-Google's main conversion columns are "calculated based on the time of the click, not the time of the conversion" ([Google Ads help: comparing Google Ads and Analytics data](https://support.google.com/google-ads/answer/6270625?hl=en)). A sale on 3 March from a click on 25 February shows in February in Google Ads and in March in your shop. The same page says differences, "often up to 20%, are expected due to different attribution models", and suggests the "All conv. (by conv. time)" column for a closer comparison with Analytics.
+According to [Google Ads help on comparing Google Ads and Analytics data](https://support.google.com/google-ads/answer/6270625?hl=en), the main conversion columns are "calculated based on the time of the click, not the time of the conversion". A sale on 3 March from a click on 25 February shows in February in Google Ads and in March in your shop. The same page says differences, "often up to 20%, are expected due to different attribution models", and suggests the "All conv. (by conv. time)" column for a closer comparison with Analytics.
 
 ## Is the account counting some sales twice?
 
@@ -100,11 +108,47 @@ A conversion is recorded when the order is placed. If the customer returns it, t
 
 ## What are you entitled to from your ads agency?
 
-Google's advice to advertisers who use an agency is that "The third party agency must set up a separate Ads account for you", that "At a minimum, you have the right to know the number of clicks, impressions, and the total cost of your Google ads", and to get "an official copy of your agreement in writing" ([Google Ads: working with a third party](https://support.google.com/adspolicy/answer/9457109?hl=en)). Ask for admin access to your own account too; our guide to [what access to give an agency](https://ndcompany.in/blogs/agency-access-guide) covers Google Ads, Meta and the rest. Our guide to [contracts and ownership when you outsource](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership) covers what to put in writing.
+According to [Google's advertiser guide to working with third parties](https://support.google.com/adspolicy/answer/9457109?hl=en), "The third party agency must set up a separate Ads account for you", and you should get "an official copy of your agreement in writing". The same guide sets the floor for any report:
+
+> "At a minimum, you have the right to know the number of clicks, impressions, and the total cost of your Google ads."
+>
+> Google Ads, [Advertiser guide: Working with third parties](https://support.google.com/adspolicy/answer/9457109?hl=en)
+
+Ask for admin access to your own account too; our guide to [what access to give an agency](https://ndcompany.in/blogs/agency-access-guide) covers Google Ads, Meta and the rest. Our guide to [contracts and ownership when you outsource](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership) covers what to put in writing, and our study of [how to choose an SEO agency](https://ndcompany.in/blogs/choose-seo-agency-india) lists the same kind of questions for search work.
 
 ## How we report on ads
 
 Our [digital marketing service](https://ndcompany.in/services/digital-marketing) runs Google Ads and Meta ads in accounts you own, sets up conversion tracking first, and sends a monthly report on spend, clicks, cost per lead and what we change next. You pay the ad spend to Google or Meta directly, so the platform's invoice shows exactly what was spent. We do not promise a return on ad spend. If you sell online, our [Shopify marketing](https://ndcompany.in/shopify-marketing) page shows how ads fit with SEO, and our [restaurant ad ideas](https://ndcompany.in/blogs/restaurant-ad-ideas) show what we make for food businesses.
+
+## Questions people ask
+
+### What is a good ROAS?
+
+It depends on your margin. The ROAS you need to break even is 1 divided by your margin after product, shipping and fees. At a 25% margin that is 4, so a reported ROAS of 4 only covers the ads. Anything above break-even, after returns, is profit.
+
+### Is ROAS the same as profit?
+
+No. Google defines its figure as conversion value divided by cost, and Meta as purchase conversion value divided by amount spent. Both are revenue. Profit is what is left after the cost of the product, shipping, payment fees, returns and the ads themselves.
+
+### Why does Google Ads show more sales than my shop?
+
+Usually for four reasons: it credits sales up to 30 days after a click by default, it models some sales it cannot see, it may count one purchase twice through two conversion actions, and Meta or your email tool can claim the same order too.
+
+### How big a gap between Google Ads and Analytics is normal?
+
+Google says differences of "often up to 20%" are expected because the two use different attribution models, according to its [help page comparing the two](https://support.google.com/google-ads/answer/6270625?hl=en). A much larger gap usually means a counting problem worth checking.
+
+### Should my ads agency let me see my own account?
+
+Yes. Google's guide for advertisers says the agency must set up a separate Ads account for you, and that you have the right to know at least the clicks, impressions and total cost. Ask for admin access, and keep it after the work ends.
+
+## Our methodology
+
+This guide is a reading of the platforms' own documentation, not a study of client accounts. We read the Google Ads help centre, Google's advertiser guide, the Meta Business Help Centre and Shopify's help centre on 15 November 2026, and every quotation comes from those pages. We checked the two longer quotations against their pages again on 1 December 2026. The break-even table is our own arithmetic: 1 divided by the margin, applied to 1,000 of ad spend. Each step of the 30-minute check tests one of the reasons a report can run high.
+
+### Limitations of this guide
+
+Defaults change. Google and Meta adjust conversion windows, columns and modelling from time to time, and Meta's help pages move often, so check the current setting in your own account. The break-even table also leaves out fixed costs such as rent and salaries, so the real figure you need is higher. Pausing a campaign for two weeks is a rough test, not a controlled experiment: a sale, a season or a competitor can move your orders in the same weeks. Finally, the point about brand searches is our reading, not something Google states.
 
 - [Online advertising](https://ndcompany.in/tags/online-advertising)
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
@@ -144,6 +188,16 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
+Branding
+
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
+
 SEO
 
 Guide · 5 Dec 2026
@@ -151,16 +205,6 @@ Guide · 5 Dec 2026
 ### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
 
 A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
-
-Read the guide
-
-SEO
-
-Guide · 4 Dec 2026
-
-### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-
-Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 
@@ -232,7 +276,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-25T00:00:00+05:30",
-      "dateModified": "2026-11-25T00:00:00+05:30",
+      "dateModified": "2026-12-01T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -260,7 +304,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Marketing",
       "keywords": "Online advertising, Working with an agency",
       "genre": "Guide",
-      "wordCount": 1721,
+      "wordCount": 2254,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

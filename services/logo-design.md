@@ -1,6 +1,6 @@
 ---
-title: "Logo Design Company in Kolkata: Custom Logos | N&D Co."
-description: "Custom logo design by N&D Co., Barrackpore, Kolkata: concept directions, refinement, editable vector files and a usage guide for businesses in India and abroad."
+title: "Custom Logo Design for New Businesses, Remote | N&D Co."
+description: "Custom logo design for new and growing businesses in the US, UK and UAE: concept directions, refinement, editable vector files and a usage guide."
 url: "https://ndcompany.in/services/logo-design"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/logo-design.png"
 
 Custom logo design
 
-# Logo design in Kolkata for new and growing businesses
+# Custom logo design for new and growing businesses in the US, UK and UAE
 
-We design logos from scratch for businesses starting out or replacing a mark that no longer fits. You receive a primary logo, alternate lockups, a color palette and editable vector files, and the rights to the final design once the project is paid in full.
+We design logos from scratch, remotely from India, for businesses in the US, UK and UAE that are starting out or replacing a mark that no longer fits. You receive a primary logo, alternate lockups, a color palette and editable vector files, and the rights to the final design once the project is paid in full.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Logo Design?
 
-Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. SVG, one of the vector formats we deliver, is specified by the W3C in the [SVG 2 specification](https://www.w3.org/TR/SVG2/). A logo can also be registered as a trademark, which [WIPO](https://www.wipo.int/trademarks/en/) defines as a sign that distinguishes the goods or services of one business from those of others. For an example of the work, see [our case study of the Sea Seven Fish logo and brand identity](https://ndcompany.in/projects/sea-seven-fish).
+Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is an India-based team that works with businesses worldwide. SVG, one of the vector formats we deliver, is specified by the W3C in the [SVG 2 specification](https://www.w3.org/TR/SVG2/). A logo can also be registered as a trademark, which [WIPO](https://www.wipo.int/trademarks/en/) defines as a sign that distinguishes the goods or services of one business from those of others. For an example of the work, see [our case study of the Sea Seven Fish logo and brand identity](https://ndcompany.in/projects/sea-seven-fish).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -170,7 +170,7 @@ After the balance is paid, you receive every lockup in AI, EPS, SVG, PDF and PNG
 
 ## Who this is for
 
-- Founders registering a new company in Kolkata, anywhere else in India, or anywhere in the world who need a logo before printing cards or opening a social account.
+- Founders registering a new company in the US, UK, UAE or anywhere else who need a logo before printing cards or opening a social account.
 - Established businesses whose current logo no longer works on a website or a phone screen.
 - Product brands that need a mark strong enough to sit on packaging next to bigger competitors.
 - Clubs and events that need an identity for a fixed period and want to keep the editable files.
@@ -304,6 +304,16 @@ Guides on the work behind Logo Design.
 
 Branding
 
+Guide · 6 Dec 2026
+
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+
+Read the guide
+
+Branding
+
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -319,16 +329,6 @@ Guide · 3 Nov 2026
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
-
-Branding
-
-Guide · 23 Oct 2026
-
-### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-
-What a logo job and a full identity should each hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -349,7 +349,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/logo-design#service",
       "name": "Logo Design",
       "serviceType": "Logo Design",
-      "description": "Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is based in Barrackpore, Kolkata, and works with businesses worldwide. SVG, one of the vector formats we deliver, is specified by the W3C in the SVG 2 specification. A logo can also be registered as a trademark, which WIPO defines as a sign that distinguishes the goods or services of one business from those of others. For an example of the work, see our case study of the Sea Seven Fish logo and brand identity.",
+      "description": "Logo Design at N&D Co. is a custom service that produces an original logo and the basic identity elements around it. It includes market research, concept sketches, refinement of a chosen direction, a primary logo with horizontal, stacked and icon-only versions, a color palette, and editable vector files in AI, EPS, SVG and PDF. It is for startups and small businesses that need a first logo or a redesign. N&D Co. is an India-based team that works with businesses worldwide. SVG, one of the vector formats we deliver, is specified by the W3C in the SVG 2 specification. A logo can also be registered as a trademark, which WIPO defines as a sign that distinguishes the goods or services of one business from those of others. For an example of the work, see our case study of the Sea Seven Fish logo and brand identity.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -390,8 +390,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/logo-design#webpage",
       "url": "https://ndcompany.in/services/logo-design",
-      "name": "Logo Design Company in Kolkata: Custom Logos | N&D Co.",
-      "description": "Custom logo design by N&D Co., Barrackpore, Kolkata: concept directions, refinement, editable vector files and a usage guide for businesses in India and abroad.",
+      "name": "Custom Logo Design for New Businesses, Remote | N&D Co.",
+      "description": "Custom logo design for new and growing businesses in the US, UK and UAE: concept directions, refinement, editable vector files and a usage guide.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

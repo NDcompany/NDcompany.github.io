@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/local-seo-audit"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-26T00:00:00+05:30"
-modified: "2026-10-28T00:00:00+05:30"
+modified: "2026-12-05T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/local-seo-audit-16x9.png"
 ---
 
@@ -13,58 +13,70 @@ image: "https://ndcompany.in/assets/blog/local-seo-audit-16x9.png"
 
 # How to run a local SEO audit: a checklist for small businesses
 
-Seven checks in order, each with the Google or Bing rule behind it: search like a customer and size up competitors, the profile, matching details everywhere, your site, reviews, links and a baseline to measure against.
+A local SEO audit is a check of what decides whether nearby searchers find you. Seven checks in order, each with the Google or Bing rule behind it: competitors, the profile, matching details, your site, reviews, links and a baseline.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
 
 Published 26 October 2026
 
-Updated 28 October 2026
+Updated 5 December 2026
 
-9 min read
+12 min read
 
-![Illustration of a building inspected through a large magnifying glass](https://ndcompany.in/assets/local-seo-audit-LQFQ6CcK.svg)
+![Illustration of a map with three pins, one large pin over a shop front, beside a checklist card with ticks, five review stars and a small rising chart](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3cpath%20d='M110%20200l260-70l260%2070l260-70v560l-260%2070l-260-70l-260%2070z'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'%20stroke-linejoin='round'/%3e%3cpath%20d='M370%20130v560M630%20200v560'%20stroke='%23d6d6e3'%20stroke-width='6'%20fill='none'/%3e%3cpath%20d='M150%20520c120-40%20220%2060%20340%2010s200-120%20340-60'%20stroke='%23ffffff'%20stroke-width='26'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='380'%20y='430'%20width='200'%20height='140'%20rx='10'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='7'/%3e%3cpath%20d='M380%20470h200'%20stroke='%23e76f51'%20stroke-width='26'%20fill='none'/%3e%3crect%20x='455'%20y='500'%20width='50'%20height='70'%20fill='%23333446'/%3e%3cpath%20d='M480%20410c-60-70-90-110-90-160a90%2090%200%200%201%20180%200c0%2050-30%2090-90%20160z'%20fill='%23e76f51'%20stroke='%23333446'%20stroke-width='7'/%3e%3ccircle%20cx='480'%20cy='250'%20r='32'%20fill='%23ffffff'/%3e%3cpath%20d='M230%20330c-22-26-34-40-34-58a34%2034%200%200%201%2068%200c0%2018-12%2032-34%2058zM770%20380c-22-26-34-40-34-58a34%2034%200%200%201%2068%200c0%2018-12%2032-34%2058z'%20fill='%23d6d6e3'%20stroke='%23333446'%20stroke-width='5'/%3e%3crect%20x='1020'%20y='150'%20width='440'%20height='560'%20rx='28'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M1070%20250l20%2020l38-40M1070%20350l20%2020l38-40M1070%20450l20%2020l38-40'%20stroke='%232a9d8f'%20stroke-width='11'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3cpath%20d='M1160%20250h240M1160%20350h200M1160%20450h220'%20stroke='%23d6d6e3'%20stroke-width='16'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M1090%20530l9%2019l21%203l-15%2015l4%2021l-19-10l-19%2010l4-21l-15-15l21-3zM1160%20530l9%2019l21%203l-15%2015l4%2021l-19-10l-19%2010l4-21l-15-15l21-3zM1230%20530l9%2019l21%203l-15%2015l4%2021l-19-10l-19%2010l4-21l-15-15l21-3zM1300%20530l9%2019l21%203l-15%2015l4%2021l-19-10l-19%2010l4-21l-15-15l21-3zM1370%20530l9%2019l21%203l-15%2015l4%2021l-19-10l-19%2010l4-21l-15-15l21-3z'%20fill='%23f4b400'/%3e%3cpath%20d='M1070%20685l90-25l80%2012l90-35l90-22'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3c/svg%3e)
 
-A local SEO audit checks the things that decide whether your business shows up when people nearby search for what you sell: your Google Business Profile, whether your name, address and phone number match everywhere, your website's location details, your reviews, the links that point to you, and the numbers that show what is working. This checklist takes you through each one in order, with the rule or source behind every check, so you can run it yourself in an afternoon.
+A local SEO audit is a check of what decides whether your business shows up when people nearby search for what you sell. It covers seven things. You start with where you appear in search today and with your Google Business Profile. Next you check that your name, address and phone number match everywhere, and look at your website's location details. Last come your reviews, the links that point to you, and the numbers that show what is working. This checklist takes you through each one in order. Every check links the rule or source behind it, so you can run the audit yourself in an afternoon.
 
 Key takeaways
 
 - Google ranks local results mainly on relevance, distance and prominence, and says there is no way to pay for a better local ranking.
 - A business name with extra keywords or locations breaks Google's guidelines and can get a profile suspended.
 - Keep your name, address and phone number the same on Google, Bing, Apple Maps, directories and your own site.
-- Review count, rating and recency all matter to customers: in a 2026 US survey, 47% said they won't use a business with fewer than 20 reviews.
+- Reviews count twice: Google says "more reviews and positive ratings can help your business's local ranking", and customers read them before they choose.
 - Measure before you change anything, using the Business Profile performance view and Search Console.
 
 ## How Google ranks local results
 
-Google says local results are "mainly based on relevance, distance, and popularity", and its help page defines the three as relevance, distance and prominence ([Google Business Profile Help, tips to improve your local ranking](https://support.google.com/business/answer/7091?hl=en)):
+According to [Google Business Profile Help](https://support.google.com/business/answer/7091?hl=en), local results are "mainly based on relevance, distance, and popularity", and the same page describes the three as relevance, distance and prominence:
 
 - **Relevance** is "how well a Business Profile matches what someone is searching for". Complete and detailed business information helps here.
 - **Distance** is "how far each business is from the customer who's searching". You can't change it, but an accurate address and service area make sure it is measured from the right place.
 - **Prominence** is "how well-known a business is", based partly on "how many websites link to your business and how many reviews you have".
 
-The same page says: "There's no way to request or pay for a better local ranking on Google." Every check in this local SEO audit works on one of these three factors.
+The same page rules out the shortcut many owners are offered:
+
+> "There's no way to request or pay for a better local ranking on Google."
+>
+> Google Business Profile Help, [Tips to improve your local ranking on Google](https://support.google.com/business/answer/7091?hl=en)
+
+Every check in this local SEO audit works on one of these three factors.
 
 ## Step 1: search like a customer and list your competitors
 
-Start with what customers see. On a phone, search for your main service the way a customer would ("bakery near me", "AC repair Salt Lake", "dentist in Barrackpore") and note where your business appears in the map results (often called the local pack) and in the results below them. Repeat for your two or three most important services. Distance changes the results, so a search from your own shop shows you more favourably than a search from across the city: ask someone in another area to repeat it.
+The first check is what customers see. On a phone, search for your main service the way a customer would: "bakery near me", "AC repair Salt Lake" or "dentist in Barrackpore". (Our page on [SEO in Kolkata](https://ndcompany.in/locations/india/west-bengal/kolkata/seo) shows what searches like these look like in one city.) Note where your business appears in the map results, often called the local pack, and in the results below them. Repeat for your two or three most important services. Distance changes the results. A search from your own shop shows you more favourably than a search from across the city, so ask someone in another area to repeat it.
 
 ### Which searches to check
 
-Don't guess the searches. Your Business Profile's performance view lists the searches people used to find your profile, and Search Console lists the queries that brought people to your website (both are covered in step 7). Pick the three to five that match what you sell, plus the obvious ones a new customer would type, such as your service with your town's name.
+Don't guess the searches. Your Business Profile's performance view lists the searches people used to find your profile. Search Console lists the queries that brought people to your website. Both are covered in step 7. Pick the three to five that match what you sell, plus the obvious ones a new customer would type, such as your service with your town's name.
 
 ### What to note about each competitor
 
-For the three businesses that appear above you most often, open their profiles and write down what anyone can see: the category shown under their name, how many reviews they have, their average rating, how recent their newest reviews are, whether they answer reviews, how many photos they show, and whether their website has a page for the service you searched. Then do the same for your own profile. The gaps between you and them are usually the first things to fix.
+For the three businesses that appear above you most often, open their profiles and write down what anyone can see. Note the category shown under their name, how many reviews they have and their average rating. Note how recent their newest reviews are, whether they answer reviews and how many photos they show. Last, check whether their website has a page for the service you searched. Then do the same for your own profile. The gaps between you and them are usually the first things to fix.
 
 Write the results down. They are your starting point, and the rest of the audit explains them.
 
 ## Step 2: check your Google Business Profile
 
-Your profile carries most of the relevance signal. Check each line against [Google's guidelines for representing your business](https://support.google.com/business/answer/3038177?hl=en):
+Your profile is where most of the relevance signal comes from. One rule is strict enough to quote in full. According to [Google's guidelines for representing your business](https://support.google.com/business/answer/3038177?hl=en), a name with extras added can cost you the profile:
+
+> "Including unnecessary information in your business name isn't permitted, and could result in the suspension of your Business Profile."
+>
+> Google Business Profile Help, [Guidelines for representing your business on Google](https://support.google.com/business/answer/3038177?hl=en)
+
+Check each line against those guidelines:
 
 - **One profile per business.** "There should only be one profile per business." Search Maps for your name and phone number to find duplicates.
-- **The real name, nothing added.** Your name "should reflect your business's real-world name", and "including unnecessary information in your business name isn't permitted, and could result in the suspension of your Business Profile." No taglines, services or locations in the name.
+- **The real name, nothing added.** Your name "should reflect your business's real-world name". No taglines, services or locations in the name.
 - **Address or service area.** Use "a precise, accurate address and/or service area". If you visit customers rather than receive them, "you should hide your business address from customers."
 - **Few, specific categories.** "Use as few categories as possible to describe your overall core business," and "do not use categories solely as keywords."
 - **Complete details.** Google lists your full address if customers can visit, your hours "including special store hours", what kind of business you are, and other details such as parking or Wi-Fi.
@@ -74,7 +86,7 @@ Our [Google Business Profile guide](https://ndcompany.in/blogs/google-business-p
 
 ## Step 3: make your details match everywhere
 
-Customers and search engines meet your business in many places. Listings that name your business on other sites are often called citations, and the name, address and phone number together are often shortened to NAP. Check that your name, address, phone number, website and hours are identical on each. Bing says the same: "we recommend keeping your business name, address, phone number, website, and other key details consistent and up to date across all of your online channels" ([Bing Places for Business help](https://www.bing.com/forbusiness/help/introduction)).
+Your details have to match in every place customers and search engines meet your business. Listings that name your business on other sites, for example in directories, are often called citations. The name, address and phone number together are often shortened to NAP. Check that your name, address, phone number, website and hours are identical on each. Bing asks for the same thing. According to its help pages, "we recommend keeping your business name, address, phone number, website, and other key details consistent and up to date across all of your online channels" ([Bing Places for Business help](https://www.bing.com/forbusiness/help/introduction)).
 
 - **Bing Places.** A free Bing service. You can import from your Google profile: "Google sync lets you quickly import your business information from your existing Google Business Profile (GBP) and keep it up to date on Bing Places" ([Bing's Google sync help](https://www.bing.com/forbusiness/help/syncGoogleBusinessProfile)). Bing warns that "syncing may create duplicate listings", so search for an existing listing first.
 - **Apple Maps.** Claim your place card through [Apple Business](https://business.apple.com/) to control your logo, hours, photos and contact details. Apple says "feature and service availability varies by country and region".
@@ -83,38 +95,25 @@ Customers and search engines meet your business in many places. Listings that na
 
 ## Step 4: check your website's location details
 
-Your website supports your profile. First check that the website link on your profile still works: in our [check of 901 Kolkata businesses](https://ndcompany.in/blogs/kolkata-small-business-websites), more than one listed link in ten was dead. Then check three things.
+Your website should back up your profile. First check that the website link on your profile still works. When we checked 901 Kolkata businesses on Google Maps on 30 October 2026, more than one listed link in ten was dead. 471 of them (52%) listed no website at all, and only 30% of the sites that worked were marked up as a local business for Google (our [Kolkata page](https://ndcompany.in/locations/india/west-bengal/kolkata) has the wider findings). Then check three things.
 
 ### Contact details on the page
 
-Your name, address (unless you hide it as a service-area business), phone number and hours should be on the site as text, not only inside an image, and match your profile exactly.
+Your name, address (unless you hide it as a service-area business), phone number and hours should be on the site as text and match your profile exactly. Don't put them only inside an image.
 
 ### LocalBusiness structured data
 
-Structured data tells Google your details in a form it reads directly. For a local business, Google requires `name` and `address`, and recommends `telephone` ("Be sure to include the country code and area code"), `openingHoursSpecification`, `geo` coordinates ("at least 5 decimal places"), `url` and, for food businesses, `menu` ([Google Search Central on LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business)). Review markup is "only recommended for sites that capture reviews about other local businesses", so don't add review stars about yourself. Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) shows how to test structured data.
+Structured data tells Google your details in a form it reads directly. For a local business, Google requires `name` and `address`. It also recommends `telephone` ("Be sure to include the country code and area code"), `openingHoursSpecification`, `geo` coordinates ("at least 5 decimal places"), `url` and, for food businesses, `menu` ([Google Search Central on LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business)). Review markup is "only recommended for sites that capture reviews about other local businesses", so don't add review stars about yourself. Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) shows how to test structured data.
 
-### Location pages, not doorway pages
+### Location pages vs doorway pages
 
-A business with several branches can have one useful page per branch. Pages made only to rank for city after city are a problem: Google's spam policies list "having multiple domain names or pages targeted at specific regions or cities that funnel users to one page" as doorway abuse ([Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies)). If your location pages differ only in the city name, merge them or give each one real, local content. To check a page's title, description, headings and structured data, and compare its words with a competitor's page, run it through [RankGuru, our free on-page SEO checker](https://ndcompany.in/tools/rankguru). To check every page of the site at once, crawl it with [ShoutingToad, our free and open-source SEO spider](https://ndcompany.in/open-source/shoutingtoad).
+A business with several branches can have one useful page per branch. Pages made only to rank for city after city, however, are a problem. Google's spam policies list "having multiple domain names or pages targeted at specific regions or cities that funnel users to one page" as doorway abuse ([Google Search spam policies](https://developers.google.com/search/docs/essentials/spam-policies)). If your location pages differ only in the city name, merge them or give each one real, local content. To check a page's title, description, headings and structured data, and compare its words with a competitor's page, run it through [RankGuru, our free on-page SEO checker](https://ndcompany.in/tools/rankguru). To check every page of the site at once, crawl it with [ShoutingToad, our free and open-source SEO spider](https://ndcompany.in/open-source/shoutingtoad).
 
 ## Step 5: review your reviews
 
-Reviews count twice: Google says "more reviews and positive ratings can help your business's local ranking", and customers read them before they choose. Check your count, your average rating, how recent the newest reviews are, and whether you reply.
+Reviews have two jobs: they help you rank, and they help customers choose. According to [Google's page on local ranking](https://support.google.com/business/answer/7091?hl=en), "more reviews and positive ratings can help your business's local ranking", and customers read them before they choose. Check your count, your average rating, how recent the newest reviews are, and whether you reply. Then put the same four numbers next to the three competitors from step 1.
 
-How US consumers use reviews of local businesses, 2026
-
-**How US consumers use reviews of local businesses, 2026**
-
-| Category | Value (%) |
-| --- | --- |
-| Use reviews to guide purchase decisions | 97 |
-| Only care about reviews from the last three months | 74 |
-| Won't use a business with fewer than 20 reviews | 47 |
-| Only use a business with 4.5 stars or more | 31 |
-
-*BrightLocal's own survey of 1,002 US adult consumers via SurveyMonkey, published 11 February 2026. US figures, not Indian ones. Source: [BrightLocal, Local Consumer Review Survey 2026](https://www.brightlocal.com/research/local-consumer-review-survey/).*
-
-These are BrightLocal's US figures, published in February 2026; no comparable survey for India was found. They still point to the same checks: enough reviews, recent reviews and a high average. Replying matters too: Google says "positive reviews and helpful replies can help your business stand out." Our [Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide) covers how to ask for reviews within Google's rules and how to reply.
+Replying matters too. The same Google page says "positive reviews and helpful replies can help your business stand out." Our [Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide) covers how to ask for reviews within Google's rules and how to reply.
 
 ## Step 6: check who links to you
 
@@ -122,22 +121,36 @@ Prominence is partly "how many websites link to your business". List the sites t
 
 ## Step 7: measure before and after
 
-Take a baseline before you change anything, so you can see what worked.
+A baseline is what lets you see what worked, so take one before you change anything.
 
 - **Business Profile performance.** Available "only for verified Business Profiles", it shows the searches people used to find you, views, direction requests, calls and website clicks ([Google's help on profile performance](https://support.google.com/business/answer/9918094?hl=en)). The searches figure "is updated at the start of each month".
-- **Search Console.** Filter the Performance report to your country and to your location or contact pages to see the local searches that reach your site: "Filter by multiple countries or devices to see their combined data" ([Search Console Help on filtering](https://support.google.com/webmasters/answer/17011165?hl=en)). No Search Console yet? The first step of our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist#own-search-console) covers setting it up.
+- **Search Console.** Filter the Performance report to your country and to your location or contact pages. That shows the local searches that reach your site: "Filter by multiple countries or devices to see their combined data" ([Search Console Help on filtering](https://support.google.com/webmasters/answer/17011165?hl=en)). No Search Console yet? The first step of our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist#own-search-console) covers setting it up.
 
 *Our own Business Profile performance for May to October 2026: 8 interactions in six months, the kind of baseline to note before changing anything. A detail; open it for the full page.*
 
 *Our own Performance report filtered to India, three months to 25 October 2026. Write down the four totals on the day you start, then compare the same filter a month later. A detail; open it for the full page.*
 
-Note the numbers on the day you start, fix the problems, and compare a month later.
+Note the numbers on the day you start, fix the problems, and compare a month later. For example, this is the baseline we wrote down from the two screenshots above. Our profile had 8 interactions in six months, and our site's average click-through rate in Search Console was 5.9%:
+
+**Our own baseline, October 2026 (source: the two screenshots above)**
+
+| Source | Period | Figure |
+| --- | --- | --- |
+| Business Profile performance | May to October 2026 | 8 interactions |
+| Search Console, India only | 3 months to 25 October 2026 | 21 clicks |
+| Search Console, India only | 3 months to 25 October 2026 | 355 impressions |
+| Search Console, India only | 3 months to 25 October 2026 | 5.9% average click-through rate |
+| Search Console, India only | 3 months to 25 October 2026 | 10.7 average position |
+
+A month later, compare the same filters over the same length of time. In particular, compare months with months: the profile's searches figure only updates at the start of each month.
 
 ## How often to run a local SEO audit
 
-Run the full audit once, then repeat it whenever something about the business changes: a move, a new phone number, a new name, new opening hours or a new branch, because every listing from step 3 then needs the same change. Between those changes, we suggest repeating it every three months. The Business Profile's searches figure is updated at the start of each month, so a quarterly check compares three full months.
+One full audit is enough to start. Repeat it whenever something about the business changes: a move, a new phone number, a new name, new opening hours or a new branch. Every listing from step 3 then needs the same change. Between those changes, we suggest repeating it every three months. The Business Profile's searches figure is updated at the start of each month, so a quarterly check compares three full months.
 
 ## The local SEO audit on one page
+
+The whole audit fits in one table of 12 checks, in the order of the steps above:
 
 **Local SEO audit checklist**
 
@@ -156,7 +169,37 @@ Run the full audit once, then repeat it whenever something about the business ch
 | Links | Local sites that link to you | Real local links, no bought ones |
 | Measure | Profile performance and Search Console | A dated baseline to compare against |
 
-If you would rather have someone else run it, our [SEO services](https://ndcompany.in/services/seo-services) start with exactly this kind of audit, and every page of this site offers a [free SEO audit](https://ndcompany.in/free-seo-audit) of your website.
+If you would rather have someone else run it, our [SEO services](https://ndcompany.in/services/seo-services) start with exactly this kind of audit. Every page of this site offers a [free SEO audit](https://ndcompany.in/free-seo-audit) of your website.
+
+## Our methodology
+
+Every check is based on a rule the platform publishes, linked where it is used. The sources are Google Business Profile Help (local ranking, guidelines, performance), Google Search Central (LocalBusiness structured data, spam policies), Search Console Help, Bing Places help and Apple Business. We wrote the checklist on 26 October 2026 and tried each step on our own Business Profile and Search Console (the two screenshots above). On 5 December 2026 we read the Google pages again to check each quoted line.
+
+### Limitations of this checklist
+
+Google keeps the details of local ranking private, so no checklist can say how much each fix moves you. Bing and Apple features vary by country. The main drawback of our own example is its size: the screenshots come from a young profile with 8 interactions in six months. They show where to look, not what a good number is.
+
+## Questions people ask
+
+### What is a local SEO audit?
+
+A local SEO audit is a check of everything that decides whether you appear when people nearby search for what you sell. It covers your Google Business Profile, matching details across listings and your website's location details. It also covers reviews, links and the numbers that show what is working.
+
+### How long does a local SEO audit take?
+
+For a single-location business, about an afternoon if you have access to the Business Profile, Search Console and your website. A business with several branches, however, needs longer, because each branch has its own profile, listings and location page to check.
+
+### Can I pay Google to rank higher in local results?
+
+No. Google says there is no way to request or pay for a better local ranking. Ads can appear above the map results, but they are labelled as ads and do not change where your Business Profile ranks.
+
+### Should I add keywords to my business name on Google?
+
+No. Google's guidelines say your profile name must be your real-world business name, and adding unnecessary information is not permitted and can get the profile suspended. Put services in your categories, description and website instead.
+
+### How often should I run a local SEO audit?
+
+Run it fully once, then again whenever the business moves, changes its name, phone number or hours, or opens a branch. Between changes, every three months works, since the profile's searches figure updates at the start of each month.
 
 - [Local SEO](https://ndcompany.in/tags/local-seo)
 - [SEO audits](https://ndcompany.in/tags/seo-audits)
@@ -213,7 +256,7 @@ Guide · 2 Dec 2026
 
 ### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-Shopify already serves llms.txt for every store, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What you can change, what Google ignores and how to measure AI visits.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -273,7 +316,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-26T00:00:00+05:30",
-      "dateModified": "2026-10-28T00:00:00+05:30",
+      "dateModified": "2026-12-05T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -301,7 +344,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Local SEO, SEO audits, Google Business Profile",
       "genre": "Guide",
-      "wordCount": 1986,
+      "wordCount": 2695,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

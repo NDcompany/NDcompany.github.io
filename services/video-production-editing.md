@@ -1,17 +1,17 @@
 ---
-title: "Video Production & Editing Services in Kolkata | N&D Co."
-description: "Corporate videos, product demos, promo videos, reels and motion graphics for businesses across India and worldwide, produced by N&D Co. in Barrackpore, Kolkata."
+title: "Video Editing and Motion Graphics Services, Remote | N&D Co."
+description: "Video editing, reels, motion graphics and animation for brands in the US, UK and UAE, from an India-based team, with a fixed price before work starts."
 url: "https://ndcompany.in/services/video-production-editing"
 type: "Service"
 modified: "2026-12-05"
 image: "https://ndcompany.in/assets/share/video-production-editing.png"
 ---
 
-Filming and post-production
+Editing, motion graphics and filming
 
-# Video production & editing in Kolkata
+# Video editing, motion graphics and animation for brands in the US, UK and UAE
 
-We produce corporate videos, product demos and promotional films, and edit footage you already have into reels, short ads and explainers, with motion graphics for titles and product callouts. Every project is quoted as a fixed price before a camera is switched on.
+We edit footage you already have into reels, short ads and explainers, and make motion graphics and animation, remotely from India, for brands in the US, UK and UAE. Motion graphics cover titles, product callouts and short explainer animations. Every project is quoted as a fixed price before work starts.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Video Production & Editing?
 
-Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is based in Barrackpore, Kolkata, West Bengal; on-location filming covers India, and editing-only projects are handled remotely for clients worldwide. The [video guide in Google Search Central](https://developers.google.com/search/docs/appearance/video) explains the metadata and thumbnail a video needs to appear in Google Search video features. If a video has speech, [WCAG success criterion 1.2.2](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html) asks for captions on prerecorded audio. For an example of the work, see [our Kebabiyana project](https://ndcompany.in/projects/kebabiyana), which includes reel editing.
+Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is an India-based team. We film only in and around Kolkata; editing, motion graphics and animation are handled remotely for clients worldwide. The [video guide in Google Search Central](https://developers.google.com/search/docs/appearance/video) explains the metadata and thumbnail a video needs to appear in Google Search video features. If a video has speech, [WCAG success criterion 1.2.2](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html) asks for captions on prerecorded audio. For an example of the work, see [our Kebabiyana project](https://ndcompany.in/projects/kebabiyana), which includes reel editing.
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -45,11 +45,11 @@ You review a cut with time-stamped comments, we make the changes, and the projec
 
 ### Corporate video production
 
-Company profile videos, founder interviews and office or factory walkthroughs, from script and shot list through filming and final edit.
+Company profile videos, founder interviews and office or factory walkthroughs, from script and shot list through filming and final edit. Filming is in and around Kolkata.
 
 ### Product demo and promotional videos
 
-Short videos that show a product in use or announce an offer, shot at your premises or an agreed location and cut for ads and social media.
+Short videos that show a product in use or announce an offer, shot at your premises or an agreed location in and around Kolkata, and cut for ads and social media.
 
 ### Video editing and post-production
 
@@ -162,7 +162,7 @@ Script, storyboard or shot list, location and scheduling, all approved by you be
 
 ### Shoot
 
-Filming at your location or an agreed venue on the scheduled day. For editing-only projects you upload footage to a shared folder instead.
+Filming at your location or an agreed venue in and around Kolkata on the scheduled day. For editing-only projects, which is how we work with clients elsewhere, you upload footage to a shared folder instead.
 
 ### Edit and review
 
@@ -174,7 +174,7 @@ Final exports in every agreed format once the balance is paid, with a 7-day wind
 
 ## Who this is for
 
-- Businesses in Kolkata, across India, or anywhere in the world that need a company profile, product demo or ad video for their website and social channels.
+- Businesses in the US, UK, UAE or anywhere else that need existing footage edited into a company profile, product demo or ad video for their website and social channels.
 - Brands and creators with hours of raw footage who want it edited into reels and short ads on a regular basis.
 - Startups and software companies that need product explainers and motion graphics to show how a service works.
 - Marketing teams that already run social media and ads and need video delivered in the right formats on schedule.
@@ -197,6 +197,10 @@ For a shoot: access to the location, the people who will appear on camera, any p
 **Can you edit videos I have already filmed on my phone?**
 
 Yes. Phone footage works for reels and social ads if it is steady and reasonably lit. We will tell you plainly if a clip is unusable and suggest a reshoot or a cut to graphics instead. Send the original files rather than versions compressed by messaging apps.
+
+**Do you film outside Kolkata?**
+
+No. We film only in and around Kolkata. For clients elsewhere we edit the footage you send, and we make motion graphics and animation that need no footage at all.
 
 **How many revisions are included?**
 
@@ -307,7 +311,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/video-production-editing#service",
       "name": "Video Production & Editing",
       "serviceType": "Video Production & Editing",
-      "description": "Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is based in Barrackpore, Kolkata, West Bengal; on-location filming covers India, and editing-only projects are handled remotely for clients worldwide. The video guide in Google Search Central explains the metadata and thumbnail a video needs to appear in Google Search video features. If a video has speech, WCAG success criterion 1.2.2 asks for captions on prerecorded audio. For an example of the work, see our Kebabiyana project, which includes reel editing.",
+      "description": "Video Production & Editing at N&D Co. is a per-project service covering corporate video production, product demo and promotional videos, video editing and post-production, and motion graphics. Projects range from a single reel edited from client footage to a scripted brand film shot on location. It is for businesses that need video for their website, social media, ads or internal use. N&D Co. is an India-based team. We film only in and around Kolkata; editing, motion graphics and animation are handled remotely for clients worldwide. The video guide in Google Search Central explains the metadata and thumbnail a video needs to appear in Google Search video features. If a video has speech, WCAG success criterion 1.2.2 asks for captions on prerecorded audio. For an example of the work, see our Kebabiyana project, which includes reel editing.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -348,8 +352,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/video-production-editing#webpage",
       "url": "https://ndcompany.in/services/video-production-editing",
-      "name": "Video Production & Editing Services in Kolkata | N&D Co.",
-      "description": "Corporate videos, product demos, promo videos, reels and motion graphics for businesses across India and worldwide, produced by N&D Co. in Barrackpore, Kolkata.",
+      "name": "Video Editing and Motion Graphics Services, Remote | N&D Co.",
+      "description": "Video editing, reels, motion graphics and animation for brands in the US, UK and UAE, from an India-based team, with a fixed price before work starts.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

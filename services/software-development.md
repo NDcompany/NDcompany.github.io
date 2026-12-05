@@ -1,6 +1,6 @@
 ---
-title: "Custom Software & Web App Development in Kolkata | N&D Co."
-description: "Custom software and web application development in Kolkata: CRM systems, internal tools, portals and admin dashboards for businesses in India and worldwide."
+title: "Custom Software Development Outsourced to India | N&D Co."
+description: "Outsource custom software to India: CRM systems, web apps, customer portals and admin dashboards for US, UK and UAE businesses, with a written quote first."
 url: "https://ndcompany.in/services/software-development"
 type: "Service"
 modified: "2026-12-05"
@@ -9,9 +9,9 @@ image: "https://ndcompany.in/assets/share/software-development.png"
 
 Built around your workflow
 
-# Custom software and web application development in Kolkata
+# Custom software and web application development for businesses in the US, UK and UAE
 
-We design and build custom software: web applications, CRM systems, customer portals and internal tools that fit the way your business already works. Scope, timeline and price are set in writing before development starts, and ownership of the deliverables named in your quote passes to you once the final invoice is paid.
+We design and build custom software from India: web applications, CRM systems, customer portals and internal tools that fit the way your business already works. Scope, timeline and price are set in writing before development starts, and ownership of the deliverables named in your quote passes to you once the final invoice is paid.
 
 Updated 5 December 2026
 
@@ -23,7 +23,7 @@ Based in Barrackpore, Kolkata? See our [Kolkata page](https://ndcompany.in/locat
 
 ## What is Software Development?
 
-Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is based in Barrackpore, Kolkata, and works remotely with businesses worldwide. The [OWASP Top 10](https://owasp.org/www-project-top-ten/) is a standard awareness document on the most critical security risks to web applications, and the [OWASP Application Security Verification Standard](https://asvs.owasp.org/) provides a basis for testing the technical security controls of a web application. For an example of the work, see [our case study of the Bangali Oikya Manch case management platform](https://ndcompany.in/projects/bangali-oikya-manch).
+Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is an India-based team that works remotely with businesses worldwide. The [OWASP Top 10](https://owasp.org/www-project-top-ten/) is a standard awareness document on the most critical security risks to web applications, and the [OWASP Application Security Verification Standard](https://asvs.owasp.org/) provides a basis for testing the technical security controls of a web application. For an example of the work, see [our case study of the Bangali Oikya Manch case management platform](https://ndcompany.in/projects/bangali-oikya-manch).
 
 A short video with music and no speech. Its on-screen text repeats the copy on this page.
 
@@ -186,7 +186,7 @@ A 7-day post-delivery support window covers minor corrections and technical issu
 - Business owners running operations on spreadsheets, WhatsApp groups and paper who want one system for the whole team.
 - Companies whose off-the-shelf CRM or ERP no longer fits, and who want software shaped around their own process.
 - Founders with a validated idea who need a first working version of a web product.
-- Established firms in Kolkata, across India and worldwide that want a remote development team working from a written scope and quote.
+- Established firms in the US, UK, UAE and elsewhere that want a remote development team in India working from a written scope and quote.
 - Agencies that resell this work under their own name: see our [white label](https://ndcompany.in/white-label) page.
 
 ## Frequently asked questions
@@ -345,7 +345,7 @@ Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
-Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the costs after launch: store fees, backend, SMS, maps, commissions and yearly updates.
+App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 Read the guide
 
@@ -355,7 +355,7 @@ News · 11 Nov 2026
 
 ### [The Fiverr fake order scam: a case study of the files, pages and card form](https://ndcompany.in/blogs/fiverr-fake-order-scam)
 
-The morning our new gig went live, seven brand-new buyers messaged us within an hour, most claiming an order and sending a "project file". We opened every file and page safely. Here is the code, the pages and where they lead.
+The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
 Read the post
 
@@ -365,7 +365,7 @@ Guide · 11 Nov 2026
 
 ### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-Paying an agency does not make the code yours. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 
@@ -386,7 +386,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "@id": "https://ndcompany.in/services/software-development#service",
       "name": "Software Development",
       "serviceType": "Software Development",
-      "description": "Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is based in Barrackpore, Kolkata, and works remotely with businesses worldwide. The OWASP Top 10 is a standard awareness document on the most critical security risks to web applications, and the OWASP Application Security Verification Standard provides a basis for testing the technical security controls of a web application. For an example of the work, see our case study of the Bangali Oikya Manch case management platform.",
+      "description": "Software Development at N&D Co. is the design and build of custom business software: web applications, CRM systems, portals and internal admin tools. Android and iOS apps are a separate service, mobile app development. Each project starts with a written agreement covering scope, timeline and price (fixed or hourly), and includes testing, deployment and a post-delivery support window. The service is for businesses that have outgrown spreadsheets and off-the-shelf tools. N&D Co. is an India-based team that works remotely with businesses worldwide. The OWASP Top 10 is a standard awareness document on the most critical security risks to web applications, and the OWASP Application Security Verification Standard provides a basis for testing the technical security controls of a web application. For an example of the work, see our case study of the Bangali Oikya Manch case management platform.",
       "provider": {
         "@id": "https://ndcompany.in/#ndco-organization"
       },
@@ -427,8 +427,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/services/software-development#webpage",
       "url": "https://ndcompany.in/services/software-development",
-      "name": "Custom Software & Web App Development in Kolkata | N&D Co.",
-      "description": "Custom software and web application development in Kolkata: CRM systems, internal tools, portals and admin dashboards for businesses in India and worldwide.",
+      "name": "Custom Software Development Outsourced to India | N&D Co.",
+      "description": "Outsource custom software to India: CRM systems, web apps, customer portals and admin dashboards for US, UK and UAE businesses, with a written quote first.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
