@@ -15,6 +15,14 @@ Ads, social media management and other marketing work.
 
 Updated 4 December 2026
 
+## What our marketing work covers
+
+In these projects the marketing and the design came from one team. For [Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic) we studied competitors' ads before designing anything, then set up and ran the campaigns in the clinic's own Meta ad account, not in one of ours, with every ad in Dutch like the clinic's website. Our agreement with the clinic lets us show the creatives only, so its page has no figures.
+
+For [Kebabiyana](https://ndcompany.in/projects/kebabiyana), a restaurant, we ran the ads, designed the creatives, edited the reels and managed the social media. Meta's insights for its Facebook Page from 13 May to 9 June 2025 showed 3.7K views and 2K reach, 93% of the views from people who did not follow the Page. Those are Meta's figures for the whole Page, not a measure of our work alone.
+
+[Wafflery's](https://ndcompany.in/projects/wafflerys), a waffle shop in Bhowanipore, Kolkata, had its marketing and its design from us. In its review it wrote that it was "now seeing real results, both in-store and online".
+
 ## Marketing projects
 
 Marketing

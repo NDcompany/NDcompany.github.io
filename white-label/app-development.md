@@ -3,7 +3,7 @@ title: "White Label App Development for Agencies | N&D Co."
 description: "White label mobile app development for agencies: Android and iOS apps built to your brief, published in your client's accounts, unbranded. USD prices."
 url: "https://ndcompany.in/white-label/app-development"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/white-label-app-development.png"
 ---
 
@@ -13,7 +13,7 @@ White label app development
 
 We design and build Android and iOS apps for your clients under your agency's name, from one React Native codebase, and publish them in your client's own Google Play and App Store accounts. Nothing in the app or the code names us, and we never contact your client.
 
-Updated 5 December 2026
+Updated 6 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -59,37 +59,9 @@ The listing, screenshots, App Store privacy labels and Google Play Data safety f
 
 Tested against the agreed scope on Android and iOS before submission, a month of free bug fixes after launch, then an optional care plan, also white label. On full payment you get the source code named in your quote.
 
-## How it works
+## The same terms on every job
 
-### You send the brief
-
-Tell us what your client needs: the service, the scope, the deadline and anything already agreed with them. Send your NDA first if you want it signed before you share details.
-
-### We quote in writing
-
-You get a written quote in US dollars from the agency prices below, with the scope and the delivery time, before any work starts.
-
-### We do the work, you stay the face
-
-We work only with you. Files, drafts and reports carry your agency's name or none, and we never contact your client or appear in their tools under our own name.
-
-### You review, then hand over
-
-You see every draft and decide what goes to your client. Ownership of the final deliverables named in your quote passes to you once it is paid in full.
-
-## Your client never sees us
-
-### Your NDA, signed
-
-We sign your non-disclosure agreement before you share anything about your client.
-
-### No N&D Co. name anywhere
-
-No credit in the code, the site footer, the files or the reports, which can carry your agency's branding. We never show the work in our portfolio unless you agree in writing.
-
-### No contact with your client
-
-We talk to you, not to them. If you want us on a client call, we join as part of your team.
+You send the brief, and we quote in writing, in US dollars, before any work starts. We sign your NDA, work only with you and leave our name off every file, report and site. You review every draft, and ownership of the deliverables named in your quote passes to you once it is paid in full. We keep part of our evening in India free for calls in US mornings and send written updates between them. The [white label page](https://ndcompany.in/white-label#wl-how) sets out each step and term in full.
 
 ## White label app development pricing
 
@@ -102,20 +74,6 @@ Starting prices for agencies, including the NDA, unbranded files and reports, an
 | [Mobile App Development](https://ndcompany.in/services/mobile-app-development) | per project | Starter: $1,429 | Business: $3,599 | Custom: $8,399 |
 
 What each tier includes is listed on the service page: [Mobile App Development pricing](https://ndcompany.in/services/mobile-app-development#pricing).
-
-## Working with a US agency
-
-### Calls in your morning
-
-We keep part of our evening in India free for calls during US morning hours.
-
-### Written updates
-
-Between calls you get written progress updates, so nothing waits on a meeting.
-
-### Paid in US dollars
-
-Invoices are in US dollars, paid by PayPal, through Wise or by bank transfer.
 
 ## Frequently asked questions
 
@@ -210,7 +168,7 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "BreadcrumbList",

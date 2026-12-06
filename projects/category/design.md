@@ -15,6 +15,14 @@ Social media posts, ad creatives, thumbnails and other graphics.
 
 Updated 4 December 2026
 
+## What our design work covers
+
+Most of it is social media posts and ad creatives, many of them for food businesses. The steamed momo creative for [Kebabiyana](https://ndcompany.in/projects/kebabiyana) sells one dish at one price, ONLY 59/-, and ends on an Order now! button. The chocolate waffle creative for [Wafflery's](https://ndcompany.in/projects/wafflerys) carries no price at all: only the name, a tagline and the shop's address.
+
+For [Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic) in the Netherlands we designed five square Megadeal offer ads, each built on one treatment package and its price, plus a vertical story ad, two 4:5 Instagram posts and a carousel on pain and results, all in Dutch. The posts are calmer than the ads: a cream background, black type and one yellow accent.
+
+The rest are single pieces and sample sets: an offer creative for [Dream Bar](https://ndcompany.in/projects/dream-bar) in Barrackpore, a promotion for [Iron Nerve Fitness](https://ndcompany.in/projects/iron-nerve-fitness), five food posts in the [food poster series](https://ndcompany.in/projects/food-poster-series) and seven [YouTube thumbnails](https://ndcompany.in/projects/youtube-thumbnail-series) for videos on fitness, food, travel, gaming, beauty, money and DIY.
+
 ## Design projects
 
 Branding

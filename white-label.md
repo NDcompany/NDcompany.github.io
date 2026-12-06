@@ -3,7 +3,7 @@ title: "White Label Web Development & SEO for Agencies | N&D Co."
 description: "White label web development, SEO, design and mobile apps for agencies. Unbranded work, your NDA signed, calls in US mornings and prices in USD."
 url: "https://ndcompany.in/white-label"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/white-label.png"
 ---
 
@@ -13,7 +13,7 @@ White label for agencies
 
 We do the work and you sell it under your agency's name: websites, SEO, branding and design, mobile apps and software. Nothing we deliver carries our name, we sign your NDA before you share client details, and we never contact your client.
 
-Updated 5 December 2026
+Updated 6 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -366,7 +366,7 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "BreadcrumbList",

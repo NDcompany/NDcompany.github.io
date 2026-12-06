@@ -15,6 +15,14 @@ Hacked sites, phishing pages planted on real domains, scam emails aimed at busin
 
 Updated 5 December 2026
 
+## Website security in short: headers, logins and access
+
+Most sites are encrypted but send few of the headers that protect visitors. Of 13,827 .nl homepages we read on 30 November 2026, 91.4% loaded over HTTPS, yet 55.5% sent none of the six security headers a browser can use, and only 29.6% of the HTTPS homepages sent HSTS, the header that keeps browsers on HTTPS ([our Dutch website security study](https://ndcompany.in/blogs/dutch-website-security)). WordPress ran 53.1% of that sample, and 67.6% of those WordPress homepages sent no security header at all.
+
+Access is the other half. Give a developer, SEO or ads agency its own login with the lowest role that does the job, keep the owner role yourself and never share a password. When the work ends, remove the access, and in Search Console also delete the person's verification token, or they can verify again ([our agency access guide](https://ndcompany.in/blogs/agency-access-guide)). Register the domain in your own name too.
+
+A hacked site can be turned against other people. In one scam we traced, the fake booking calendar sat on a real US homebuilder's website, which had been hacked, and sent visitors on to a look-alike sign-in page ([the Quatgio email](https://ndcompany.in/blogs/quatgio-scam-email)).
+
 ## Latest posts
 
 Websites

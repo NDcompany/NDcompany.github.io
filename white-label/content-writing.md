@@ -3,7 +3,7 @@ title: "White Label Content Writing for Agencies | N&D Co."
 description: "White label content writing for agencies: SEO blog posts and website copy under your brand, every claim sourced, from $299 a month per client."
 url: "https://ndcompany.in/white-label/content-writing"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/white-label-content-writing.png"
 ---
 
@@ -13,7 +13,7 @@ White label content writing
 
 We write blog posts, website copy, landing pages and product descriptions for your clients under your agency's name. Nothing we deliver names N&D Co., and we never contact your client.
 
-Updated 5 December 2026
+Updated 6 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -55,37 +55,9 @@ We read what your client has published, write a one-page style sheet for its voi
 
 Every figure, quote and fact links to the page it came from, and every piece is proofread before it reaches you, with two revision rounds per piece on Starter.
 
-## How it works
+## The same terms on every job
 
-### You send the brief
-
-Tell us what your client needs: the service, the scope, the deadline and anything already agreed with them. Send your NDA first if you want it signed before you share details.
-
-### We quote in writing
-
-You get a written quote in US dollars from the agency prices below, with the scope and the delivery time, before any work starts.
-
-### We do the work, you stay the face
-
-We work only with you. Files, drafts and reports carry your agency's name or none, and we never contact your client or appear in their tools under our own name.
-
-### You review, then hand over
-
-You see every draft and decide what goes to your client. Ownership of the final deliverables named in your quote passes to you once it is paid in full.
-
-## Your client never sees us
-
-### Your NDA, signed
-
-We sign your non-disclosure agreement before you share anything about your client.
-
-### No N&D Co. name anywhere
-
-No credit in the code, the site footer, the files or the reports, which can carry your agency's branding. We never show the work in our portfolio unless you agree in writing.
-
-### No contact with your client
-
-We talk to you, not to them. If you want us on a client call, we join as part of your team.
+You send the brief, and we quote in writing, in US dollars, before any work starts. We sign your NDA, work only with you and leave our name off every file, report and site. You review every draft, and ownership of the deliverables named in your quote passes to you once it is paid in full. We keep part of our evening in India free for calls in US mornings and send written updates between them. The [white label page](https://ndcompany.in/white-label#wl-how) sets out each step and term in full.
 
 ## White label content writing pricing
 
@@ -98,20 +70,6 @@ Starting prices for agencies, including the NDA, unbranded files and reports, an
 | [Content Creation](https://ndcompany.in/services/content-creation) | per month | Starter: $299 | Growth: $679 | Custom: $1,199 |
 
 What each tier includes is listed on the service page: [Content Creation pricing](https://ndcompany.in/services/content-creation#pricing).
-
-## Working with a US agency
-
-### Calls in your morning
-
-We keep part of our evening in India free for calls during US morning hours.
-
-### Written updates
-
-Between calls you get written progress updates, so nothing waits on a meeting.
-
-### Paid in US dollars
-
-Invoices are in US dollars, paid by PayPal, through Wise or by bank transfer.
 
 ## Frequently asked questions
 
@@ -210,7 +168,7 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "BreadcrumbList",

@@ -15,6 +15,16 @@ Fake sign-in pages, fake orders and fake client briefs built to take passwords o
 
 Updated 5 December 2026
 
+## Three phishing patterns aimed at businesses
+
+The fake client brief. An email offered us a web and SEO project for a US client, answered our reply in 2 minutes 34 seconds and asked us to book through a link that ended at a "sign in with Google" page on a .click domain. A real Google sign-in never happens on a .click domain ([the Quatgio email](https://ndcompany.in/blogs/quatgio-scam-email)).
+
+The fake order. Seven new buyer accounts messaged us within an hour of our Fiverr gig going live. Five claimed an order already existed and sent a "project file" that led, through look-alike sites, to a form asking for a bank card "to receive your payout". A real Fiverr order shows on your Orders page, and a buyer cannot place one through a message or a file ([the Fiverr fake order scam](https://ndcompany.in/blogs/fiverr-fake-order-scam)).
+
+The expert offer. A new Shopify store draws emails offering SEO and website help: one owner counted more than 10 in under 24 hours. Shopify says it never asks for passwords by email and sends only from shopify.com addresses, and a real partner asks for access through a collaborator request with a 4-digit code that you approve ([Shopify expert email offers](https://ndcompany.in/blogs/shopify-expert-email-offers)).
+
+All three end by asking for a password, a card number or access you would not give a stranger. Our [freelancer scam red flags checklist](https://ndcompany.in/resources/freelancer-scam-red-flags) puts the signs on one page.
+
 ## Latest posts
 
 Business

@@ -3,7 +3,7 @@ title: "White Label Logo, Branding & Graphic Design | N&D Co."
 description: "White label design for agencies: logos, brand identities, guidelines and graphics, unbranded, with editable files and your NDA signed. USD prices."
 url: "https://ndcompany.in/white-label/design"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/white-label-design.png"
 ---
 
@@ -13,7 +13,7 @@ White label design
 
 We design logos, brand identities and marketing graphics for your clients under your agency's name. The files carry no credit to us, they stay editable, and we never contact your client.
 
-Updated 5 December 2026
+Updated 6 December 2026
 
 [Send a brief](https://ndcompany.in/#contact)
 
@@ -55,37 +55,9 @@ Static ad sets for Google Display, Meta and print in every agreed size, and labe
 
 AI, EPS, SVG and PDF files with fonts outlined, plus PNG exports with transparent backgrounds, organized in a folder you hand to your client.
 
-## How it works
+## The same terms on every job
 
-### You send the brief
-
-Tell us what your client needs: the service, the scope, the deadline and anything already agreed with them. Send your NDA first if you want it signed before you share details.
-
-### We quote in writing
-
-You get a written quote in US dollars from the agency prices below, with the scope and the delivery time, before any work starts.
-
-### We do the work, you stay the face
-
-We work only with you. Files, drafts and reports carry your agency's name or none, and we never contact your client or appear in their tools under our own name.
-
-### You review, then hand over
-
-You see every draft and decide what goes to your client. Ownership of the final deliverables named in your quote passes to you once it is paid in full.
-
-## Your client never sees us
-
-### Your NDA, signed
-
-We sign your non-disclosure agreement before you share anything about your client.
-
-### No N&D Co. name anywhere
-
-No credit in the code, the site footer, the files or the reports, which can carry your agency's branding. We never show the work in our portfolio unless you agree in writing.
-
-### No contact with your client
-
-We talk to you, not to them. If you want us on a client call, we join as part of your team.
+You send the brief, and we quote in writing, in US dollars, before any work starts. We sign your NDA, work only with you and leave our name off every file, report and site. You review every draft, and ownership of the deliverables named in your quote passes to you once it is paid in full. We keep part of our evening in India free for calls in US mornings and send written updates between them. The [white label page](https://ndcompany.in/white-label#wl-how) sets out each step and term in full.
 
 ## White label design pricing
 
@@ -101,20 +73,6 @@ Starting prices for agencies, including the NDA, unbranded files and reports, an
 | [Graphic Design](https://ndcompany.in/services/graphic-design) | per project | Starter: $39 | Collateral set: $169 | Custom: $199 |
 
 What each tier includes is listed on the service pages: [Full Branding Solutions pricing](https://ndcompany.in/services/full-branding-solutions#pricing) and [Brand Identity Design pricing](https://ndcompany.in/services/brand-identity-design#pricing) and [Logo Design pricing](https://ndcompany.in/services/logo-design#pricing) and [Graphic Design pricing](https://ndcompany.in/services/graphic-design#pricing).
-
-## Working with a US agency
-
-### Calls in your morning
-
-We keep part of our evening in India free for calls during US morning hours.
-
-### Written updates
-
-Between calls you get written progress updates, so nothing waits on a meeting.
-
-### Paid in US dollars
-
-Invoices are in US dollars, paid by PayPal, through Wise or by bank transfer.
 
 ## Frequently asked questions
 
@@ -244,7 +202,7 @@ Send the brief and your NDA, and we will reply with questions or a written quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "BreadcrumbList",

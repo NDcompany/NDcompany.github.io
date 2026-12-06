@@ -15,6 +15,14 @@ Google and Meta ads for small businesses: what to advertise, how conversions and
 
 Updated 6 December 2026
 
+## Online ads in short: what to make and how to read the report
+
+A good ad is narrow: one dish or product shown large, one reason to act now, such as a price or a time, and one thing to do next. Meta recommends 4:5 images at 1440 by 1800 pixels for feed ads and 9:16 at 1440 by 2560 for Stories and Reels, with at least 14% at the top and 35% at the bottom kept free of text ([our restaurant ad ideas](https://ndcompany.in/blogs/restaurant-ad-ideas)).
+
+The report needs reading with care. The ROAS in Google Ads and Meta Ads Manager is revenue divided by ad cost, not profit, so the return you need to break even is 1 divided by your margin: at a 25% margin, a ROAS of 4 only covers the ad spend. Google counts a sale up to 30 days after a click by default, and Meta 7 days after a click and 1 day after a view, so compare the platform's sales with your own orders for the same dates ([how to check an ads agency's report](https://ndcompany.in/blogs/check-ads-agency-report)).
+
+For [Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic) we studied competitors' ads before designing anything, then ran the campaigns in the clinic's own Meta ad account, with every creative in Dutch. Our agreement with the clinic lets us show the creatives only.
+
 ## Latest posts
 
 Marketing

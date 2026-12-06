@@ -15,6 +15,14 @@ Reels and other video edits for brands.
 
 Updated 4 December 2026
 
+## What our video work looks like
+
+Most of it is editing a client's own footage into short vertical videos for ads and reels. For [Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic), a laser clinic in the Netherlands, we cut its raw treatment footage into two vertical ads of about 8 and 10 seconds. Both carry their message as Dutch text on screen, so they read with the sound off. For [Kebabiyana](https://ndcompany.in/projects/kebabiyana), a restaurant, we edited its reels as one of four services we ran for it, beside its ads, design and social media.
+
+A launch video can tell a story. For [Sokher Alankar](https://ndcompany.in/projects/sokher-alankar), a maker of handmade Bengali jewellery, we made a 34 second trailer in two shapes, 16:9 for YouTube and 9:16 for Reels. It opens an old trunk, finds a saree that belonged to Ma and ends on the new jewellery and its product code. The narrator is a synthetic voice and the music is a track licensed from Pixabay.
+
+We film only in and around Kolkata. For clients anywhere else we do the editing, motion graphics and animation remotely, as our [video production page](https://ndcompany.in/services/video-production-editing) explains.
+
 ## Video projects
 
 Websites
