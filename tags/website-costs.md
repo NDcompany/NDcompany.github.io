@@ -3,7 +3,7 @@ title: "Website costs: posts and projects | N&D Co."
 description: "What a website costs to build and run: design and development, domains, hosting, store platforms, payment fees and tax, with the published prices behind each figure."
 url: "https://ndcompany.in/tags/website-costs"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/tag-website-costs.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 What a website costs to build and run: design and development, domains, hosting, store platforms, payment fees and tax, with the published prices behind each figure.
 
-Updated 5 December 2026
+Updated 6 December 2026
 
 ## Website costs: renewals, fees and market rates
 
@@ -313,7 +313,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "Blog",

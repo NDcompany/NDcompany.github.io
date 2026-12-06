@@ -3,7 +3,7 @@ title: "Brand guidelines: posts and projects | N&D Co."
 description: "Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version."
 url: "https://ndcompany.in/tags/brand-guidelines"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-06"
 image: "https://ndcompany.in/assets/share/tag-brand-guidelines.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
 
-Updated 5 December 2026
+Updated 6 December 2026
 
 ## What a brand style guide has to settle
 
@@ -233,7 +233,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "Blog",
