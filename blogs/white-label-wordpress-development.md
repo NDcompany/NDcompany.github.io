@@ -304,6 +304,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
+Guide · 7 Dec 2026
+
+### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+
+A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
+
+Read the guide
+
+Websites
+
 Insight · 1 Dec 2026
 
 ### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
@@ -321,16 +331,6 @@ Guide · 20 Nov 2026
 A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
-
-Websites
-
-Insight · 11 Nov 2026
-
-### [How accessible are US small business websites? A study of 385 sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
-
-Website accessibility is a problem on most US small business sites: 87% of 385 homepages we tested had a serious or critical failure, and dentists did worst at 96%. The common errors, how to fix each and what the ADA says.
-
-Read the post
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 

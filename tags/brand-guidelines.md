@@ -3,7 +3,7 @@ title: "Brand guidelines: posts and projects | N&D Co."
 description: "Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version."
 url: "https://ndcompany.in/tags/brand-guidelines"
 type: "CollectionPage"
-modified: "2026-12-06"
+modified: "2026-12-07"
 image: "https://ndcompany.in/assets/share/tag-brand-guidelines.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
 
-Updated 6 December 2026
+Updated 7 December 2026
 
 ## What a brand style guide has to settle
 
@@ -91,6 +91,8 @@ See the project
 
 ## Recently updated
 
+- [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+  7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
@@ -98,8 +100,6 @@ See the project
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
   5 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  5 Dec 2026
-- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
   5 Dec 2026
 
 ## Trending tags
@@ -233,7 +233,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-06"
+      "dateModified": "2026-12-07"
     },
     {
       "@type": "Blog",

@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-06"
+modified: "2026-12-07"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 6 December 2026
+Updated 7 December 2026
 
 ## Latest posts
+
+Websites
+
+Guide · 7 Dec 2026
+
+### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+
+A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
+
+Read the guide
 
 Branding
 
@@ -469,6 +479,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+  7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
@@ -476,8 +488,6 @@ Read the guide
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
   5 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  5 Dec 2026
-- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
   5 Dec 2026
 
 ## Trending tags
@@ -597,7 +607,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-06"
+      "dateModified": "2026-12-07"
     },
     {
       "@type": "Blog",
@@ -610,6 +620,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/hide-email-address-from-spammers#article",
+          "headline": "How to hide your email address from spam bots: 16 methods tested",
+          "description": "We tested 16 ways to hide an email address on a website with our own crawler and a headless browser. Which ones bots read, and what we would use.",
+          "image": "https://ndcompany.in/assets/blog/hide-email-address-from-spammers-16x9.png",
+          "url": "https://ndcompany.in/blogs/hide-email-address-from-spammers",
+          "datePublished": "2026-12-07T00:00:00+05:30",
+          "dateModified": "2026-12-07T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/logo-design-cost#article",

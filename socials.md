@@ -31,9 +31,9 @@ Updated 5 December 2026
 
 ## Latest from the blog
 
+- [How to hide your email address from spam bots: 16 methods tested: 7 Dec 2026](https://ndcompany.in/blogs/hide-email-address-from-spammers)
 - [How much does a logo cost? What 319 US designers charge: 6 Dec 2026](https://ndcompany.in/blogs/logo-design-cost)
 - [How to find broken links on your website, free, with no page limit: 5 Dec 2026](https://ndcompany.in/blogs/find-broken-links)
-- [SEO for React and single-page apps: how our React site scores 100: 4 Dec 2026](https://ndcompany.in/blogs/react-seo-single-page-apps)
 
 [All posts](https://ndcompany.in/blogs)
 

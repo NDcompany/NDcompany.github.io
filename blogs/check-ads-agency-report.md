@@ -188,6 +188,16 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
+Websites
+
+Guide · 7 Dec 2026
+
+### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+
+A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
+
+Read the guide
+
 Branding
 
 Guide · 6 Dec 2026
@@ -195,16 +205,6 @@ Guide · 6 Dec 2026
 ### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
 
 We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-SEO
-
-Guide · 5 Dec 2026
-
-### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-
-A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
 
 Read the guide
 

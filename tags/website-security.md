@@ -3,7 +3,7 @@ title: "Website security: posts and guides | N&D Co."
 description: "Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong."
 url: "https://ndcompany.in/tags/website-security"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-07"
 image: "https://ndcompany.in/assets/share/tag-website-security.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
 
-Updated 5 December 2026
+Updated 7 December 2026
 
 ## Website security in short: headers, logins and access
 
@@ -24,6 +24,16 @@ Access is the other half. Give a developer, SEO or ads agency its own login with
 A hacked site can be turned against other people. In one scam we traced, the fake booking calendar sat on a real US homebuilder's website, which had been hacked, and sent visitors on to a look-alike sign-in page ([the Quatgio email](https://ndcompany.in/blogs/quatgio-scam-email)).
 
 ## Latest posts
+
+Websites
+
+Guide · 7 Dec 2026
+
+### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+
+A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
+
+Read the guide
 
 Websites
 
@@ -57,6 +67,8 @@ Read the post
 
 ## Recently updated
 
+- [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+  7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
@@ -64,8 +76,6 @@ Read the post
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
   5 Dec 2026
 - [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  5 Dec 2026
-- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
   5 Dec 2026
 
 ## Trending tags
@@ -158,18 +168,24 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to hide your email address from spam bots: 16 methods tested",
+            "url": "https://ndcompany.in/blogs/hide-email-address-from-spammers"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How much access should you give a developer, SEO or ads agency?",
             "url": "https://ndcompany.in/blogs/agency-access-guide"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "The Quatgio email: a fake client brief that ends at a fake Google sign-in",
             "url": "https://ndcompany.in/blogs/quatgio-scam-email"
           }
@@ -181,7 +197,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-07"
     },
     {
       "@type": "Blog",
