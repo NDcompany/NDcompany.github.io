@@ -3,7 +3,7 @@ title: "Local SEO: posts and projects | N&D Co."
 description: "Showing up when people nearby search for what you sell, and the relevance, distance and prominence that Google weighs when it ranks local results."
 url: "https://ndcompany.in/tags/local-seo"
 type: "CollectionPage"
-modified: "2026-12-07"
+modified: "2026-12-08"
 image: "https://ndcompany.in/assets/share/tag-local-seo.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Showing up when people nearby search for what you sell, and the relevance, distance and prominence that Google weighs when it ranks local results.
 
-Updated 7 December 2026
+Updated 8 December 2026
 
 ## Local SEO beyond the map listing
 
@@ -217,7 +217,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-07"
+      "dateModified": "2026-12-08"
     },
     {
       "@type": "Blog",
