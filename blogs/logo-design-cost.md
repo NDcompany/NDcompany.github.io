@@ -15,7 +15,7 @@ image: "https://ndcompany.in/assets/blog/logo-design-cost-16x9.png"
 
 We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 6 December 2026
 
@@ -212,7 +212,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -323,7 +323,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
-        "jobTitle": "CEO & Founder",
+        "jobTitle": "Founder, CEO & Managing Director",
         "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
         "sameAs": [
           "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",

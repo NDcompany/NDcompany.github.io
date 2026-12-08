@@ -70,7 +70,7 @@ We review this policy as our systems, services and security practices change, an
 
 Contact our grievance officer about anything on this page or about how we handle your data. We resolve grievances within one month of receiving them.
 
-Grievance officer: [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+Grievance officer: [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Email: [hello@ndcompany.in](mailto:hello@ndcompany.in)
 

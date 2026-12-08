@@ -4,15 +4,15 @@ description: "What our contact and SEO audit forms collect, what we keep when yo
 url: "https://ndcompany.in/privacy"
 type: "WebPage"
 published: "2026-10-23"
-modified: "2026-12-01"
+modified: "2026-12-08"
 image: "https://ndcompany.in/assets/share/privacy.png"
 ---
 
 # Privacy policy
 
-Effective date: 23 October 2026 · Last updated: 1 December 2026
+Effective date: 23 October 2026 · Last updated: 8 December 2026
 
-This privacy policy explains what personal data N&D Co. ("we", "our", "us") collects through https://ndcompany.in, including our free tools at ndcompany.in/tools, and when you hire us, and how we use, keep and share it, and your rights over it. N&D Co. is based in Barrackpore, Kolkata, West Bengal, India, and is responsible for the personal data described here.
+This privacy policy explains what personal data N&D Co. ("we", "our", "us") collects through https://ndcompany.in, including our free tools at ndcompany.in/tools, and when you hire us, and how we use, keep and share it, and your rights over it. N&D Co. is the trading name of Nexopoliton and Development Company Private Limited (CIN U62011WR2026PTC298620), based in Barrackpore, Kolkata, West Bengal, India. That company is responsible for the personal data described here.
 
 ## 1. Information we collect
 
@@ -287,7 +287,7 @@ We may update this privacy policy. When we make a material change, we post the n
 
 If you have questions or concerns about this privacy policy or your personal data, or want to use any of your rights, contact our grievance officer:
 
-Grievance officer: [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+Grievance officer: [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Email: [hello@ndcompany.in](mailto:hello@ndcompany.in)
 
@@ -328,7 +328,7 @@ To help us understand, sort, look into and resolve grievances, we may use AI-ass
       },
       "inLanguage": "en-IN",
       "datePublished": "2026-10-23",
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-08",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/privacy.png",

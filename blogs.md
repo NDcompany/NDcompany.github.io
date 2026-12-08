@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-07"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 7 December 2026
+Updated 9 December 2026
 
 ## Latest posts
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -479,6 +489,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+  9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
   7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
@@ -486,8 +498,6 @@ Read the guide
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
   5 Dec 2026
 
 ## Trending tags
@@ -499,9 +509,9 @@ Read the guide
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
+- [Web accessibility](https://ndcompany.in/tags/web-accessibility)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
-- [Google Search Console](https://ndcompany.in/tags/google-search-console)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -607,7 +617,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-07"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "Blog",
@@ -620,6 +630,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/contact-form-spam#article",
+          "headline": "How to stop contact form spam: what 31,017 website forms use",
+          "description": "We checked 76,158 homepages: 31,017 have a form and only 14% of those load a captcha. How to stop contact form spam without a puzzle, from our own form.",
+          "image": "https://ndcompany.in/assets/blog/contact-form-spam-16x9.png",
+          "url": "https://ndcompany.in/blogs/contact-form-spam",
+          "datePublished": "2026-12-09T00:00:00+05:30",
+          "dateModified": "2026-12-09T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/hide-email-address-from-spammers#article",

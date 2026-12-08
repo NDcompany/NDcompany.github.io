@@ -1,6 +1,6 @@
 # N&D Co.
 
-> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (150 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
+> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (151 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
 
 # We build brands that convert
 
@@ -293,7 +293,7 @@ Google review
 
 Mumtaj Ahmad
 
-2 weeks ago
+3 weeks ago
 
 Google review
 
@@ -325,7 +325,7 @@ Google review
 
 Adrija Rivu
 
-2 weeks ago
+3 weeks ago
 
 Google review
 
@@ -708,7 +708,7 @@ Google review
 
 Mumtaj Ahmad
 
-2 weeks ago
+3 weeks ago
 
 Google review
 
@@ -716,11 +716,21 @@ Google review
 
 Adrija Rivu
 
-2 weeks ago
+3 weeks ago
 
 ## From our blogs
 
 Guides on the work behind Website Design & Development.
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -739,16 +749,6 @@ Guide · 5 Dec 2026
 ### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
 
 A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
-
-Read the guide
-
-SEO
-
-Guide · 4 Dec 2026
-
-### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-
-Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 
@@ -1690,7 +1690,7 @@ Google review
 
 Mumtaj Ahmad
 
-2 weeks ago
+3 weeks ago
 
 Google review
 
@@ -2401,7 +2401,7 @@ Google review
 
 Adrija Rivu
 
-2 weeks ago
+3 weeks ago
 
 ## From our blogs
 
@@ -4319,7 +4319,7 @@ Google review
 
 Adrija Rivu
 
-2 weeks ago
+3 weeks ago
 
 ## From our blogs
 
@@ -6497,11 +6497,11 @@ Email us at [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 0
 # About N&D Co.
 
 Source: https://ndcompany.in/about
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 A brand and growth agency working with businesses worldwide, from Barrackpore, Kolkata, West Bengal, India.
 
-Updated 5 December 2026
+Updated 9 December 2026
 
 ## Who we are
 
@@ -7156,11 +7156,11 @@ Website laten maken
 # Website laten maken: maatwerk met heldere startprijzen
 
 Source: https://ndcompany.in/nl/website-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We ontwerpen en bouwen maatwerkwebsites voor bedrijven in Nederland, volledig op afstand: van een landingspagina vanaf € 349 tot een webapplicatie op maat.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7350,11 +7350,11 @@ Webshop laten maken
 # Webshop laten maken in Shopify of WooCommerce
 
 Source: https://ndcompany.in/nl/webshop-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij bouwen webshops voor ondernemers in Nederland, volledig op afstand vanuit Kolkata, India: in Shopify of WooCommerce, of helemaal op maat. Je krijgt een schriftelijke offerte voordat we beginnen.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7509,11 +7509,11 @@ Logo laten ontwerpen
 # Professioneel logo laten ontwerpen, met alle bestanden die je nodig hebt
 
 Source: https://ndcompany.in/nl/logo-laten-ontwerpen
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij ontwerpen professionele logo's voor ondernemers in Nederland, op afstand vanuit Kolkata, India. Je krijgt vectorbestanden voor drukwerk en digitaal gebruik, en zodra je volledig hebt betaald, is het logo van jou.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7685,11 +7685,11 @@ Huisstijl laten maken
 # Huisstijl laten maken: logo, kleuren, lettertypen en regels
 
 Source: https://ndcompany.in/nl/huisstijl-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij ontwerpen huisstijlen voor ondernemers in Nederland, op afstand vanuit Kolkata, India: een logo met kleuren, lettertypen en een huisstijlhandboek dat je team en je leveranciers kunnen volgen.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -7854,11 +7854,11 @@ Website vernieuwen
 # Website vernieuwen: een nieuw ontwerp voor je bestaande site
 
 Source: https://ndcompany.in/nl/website-vernieuwen
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We vernieuwen websites voor bedrijven in Nederland, volledig op afstand: een nieuw ontwerp en een nieuwe site, met je bestaande inhoud als startpunt.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8019,11 +8019,11 @@ WordPress-maatwerk
 # WordPress-website op maat laten maken
 
 Source: https://ndcompany.in/nl/wordpress-website-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We ontwerpen en bouwen WordPress-websites op maat voor bedrijven in Nederland, volledig op afstand: een eigen ontwerp, gebouwd in WordPress, zodat je zelf je pagina's en berichten beheert.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8188,11 +8188,11 @@ Maatwerk webdesign
 # Maatwerkwebsite laten maken zonder template
 
 Source: https://ndcompany.in/nl/maatwerk-website-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Een maatwerkwebsite begint met een ontwerp vanaf nul, niet met een thema dat al bestaat. Zulke websites ontwerpen en bouwen wij, N&D Co., voor bedrijven in Nederland, volledig op afstand vanuit Kolkata, India: in WordPress als je de inhoud zelf wilt beheren, of direct in code als de site heel snel moet laden of iets moet kunnen wat geen plug-in biedt.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8382,11 +8382,11 @@ Dashboard laten maken
 # Dashboard op maat laten maken: je cijfers op één plek
 
 Source: https://ndcompany.in/nl/dashboard-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij bouwen dashboards en interne tools op maat voor bedrijven in Nederland, op afstand vanuit Kolkata, India: een webapplicatie met eigen accounts die je spreadsheets en handmatig werk vervangt door overzichten die je team elke dag gebruikt.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8532,11 +8532,11 @@ Brandbook laten maken
 # Brandbook laten maken bij je bestaande logo
 
 Source: https://ndcompany.in/nl/brandbook-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Heb je al een logo, maar gebruikt iedereen het anders? Wij maken een brandbook voor bedrijven in Nederland, op afstand vanuit Kolkata, India: de regels voor je logo, kleuren, lettertypen en tone of voice, zodat je team en je leveranciers je merk overal hetzelfde toepassen.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8684,11 +8684,11 @@ Software op maat
 # Software op maat laten maken
 
 Source: https://ndcompany.in/nl/software-op-maat-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij bouwen software op maat voor bedrijven in Nederland, volledig op afstand vanuit Kolkata, India: interne tools, CRM- en bedrijfssystemen en portalen die je spreadsheets en losse programma's vervangen.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8836,11 +8836,11 @@ Social media video
 # Social media video laten maken: reels en korte video's
 
 Source: https://ndcompany.in/nl/social-media-video-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij monteren reels en korte video's voor bedrijven in Nederland, op afstand vanuit Kolkata, India. Jij filmt met je telefoon volgens ons script en onze shotlist, of je levert bestaande beelden aan, en wij maken er video's van voor Instagram, TikTok, YouTube en LinkedIn.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -8986,11 +8986,11 @@ Website voor aannemers
 # Website laten maken voor aannemers en bouwbedrijven
 
 Source: https://ndcompany.in/nl/aannemer-website-laten-maken
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Wij bouwen websites voor aannemers en bouwbedrijven in Nederland, volledig op afstand vanuit Kolkata, India: met je projecten, je werkgebied en een aanvraagformulier, zodat een klant die jou op zijn telefoon vindt meteen ziet wat je doet en waar.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9187,11 +9187,11 @@ Webdesign voor Friesland
 # Website laten maken in Friesland
 
 Source: https://ndcompany.in/nl/website-laten-maken-friesland
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 We hebben geen kantoor in Friesland: we werken volledig op afstand vanuit Kolkata, India, voor bedrijven in heel Nederland, ook in Leeuwarden, Heerenveen en Sneek. Je krijgt een maatwerkwebsite met een eigen ontwerp, een schriftelijke offerte vooraf en startprijzen in euro.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9370,11 +9370,11 @@ Webdesign voor Zoetermeer
 # Website laten maken in Zoetermeer
 
 Source: https://ndcompany.in/nl/website-laten-maken-zoetermeer
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 We hebben geen kantoor in Zoetermeer: we werken volledig op afstand vanuit Kolkata, India, voor bedrijven in heel Nederland. Je krijgt een maatwerkwebsite met een eigen ontwerp, een schriftelijke offerte vooraf en startprijzen in euro.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9553,11 +9553,11 @@ SEO voor Zoetermeer
 # SEO-bureau voor bedrijven in Zoetermeer
 
 Source: https://ndcompany.in/nl/seo-bureau-zoetermeer
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Zoetermeer hoort bij de Metropoolregio Rotterdam Den Haag, dus in Google sta je vaak naast bedrijven uit die twee grote steden. Wij doen de SEO voor bedrijven in Zoetermeer zonder kantoor in de stad: we werken op afstand vanuit Kolkata, India. Je krijgt een audit, werk aan je site en je vermeldingen, linkbuilding zonder gekochte links en elke maand een rapport.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9740,11 +9740,11 @@ SEO voor Nijmegen
 # SEO-bureau en SEO-specialist voor Nijmegen
 
 Source: https://ndcompany.in/nl/seo-bureau-nijmegen
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Ruim een op de zes bedrijfsvestigingen in Nijmegen zit in de zorg, en bij zorgonderwerpen let Google extra op betrouwbaarheid. Wij doen SEO voor bedrijven in Nijmegen zonder kantoor in de stad, op afstand vanuit Kolkata, India. Je werkt met één vast team, van de audit tot het maandrapport, voor een vast bedrag per maand.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -9951,11 +9951,11 @@ SEO voor Roosendaal
 # SEO voor bedrijven in Roosendaal
 
 Source: https://ndcompany.in/nl/seo-roosendaal
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Roosendaal grenst aan België, en wie in Essen of Antwerpen zoekt, krijgt in Google andere resultaten dan iemand in Roosendaal. Wij doen SEO voor bedrijven in Roosendaal zonder kantoor in de stad: we werken op afstand vanuit Kolkata, India, met een audit, vast werk per maand, teksten in het Nederlands en een maandrapport.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -10138,11 +10138,11 @@ Engelse teksten laten schrijven
 # Engelse teksten laten schrijven voor je website en blog
 
 Source: https://ndcompany.in/nl/engelse-teksten-laten-schrijven
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Verkoop je ook buiten Nederland? Wij schrijven Engelse teksten voor Nederlandse bedrijven: blogartikelen, websiteteksten, landingspagina's en productbeschrijvingen, in Brits of Amerikaans Engels. We werken op afstand vanuit Kolkata, India, en al ons werk is in het Engels.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -10304,11 +10304,11 @@ Voor consumenten
 # Herroepingsrecht voor consumenten
 
 Source: https://ndcompany.in/nl/herroepingsrecht
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 Sluit je als consument in de Europese Unie een overeenkomst op afstand met ons, dan heb je het recht die overeenkomst binnen 14 dagen te herroepen. Hieronder staan de instructies en het modelformulier uit de Europese richtlijn consumentenrechten. Zakelijke klanten hebben dit recht niet.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 ## Herroepingsrecht
 
@@ -10316,7 +10316,7 @@ U heeft het recht om binnen een termijn van 14 dagen zonder opgave van redenen d
 
 De herroepingstermijn verstrijkt 14 dagen na de dag van de sluiting van de overeenkomst.
 
-Om het herroepingsrecht uit te oefenen, moet u ons (N&D Co., Barrackpore, Kolkata, West Bengal, India (e-mail: hello@ndcompany.in)) via een ondubbelzinnige verklaring (bv. schriftelijk per post, fax of e-mail) op de hoogte stellen van uw beslissing de overeenkomst te herroepen. U kunt hiervoor gebruikmaken van het bijgevoegde modelformulier voor herroeping, maar bent hiertoe niet verplicht.
+Om het herroepingsrecht uit te oefenen, moet u ons (N&D Co. (Nexopoliton and Development Company Private Limited), 47-C Saha, Purbasha, Kalyani High Road (Toll Tax), Jaffarpur, N.C. Pukur, North 24 Parganas 700122, West Bengal, India (e-mail: hello@ndcompany.in)) via een ondubbelzinnige verklaring (bv. schriftelijk per post, fax of e-mail) op de hoogte stellen van uw beslissing de overeenkomst te herroepen. U kunt hiervoor gebruikmaken van het bijgevoegde modelformulier voor herroeping, maar bent hiertoe niet verplicht.
 
 Om de herroepingstermijn na te leven volstaat het om uw mededeling betreffende uw uitoefening van het herroepingsrecht te verzenden voordat de herroepingstermijn is verstreken.
 
@@ -10326,13 +10326,13 @@ Als u de overeenkomst herroept, ontvangt u alle betalingen die u tot op dat mome
 
 Als u heeft verzocht om de verrichting van diensten te laten beginnen tijdens de herroepingstermijn, betaalt u een bedrag dat evenredig is aan hetgeen op het moment dat u ons ervan in kennis heeft gesteld dat u de overeenkomst herroept reeds geleverd is, vergeleken met de volledige uitvoering van de overeenkomst.
 
-Ons volledige postadres staat op je offerte en je factuur.
+Ons volledige postadres: 47-C Saha, Purbasha, Kalyani High Road (Toll Tax), Jaffarpur, N.C. Pukur, North 24 Parganas 700122, West Bengal, India.
 
 ## Modelformulier voor herroeping
 
 (dit formulier alleen invullen en terugzenden als u de overeenkomst wilt herroepen)
 
-- Aan N&D Co., Barrackpore, Kolkata, West Bengal, India (e-mail: hello@ndcompany.in):
+- Aan N&D Co. (Nexopoliton and Development Company Private Limited), 47-C Saha, Purbasha, Kalyani High Road (Toll Tax), Jaffarpur, N.C. Pukur, North 24 Parganas 700122, West Bengal, India (e-mail: hello@ndcompany.in):
 - Ik/Wij (*) deel/delen (*) u hierbij mede dat ik/wij (*) onze overeenkomst betreffende de verkoop van de volgende goederen/levering van de volgende dienst (*) herroep/herroepen (*)
 - Besteld op (*)/Ontvangen op (*)
 - Naam/Namen consument(en)
@@ -12731,21 +12731,21 @@ Team
 # Nakshatra Ranjan Saha
 
 Source: https://ndcompany.in/team/nakshatra-ranjan-saha
-Updated: 2026-12-07
+Updated: 2026-12-09
 
 - CEO
 - Founder
 - Writer
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
-Updated 7 December 2026
+Updated 9 December 2026
 
-![Nakshatra Ranjan Saha, CEO & Founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
+![Nakshatra Ranjan Saha, Founder, CEO & Managing Director of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
 ## About
 
-Nakshatra Ranjan Saha is the founder and CEO of N&D Co., which offers a full range of services under one roof, among them brand identity and logos, websites, online stores and custom software, and SEO, digital marketing, social media, video and content, for businesses across India and worldwide.
+Nakshatra Ranjan Saha is the founder, CEO and managing director of N&D Co., which offers a full range of services under one roof, among them brand identity and logos, websites, online stores and custom software, and SEO, digital marketing, social media, video and content, for businesses across India and worldwide.
 
 Before and alongside the agency, Nakshatra's work has been writing and code. Freelance Python work ran from January 2021 to April 2023, and freelance AI prompt engineering started in April 2022 and continues. Nakshatra founded ScriptXeno and has written for it since May 2024, as senior content writer since March 2026. Since July 2026, Nakshatra has also worked part time as a remote SEO consultant for The Vansmith. At N&D Co., graphic design is part of the job too.
 
@@ -12763,6 +12763,16 @@ Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -13486,7 +13496,7 @@ Google review
 
 Mumtaj Ahmad
 
-2 weeks ago
+3 weeks ago
 
 ## Frequently asked questions
 
@@ -13528,6 +13538,16 @@ Guides from our blogs on the same kind of work.
 
 Websites
 
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
+
+Websites
+
 Guide · 7 Dec 2026
 
 ### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
@@ -13543,16 +13563,6 @@ Guide · 6 Dec 2026
 ### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
 
 We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-SEO
-
-Guide · 5 Dec 2026
-
-### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-
-A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
 
 Read the guide
 
@@ -13862,7 +13872,7 @@ Google review
 
 Adrija Rivu
 
-2 weeks ago
+3 weeks ago
 
 ## Frequently asked questions
 
@@ -13908,6 +13918,16 @@ Guides from our blogs on the same kind of work.
 
 Websites
 
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
+
+Websites
+
 Guide · 7 Dec 2026
 
 ### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
@@ -13923,16 +13943,6 @@ Guide · 6 Dec 2026
 ### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
 
 We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-SEO
-
-Guide · 5 Dec 2026
-
-### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-
-A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
 
 Read the guide
 
@@ -18507,6 +18517,318 @@ Our [software development](https://ndcompany.in/services/software-development) s
 
 [Websites](https://ndcompany.in/blogs/topic/websites) · Guide
 
+# How to stop contact form spam: what 31,017 website forms use
+
+Source: https://ndcompany.in/blogs/contact-form-spam
+Updated: 2026-12-09
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
+
+Published 9 December 2026
+
+17 min read
+
+![Illustration of a website contact form with a crossed-out hidden field, two small robots turned away by a shield with a tick, and an inbox tray holding a teal message and a coral one marked with a flag](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='140'%20y='110'%20width='600'%20height='690'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='160'%20y='130'%20width='560'%20height='650'%20rx='12'%20fill='%23ffffff'/%3e%3cg%20fill='%23cccccc'%3e%3ccircle%20cx='196'%20cy='164'%20r='10'/%3e%3ccircle%20cx='230'%20cy='164'%20r='10'/%3e%3ccircle%20cx='264'%20cy='164'%20r='10'/%3e%3c/g%3e%3cg%20fill='%23f2f2f2'%20stroke='%23d6d6e3'%20stroke-width='3'%3e%3crect%20x='200'%20y='215'%20width='225'%20height='56'%20rx='10'/%3e%3crect%20x='455'%20y='215'%20width='225'%20height='56'%20rx='10'/%3e%3crect%20x='200'%20y='300'%20width='480'%20height='56'%20rx='10'/%3e%3crect%20x='200'%20y='385'%20width='480'%20height='150'%20rx='10'/%3e%3c/g%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='222'%20y='236'%20width='110'%20height='14'%20rx='7'/%3e%3crect%20x='477'%20y='236'%20width='90'%20height='14'%20rx='7'/%3e%3crect%20x='222'%20y='321'%20width='200'%20height='14'%20rx='7'/%3e%3crect%20x='222'%20y='408'%20width='380'%20height='14'%20rx='7'/%3e%3crect%20x='222'%20y='440'%20width='320'%20height='14'%20rx='7'/%3e%3crect%20x='222'%20y='472'%20width='260'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='200'%20y='565'%20width='480'%20height='50'%20rx='10'%20stroke='%23ccc'%20stroke-width='4'%20stroke-dasharray='14%2010'%20fill='none'/%3e%3cpath%20d='M420%20574l32%2032M452%20574l-32%2032'%20stroke='%23e76f51'%20stroke-width='8'%20stroke-linecap='round'/%3e%3crect%20x='200'%20y='650'%20width='220'%20height='70'%20rx='35'%20fill='%23333446'/%3e%3cpath%20d='M280%20685h60m-16-16l16%2016-16%2016'%20stroke='%23ffffff'%20stroke-width='7'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='800'%20y='150'%20width='110'%20height='90'%20rx='18'/%3e%3crect%20x='852'%20y='118'%20width='6'%20height='34'/%3e%3ccircle%20cx='855'%20cy='114'%20r='10'/%3e%3crect%20x='960'%20y='210'%20width='90'%20height='74'%20rx='16'/%3e%3crect%20x='1002'%20y='182'%20width='6'%20height='30'/%3e%3ccircle%20cx='1005'%20cy='178'%20r='9'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='832'%20cy='192'%20r='12'/%3e%3ccircle%20cx='878'%20cy='192'%20r='12'/%3e%3ccircle%20cx='986'%20cy='245'%20r='10'/%3e%3ccircle%20cx='1024'%20cy='245'%20r='10'/%3e%3c/g%3e%3cpath%20d='M900%20260c-40%2060-120%20110-180%20120'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='4%2014'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M1000%20330l110%2040v100c0%2070-50%20120-110%20150-60-30-110-80-110-150V370z'%20fill='%23333446'/%3e%3cpath%20d='M955%20480l32%2032%2060-66'%20stroke='%23ffffff'%20stroke-width='14'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M430%20685c160%200%20300-40%20440-150M1110%20520c90%200%20150%2030%20200%20100'%20stroke='%23ccc'%20stroke-width='5'%20stroke-dasharray='2%2016'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M1180%20640h340v150a10%2010%200%200%201-10%2010h-320a10%2010%200%200%201-10-10z'%20fill='%23f2f2f2'/%3e%3cpath%20d='M1180%20640h340'%20stroke='%233f3d56'%20stroke-width='6'/%3e%3crect%20x='1230'%20y='560'%20width='150'%20height='100'%20rx='8'%20fill='%232a9d8f'/%3e%3cpath%20d='M1230%20568l75%2052%2075-52'%20stroke='%23ffffff'%20stroke-width='6'%20fill='none'%20stroke-linejoin='round'/%3e%3crect%20x='1395'%20y='600'%20width='110'%20height='76'%20rx='8'%20fill='%23e76f51'/%3e%3cpath%20d='M1395%20606l55%2038%2055-38'%20stroke='%23ffffff'%20stroke-width='5'%20fill='none'%20stroke-linejoin='round'/%3e%3cpath%20d='M1488%20600V520'%20stroke='%233f3d56'%20stroke-width='5'/%3e%3cpath%20d='M1488%20520h44l-12%2016%2012%2016h-44z'%20fill='%23e76f51'/%3e%3c/svg%3e)
+
+Contact form spam is unwanted messages that bots and spammers send through your website's form. To stop it without annoying the people who write to you, check every message on your server in several small ways. Keep any visible puzzle for the rare visitor who looks like a bot. A hidden trap field, field checks and an invisible check from a service such as Cloudflare Turnstile catch most automated spam, and nobody has to pick out traffic lights. We counted what real websites do on 28 and 29 November 2026. Of 76,158 random homepages, 31,017 (40.7%) had a contact or enquiry form, and only 14.1% of those loaded a captcha script in their HTML. The rest rely on whatever their platform does behind the scenes, or on nothing.
+
+Key takeaways
+
+- 40.7% of the 76,158 homepages we read have a form that is not a search box. 14.1% of those form pages load a captcha script.
+- reCAPTCHA is on 3,946 form pages, Cloudflare Turnstile on 330 and hCaptcha on 43. A few load two at once.
+- On WordPress, 19.9% of form pages load a captcha. On Wix and GoDaddy's builder almost none do in the HTML, so whatever those builders do happens out of sight.
+- A puzzle can cost you real enquiries and shuts out some disabled visitors. A hidden trap field, server checks and an invisible check stop most bots without one.
+- Check every token on your server and keep your own record of used tokens. In October 2026 Cloudflare's check accepted one of our tokens twice, a few seconds apart.
+- Flag likely spam instead of deleting it, and save each message before you show the thank-you note, so a real enquiry is never lost.
+
+## Our methodology
+
+We took a random sample of websites from [Common Crawl](https://commoncrawl.org/), which is the open archive of the web. The sample is 1 in 40 of the registered domains in its December 2025 crawl, from pages it tagged as English. On 28 and 29 November 2026 we read one homepage per site with [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad), our own open-source crawler. ShoutingToad is the crawler we built for studies like this one. It made one ordinary request per page, obeyed robots.txt and ran no scripts. 76,158 homepages answered with a page. We counted a form when the HTML had a form that was not a search box, a form plugin by its file names, and a captcha by the script it loads. We then fetched 20 random flagged homepages again for each check and confirmed them with a second parser. All 20 reCAPTCHA pages and all 20 Turnstile pages were right, and 18 of 20 pages we had marked as having no captcha script really had none.
+
+### Ethics
+
+We only read public homepages. Our crawler named itself in its user agent and sent one ordinary request per page. It never filled in or sent a form. It obeyed robots.txt, so the 525 homepages that keep it out are not in the data. Our CSV holds totals only and names no website.
+
+### Limitations of this data
+
+One caveat shapes everything below. We see the HTML a site sends in 2026, not what runs later. A form that loads its check when someone starts typing, as ours does, counts as having no captcha script. That is why 13,567 homepages mention a captcha somewhere in their code but only 5,915 load one up front. Read our figures as what a site does before anyone touches the form. The sample also began with pages Common Crawl tagged as English, so it holds no .nl sites. For the Netherlands we ran a separate, mostly Dutch-language sample with the same method, shown under Dutch websites vs the main sample.
+
+Each share also carries sampling error. As 95% confidence intervals, worked out with the Wilson score method from the counts in our CSV, the 40.7% of 76,158 homepages with a form runs from 40.4% to 41.1%, and the 14.1% of 31,017 form pages that load a captcha script runs from 13.7% to 14.4%. reCAPTCHA alone, at 12.7%, runs from 12.4% to 13.1%, and WordPress form pages load a captcha on 19.9% of 16,414 (19.3% to 20.6%).
+
+## How many websites protect their contact forms?
+
+A web form is any box a visitor fills in and sends, and forms are common. 31,017 of the 76,158 homepages, 40.7%, carry a form that is not a search box. That includes a contact form, a quote request, a newsletter sign-up or a login. Only 4,359 of those 31,017 form pages, 14.1%, load a captcha script in the HTML.
+
+**Which captcha script the 31,017 homepages with a form load, 28 to 29 November 2026**
+
+| Captcha script in the HTML | Form pages | Share of form pages |
+| --- | --- | --- |
+| None | 26,658 | 85.9% |
+| reCAPTCHA | 3,946 | 12.7% |
+| Cloudflare Turnstile | 330 | 1.1% |
+| hCaptcha | 43 | 0.1% |
+| Two at once (reCAPTCHA with Turnstile or hCaptcha) | 37 | 0.1% |
+| Friendly Captcha | 3 | under 0.1% |
+
+The platform made the biggest difference. On WordPress the owner picks a form plugin and adds a captcha, and our data shows about one in five form pages had one. Website builders run their forms their own way, and almost none of their pages load a captcha.
+
+Homepages with a form that load a captcha script, by platform
+
+**Homepages with a form that load a captcha script, by platform**
+
+| Category | Value (%) |
+| --- | --- |
+| WordPress (16,414 form pages) | 19.9 |
+| Drupal (104) | 11.5 |
+| Other or unknown (9,414) | 11.2 |
+| Joomla (111) | 6.3 |
+| GoDaddy builder (1,343) | 0.3 |
+| Wix (3,423) | 0 |
+
+*Share of each platform's homepages with a non-search form that load reCAPTCHA, Turnstile, hCaptcha or Friendly Captcha in their HTML. Drupal and Joomla are small samples. Source: N&D Co. study of 76,158 homepages, read 28 to 29 November 2026.*
+
+Wix is a website builder that runs its own forms, so do not read the Wix and GoDaddy figures as unprotected forms. A builder can check entries on its own servers or load a check only when someone starts to type, although our crawl sees neither. What the figures do show is that on a builder the spam protection is the builder's choice. On WordPress it is yours, and four in five WordPress form pages load no captcha script.
+
+Plain http is the unencrypted form of https. 9,007 of the homepages still load over plain http, and 2,018 of those have a form. Anything typed into them travels unencrypted, for example a name, an email address or a phone number. According to [the Chromium blog on Chrome's security indicators](https://blog.chromium.org/2018/05/evolving-chromes-security-indicators.html), Chrome marks such pages "Not secure". If your site is one of them, moving to https comes before any spam work. Our [technical SEO checklist](https://ndcompany.in/blogs/technical-seo-checklist) covers the move.
+
+### Dutch websites vs the main sample
+
+The Dutch sample is a second run of this study on .nl domains, because the main sample held none. It used the same December 2025 crawl and the same 1 in 40 rule but any language, so most of its 13,827 homepages are in Dutch and the main sample is mostly English. We read them on 30 November 2026. Forms were about as common in the Dutch sample, on 41.5% of homepages against 40.7%. Dutch form pages loaded a captcha script more often, though: 20.8% of them did, against 14.1% in the main sample, and so did 24.8% of Dutch WordPress form pages. Our post on [how secure Dutch websites are](https://ndcompany.in/blogs/dutch-website-security) covers the rest of that sample.
+
+**Main sample vs Dutch (.nl) sample, homepages read 28 to 30 November 2026**
+
+| Measure | Main sample (76,158 homepages) | Dutch sample (13,827 homepages) |
+| --- | --- | --- |
+| Homepages with a form that is not a search box | 31,017 (40.7%) | 5,733 (41.5%) |
+| Form pages that load a captcha script | 4,359 (14.1%) | 1,193 (20.8%) |
+| Form pages with reCAPTCHA | 3,946 (12.7%) | 1,080 (18.8%) |
+| Form pages with Cloudflare Turnstile | 330 (1.1%) | 84 (1.5%) |
+| Form pages with hCaptcha | 43 (0.1%) | 21 (0.4%) |
+| WordPress form pages that load a captcha script | 19.9% | 24.8% |
+| Homepages with a known form tool | 10,474 (13.8%) | 2,603 (18.8%) |
+| Homepages with Contact Form 7 | 7,612 | 1,957 |
+| Known form tool pages that load a captcha script | 30.7% | 41.5% |
+| Plain http homepages with a form | 2,018 of 9,007 | 283 of 1,186 |
+
+Plain http is rarer in the Dutch sample: 1,186 of the 13,827 homepages (8.6%) still load over it, against 11.8% in the main sample, and 283 of those have a form. Our hand check of the Dutch set confirmed all 19 reCAPTCHA pages that still answered, and 20 of 20 pages each for Turnstile, Contact Form 7 and forms that are not a search box. Of 20 pages we had marked as having no captcha script, 18 really had none, the same result as in the main sample.
+
+## Why a visible captcha costs you enquiries
+
+A captcha is a test that asks a visitor to prove they are human before they can send a form. Each step between a visitor and the Send button is a point where they can give up. Anyone who gives up sends nothing, so you never find out what the captcha cost you.
+
+Puzzles are also hard for some disabled visitors. The W3C is the body that writes the web's accessibility standards, and it has a whole note on this problem. According to its note [Inaccessibility of CAPTCHA on w3.org](https://www.w3.org/TR/turingtest/), published in 2021, traditional captchas remain a problem for people with disabilities and are also getting easier for bots to beat. The note puts the problem this way:
+
+> "Unfortunately the very nature of the interactive task inherently excludes many people with disabilities, resulting in a denial of service to these users."
+>
+> W3C, [Inaccessibility of CAPTCHA, Group Draft Note, 16 December 2021](https://www.w3.org/TR/turingtest/).
+
+It asks site owners to weigh whether a captcha does its job at all. The same note suggests a hidden honeypot field as an approach that is easy to add and should be considered.
+
+The newer checks mostly avoid the puzzle. According to [Cloudflare's Turnstile documentation](https://developers.cloudflare.com/turnstile/), Managed mode shows a checkbox only when a visitor looks risky, and other modes never ask anything. Google's [reCAPTCHA v3 guide](https://developers.google.com/recaptcha/docs/v3) gives each request a score without asking the visitor to do anything and leaves the decision to your site. [hCaptcha's developer guide](https://docs.hcaptcha.com/) works the same way, with a token your server checks. Each check still sends some of the visitor's data, such as their IP address, to a third party, so your privacy policy has to name it.
+
+Each of the three includes a free option. Turnstile is on Cloudflare's [Turnstile Free plan](https://developers.cloudflare.com/turnstile/plans/). reCAPTCHA is now part of Google Cloud Fraud Defense, whose [Essentials tier is free up to 10,000 assessments a month](https://cloud.google.com/recaptcha/docs/compare-tiers) but needs a Google Cloud billing account. hCaptcha lists a free plan on [hCaptcha's pricing page](https://www.hcaptcha.com/pricing). We checked all three pages on 30 November 2026.
+
+## How to stop contact form spam without a puzzle
+
+No single check stops all spam. Several cheap ones in a row do most of the work, and none of them asks a real visitor to do anything. This is the best practice we follow, in the order a message meets each check.
+
+1. **A hidden trap field.** A trap field is an extra field that people never see. Many bots fill in every field they find, so a message with that field filled in almost certainly came from one. Hide it from screen readers as well as from the eye, take it out of the tab order and switch off autofill, or a real visitor's browser may fill it in and lose their message.
+2. **Checks on the fields themselves.** Field checks are the cheapest layer. Give every field a maximum length, check the email address has a valid shape and refuse a name that holds a web link or an email address. A real person's name never does, and when you refuse it, tell the visitor why so they can fix it.
+3. **An invisible human check, verified on your server.** Turnstile, reCAPTCHA v3 and hCaptcha all give the browser a token, which is a short code your server checks. That token proves nothing until your server sends it to the provider and gets a yes. A check that runs only in the browser stops nothing, because a bot simply skips it.
+4. **Origin and rate limits.** An origin check is a test of which page sent the message. Accept a message only from your own website's pages, and limit how many messages one visitor can send in a short time. [Cloudflare's rate limiting rules](https://developers.cloudflare.com/waf/rate-limiting-rules/) can do the second without any code.
+5. **Flag doubtful messages, do not drop them.** Some spam is written by people, and no check can tell it from a real enquiry with certainty. Mark a message that looks like spam, for example in the email subject, and let a person decide.
+6. **Save first, then say thank you.** This step is the one that protects real enquiries. Store every message before your page tells the visitor it was sent. An email can fail, and the visitor will never send the message again.
+
+If spam still gets through after all six, a spam filtering service that reads the message text is the next step. The trade-off is that it sends your messages to another company. On WordPress the best known is [Akismet, Automattic's spam filter](https://akismet.com/). Add a visible challenge last, and only for visitors who already look like bots, which is what Turnstile's Managed mode does on its own.
+
+## What we built for our own contact form
+
+Our site is a static site: the pages are plain files with no server of our own behind them. So [the contact form on our homepage](https://ndcompany.in/#contact) sends each message to a small program on Cloudflare, a Worker, which checks it, saves it and emails it to us. We built it in October 2026 to replace our old site's form, a Google Form. That form had collected the usual spam: links stuffed into the name field and the same few offers again and again.
+
+The Worker's checks, in the order they run, are below. We do not publish the exact limits or word lists, because they would help the people we are keeping out. As a result, the list says what each check does, not how strict it is.
+
+- Turnstile is Cloudflare's human check. In Managed mode, it loads only when a visitor first clicks or tabs into the form. Nobody who just reads the page downloads it, and the page stays fast. Most visitors never see it; it shows a checkbox only when it is unsure.
+- A hidden trap field sits in the form, hidden from people and screen readers and is never reached with the Tab key. When it is filled in, the Worker answers as if the message was sent and stores nothing, so a bot learns nothing.
+- Each Turnstile token is checked twice. Cloudflare's documentation says a Turnstile token is meant for one use. On 20 October 2026, as we tested the form, Cloudflare's check accepted the same token twice, a few seconds apart. That fits what Cloudflare now writes in its [Turnstile server-side validation guide](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/): the reuse check is eventually consistent, and requests close together may both succeed. So after Cloudflare says yes, our Worker checks its own record: it keeps a fingerprint of each token it accepts for a day and refuses a second use itself.
+- A name with a link or an email address in it is refused, and the form asks the visitor for just their name.
+- Likely spam is marked, never refused. A message that looks like the spam our old form received is still saved and emailed, with "[Likely spam]" at the start of the subject and a line saying why. A real enquiry can mention the same things, and we would rather read one spam message than lose one client. Marked messages also do not count as leads in our analytics.
+- The database is the first stop for every message. Only when that works does the visitor see "Thank you". If the email to us fails, the message waits in the database.
+- Links in the message arrive in our inbox as text that cannot be clicked, and the monthly backup file marks any cell that starts like a spreadsheet formula, so opening a spam message cannot run anything.
+
+We also limit how many requests one visitor can send in a few seconds, using a Cloudflare rate limit rule in front of the Worker. Cloudflare's own guide explains why our second token check matters:
+
+> "Turnstile tokens are intended for single use, but token-reuse detection is eventually consistent."
+>
+> Cloudflare, [Turnstile server-side validation](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/).
+
+The form stores no IP address. The visitor's IP goes only to Turnstile's check, which needs it. Our [privacy policy](https://ndcompany.in/privacy) names each service the form uses.
+
+## Form service vs your own function on a static website
+
+A static site is a set of plain files with no server to receive a form. That is true whether it is built with a static site generator, exported from a builder or written by hand. You have two practical options.
+
+- A form service is a hosted tool: you point the form at the service's address and it emails you each message. It is the quickest route. Formspree is a form service of this kind, and it was on 37 homepages in our sample. Before you choose one, check where it stores messages, how long it keeps them and what spam checks its plan includes.
+- A small function of your own is the other route: a Cloudflare Worker or a similar function, like ours, gives you every check in the list above and keeps the messages in your own account. It needs a developer to set up. Cloudflare's free Workers plan covers our form.
+
+Either way, the human check must be verified on the service or your function, never in the page. A static page can show the Turnstile widget, but only the server side can tell whether the token is real.
+
+## Which form plugins load a captcha
+
+A form plugin is an add-on that draws the form on a WordPress page. Most of the forms we could identify were WordPress plugins: 10,290 of the 10,474 homepages with a known form tool. How often a captcha appears depends a lot on the plugin.
+
+**Homepages with each form plugin or embedded form service that also load a captcha script, 28 to 29 November 2026**
+
+| Form plugin or service | Homepages | With a captcha script |
+| --- | --- | --- |
+| Contact Form 7 | 7,612 | 2,303 (30.3%) |
+| Gravity Forms | 1,071 | 574 (53.6%) |
+| WPForms | 918 | 196 (21.4%) |
+| Formidable | 294 | 58 (19.7%) |
+| Fluent Forms | 246 | 39 (15.9%) |
+| Ninja Forms | 149 | 31 (20.8%) |
+| HubSpot forms | 115 | 8 (7.0%) |
+| Formspree | 37 | 0 |
+
+A low share is not a verdict on a plugin. A plugin with its own hidden field, or a service such as HubSpot that checks messages on its own servers, needs no captcha script in the page. Our hand check also found that one of 20 pages we had counted as Contact Form 7 used something else. So treat the table as a picture of what owners switch on, and look up what your own plugin does before you add another layer.
+
+## A checklist for your contact form
+
+This checklist is a quick test. Go through it on your own site, or ask whoever built it. Each one takes minutes to check.
+
+1. The page with the form loads over https, with no warning in the browser.
+2. Send yourself a test message. It arrives, and so does a reply to it.
+3. There is a hidden trap field, and it is hidden from screen readers too.
+4. If you use Turnstile, reCAPTCHA or hCaptcha, its token is checked on the server. That check needs the provider's secret key, so if your setup never asked for one, find out how the token is checked.
+5. Nobody has to solve a puzzle unless the check is unsure about them.
+6. Messages are saved somewhere besides your inbox: in the plugin, the form service or a database.
+7. Doubtful messages are marked or held for review, not deleted without a trace.
+8. Your privacy policy names the form service and the human check.
+9. The form works with a keyboard alone, and every field has a label a screen reader announces. Our [study of small business website accessibility](https://ndcompany.in/blogs/small-business-website-accessibility-study) lists the failures we found most often.
+
+Some messages that get past all of this are not ordinary spam. A fake client brief is one example: agencies in particular get messages that pose as client briefs and lead to a fake sign-in page. We wrote up one we received in [the Quatgio scam email](https://ndcompany.in/blogs/quatgio-scam-email). A form cannot stop those, so read an unexpected brief carefully before you click its links.
+
+If you would rather have someone build or fix your form, it is part of our [website design and development service](https://ndcompany.in/services/website-design-development). If you are planning a new site, put the form's checks into the brief from the start: our guide to [planning a business website](https://ndcompany.in/blogs/plan-a-business-website) shows what else belongs there.
+
+## Frequently asked questions
+
+### How do I stop spam on my contact form without a captcha?
+
+Add a hidden trap field, check every field on your server and verify an invisible human check such as Cloudflare Turnstile on your server. Save every message and flag doubtful ones. In 2026 we counted 31,017 homepages with a form, and 85.9% of them loaded no captcha script. So most sites already rely on checks like these, or on nothing.
+
+### What is a honeypot field?
+
+A honeypot field is a form field that people never see but many bots fill in. A message with that field filled in almost certainly came from a bot. The W3C's 2021 note on captcha accessibility suggests it as an approach that is easy to add. Hide it from screen readers and switch off autofill.
+
+### reCAPTCHA vs Turnstile: which is better for a small website?
+
+Both can check visitors without a puzzle, and both have a free option. In our 2026 sample, reCAPTCHA was on 3,946 form pages and Turnstile on 330. reCAPTCHA's free Essentials tier needs a Google Cloud billing account. Turnstile's Managed mode shows a checkbox only to visitors who look risky.
+
+### How do I add a contact form to a static website?
+
+Point the form at a form service that emails you each message, or at a small function of your own, such as a Cloudflare Worker. Our own form runs on a Worker that checks, saves and emails each message. Formspree was on 37 homepages in our 2026 sample. Verify the human check on the server, never in the page.
+
+### Do captchas cost you enquiries?
+
+A visible puzzle can. Each extra step before the Send button is a point where a visitor can give up, and you never see the messages that were not sent. The W3C's 2021 note also says traditional captchas exclude many people with disabilities. An invisible check avoids most of that cost.
+
+## The data
+
+The data file is a CSV with the counts behind every figure in this post. Download the [CSV file of forms and captchas by platform, connection and form plugin](https://ndcompany.in/assets/data/contact-forms-captchas-2026.csv). It holds aggregate counts only and names no website. The study read each homepage once, on 28 or 29 November 2026, so a site may have changed since.
+
+How to cite this study
+
+N&D Co. (2026). "How to stop contact form spam: what 31,017 website forms use". Data collected November 2026. https://ndcompany.in/blogs/contact-form-spam
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/contact-forms-captchas-2026.csv).
+
+- [Website security](https://ndcompany.in/tags/website-security)
+- [Web accessibility](https://ndcompany.in/tags/web-accessibility)
+
+## Share this post
+
+- [Share on X](https://twitter.com/intent/tweet?text=How%20to%20stop%20contact%20form%20spam%3A%20what%2031%2C017%20website%20forms%20use&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam&via=NDCoofficial)
+- [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam)
+- [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam)
+- [Share on WhatsApp](https://wa.me/?text=How%20to%20stop%20contact%20form%20spam%3A%20what%2031%2C017%20website%20forms%20use%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam&text=How%20to%20stop%20contact%20form%20spam%3A%20what%2031%2C017%20website%20forms%20use)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam&title=How%20to%20stop%20contact%20form%20spam%3A%20what%2031%2C017%20website%20forms%20use)
+- [Share on Threads](https://www.threads.net/intent/post?text=How%20to%20stop%20contact%20form%20spam%3A%20what%2031%2C017%20website%20forms%20use%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam)
+- [Share on Bluesky](https://bsky.app/intent/compose?text=How%20to%20stop%20contact%20form%20spam%3A%20what%2031%2C017%20website%20forms%20use%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam)
+- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fcontact-form-spam-16x9.png&description=How%20to%20stop%20contact%20form%20spam%3A%20what%2031%2C017%20website%20forms%20use)
+- [Share by email](mailto:?subject=How%20to%20stop%20contact%20form%20spam%3A%20what%2031%2C017%20website%20forms%20use&body=We%20checked%2076%2C158%20homepages%3A%2031%2C017%20have%20a%20form%20and%20only%2014%25%20of%20those%20load%20a%20captcha.%20How%20to%20stop%20contact%20form%20spam%20without%20a%20puzzle%2C%20from%20our%20own%20form.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fcontact-form-spam)
+
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
+[Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
+
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
+## Keep reading
+
+Websites
+
+Guide · 7 Dec 2026
+
+### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+
+A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
+
+Read the guide
+
+Websites
+
+Insight · 1 Dec 2026
+
+### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+
+Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
+
+Read the post
+
+Websites
+
+Guide · 25 Nov 2026
+
+### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
+
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
+
+Read the guide
+
+[More on Websites](https://ndcompany.in/blogs/topic/websites)
+
+## How we can help
+
+If you would rather have this handled for you, these are the services that cover it.
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+## Have a question about your own business?
+
+Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
+
+[Get started](https://ndcompany.in/#contact)
+
+---
+
+[Websites](https://ndcompany.in/blogs/topic/websites) · Guide
+
 # How to hide your email address from spam bots: 16 methods tested
 
 Source: https://ndcompany.in/blogs/hide-email-address-from-spammers
@@ -18514,7 +18836,7 @@ Updated: 2026-12-07
 
 A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 7 December 2026
 
@@ -18699,13 +19021,23 @@ MailGrab is one simple crawler and our browser script is another, so "missed by 
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -18724,16 +19056,6 @@ Guide · 25 Nov 2026
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
 White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
-
-Websites
-
-Guide · 20 Nov 2026
-
-### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
-
-A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
@@ -18784,7 +19106,7 @@ Updated: 2026-12-06
 
 We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 6 December 2026
 
@@ -18981,7 +19303,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -19066,7 +19388,7 @@ Updated: 2026-12-05
 
 A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 5 December 2026
 
@@ -19257,7 +19579,7 @@ One crawl of one site on one day is a small sample, and our site has no internal
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -19342,7 +19664,7 @@ Updated: 2026-12-04
 
 Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 4 December 2026
 
@@ -19562,7 +19884,7 @@ HTTP Archive counts a site in the October 2026 data under every technology it de
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -19647,7 +19969,7 @@ Updated: 2026-12-05
 
 A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 2 December 2026
 
@@ -19854,7 +20176,7 @@ We are a brand and growth agency in Kolkata, India. We work with store owners in
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -19939,7 +20261,7 @@ Updated: 2026-12-05
 
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 1 December 2026
 
@@ -20129,13 +20451,23 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -20154,16 +20486,6 @@ Guide · 25 Nov 2026
 ### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
 White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
-
-Websites
-
-Guide · 20 Nov 2026
-
-### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
-
-A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
@@ -20202,7 +20524,7 @@ Updated: 2026-12-05
 
 Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 27 November 2026
 
@@ -20393,7 +20715,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -20478,7 +20800,7 @@ Updated: 2026-12-05
 
 SEO is a process of months, not weeks. What Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our relaunched site saw in its first three weeks.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 26 November 2026
 
@@ -20684,7 +21006,7 @@ No. Google says no one can guarantee a top ranking and tells you to find someone
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -20757,7 +21079,7 @@ Updated: 2026-12-05
 
 White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 25 November 2026
 
@@ -21036,13 +21358,23 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -21063,16 +21395,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 20 Nov 2026
-
-### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
-
-A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -21109,7 +21431,7 @@ Updated: 2026-12-01
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 25 November 2026
 
@@ -21305,7 +21627,7 @@ Gateways change their rules and fees, and a provider may ask you for more, or le
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -21390,7 +21712,7 @@ Updated: 2026-12-01
 
 The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 25 November 2026
 
@@ -21588,7 +21910,7 @@ The stories come from nine public forum threads, so they show what owners chose 
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -21673,7 +21995,7 @@ Updated: 2026-12-01
 
 ROAS is the revenue an ad platform credits, divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 25 November 2026
 
@@ -21828,7 +22150,7 @@ Defaults change. Google and Meta adjust conversion windows, columns and modellin
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -21848,21 +22170,21 @@ Read the post
 
 Websites
 
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
+
+Websites
+
 Guide · 7 Dec 2026
 
 ### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
 
 A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
-
-Read the guide
-
-Branding
-
-Guide · 6 Dec 2026
-
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
 
 Read the guide
 
@@ -21913,7 +22235,7 @@ Updated: 2026-12-04
 
 The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 25 November 2026
 
@@ -22081,7 +22403,7 @@ Platforms rename roles and move menus often, so the exact labels may differ by t
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -22178,7 +22500,7 @@ Updated: 2026-12-05
 
 App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 24 November 2026
 
@@ -22424,7 +22746,7 @@ We are a brand and growth agency in Barrackpore, [Kolkata](https://ndcompany.in/
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -22509,7 +22831,7 @@ Updated: 2026-12-01
 
 A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 20 November 2026
 
@@ -22739,13 +23061,23 @@ It is one store, run by one maker, measured over five days of launch. A launch w
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -22766,16 +23098,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -22824,7 +23146,7 @@ Updated: 2026-12-05
 
 A core update is a broad change to how Google ranks pages; the November 2026 one ran from 10 to 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 17 November 2026
 
@@ -23148,7 +23470,7 @@ Often months. Google says some changes show in days but its systems may need sev
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -23233,7 +23555,7 @@ Updated: 2026-12-05
 
 Blocking AI crawlers is rare among small businesses: only 3 in 100 websites that let Google in block one, and two thirds of those blocks are the managed robots.txt from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 14 November 2026
 
@@ -23480,7 +23802,7 @@ We are a brand and growth agency in Kolkata, India, working with clients in the 
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -23565,7 +23887,7 @@ Updated: 2026-12-05
 
 The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 11 November 2026
 
@@ -24147,7 +24469,7 @@ We still answer every real enquiry on Fiverr, through Fiverr, and most buyers ar
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -24232,7 +24554,7 @@ Updated: 2026-12-05
 
 Website accessibility is a problem on most US small business sites: 87% of 385 homepages we tested had a serious or critical failure, and dentists did worst at 96%. The common errors, how to fix each and what the ADA says.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 11 November 2026
 
@@ -24457,13 +24779,23 @@ We are a brand and growth agency in Kolkata, India, working with clients in the 
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -24484,16 +24816,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -24530,7 +24852,7 @@ Updated: 2026-12-05
 
 White label SEO is a service one company does and another sells under its own name. We read 16 provider websites: 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 11 November 2026
 
@@ -24774,7 +25096,7 @@ Most of the providers we read do not: 11 of the 16 work month to month or say th
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -24847,7 +25169,7 @@ Updated: 2026-12-05
 
 An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 11 November 2026
 
@@ -25092,7 +25414,7 @@ Some agencies resell our work under their own name. For them, our [white label](
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -25189,7 +25511,7 @@ Updated: 2026-12-04
 
 A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 11 November 2026
 
@@ -25381,7 +25703,7 @@ We design posts and ad creatives, edit reels, run ads and manage social media fo
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -25401,21 +25723,21 @@ Read the guide
 
 Websites
 
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
+
+Websites
+
 Guide · 7 Dec 2026
 
 ### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
 
 A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
-
-Read the guide
-
-Branding
-
-Guide · 6 Dec 2026
-
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
 
 Read the guide
 
@@ -25478,7 +25800,7 @@ Updated: 2026-12-05
 
 Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 7 November 2026
 
@@ -25695,13 +26017,23 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -25722,16 +26054,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -25780,7 +26102,7 @@ Updated: 2026-12-05
 
 This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 7 November 2026
 
@@ -25984,13 +26306,23 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -26011,16 +26343,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -26069,7 +26391,7 @@ Updated: 2026-12-05
 
 A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 7 November 2026
 
@@ -26312,7 +26634,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -26397,7 +26719,7 @@ Updated: 2026-12-05
 
 Choosing an SEO agency in India is a matter of four checks on its own website: ranking promises, links sold by count, minimum terms and who owns your Google accounts. We read 37 agency websites to see how many pass.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 6 November 2026
 
@@ -26609,7 +26931,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -26682,7 +27004,7 @@ Updated: 2026-12-05
 
 The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 5 November 2026
 
@@ -26856,13 +27178,23 @@ In Gmail, open the message, choose More next to Reply, then Report phishing. Rep
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -26883,16 +27215,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -26941,7 +27263,7 @@ Updated: 2026-12-05
 
 A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 5 November 2026
 
@@ -27132,13 +27454,23 @@ Usually the page does not say. Of the 53 agencies we checked, only one wrote tha
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -27159,16 +27491,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -27217,7 +27539,7 @@ Updated: 2026-12-04
 
 A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 3 November 2026
 
@@ -27454,7 +27776,7 @@ If you already have a logo, open the files and check them against the list above
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -27539,7 +27861,7 @@ Updated: 2026-12-04
 
 This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 31 October 2026
 
@@ -27749,7 +28071,7 @@ Rules change, so check Google's and Apple's pages again before you rely on any d
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -27834,7 +28156,7 @@ Updated: 2026-12-04
 
 The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 31 October 2026
 
@@ -28061,7 +28383,7 @@ We are an agency, so here are our own published prices for businesses in India, 
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -28146,7 +28468,7 @@ Updated: 2026-12-05
 
 LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 30 October 2026
 
@@ -28362,7 +28684,7 @@ If you'd like a second pair of eyes on any of this, our [SEO services](https://n
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -28447,7 +28769,7 @@ Updated: 2026-12-05
 
 SEO for a school is the work of giving each search parents make, from fees to admissions, one clear page, plus an accurate Business Profile per campus. What to publish, fix and avoid, with our Kolkata data on schools and coaching centres.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 30 October 2026
 
@@ -28646,7 +28968,7 @@ None of this needs a large budget. It needs someone at the institution who keeps
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -28731,7 +29053,7 @@ Updated: 2026-12-01
 
 52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 30 October 2026
 
@@ -28943,13 +29265,23 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -28970,16 +29302,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -29028,7 +29350,7 @@ Updated: 2026-12-05
 
 An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 29 October 2026
 
@@ -29245,7 +29567,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -29342,7 +29664,7 @@ Updated: 2026-12-05
 
 Outsourcing web development to India is a way to pay a fraction of US prices: US agencies that publish prices start monthly SEO at a median of $975, Indian agencies pricing in dollars at $213. Who owns the code, how to pay and how to start small.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 27 October 2026
 
@@ -29598,7 +29920,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -29695,7 +30017,7 @@ Updated: 2026-12-05
 
 A local SEO audit is a check of what decides whether nearby searchers find you. Seven checks in order, each with the Google or Bing rule behind it: competitors, the profile, matching details, your site, reviews, links and a baseline.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 26 October 2026
 
@@ -29902,7 +30224,7 @@ Run it fully once, then again whenever the business moves, changes its name, pho
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -29975,7 +30297,7 @@ Updated: 2026-12-05
 
 A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 25 October 2026
 
@@ -30171,13 +30493,23 @@ The software can be free: WordPress, WooCommerce and Let's Encrypt certificates 
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -30198,16 +30530,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -30256,7 +30578,7 @@ Updated: 2026-12-05
 
 A small business website is a one-off build plus yearly running costs. The build price, then .com renewals, hosting after the introductory term, store and card fees, email and the ADA, with a two-year example.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 25 October 2026
 
@@ -30454,13 +30776,23 @@ A business open to the public is covered by the ADA, and the Department of Justi
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -30481,16 +30813,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -30539,7 +30861,7 @@ Updated: 2026-12-05
 
 Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 25 October 2026
 
@@ -30775,7 +31097,7 @@ If the report shows more than you want to fix yourself, our [SEO services](https
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -30860,7 +31182,7 @@ Updated: 2026-12-04
 
 A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 23 October 2026
 
@@ -31218,7 +31540,7 @@ We are an agency based in India that works with small businesses and agencies in
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -31303,7 +31625,7 @@ Updated: 2026-12-05
 
 A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 23 October 2026
 
@@ -31671,13 +31993,23 @@ In many places, yes. US guidance says the ADA covers what businesses open to the
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -31698,16 +32030,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -31768,7 +32090,7 @@ Updated: 2026-12-05
 
 A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 23 October 2026
 
@@ -32044,7 +32366,7 @@ We are an agency based in India and we work with clients abroad, including in th
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -32141,7 +32463,7 @@ Updated: 2026-12-04
 
 The Core Web Vitals are the three measures of how fast, responsive and stable a page feels. October 2026 data on how websites score on phones in the US, UK and worldwide, what LCP, INP and CLS measure, what Google says about rankings and how to check yours.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 23 October 2026
 
@@ -32464,13 +32786,23 @@ We are a brand and growth agency based in India, working with clients in the [Un
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
 One email a month: our newest study, new guides and free tools. Unsubscribe any time.
 
 ## Keep reading
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -32491,16 +32823,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -32549,7 +32871,7 @@ Updated: 2026-12-05
 
 A Google Business Profile is the free listing behind your place on Google Search and Maps. Setup, verification, owners and managers, reviews within Google's rules, suspensions, removal, the IDs and API, and our check of 76,158 websites.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 23 October 2026
 
@@ -32943,7 +33265,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -33028,7 +33350,7 @@ Updated: 2026-12-05
 
 A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 23 October 2026
 
@@ -33379,7 +33701,7 @@ In the US the author is ordinarily the person who created the work, according to
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -33665,17 +33987,28 @@ Research
 # Our research and open data
 
 Source: https://ndcompany.in/research
-Updated: 2026-12-05
+Updated: 2026-12-08
 
 We collect our own data on websites, agencies and prices, and publish each study with how we collected it and a CSV file you can reuse. Each entry below gives the headline figures, the sample, when we collected it and how to cite it.
 
-Updated 5 December 2026
+Updated 8 December 2026
 
 ## Using our data
 
 Every data file is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit N&D Co. and link to the study page. Cite the study page itself, not this list. Each study page explains how we collected the data and what it cannot tell you.
 
-14 studies so far, newest first.
+15 studies so far, newest first.
+
+## [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+Sample: 76,158 homepages, Worldwide. Collected November 2026.
+
+- 40.7% of the 76,158 homepages we read have a form that is not a search box. 14.1% of those form pages load a captcha script.
+- On WordPress, 19.9% of form pages load a captcha. On Wix and GoDaddy's builder almost none do in the HTML, so whatever those builders do happens out of sight.
+
+[Data file: contact-forms-captchas-2026.csv](https://ndcompany.in/assets/data/contact-forms-captchas-2026.csv)
+
+How to cite: N&D Co. (2026). "How to stop contact form spam: what 31,017 website forms use". Data collected November 2026. https://ndcompany.in/blogs/contact-form-spam
 
 ## [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
 
@@ -33845,17 +34178,17 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Terms of service
 
 Source: https://ndcompany.in/terms
-Updated: 2026-12-04
+Updated: 2026-12-08
 
-Effective date: 23 October 2026 · Last updated: 4 December 2026
+Effective date: 23 October 2026 · Last updated: 8 December 2026
 
 N&D Co. is a brand and growth agency offering creative and digital services. By using our website at https://ndcompany.in, including the free tools at ndcompany.in/tools, or engaging with our services, you agree to these Terms of Service.
 
 ## 1. Company information
 
-N&D Co. is a partnership firm in West Bengal, India, and a brand and growth agency with an active office setup in Barrackpore, Kolkata. When you work with us, your agreement is with N&D Co. We work with clients across India and worldwide.
+N&D Co. is the trading name of Nexopoliton and Development Company Private Limited, a private company limited by shares, incorporated in India on 8 December 2026 under the Companies Act, 2013. Its Corporate Identity Number (CIN) is U62011WR2026PTC298620 and its registered office is in Barrackpore, North 24 Parganas, West Bengal, India. You can check the company's public record on the [Ministry of Corporate Affairs website](https://www.mca.gov.in/) by searching its CIN. We are a brand and growth agency with an active office setup in Barrackpore, Kolkata. When you work with us, your agreement is with that company. We work with clients across India and worldwide.
 
-N&D Co. is not registered for GST at present, so our prices and invoices do not add GST. Our quotes and invoices give our full business address.
+N&D Co. is not registered for GST at present, so our prices and invoices do not add GST. Our quotes and invoices give the company's full name, registered office address and CIN.
 
 ## 2. Services offered
 
@@ -33936,13 +34269,13 @@ Our [Refund and cancellation policy](https://ndcompany.in/refund-cancellation-po
 
 ### What you own after full payment
 
-When we receive full payment, we assign to you the copyright in the final deliverables named in your quote or project agreement. That document is signed by us and states the rights assigned, for how long and in which countries, and that the rights do not lapse if you do not use them within a year.
+When we receive full payment, we assign to you all rights in the final deliverables named in your quote or project agreement, worldwide and for the full term of copyright. That document is signed by us and records the assignment, and that the rights do not lapse if you do not use them within a year.
 
 Until we receive full payment, we do not assign to you any copyright we hold in the work. For photographs and videos we make for you, we keep the copyright until full payment, and your quote or agreement records this.
 
 ### What stays ours
 
-Drafts, rejected concepts, unused options and our internal materials stay ours. So do our existing intellectual property and our reusable tools, frameworks, templates, libraries, code, systems and general know-how. Where a final deliverable includes any of them, you get the licence you need to use them as part of that deliverable.
+Drafts, rejected concepts, unused options and our internal materials stay ours. So do our existing intellectual property and our reusable tools, frameworks, templates, libraries, code, systems and general know-how. Where a final deliverable includes any of them, you get a permanent, worldwide, royalty-free licence to use them as part of that deliverable.
 
 ### Material that stays with others
 
@@ -34020,7 +34353,7 @@ An agency can buy any of our services [white label](https://ndcompany.in/white-l
 
 We may revise these Terms at any time. Updates are published on this page, and the Last updated date at the top shows our latest material change.
 
-A change applies to projects and services quoted after it is published. Work already agreed stays under the version of these Terms in force when you accepted its quote, unless we both agree in writing to move it to the new one. Use of this website and its free tools follows the version on this page.
+A change applies to projects and services quoted after it is published. For work already agreed, we email you the change at least 14 days before it applies to your project. If you do not accept it, you can end the project before then and pay only for the work done up to that day; otherwise the new version applies. Use of this website and its free tools follows the version on this page.
 
 Where a signed agreement or an accepted quote says something different from these Terms, the agreement or quote applies.
 
@@ -34039,11 +34372,11 @@ Website: [https://ndcompany.in](https://ndcompany.in/)
 # Privacy policy
 
 Source: https://ndcompany.in/privacy
-Updated: 2026-12-01
+Updated: 2026-12-08
 
-Effective date: 23 October 2026 · Last updated: 1 December 2026
+Effective date: 23 October 2026 · Last updated: 8 December 2026
 
-This privacy policy explains what personal data N&D Co. ("we", "our", "us") collects through https://ndcompany.in, including our free tools at ndcompany.in/tools, and when you hire us, and how we use, keep and share it, and your rights over it. N&D Co. is based in Barrackpore, Kolkata, West Bengal, India, and is responsible for the personal data described here.
+This privacy policy explains what personal data N&D Co. ("we", "our", "us") collects through https://ndcompany.in, including our free tools at ndcompany.in/tools, and when you hire us, and how we use, keep and share it, and your rights over it. N&D Co. is the trading name of Nexopoliton and Development Company Private Limited (CIN U62011WR2026PTC298620), based in Barrackpore, Kolkata, West Bengal, India. That company is responsible for the personal data described here.
 
 ## 1. Information we collect
 
@@ -34318,7 +34651,7 @@ We may update this privacy policy. When we make a material change, we post the n
 
 If you have questions or concerns about this privacy policy or your personal data, or want to use any of your rights, contact our grievance officer:
 
-Grievance officer: [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+Grievance officer: [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Email: [hello@ndcompany.in](mailto:hello@ndcompany.in)
 
@@ -34787,7 +35120,7 @@ We review this policy as our systems, services and security practices change, an
 
 Contact our grievance officer about anything on this page or about how we handle your data. We resolve grievances within one month of receiving them.
 
-Grievance officer: [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+Grievance officer: [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Email: [hello@ndcompany.in](mailto:hello@ndcompany.in)
 
@@ -34940,11 +35273,11 @@ Send the form and the PDF reaches you within 5 working days.
 # Websites, SEO and branding for businesses in the US, UK, Netherlands and UAE
 
 Source: https://ndcompany.in/socials
-Updated: 2026-12-05
+Updated: 2026-12-09
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 5 December 2026
+Updated 9 December 2026
 
 ## Start here
 
@@ -34962,9 +35295,9 @@ Updated 5 December 2026
 
 ## Latest from the blog
 
+- [How to stop contact form spam: what 31,017 website forms use: 9 Dec 2026](https://ndcompany.in/blogs/contact-form-spam)
 - [How to hide your email address from spam bots: 16 methods tested: 7 Dec 2026](https://ndcompany.in/blogs/hide-email-address-from-spammers)
 - [How much does a logo cost? What 319 US designers charge: 6 Dec 2026](https://ndcompany.in/blogs/logo-design-cost)
-- [How to find broken links on your website, free, with no page limit: 5 Dec 2026](https://ndcompany.in/blogs/find-broken-links)
 
 [All posts](https://ndcompany.in/blogs)
 

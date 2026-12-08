@@ -3,7 +3,7 @@ title: "About N&D Co. | Brand and growth agency for clients worldwide"
 description: "N&D Co. is a brand and growth agency working from Barrackpore, Kolkata, India: branding, websites, SEO and marketing for businesses in the US, Europe, the UAE and beyond."
 url: "https://ndcompany.in/about"
 type: "AboutPage"
-modified: "2026-12-05"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/about.png"
 ---
 
@@ -11,7 +11,7 @@ image: "https://ndcompany.in/assets/share/about.png"
 
 A brand and growth agency working with businesses worldwide, from Barrackpore, Kolkata, West Bengal, India.
 
-Updated 5 December 2026
+Updated 9 December 2026
 
 ## Who we are
 
@@ -116,7 +116,7 @@ Email [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 09455](
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",

@@ -15,7 +15,7 @@ image: "https://ndcompany.in/assets/blog/how-long-does-seo-take-16x9.png"
 
 SEO is a process of months, not weeks. What Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our relaunched site saw in its first three weeks.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 26 November 2026
 
@@ -221,7 +221,7 @@ No. Google says no one can guarantee a top ranking and tells you to find someone
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -320,7 +320,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
-        "jobTitle": "CEO & Founder",
+        "jobTitle": "Founder, CEO & Managing Director",
         "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
         "sameAs": [
           "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",

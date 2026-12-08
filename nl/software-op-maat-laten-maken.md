@@ -3,7 +3,7 @@ title: "Software op maat laten maken vanaf € 699 | N&D Co."
 description: "Software op maat laten maken: een interne tool vanaf € 699, een bedrijfssysteem met database en koppelingen voor € 1.699, of maatwerk vanaf € 3.499."
 url: "https://ndcompany.in/nl/software-op-maat-laten-maken"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/nl-software-op-maat-laten-maken.png"
 ---
 
@@ -13,7 +13,7 @@ Software op maat
 
 Wij bouwen software op maat voor bedrijven in Nederland, volledig op afstand vanuit Kolkata, India: interne tools, CRM- en bedrijfssystemen en portalen die je spreadsheets en losse programma's vervangen.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -233,7 +233,7 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",

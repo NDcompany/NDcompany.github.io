@@ -3,7 +3,7 @@ title: "Website laten maken in Friesland vanaf € 349 | N&D Co."
 description: "Website laten maken of webdesign voor je bedrijf in Friesland, van Leeuwarden tot Heerenveen en Sneek: op afstand, vanaf € 349, met een schriftelijke offerte."
 url: "https://ndcompany.in/nl/website-laten-maken-friesland"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/nl-website-laten-maken-friesland.png"
 ---
 
@@ -13,7 +13,7 @@ Webdesign voor Friesland
 
 We hebben geen kantoor in Friesland: we werken volledig op afstand vanuit Kolkata, India, voor bedrijven in heel Nederland, ook in Leeuwarden, Heerenveen en Sneek. Je krijgt een maatwerkwebsite met een eigen ontwerp, een schriftelijke offerte vooraf en startprijzen in euro.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -264,7 +264,7 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",

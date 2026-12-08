@@ -3,7 +3,7 @@ title: "Dashboard op maat laten maken vanaf € 499 | N&D Co."
 description: "Dashboard laten maken op maat: één dashboard vanaf € 499, een systeem met rapporten en koppelingen voor € 1.199, of maatwerk vanaf € 2.499."
 url: "https://ndcompany.in/nl/dashboard-laten-maken"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/nl-dashboard-laten-maken.png"
 ---
 
@@ -13,7 +13,7 @@ Dashboard laten maken
 
 Wij bouwen dashboards en interne tools op maat voor bedrijven in Nederland, op afstand vanuit Kolkata, India: een webapplicatie met eigen accounts die je spreadsheets en handmatig werk vervangt door overzichten die je team elke dag gebruikt.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -231,7 +231,7 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",

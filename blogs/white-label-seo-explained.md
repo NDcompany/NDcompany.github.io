@@ -15,7 +15,7 @@ image: "https://ndcompany.in/assets/blog/white-label-seo-explained-16x9.png"
 
 White label SEO is a service one company does and another sells under its own name. We read 16 provider websites: 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 11 November 2026
 
@@ -259,7 +259,7 @@ Most of the providers we read do not: 11 of the 16 work month to month or say th
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -358,7 +358,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
-        "jobTitle": "CEO & Founder",
+        "jobTitle": "Founder, CEO & Managing Director",
         "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
         "sameAs": [
           "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",

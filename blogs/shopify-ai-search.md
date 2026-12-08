@@ -15,7 +15,7 @@ image: "https://ndcompany.in/assets/blog/shopify-ai-search-16x9.png"
 
 A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 2 December 2026
 
@@ -222,7 +222,7 @@ We are a brand and growth agency in Kolkata, India. We work with store owners in
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -333,7 +333,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
-        "jobTitle": "CEO & Founder",
+        "jobTitle": "Founder, CEO & Managing Director",
         "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
         "sameAs": [
           "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",

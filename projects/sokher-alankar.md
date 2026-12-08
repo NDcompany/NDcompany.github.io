@@ -268,7 +268,7 @@ Google review
 
 Adrija Rivu
 
-2 weeks ago
+3 weeks ago
 
 ## Frequently asked questions
 
@@ -314,6 +314,16 @@ Guides from our blogs on the same kind of work.
 
 Websites
 
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
+
+Websites
+
 Guide · 7 Dec 2026
 
 ### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
@@ -329,16 +339,6 @@ Guide · 6 Dec 2026
 ### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
 
 We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-SEO
-
-Guide · 5 Dec 2026
-
-### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-
-A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
 
 Read the guide
 

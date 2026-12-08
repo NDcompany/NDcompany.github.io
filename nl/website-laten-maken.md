@@ -3,7 +3,7 @@ title: "Website laten maken vanaf € 349 | N&D Co."
 description: "Website laten maken: eigen ontwerp vanaf € 349, zakelijke website met CMS voor € 699, webapp vanaf € 1.499. Met een schriftelijke offerte."
 url: "https://ndcompany.in/nl/website-laten-maken"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/nl-website-laten-maken.png"
 ---
 
@@ -13,7 +13,7 @@ Website laten maken
 
 Wij zijn N&D Co., een bureau voor branding en online groei in Kolkata, India. We ontwerpen en bouwen maatwerkwebsites voor bedrijven in Nederland, volledig op afstand: van een landingspagina vanaf € 349 tot een webapplicatie op maat.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -275,7 +275,7 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",

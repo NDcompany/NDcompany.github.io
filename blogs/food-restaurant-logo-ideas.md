@@ -15,7 +15,7 @@ image: "https://ndcompany.in/assets/blog/food-restaurant-logo-ideas-16x9.png"
 
 A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
-By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO & Founder
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 7 November 2026
 
@@ -258,7 +258,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
 
 Our monthly newsletter
 
@@ -369,7 +369,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
-        "jobTitle": "CEO & Founder",
+        "jobTitle": "Founder, CEO & Managing Director",
         "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
         "sameAs": [
           "https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/",

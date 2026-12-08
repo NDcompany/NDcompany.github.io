@@ -3,7 +3,7 @@ title: "Maatwerkwebsite laten maken zonder template | N&D Co."
 description: "Maatwerkwebsite laten maken: een eigen ontwerp in plaats van een template, in WordPress of code. Landingspagina € 349, site met CMS € 699, webapp vanaf € 1.499."
 url: "https://ndcompany.in/nl/maatwerk-website-laten-maken"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/nl-maatwerk-website-laten-maken.png"
 ---
 
@@ -13,7 +13,7 @@ Maatwerk webdesign
 
 Een maatwerkwebsite begint met een ontwerp vanaf nul, niet met een thema dat al bestaat. Zulke websites ontwerpen en bouwen wij, N&D Co., voor bedrijven in Nederland, volledig op afstand vanuit Kolkata, India: in WordPress als je de inhoud zelf wilt beheren, of direct in code als de site heel snel moet laden of iets moet kunnen wat geen plug-in biedt.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -275,7 +275,7 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",

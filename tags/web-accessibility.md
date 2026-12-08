@@ -3,7 +3,7 @@ title: "Web accessibility: posts and guides | N&D Co."
 description: "WCAG in plain words: contrast ratios for text, alt text, labelled form fields and tap targets, and how to write them into a website brief or a style guide."
 url: "https://ndcompany.in/tags/web-accessibility"
 type: "CollectionPage"
-modified: "2026-12-07"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/tag-web-accessibility.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 WCAG in plain words: contrast ratios for text, alt text, labelled form fields and tap targets, and how to write them into a website brief or a style guide.
 
-Updated 7 December 2026
+Updated 9 December 2026
 
 ## Web accessibility by the numbers
 
@@ -24,6 +24,16 @@ Brand colours are no excuse. W3C exempts the logo from the contrast rule, but no
 The legal side depends on the market. In the US, the Department of Justice says the ADA applies to the websites of businesses open to the public, sets no detailed standard and points to WCAG as guidance ([what the ADA means for a small business website](https://ndcompany.in/blogs/small-business-website-cost)). In the EU, the European Accessibility Act has covered e-commerce services for consumers since 28 June 2025, with an exemption for microenterprises.
 
 ## Latest posts
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -87,6 +97,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+  9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
   7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
@@ -94,8 +106,6 @@ Read the guide
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
   5 Dec 2026
 
 ## Trending tags
@@ -107,9 +117,9 @@ Read the guide
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
+- [Web accessibility](https://ndcompany.in/tags/web-accessibility)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
-- [Google Search Console](https://ndcompany.in/tags/google-search-console)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -188,36 +198,42 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to stop contact form spam: what 31,017 website forms use",
+            "url": "https://ndcompany.in/blogs/contact-form-spam"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How to hide your email address from spam bots: 16 methods tested",
             "url": "https://ndcompany.in/blogs/hide-email-address-from-spammers"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "White label WordPress development: what 16 providers charge and how a build runs",
             "url": "https://ndcompany.in/blogs/white-label-wordpress-development"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How accessible are US small business websites? A study of 385 sites",
             "url": "https://ndcompany.in/blogs/small-business-website-accessibility-study"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "What does a small business website cost in 2026?",
             "url": "https://ndcompany.in/blogs/small-business-website-cost"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How to plan a business website before you hire anyone",
             "url": "https://ndcompany.in/blogs/plan-a-business-website"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "What goes into a brand style guide, and how to use one",
             "url": "https://ndcompany.in/blogs/brand-style-guide"
           }
@@ -229,7 +245,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-07"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "Blog",

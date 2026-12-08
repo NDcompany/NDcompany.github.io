@@ -4,21 +4,21 @@ description: "Terms of service for N&D Co., Kolkata: working with clients and ag
 url: "https://ndcompany.in/terms"
 type: "WebPage"
 published: "2026-10-23"
-modified: "2026-12-04"
+modified: "2026-12-08"
 image: "https://ndcompany.in/assets/share/terms.png"
 ---
 
 # Terms of service
 
-Effective date: 23 October 2026 · Last updated: 4 December 2026
+Effective date: 23 October 2026 · Last updated: 8 December 2026
 
 N&D Co. is a brand and growth agency offering creative and digital services. By using our website at https://ndcompany.in, including the free tools at ndcompany.in/tools, or engaging with our services, you agree to these Terms of Service.
 
 ## 1. Company information
 
-N&D Co. is a partnership firm in West Bengal, India, and a brand and growth agency with an active office setup in Barrackpore, Kolkata. When you work with us, your agreement is with N&D Co. We work with clients across India and worldwide.
+N&D Co. is the trading name of Nexopoliton and Development Company Private Limited, a private company limited by shares, incorporated in India on 8 December 2026 under the Companies Act, 2013. Its Corporate Identity Number (CIN) is U62011WR2026PTC298620 and its registered office is in Barrackpore, North 24 Parganas, West Bengal, India. You can check the company's public record on the [Ministry of Corporate Affairs website](https://www.mca.gov.in/) by searching its CIN. We are a brand and growth agency with an active office setup in Barrackpore, Kolkata. When you work with us, your agreement is with that company. We work with clients across India and worldwide.
 
-N&D Co. is not registered for GST at present, so our prices and invoices do not add GST. Our quotes and invoices give our full business address.
+N&D Co. is not registered for GST at present, so our prices and invoices do not add GST. Our quotes and invoices give the company's full name, registered office address and CIN.
 
 ## 2. Services offered
 
@@ -99,13 +99,13 @@ Our [Refund and cancellation policy](https://ndcompany.in/refund-cancellation-po
 
 ### What you own after full payment
 
-When we receive full payment, we assign to you the copyright in the final deliverables named in your quote or project agreement. That document is signed by us and states the rights assigned, for how long and in which countries, and that the rights do not lapse if you do not use them within a year.
+When we receive full payment, we assign to you all rights in the final deliverables named in your quote or project agreement, worldwide and for the full term of copyright. That document is signed by us and records the assignment, and that the rights do not lapse if you do not use them within a year.
 
 Until we receive full payment, we do not assign to you any copyright we hold in the work. For photographs and videos we make for you, we keep the copyright until full payment, and your quote or agreement records this.
 
 ### What stays ours
 
-Drafts, rejected concepts, unused options and our internal materials stay ours. So do our existing intellectual property and our reusable tools, frameworks, templates, libraries, code, systems and general know-how. Where a final deliverable includes any of them, you get the licence you need to use them as part of that deliverable.
+Drafts, rejected concepts, unused options and our internal materials stay ours. So do our existing intellectual property and our reusable tools, frameworks, templates, libraries, code, systems and general know-how. Where a final deliverable includes any of them, you get a permanent, worldwide, royalty-free licence to use them as part of that deliverable.
 
 ### Material that stays with others
 
@@ -183,7 +183,7 @@ An agency can buy any of our services [white label](https://ndcompany.in/white-l
 
 We may revise these Terms at any time. Updates are published on this page, and the Last updated date at the top shows our latest material change.
 
-A change applies to projects and services quoted after it is published. Work already agreed stays under the version of these Terms in force when you accepted its quote, unless we both agree in writing to move it to the new one. Use of this website and its free tools follows the version on this page.
+A change applies to projects and services quoted after it is published. For work already agreed, we email you the change at least 14 days before it applies to your project. If you do not accept it, you can end the project before then and pay only for the work done up to that day; otherwise the new version applies. Use of this website and its free tools follows the version on this page.
 
 Where a signed agreement or an accepted quote says something different from these Terms, the agreement or quote applies.
 
@@ -222,7 +222,7 @@ Website: [https://ndcompany.in](https://ndcompany.in/)
       },
       "inLanguage": "en-IN",
       "datePublished": "2026-10-23",
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-08",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/terms.png",

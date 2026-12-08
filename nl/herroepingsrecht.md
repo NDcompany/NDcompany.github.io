@@ -3,7 +3,7 @@ title: "Herroepingsrecht en modelformulier | N&D Co."
 description: "Herroepingsrecht voor consumenten bij N&D Co.: 14 dagen bedenktijd na het sluiten van de overeenkomst, hoe je herroept en het modelformulier voor herroeping."
 url: "https://ndcompany.in/nl/herroepingsrecht"
 type: "WebPage"
-modified: "2026-12-05"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/withdrawal.png"
 ---
 
@@ -13,7 +13,7 @@ Voor consumenten
 
 Sluit je als consument in de Europese Unie een overeenkomst op afstand met ons, dan heb je het recht die overeenkomst binnen 14 dagen te herroepen. Hieronder staan de instructies en het modelformulier uit de Europese richtlijn consumentenrechten. Zakelijke klanten hebben dit recht niet.
 
-Bijgewerkt op 5 december 2026
+Bijgewerkt op 9 december 2026
 
 ## Herroepingsrecht
 
@@ -21,7 +21,7 @@ U heeft het recht om binnen een termijn van 14 dagen zonder opgave van redenen d
 
 De herroepingstermijn verstrijkt 14 dagen na de dag van de sluiting van de overeenkomst.
 
-Om het herroepingsrecht uit te oefenen, moet u ons (N&D Co., Barrackpore, Kolkata, West Bengal, India (e-mail: hello@ndcompany.in)) via een ondubbelzinnige verklaring (bv. schriftelijk per post, fax of e-mail) op de hoogte stellen van uw beslissing de overeenkomst te herroepen. U kunt hiervoor gebruikmaken van het bijgevoegde modelformulier voor herroeping, maar bent hiertoe niet verplicht.
+Om het herroepingsrecht uit te oefenen, moet u ons (N&D Co. (Nexopoliton and Development Company Private Limited), 47-C Saha, Purbasha, Kalyani High Road (Toll Tax), Jaffarpur, N.C. Pukur, North 24 Parganas 700122, West Bengal, India (e-mail: hello@ndcompany.in)) via een ondubbelzinnige verklaring (bv. schriftelijk per post, fax of e-mail) op de hoogte stellen van uw beslissing de overeenkomst te herroepen. U kunt hiervoor gebruikmaken van het bijgevoegde modelformulier voor herroeping, maar bent hiertoe niet verplicht.
 
 Om de herroepingstermijn na te leven volstaat het om uw mededeling betreffende uw uitoefening van het herroepingsrecht te verzenden voordat de herroepingstermijn is verstreken.
 
@@ -31,13 +31,13 @@ Als u de overeenkomst herroept, ontvangt u alle betalingen die u tot op dat mome
 
 Als u heeft verzocht om de verrichting van diensten te laten beginnen tijdens de herroepingstermijn, betaalt u een bedrag dat evenredig is aan hetgeen op het moment dat u ons ervan in kennis heeft gesteld dat u de overeenkomst herroept reeds geleverd is, vergeleken met de volledige uitvoering van de overeenkomst.
 
-Ons volledige postadres staat op je offerte en je factuur.
+Ons volledige postadres: 47-C Saha, Purbasha, Kalyani High Road (Toll Tax), Jaffarpur, N.C. Pukur, North 24 Parganas 700122, West Bengal, India.
 
 ## Modelformulier voor herroeping
 
 (dit formulier alleen invullen en terugzenden als u de overeenkomst wilt herroepen)
 
-- Aan N&D Co., Barrackpore, Kolkata, West Bengal, India (e-mail: hello@ndcompany.in):
+- Aan N&D Co. (Nexopoliton and Development Company Private Limited), 47-C Saha, Purbasha, Kalyani High Road (Toll Tax), Jaffarpur, N.C. Pukur, North 24 Parganas 700122, West Bengal, India (e-mail: hello@ndcompany.in):
 - Ik/Wij (*) deel/delen (*) u hierbij mede dat ik/wij (*) onze overeenkomst betreffende de verkoop van de volgende goederen/levering van de volgende dienst (*) herroep/herroepen (*)
 - Besteld op (*)/Ontvangen op (*)
 - Naam/Namen consument(en)
@@ -74,7 +74,7 @@ Bron: [Richtlijn 2011/83/EU betreffende consumentenrechten, bijlage I (EUR-Lex)]
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",

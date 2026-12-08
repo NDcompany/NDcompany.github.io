@@ -3,7 +3,7 @@ title: "Website security: posts and guides | N&D Co."
 description: "Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong."
 url: "https://ndcompany.in/tags/website-security"
 type: "CollectionPage"
-modified: "2026-12-07"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/tag-website-security.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
 
-Updated 7 December 2026
+Updated 9 December 2026
 
 ## Website security in short: headers, logins and access
 
@@ -24,6 +24,16 @@ Access is the other half. Give a developer, SEO or ads agency its own login with
 A hacked site can be turned against other people. In one scam we traced, the fake booking calendar sat on a real US homebuilder's website, which had been hacked, and sent visitors on to a look-alike sign-in page ([the Quatgio email](https://ndcompany.in/blogs/quatgio-scam-email)).
 
 ## Latest posts
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -67,6 +77,8 @@ Read the post
 
 ## Recently updated
 
+- [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+  9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
   7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
@@ -74,8 +86,6 @@ Read the post
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
 - [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
   5 Dec 2026
 
 ## Trending tags
@@ -87,9 +97,9 @@ Read the post
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
+- [Web accessibility](https://ndcompany.in/tags/web-accessibility)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
-- [Google Search Console](https://ndcompany.in/tags/google-search-console)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -168,24 +178,30 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to stop contact form spam: what 31,017 website forms use",
+            "url": "https://ndcompany.in/blogs/contact-form-spam"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How to hide your email address from spam bots: 16 methods tested",
             "url": "https://ndcompany.in/blogs/hide-email-address-from-spammers"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How much access should you give a developer, SEO or ads agency?",
             "url": "https://ndcompany.in/blogs/agency-access-guide"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "The Quatgio email: a fake client brief that ends at a fake Google sign-in",
             "url": "https://ndcompany.in/blogs/quatgio-scam-email"
           }
@@ -197,7 +213,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-07"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "Blog",

@@ -3,7 +3,7 @@ title: "Our team | N&D Co."
 description: "N&D Co. is a brand and growth agency in Barrackpore, Kolkata, with one team for branding, websites, SEO and marketing: meet the team and see what we do."
 url: "https://ndcompany.in/team"
 type: "AboutPage"
-modified: "2026-11-24"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/team-hub.png"
 ---
 
@@ -13,13 +13,13 @@ N&D Co.
 
 N&D Co. is a brand and growth agency based in Barrackpore, Kolkata, West Bengal, India, with one team for branding, websites, SEO and marketing.
 
-Updated 24 November 2026
+Updated 9 December 2026
 
 ## Members
 
 ### [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 
-CEO & Founder
+Founder, CEO & Managing Director
 
 - CEO
 - Founder
@@ -156,7 +156,7 @@ Send a few lines about your business and what you need. We will reply with quest
               "@type": "Person",
               "@id": "https://ndcompany.in/#founder",
               "name": "Nakshatra Ranjan Saha",
-              "jobTitle": "CEO & Founder",
+              "jobTitle": "Founder, CEO & Managing Director",
               "description": "Founder and CEO of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Writes the agency's guides on SEO, websites and branding and publishes open-source software.",
               "alternateName": "OCEANOFANYTHING",
               "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
@@ -238,7 +238,7 @@ Send a few lines about your business and what you need. We will reply with quest
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-11-24"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "BreadcrumbList",

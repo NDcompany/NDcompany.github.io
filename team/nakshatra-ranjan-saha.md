@@ -1,9 +1,9 @@
 ---
-title: "Nakshatra Ranjan Saha, CEO & Founder | N&D Co."
-description: "Nakshatra Ranjan Saha is the CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata: profile and articles on SEO, websites and branding."
+title: "Nakshatra Ranjan Saha, Founder, CEO & Managing Director | N&D Co."
+description: "Nakshatra Ranjan Saha is the Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata: profile and articles on SEO, websites and branding."
 url: "https://ndcompany.in/team/nakshatra-ranjan-saha"
 type: "ProfilePage"
-modified: "2026-12-07T00:00:00+05:30"
+modified: "2026-12-09T00:00:00+05:30"
 image: "https://ndcompany.in/assets/share/team.png"
 ---
 
@@ -15,15 +15,15 @@ Team
 - Founder
 - Writer
 
-CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
-Updated 7 December 2026
+Updated 9 December 2026
 
-![Nakshatra Ranjan Saha, CEO & Founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
+![Nakshatra Ranjan Saha, Founder, CEO & Managing Director of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
 ## About
 
-Nakshatra Ranjan Saha is the founder and CEO of N&D Co., which offers a full range of services under one roof, among them brand identity and logos, websites, online stores and custom software, and SEO, digital marketing, social media, video and content, for businesses across India and worldwide.
+Nakshatra Ranjan Saha is the founder, CEO and managing director of N&D Co., which offers a full range of services under one roof, among them brand identity and logos, websites, online stores and custom software, and SEO, digital marketing, social media, video and content, for businesses across India and worldwide.
 
 Before and alongside the agency, Nakshatra's work has been writing and code. Freelance Python work ran from January 2021 to April 2023, and freelance AI prompt engineering started in April 2022 and continues. Nakshatra founded ScriptXeno and has written for it since May 2024, as senior content writer since March 2026. Since July 2026, Nakshatra has also worked part time as a remote SEO consultant for The Vansmith. At N&D Co., graphic design is part of the job too.
 
@@ -41,6 +41,16 @@ Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+Websites
+
+Guide · 9 Dec 2026
+
+### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+
+In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+
+Read the guide
 
 Websites
 
@@ -520,8 +530,8 @@ Send a few lines about your business and what you need. We will reply with quest
       "@type": "ProfilePage",
       "@id": "https://ndcompany.in/team/nakshatra-ranjan-saha#webpage",
       "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
-      "name": "Nakshatra Ranjan Saha, CEO & Founder | N&D Co.",
-      "description": "Nakshatra Ranjan Saha is the CEO & Founder of N&D Co., a brand and growth agency in Barrackpore, Kolkata: profile and articles on SEO, websites and branding.",
+      "name": "Nakshatra Ranjan Saha, Founder, CEO & Managing Director | N&D Co.",
+      "description": "Nakshatra Ranjan Saha is the Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata: profile and articles on SEO, websites and branding.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -529,12 +539,12 @@ Send a few lines about your business and what you need. We will reply with quest
         "@id": "https://ndcompany.in/team/nakshatra-ranjan-saha#breadcrumb"
       },
       "inLanguage": "en-IN",
-      "dateModified": "2026-12-07T00:00:00+05:30",
+      "dateModified": "2026-12-09T00:00:00+05:30",
       "mainEntity": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
         "name": "Nakshatra Ranjan Saha",
-        "jobTitle": "CEO & Founder",
+        "jobTitle": "Founder, CEO & Managing Director",
         "description": "Founder and CEO of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Writes the agency's guides on SEO, websites and branding and publishes open-source software.",
         "alternateName": "OCEANOFANYTHING",
         "url": "https://ndcompany.in/team/nakshatra-ranjan-saha",
