@@ -3,7 +3,7 @@ title: "Logos: posts and projects | N&D Co."
 description: "The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print."
 url: "https://ndcompany.in/tags/logos"
 type: "CollectionPage"
-modified: "2026-12-08"
+modified: "2026-12-09"
 image: "https://ndcompany.in/assets/share/tag-logos.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print.
 
-Updated 8 December 2026
+Updated 9 December 2026
 
 ## Logos: files, rights and what food chains do
 
@@ -361,7 +361,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-08"
+      "dateModified": "2026-12-09"
     },
     {
       "@type": "Blog",
