@@ -3,7 +3,7 @@ title: "Food and drink branding: posts and projects | N&D Co."
 description: "Logos, posters and promotions for restaurants, cafes, cloud kitchens and bars. Everything N&D Co. has written and made on the subject: 1 post and 9 projects."
 url: "https://ndcompany.in/tags/food-and-drink-branding"
 type: "CollectionPage"
-modified: "2026-12-09"
+modified: "2026-12-10"
 image: "https://ndcompany.in/assets/share/tag-food-and-drink-branding.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Logos, posters and promotions for restaurants, cafes, cloud kitchens and bars.
 
-Updated 9 December 2026
+Updated 10 December 2026
 
 ## How our food and drink logos are built
 
@@ -295,7 +295,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-10"
     },
     {
       "@type": "Blog",
