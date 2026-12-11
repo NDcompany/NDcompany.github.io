@@ -31,9 +31,9 @@ Updated 9 December 2026
 
 ## Latest from the blog
 
+- [How to check redirect chains and loops on a whole website: 11 Dec 2026](https://ndcompany.in/blogs/check-redirect-chains)
 - [How to stop contact form spam: what 31,017 website forms use: 9 Dec 2026](https://ndcompany.in/blogs/contact-form-spam)
 - [How to hide your email address from spam bots: 16 methods tested: 7 Dec 2026](https://ndcompany.in/blogs/hide-email-address-from-spammers)
-- [How much does a logo cost? What 319 US designers charge: 6 Dec 2026](https://ndcompany.in/blogs/logo-design-cost)
 
 [All posts](https://ndcompany.in/blogs)
 

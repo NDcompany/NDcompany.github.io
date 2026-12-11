@@ -3,7 +3,7 @@ title: "Brand guidelines: posts and projects | N&D Co."
 description: "Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version."
 url: "https://ndcompany.in/tags/brand-guidelines"
 type: "CollectionPage"
-modified: "2026-12-10"
+modified: "2026-12-11"
 image: "https://ndcompany.in/assets/share/tag-brand-guidelines.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
 
-Updated 10 December 2026
+Updated 11 December 2026
 
 ## What a brand style guide has to settle
 
@@ -91,6 +91,8 @@ See the project
 
 ## Recently updated
 
+- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+  11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
   9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
@@ -99,21 +101,19 @@ See the project
   6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
 
 ## Trending tags
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Logos](https://ndcompany.in/tags/logos)
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
-- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website planning](https://ndcompany.in/tags/website-planning)
+- [SEO audits](https://ndcompany.in/tags/seo-audits)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
-- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -233,7 +233,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-10"
+      "dateModified": "2026-12-11"
     },
     {
       "@type": "Blog",

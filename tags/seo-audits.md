@@ -1,9 +1,9 @@
 ---
 title: "SEO audits: posts and guides | N&D Co."
-description: "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 6 posts from N&D Co."
+description: "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 7 posts from N&D Co."
 url: "https://ndcompany.in/tags/seo-audits"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-11"
 image: "https://ndcompany.in/assets/share/tag-seo-audits.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
 
-Updated 5 December 2026
+Updated 11 December 2026
 
 ## SEO audits: scope, scoring and price
 
@@ -24,6 +24,16 @@ Paid one-off audits are rarely priced in India: on the 108 agency websites we re
 A local business needs a different audit: the Business Profile, matching details across directories, reviews and local links, with a dated baseline before anything changes and a repeat every three months ([the local SEO audit checklist](https://ndcompany.in/blogs/local-seo-audit)).
 
 ## Latest posts
+
+SEO
+
+Guide · 11 Dec 2026
+
+### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+
+A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+
+Read the guide
 
 SEO
 
@@ -87,6 +97,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+  11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
   9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
@@ -95,21 +107,19 @@ Read the guide
   6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
 
 ## Trending tags
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Logos](https://ndcompany.in/tags/logos)
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
-- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website planning](https://ndcompany.in/tags/website-planning)
+- [SEO audits](https://ndcompany.in/tags/seo-audits)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
-- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -174,7 +184,7 @@ Send a few lines about your business and what you want to fix or build. We will 
       "@id": "https://ndcompany.in/tags/seo-audits#webpage",
       "url": "https://ndcompany.in/tags/seo-audits",
       "name": "SEO audits: posts and guides | N&D Co.",
-      "description": "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 6 posts from N&D Co.",
+      "description": "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 7 posts from N&D Co.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -188,36 +198,42 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to check redirect chains and loops on a whole website",
+            "url": "https://ndcompany.in/blogs/check-redirect-chains"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How to find broken links on your website, free, with no page limit",
             "url": "https://ndcompany.in/blogs/find-broken-links"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Google's November 2026 core update is complete: what to do now",
             "url": "https://ndcompany.in/blogs/google-core-update-november-2026"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "White label SEO explained: how agencies resell SEO safely",
             "url": "https://ndcompany.in/blogs/white-label-seo-explained"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How much does SEO cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/seo-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How to run a local SEO audit: a checklist for small businesses",
             "url": "https://ndcompany.in/blogs/local-seo-audit"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           }
@@ -229,7 +245,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-11"
     },
     {
       "@type": "Blog",

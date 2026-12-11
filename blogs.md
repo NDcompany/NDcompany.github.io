@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-09"
+modified: "2026-12-11"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 9 December 2026
+Updated 11 December 2026
 
 ## Latest posts
+
+SEO
+
+Guide · 11 Dec 2026
+
+### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+
+A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+
+Read the guide
 
 Websites
 
@@ -489,6 +499,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+  11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
   9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
@@ -497,21 +509,19 @@ Read the guide
   6 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
   5 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
 
 ## Trending tags
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 - [Logos](https://ndcompany.in/tags/logos)
+- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
-- [Technical SEO](https://ndcompany.in/tags/technical-seo)
 - [Website planning](https://ndcompany.in/tags/website-planning)
+- [SEO audits](https://ndcompany.in/tags/seo-audits)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
-- [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -617,7 +627,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-11"
     },
     {
       "@type": "Blog",
@@ -630,6 +640,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/check-redirect-chains#article",
+          "headline": "How to check redirect chains and loops on a whole website",
+          "description": "How to check redirect chains and loops on a whole website, free: our own site move as the example, real hop counts, and how to fix each chain.",
+          "image": "https://ndcompany.in/assets/blog/check-redirect-chains-16x9.png",
+          "url": "https://ndcompany.in/blogs/check-redirect-chains",
+          "datePublished": "2026-12-11T00:00:00+05:30",
+          "dateModified": "2026-12-11T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/contact-form-spam#article",

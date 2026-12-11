@@ -3,7 +3,7 @@ title: "Nakshatra Ranjan Saha, Founder, CEO & Managing Director | N&D Co."
 description: "Nakshatra Ranjan Saha is the Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata: profile and articles on SEO, websites and branding."
 url: "https://ndcompany.in/team/nakshatra-ranjan-saha"
 type: "ProfilePage"
-modified: "2026-12-09T00:00:00+05:30"
+modified: "2026-12-11T00:00:00+05:30"
 image: "https://ndcompany.in/assets/share/team.png"
 ---
 
@@ -17,7 +17,7 @@ Team
 
 Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
-Updated 9 December 2026
+Updated 11 December 2026
 
 ![Nakshatra Ranjan Saha, Founder, CEO & Managing Director of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
@@ -41,6 +41,16 @@ Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+SEO
+
+Guide · 11 Dec 2026
+
+### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+
+A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+
+Read the guide
 
 Websites
 
@@ -539,7 +549,7 @@ Send a few lines about your business and what you need. We will reply with quest
         "@id": "https://ndcompany.in/team/nakshatra-ranjan-saha#breadcrumb"
       },
       "inLanguage": "en-IN",
-      "dateModified": "2026-12-09T00:00:00+05:30",
+      "dateModified": "2026-12-11T00:00:00+05:30",
       "mainEntity": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",

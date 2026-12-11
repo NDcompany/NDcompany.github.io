@@ -237,6 +237,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 11 Dec 2026
+
+### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+
+A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+
+Read the guide
+
+SEO
+
 Guide · 5 Dec 2026
 
 ### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
@@ -252,16 +262,6 @@ Guide · 4 Dec 2026
 ### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
 
 Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
-
-Read the guide
-
-SEO
-
-Guide · 2 Dec 2026
-
-### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-
-A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 

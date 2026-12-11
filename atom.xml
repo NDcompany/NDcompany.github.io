@@ -5,9 +5,22 @@
 <link href="https://ndcompany.in/blogs" rel="alternate" type="text/html"/>
 <link href="https://ndcompany.in/atom.xml" rel="self" type="application/atom+xml"/>
 <id>https://ndcompany.in/blogs</id>
-<updated>2026-12-09T00:00:00+05:30</updated>
+<updated>2026-12-11T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <icon>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</icon>
+<entry>
+<title>How to check redirect chains and loops on a whole website</title>
+<link href="https://ndcompany.in/blogs/check-redirect-chains" rel="alternate" type="text/html"/>
+<media:content url="https://ndcompany.in/assets/blog/check-redirect-chains-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
+<id>https://ndcompany.in/blogs/check-redirect-chains</id>
+<published>2026-12-11T00:00:00+05:30</published>
+<updated>2026-12-11T00:00:00+05:30</updated>
+<author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
+<category term="seo" label="SEO" scheme="https://ndcompany.in/blogs/topic/"/>
+<category term="technical-seo" label="Technical SEO" scheme="https://ndcompany.in/tags/"/>
+<category term="seo-audits" label="SEO audits" scheme="https://ndcompany.in/tags/"/>
+<summary>How to check redirect chains and loops on a whole website, free: our own site move as the example, real hop counts, and how to fix each chain.</summary>
+</entry>
 <entry>
 <title>How to stop contact form spam: what 31,017 website forms use</title>
 <link href="https://ndcompany.in/blogs/contact-form-spam" rel="alternate" type="text/html"/>

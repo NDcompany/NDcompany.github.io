@@ -6,8 +6,21 @@
 <atom:link href="https://ndcompany.in/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Insights, quick tips and plain guides from N&amp;D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.</description>
 <language>en-in</language>
-<lastBuildDate>Tue, 08 Dec 2026 18:30:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 18:30:00 GMT</lastBuildDate>
 <image><url>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</url><title>N&amp;D Co. Blogs</title><link>https://ndcompany.in/blogs</link></image>
+<item>
+<title>How to check redirect chains and loops on a whole website</title>
+<link>https://ndcompany.in/blogs/check-redirect-chains</link>
+<guid isPermaLink="true">https://ndcompany.in/blogs/check-redirect-chains</guid>
+<pubDate>Thu, 10 Dec 2026 18:30:00 GMT</pubDate>
+<dc:creator>Nakshatra Ranjan Saha</dc:creator>
+<category>SEO</category>
+<category>Technical SEO</category>
+<category>SEO audits</category>
+<description>How to check redirect chains and loops on a whole website, free: our own site move as the example, real hop counts, and how to fix each chain.</description>
+<enclosure url="https://ndcompany.in/assets/pins/check-redirect-chains.jpg" length="74970" type="image/jpeg"/>
+<media:content url="https://ndcompany.in/assets/pins/check-redirect-chains.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+</item>
 <item>
 <title>How to stop contact form spam: what 31,017 website forms use</title>
 <link>https://ndcompany.in/blogs/contact-form-spam</link>

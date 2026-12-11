@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-10"
+modified: "2026-12-11"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 10 December 2026
+Updated 11 December 2026
 
 ## Working with an agency
 
@@ -106,6 +106,37 @@ The logo versions, file formats and sizes a business needs, from a square icon t
 
 [Everything tagged Logos](https://ndcompany.in/tags/logos)
 
+## Technical SEO
+
+11 posts
+
+Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
+
+- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+  11 Dec 2026
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  5 Dec 2026
+- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+  5 Dec 2026
+- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+  5 Dec 2026
+- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+  1 Dec 2026
+- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+  5 Dec 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  4 Dec 2026
+
+[Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
+
 ## Website costs
 
 10 posts, 1 project
@@ -168,35 +199,6 @@ Logos, posters and promotions for restaurants, cafes, cloud kitchens and bars.
 
 [Everything tagged Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 
-## Technical SEO
-
-10 posts
-
-Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
-
-- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-  5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  5 Dec 2026
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  5 Dec 2026
-- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-  5 Dec 2026
-- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  5 Dec 2026
-- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
-  1 Dec 2026
-- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  5 Dec 2026
-- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  4 Dec 2026
-
-[Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
-
 ## Website planning
 
 9 posts
@@ -223,6 +225,29 @@ Decisions to settle before anyone designs or builds your site: its one job, its 
   5 Dec 2026
 
 [Everything tagged Website planning](https://ndcompany.in/tags/website-planning)
+
+## SEO audits
+
+7 posts
+
+What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
+
+- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+  11 Dec 2026
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  5 Dec 2026
+- [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
+  5 Dec 2026
+- [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
+  4 Dec 2026
+- [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
+  5 Dec 2026
+- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+  5 Dec 2026
+
+[Everything tagged SEO audits](https://ndcompany.in/tags/seo-audits)
 
 ## Social media creatives
 
@@ -334,27 +359,6 @@ Setting up Google's free Search Console with the business as owner, then reading
   4 Dec 2026
 
 [Everything tagged Google Search Console](https://ndcompany.in/tags/google-search-console)
-
-## SEO audits
-
-6 posts
-
-What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
-
-- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-  5 Dec 2026
-- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  5 Dec 2026
-- [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
-  5 Dec 2026
-- [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
-  4 Dec 2026
-- [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
-  5 Dec 2026
-- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  5 Dec 2026
-
-[Everything tagged SEO audits](https://ndcompany.in/tags/seo-audits)
 
 ## Local SEO
 
@@ -672,20 +676,20 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 3,
+            "name": "Technical SEO",
+            "url": "https://ndcompany.in/tags/technical-seo"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
             "name": "Website costs",
             "url": "https://ndcompany.in/tags/website-costs"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Food and drink branding",
             "url": "https://ndcompany.in/tags/food-and-drink-branding"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "name": "Technical SEO",
-            "url": "https://ndcompany.in/tags/technical-seo"
           },
           {
             "@type": "ListItem",
@@ -696,38 +700,38 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 7,
+            "name": "SEO audits",
+            "url": "https://ndcompany.in/tags/seo-audits"
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
             "name": "Social media creatives",
             "url": "https://ndcompany.in/tags/social-media-creatives"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "Web accessibility",
             "url": "https://ndcompany.in/tags/web-accessibility"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Brand guidelines",
             "url": "https://ndcompany.in/tags/brand-guidelines"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "Core Web Vitals",
             "url": "https://ndcompany.in/tags/core-web-vitals"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "Google Search Console",
             "url": "https://ndcompany.in/tags/google-search-console"
-          },
-          {
-            "@type": "ListItem",
-            "position": 12,
-            "name": "SEO audits",
-            "url": "https://ndcompany.in/tags/seo-audits"
           },
           {
             "@type": "ListItem",
@@ -875,7 +879,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-10"
+      "dateModified": "2026-12-11"
     },
     {
       "@type": "BreadcrumbList",
