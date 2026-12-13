@@ -67,6 +67,8 @@ Read the guide
 
 ## Recently updated
 
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+  13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
@@ -75,8 +77,6 @@ Read the guide
   7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
-- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-  5 Dec 2026
 
 ## Trending tags
 

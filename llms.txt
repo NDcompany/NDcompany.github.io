@@ -39,6 +39,7 @@ Every page below is also available as Markdown: add .md to its address (https://
 ## Blogs
 
 - [Blogs](https://ndcompany.in/blogs): Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study): We read 76,158 homepages: 88% use HTTPS, but 47% send no security headers and 34% of WordPress sites showing a version run an old branch. What to fix.
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains): How to check redirect chains and loops on a whole website, free: our own site move as the example, real hop counts, and how to fix each chain.
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam): We checked 76,158 homepages: 31,017 have a form and only 14% of those load a captcha. How to stop contact form spam without a puzzle, from our own form.
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers): We tested 16 ways to hide an email address on a website with our own crawler and a headless browser. Which ones bots read, and what we would use.
@@ -157,8 +158,8 @@ Subjects shared by the blogs and the projects; each tag page lists both.
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines): Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
 - [Core Web Vitals](https://ndcompany.in/tags/core-web-vitals): How Google measures loading, response to taps and clicks, and layout shifts on real visits, the scores it calls good and how to check your own pages.
 - [Google Search Console](https://ndcompany.in/tags/google-search-console): Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work.
-- [Local SEO](https://ndcompany.in/tags/local-seo): Showing up when people nearby search for what you sell, and the relevance, distance and prominence that Google weighs when it ranks local results.
 - [Website security](https://ndcompany.in/tags/website-security): Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
+- [Local SEO](https://ndcompany.in/tags/local-seo): Showing up when people nearby search for what you sell, and the relevance, distance and prominence that Google weighs when it ranks local results.
 - [AI search](https://ndcompany.in/tags/ai-search): How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
 - [Google Business Profile](https://ndcompany.in/tags/google-business-profile): Claiming, verifying and keeping your free Google listing accurate on Search and Maps, from categories and hours to suspensions and appeals.
 - [Online advertising](https://ndcompany.in/tags/online-advertising): Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.

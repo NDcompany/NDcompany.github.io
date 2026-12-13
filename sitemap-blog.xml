@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: the blogs hub, topics, tags, posts and their Dutch versions, the research hub and the team (78 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: the blogs hub, topics, tags, posts and their Dutch versions, the research hub and the team (79 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/blogs</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/seo</loc>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/websites</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/branding</loc>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tags</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/working-with-an-agency</loc>
@@ -35,19 +35,19 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tags/logos</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/technical-seo</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/website-costs</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/food-and-drink-branding</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/website-planning</loc>
@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tags/social-media-creatives</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/web-accessibility</loc>
@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tags/brand-guidelines</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/core-web-vitals</loc>
@@ -78,12 +78,12 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://ndcompany.in/tags/local-seo</loc>
-    <lastmod>2026-12-12</lastmod>
+    <loc>https://ndcompany.in/tags/website-security</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://ndcompany.in/tags/website-security</loc>
-    <lastmod>2026-12-09</lastmod>
+    <loc>https://ndcompany.in/tags/local-seo</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/ai-search</loc>
@@ -95,7 +95,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tags/online-advertising</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/phishing</loc>
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/team/nakshatra-ranjan-saha</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp</image:loc>
     </image:image>
@@ -117,6 +117,13 @@
     <lastmod>2026-11-21</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/team/ayaz-ahmad.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/blogs/website-security-study</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp</image:loc>
     </image:image>
   </url>
   <url>

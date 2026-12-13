@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-12"
+modified: "2026-12-13"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 12 December 2026
+Updated 13 December 2026
 
 ## Working with an agency
 
@@ -108,10 +108,12 @@ The logo versions, file formats and sizes a business needs, from a square icon t
 
 ## Technical SEO
 
-11 posts
+12 posts
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+  13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
@@ -360,6 +362,27 @@ Setting up Google's free Search Console with the business as owner, then reading
 
 [Everything tagged Google Search Console](https://ndcompany.in/tags/google-search-console)
 
+## Website security
+
+6 posts
+
+Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
+
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+  13 Dec 2026
+- [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+  9 Dec 2026
+- [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+  7 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+  4 Dec 2026
+- [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
+  5 Dec 2026
+
+[Everything tagged Website security](https://ndcompany.in/tags/website-security)
+
 ## Local SEO
 
 4 posts, 1 project
@@ -379,25 +402,6 @@ Showing up when people nearby search for what you sell, and the relevance, dista
   Software
 
 [Everything tagged Local SEO](https://ndcompany.in/tags/local-seo)
-
-## Website security
-
-5 posts
-
-Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
-
-- [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-  9 Dec 2026
-- [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
-  7 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  5 Dec 2026
-- [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-  4 Dec 2026
-- [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
-  5 Dec 2026
-
-[Everything tagged Website security](https://ndcompany.in/tags/website-security)
 
 ## AI search
 
@@ -736,14 +740,14 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 13,
-            "name": "Local SEO",
-            "url": "https://ndcompany.in/tags/local-seo"
+            "name": "Website security",
+            "url": "https://ndcompany.in/tags/website-security"
           },
           {
             "@type": "ListItem",
             "position": 14,
-            "name": "Website security",
-            "url": "https://ndcompany.in/tags/website-security"
+            "name": "Local SEO",
+            "url": "https://ndcompany.in/tags/local-seo"
           },
           {
             "@type": "ListItem",
@@ -879,7 +883,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-13"
     },
     {
       "@type": "BreadcrumbList",

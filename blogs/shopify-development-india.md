@@ -242,6 +242,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
+Insight · 13 Dec 2026
+
+### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+
+Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+
+Read the post
+
+Websites
+
 Guide · 9 Dec 2026
 
 ### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
@@ -259,16 +269,6 @@ Guide · 7 Dec 2026
 A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
 
 Read the guide
-
-Websites
-
-Insight · 1 Dec 2026
-
-### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-
-Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
-
-Read the post
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 

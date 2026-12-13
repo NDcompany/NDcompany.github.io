@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-11"
+modified: "2026-12-13"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 11 December 2026
+Updated 13 December 2026
 
 ## Latest posts
+
+Websites
+
+Insight · 13 Dec 2026
+
+### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+
+Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+
+Read the post
 
 SEO
 
@@ -499,6 +509,8 @@ Read the guide
 
 ## Recently updated
 
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+  13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
@@ -507,8 +519,6 @@ Read the guide
   7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
-- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-  5 Dec 2026
 
 ## Trending tags
 
@@ -627,7 +637,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-13"
     },
     {
       "@type": "Blog",
@@ -640,6 +650,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/website-security-study#article",
+          "headline": "How secure is your website? What 76,158 homepages show",
+          "description": "We read 76,158 homepages: 88% use HTTPS, but 47% send no security headers and 34% of WordPress sites showing a version run an old branch. What to fix.",
+          "image": "https://ndcompany.in/assets/blog/website-security-study-16x9.png",
+          "url": "https://ndcompany.in/blogs/website-security-study",
+          "datePublished": "2026-12-13T00:00:00+05:30",
+          "dateModified": "2026-12-13T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/check-redirect-chains#article",

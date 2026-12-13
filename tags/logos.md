@@ -3,7 +3,7 @@ title: "Logos: posts and projects | N&D Co."
 description: "The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print."
 url: "https://ndcompany.in/tags/logos"
 type: "CollectionPage"
-modified: "2026-12-12"
+modified: "2026-12-13"
 image: "https://ndcompany.in/assets/share/tag-logos.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 The logo versions, file formats and sizes a business needs, from a square icon that survives a circle crop to vector files for signs and print.
 
-Updated 12 December 2026
+Updated 13 December 2026
 
 ## Logos: files, rights and what food chains do
 
@@ -171,6 +171,8 @@ See the project
 
 ## Recently updated
 
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+  13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
@@ -179,8 +181,6 @@ See the project
   7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
-- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-  5 Dec 2026
 
 ## Trending tags
 
@@ -361,7 +361,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-12"
+      "dateModified": "2026-12-13"
     },
     {
       "@type": "Blog",

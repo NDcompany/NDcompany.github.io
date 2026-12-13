@@ -210,6 +210,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
+Insight · 13 Dec 2026
+
+### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+
+Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+
+Read the post
+
+Websites
+
 Guide · 9 Dec 2026
 
 ### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
@@ -227,16 +237,6 @@ Insight · 1 Dec 2026
 Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
 Read the post
-
-Websites
-
-Guide · 25 Nov 2026
-
-### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
-
-White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 

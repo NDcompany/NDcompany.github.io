@@ -31,9 +31,9 @@ Updated 9 December 2026
 
 ## Latest from the blog
 
+- [How secure is your website? What 76,158 homepages show: 13 Dec 2026](https://ndcompany.in/blogs/website-security-study)
 - [How to check redirect chains and loops on a whole website: 11 Dec 2026](https://ndcompany.in/blogs/check-redirect-chains)
 - [How to stop contact form spam: what 31,017 website forms use: 9 Dec 2026](https://ndcompany.in/blogs/contact-form-spam)
-- [How to hide your email address from spam bots: 16 methods tested: 7 Dec 2026](https://ndcompany.in/blogs/hide-email-address-from-spammers)
 
 [All posts](https://ndcompany.in/blogs)
 

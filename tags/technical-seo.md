@@ -3,7 +3,7 @@ title: "Technical SEO: posts and guides | N&D Co."
 description: "Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages."
 url: "https://ndcompany.in/tags/technical-seo"
 type: "CollectionPage"
-modified: "2026-12-11"
+modified: "2026-12-13"
 image: "https://ndcompany.in/assets/share/tag-technical-seo.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
-Updated 11 December 2026
+Updated 13 December 2026
 
 ## What decides whether Google can index a page
 
@@ -24,6 +24,16 @@ The basics are often missing. Of 316 working Kolkata business websites we checke
 AI search adds crawlers, not new rules. Google says a page must be indexed and eligible for a snippet to appear in AI Overviews, and that you don't need an llms.txt file. OpenAI, Anthropic and Perplexity each run a search crawler separate from their training crawler, so a site can allow OAI-SearchBot and block GPTBot ([which AI crawlers to allow in robots.txt](https://ndcompany.in/blogs/optimize-content-for-llms)).
 
 ## Latest posts
+
+Websites
+
+Insight · 13 Dec 2026
+
+### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+
+Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+
+Read the post
 
 SEO
 
@@ -137,6 +147,8 @@ Read the guide
 
 ## Recently updated
 
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+  13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
@@ -145,8 +157,6 @@ Read the guide
   7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
-- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-  5 Dec 2026
 
 ## Trending tags
 
@@ -171,18 +181,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 If you would rather have the work done for you, these are the services that cover it.
 
-![Google logo](https://ndcompany.in/assets/brands/google.svg)
-
-![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
-
-![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
-
-### [SEO Services](https://ndcompany.in/services/seo-services)
-
-A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
-
-Learn more
-
 ![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
 
 ![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
@@ -192,6 +190,18 @@ Learn more
 ### [Website Design & Development](https://ndcompany.in/services/website-design-development)
 
 Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
+
+Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
 
 Learn more
 
@@ -238,66 +248,72 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How secure is your website? What 76,158 homepages show",
+            "url": "https://ndcompany.in/blogs/website-security-study"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How to check redirect chains and loops on a whole website",
             "url": "https://ndcompany.in/blogs/check-redirect-chains"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How to find broken links on your website, free, with no page limit",
             "url": "https://ndcompany.in/blogs/find-broken-links"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "SEO for React and single-page apps: how our React site scores 100",
             "url": "https://ndcompany.in/blogs/react-seo-single-page-apps"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do",
             "url": "https://ndcompany.in/blogs/shopify-ai-search"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How long does SEO take? What Google says, and our own first weeks",
             "url": "https://ndcompany.in/blogs/how-long-does-seo-take"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "Technical SEO checklist for small business websites",
             "url": "https://ndcompany.in/blogs/technical-seo-checklist"
           }
@@ -309,7 +325,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-13"
     },
     {
       "@type": "Blog",

@@ -3,7 +3,7 @@ title: "Website security: posts and guides | N&D Co."
 description: "Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong."
 url: "https://ndcompany.in/tags/website-security"
 type: "CollectionPage"
-modified: "2026-12-09"
+modified: "2026-12-13"
 image: "https://ndcompany.in/assets/share/tag-website-security.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Hacked sites, phishing pages planted on real domains, scam emails aimed at businesses, and what to check and change when something looks wrong.
 
-Updated 9 December 2026
+Updated 13 December 2026
 
 ## Website security in short: headers, logins and access
 
@@ -24,6 +24,16 @@ Access is the other half. Give a developer, SEO or ads agency its own login with
 A hacked site can be turned against other people. In one scam we traced, the fake booking calendar sat on a real US homebuilder's website, which had been hacked, and sent visitors on to a look-alike sign-in page ([the Quatgio email](https://ndcompany.in/blogs/quatgio-scam-email)).
 
 ## Latest posts
+
+Websites
+
+Insight · 13 Dec 2026
+
+### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+
+Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+
+Read the post
 
 Websites
 
@@ -77,6 +87,8 @@ Read the post
 
 ## Recently updated
 
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+  13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
@@ -85,8 +97,6 @@ Read the post
   7 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
-- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-  5 Dec 2026
 
 ## Trending tags
 
@@ -178,30 +188,36 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How secure is your website? What 76,158 homepages show",
+            "url": "https://ndcompany.in/blogs/website-security-study"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How to stop contact form spam: what 31,017 website forms use",
             "url": "https://ndcompany.in/blogs/contact-form-spam"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How to hide your email address from spam bots: 16 methods tested",
             "url": "https://ndcompany.in/blogs/hide-email-address-from-spammers"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How much access should you give a developer, SEO or ads agency?",
             "url": "https://ndcompany.in/blogs/agency-access-guide"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "The Quatgio email: a fake client brief that ends at a fake Google sign-in",
             "url": "https://ndcompany.in/blogs/quatgio-scam-email"
           }
@@ -213,7 +229,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-13"
     },
     {
       "@type": "Blog",
