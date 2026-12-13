@@ -3,7 +3,7 @@ title: "Custom Logo Design for New Businesses, Remote | N&D Co."
 description: "Custom logo design for new and growing businesses in the US, UK and UAE: concept directions, refinement, editable vector files and a usage guide."
 url: "https://ndcompany.in/services/logo-design"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/logo-design.png"
 ---
 
@@ -13,7 +13,7 @@ Custom logo design
 
 We design logos from scratch, remotely from India, for businesses in the US, UK and UAE that are starting out or replacing a mark that no longer fits. You receive a primary logo, alternate lockups, a color palette and editable vector files, and the rights to the final design once the project is paid in full.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/?service=logo-design#contact)
 
@@ -192,7 +192,7 @@ The business name exactly as it should appear, any tagline, a description of wha
 
 **Which file formats do I get, and do I own the logo?**
 
-You get editable vector files (AI, EPS, SVG and PDF) plus transparent PNG exports for every lockup and color version. Ownership of the final logo transfers to you once the invoice is paid in full. We may show the logo in our portfolio unless you ask us in writing not to.
+You get editable vector files (AI, EPS, SVG and PDF) plus transparent PNG exports for every lockup and color version. Ownership of the final logo transfers to you once the invoice is paid in full. We may show the logo in our portfolio unless you ask us in writing not to. [What each logo file format is for](https://ndcompany.in/blogs/logo-file-types).
 
 **How many logo concepts will I see?**
 
@@ -411,7 +411,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "VideoObject",

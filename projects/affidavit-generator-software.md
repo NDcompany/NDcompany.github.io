@@ -212,6 +212,16 @@ Guides from our blogs on the same kind of work.
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -229,16 +239,6 @@ News · 11 Nov 2026
 The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
 Read the post
-
-Business
-
-Guide · 11 Nov 2026
-
-### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
-
-An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
-
-Read the guide
 
 ## More projects
 

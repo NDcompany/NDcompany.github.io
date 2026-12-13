@@ -235,6 +235,16 @@ Often at the start, because a script for a 99acres or MagicBricks style site is 
 
 Guides from our blogs on the same kind of work.
 
+Business
+
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
 Websites
 
 Insight · 13 Dec 2026
@@ -252,16 +262,6 @@ Guide · 11 Dec 2026
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
 
 Read the guide
 

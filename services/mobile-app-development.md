@@ -311,6 +311,16 @@ Guides on the work behind Mobile App Development.
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -326,16 +336,6 @@ Guide · 11 Nov 2026
 ### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
 An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
-
-Read the guide
-
-Business
-
-Guide · 31 Oct 2026
-
-### [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
-
-This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 Read the guide
 

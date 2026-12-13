@@ -3,7 +3,7 @@ title: "Restaurant Marketing & Branding Agency in India | N&D Co."
 description: "Restaurant marketing and branding: logos, social media posts and reels, ads, menus and websites for restaurants, cafes, bars and cloud kitchens."
 url: "https://ndcompany.in/restaurant-marketing"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/restaurant-marketing.png"
 ---
 
@@ -13,7 +13,7 @@ For restaurants, cafes, bars and cloud kitchens
 
 We design logos and brand identities, run social media and ads, and make offer creatives, menus and websites for food businesses: restaurants, cafes, bars, cloud kitchens and food brands, from Kolkata to Jaipur and Bhopal.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -198,7 +198,7 @@ Yes. Our social media plans include a monthly content calendar, designed posts a
 
 **Who pays for the ads?**
 
-You do, directly to Meta or Google from your own ad account. Our fee covers setting up, running and reporting on the campaigns; the ad spend is never part of it.
+You do, directly to Meta or Google from your own ad account. Our fee covers setting up, running and reporting on the campaigns; the ad spend is never part of it. [See 12 restaurant ad examples, with food ads we designed](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 **Do you design menus?**
 
@@ -260,7 +260,7 @@ Tell us about your restaurant and what you need, and we will reply with question
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",

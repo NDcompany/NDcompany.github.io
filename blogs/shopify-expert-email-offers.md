@@ -223,6 +223,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -238,16 +248,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 

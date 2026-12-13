@@ -3,7 +3,7 @@ title: "Graphic Design Services for Small Businesses | N&D Co."
 description: "Brochures, social media posts, posters, business cards and packaging for small businesses in the US, UK and UAE: print-ready and editable files you keep."
 url: "https://ndcompany.in/services/graphic-design"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/graphic-design.png"
 ---
 
@@ -13,7 +13,7 @@ Print and digital design
 
 We are a graphic design team in India designing the graphics a business puts in front of people every day: social media posts, posters, business cards, brochures, ad creatives and packaging. Every piece is built on your brand assets and delivered as print-ready and editable files you keep.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/?service=graphic-design#contact)
 
@@ -197,7 +197,7 @@ Yes. Print work is set up in CMYK at the vendor's exact size with bleed, and pac
 
 **Do you use templates or stock designs?**
 
-No. Each piece is designed from your brand assets and brief. Stock photography or illustration is used only where the brief calls for it, and we tell you before any licensed asset goes in.
+No. Each piece is designed from your brand assets and brief. Stock photography or illustration is used only where the brief calls for it, and we tell you before any licensed asset goes in. [See food ad creatives we designed, with each platform's sizes](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 ## Who you will work with
 
@@ -400,7 +400,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "VideoObject",

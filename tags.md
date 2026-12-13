@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-13"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 13 December 2026
+Updated 14 December 2026
 
 ## Working with an agency
 
@@ -556,6 +556,15 @@ Taking orders in a WhatsApp chat instead of a checkout: click-to-chat links with
 - [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
   Websites
 
+## AI coding agents
+
+1 post
+
+Watching, steering and approving coding agents such as Claude Code, Codex, OpenCode and Antigravity from a phone or tablet.
+
+- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+  14 Dec 2026
+
 ## Case management
 
 1 project
@@ -600,6 +609,15 @@ Naming brand fonts with their licences, choosing fallbacks for documents and web
 
 - [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
   5 Dec 2026
+
+## Google Antigravity
+
+1 post
+
+Google's coding agent app and its agy CLI: Remote Control, the Agent Client Protocol and permission prompts.
+
+- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+  14 Dec 2026
 
 ## Microsoft Excel
 
@@ -824,54 +842,66 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 27,
+            "name": "AI coding agents",
+            "url": "https://ndcompany.in/tags#ai-coding-agents"
+          },
+          {
+            "@type": "ListItem",
+            "position": 28,
             "name": "Case management",
             "url": "https://ndcompany.in/tags#case-management"
           },
           {
             "@type": "ListItem",
-            "position": 28,
+            "position": 29,
             "name": "Content writing",
             "url": "https://ndcompany.in/tags#content-writing"
           },
           {
             "@type": "ListItem",
-            "position": 29,
+            "position": 30,
             "name": "Data management",
             "url": "https://ndcompany.in/tags#data-management"
           },
           {
             "@type": "ListItem",
-            "position": 30,
+            "position": 31,
             "name": "Desktop automation",
             "url": "https://ndcompany.in/tags#desktop-automation"
           },
           {
             "@type": "ListItem",
-            "position": 31,
+            "position": 32,
             "name": "Fonts",
             "url": "https://ndcompany.in/tags#fonts"
           },
           {
             "@type": "ListItem",
-            "position": 32,
+            "position": 33,
+            "name": "Google Antigravity",
+            "url": "https://ndcompany.in/tags#google-antigravity"
+          },
+          {
+            "@type": "ListItem",
+            "position": 34,
             "name": "Microsoft Excel",
             "url": "https://ndcompany.in/tags#microsoft-excel"
           },
           {
             "@type": "ListItem",
-            "position": 33,
+            "position": 35,
             "name": "Online payments",
             "url": "https://ndcompany.in/tags#online-payments"
           },
           {
             "@type": "ListItem",
-            "position": 34,
+            "position": 36,
             "name": "Property portals",
             "url": "https://ndcompany.in/tags#property-portals"
           },
           {
             "@type": "ListItem",
-            "position": 35,
+            "position": 37,
             "name": "YouTube thumbnails",
             "url": "https://ndcompany.in/tags#youtube-thumbnails"
           }
@@ -883,7 +913,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",

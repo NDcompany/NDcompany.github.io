@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: every page (190 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: every page (191 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/services/website-design-development</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/seo-services</loc>
@@ -66,11 +66,11 @@
   </url>
   <url>
     <loc>https://ndcompany.in/services/graphic-design</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/logo-design</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/services/content-creation</loc>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/faq</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools-we-use</loc>
@@ -130,19 +130,19 @@
   </url>
   <url>
     <loc>https://ndcompany.in/about</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/pricing</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/restaurant-marketing</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/shopify-marketing</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/nl/website-laten-maken</loc>
@@ -258,7 +258,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tools</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/website-cost-calculator</loc>
@@ -294,7 +294,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/blogs</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/seo</loc>
@@ -314,11 +314,11 @@
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/business</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/working-with-an-agency</loc>
@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/team/nakshatra-ranjan-saha</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp</image:loc>
     </image:image>
@@ -663,7 +663,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/sea-seven-fish</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/sea-seven-fish-primary-logo.webp</image:loc>
     </image:image>
@@ -855,7 +855,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/projects/kebabiyana</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/projects/kebabiyana-steamed-momo-poster.webp</image:loc>
     </image:image>
@@ -1104,6 +1104,19 @@
     </image:image>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-tablet-pair.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/blogs/antigravity-remote-control-phone</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/blog/antigravity-remote-control-phone/chernobyl-phone-approval-flow.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/blog/antigravity-remote-control-phone/chernobyl-phone-dashboard.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -1691,7 +1704,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/socials</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/reviews</loc>

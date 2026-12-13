@@ -1,6 +1,6 @@
 # N&D Co.
 
-> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (153 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
+> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (154 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
 
 # We build brands that convert
 
@@ -414,11 +414,11 @@ Web design and development
 # Website design and development for small businesses in the US, UK and UAE
 
 Source: https://ndcompany.in/services/website-design-development
-Updated: 2026-12-05
+Updated: 2026-12-14
 
 We are a web design and development team in India, building business sites, online stores and web apps remotely for owners in the US, UK and UAE. We design and build custom websites for businesses that need a site to bring in leads, sell products or explain what they do. Each project covers design, development, content placement, mobile testing and launch, with a 7-day support window after handover.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/?service=website-design-development#contact)
 
@@ -598,7 +598,7 @@ The site goes live on your domain. For seven days after delivery we fix minor co
 
 **How much does a website cost?**
 
-It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
+It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. [Get a rough figure from our website cost calculator](https://ndcompany.in/tools/website-cost-calculator).
 
 **How long does it take to build a website?**
 
@@ -1722,6 +1722,16 @@ Guides on the work behind Software Development.
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -1739,16 +1749,6 @@ News · 11 Nov 2026
 The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
 Read the post
-
-Business
-
-Guide · 11 Nov 2026
-
-### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
-
-An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
-
-Read the guide
 
 ## Ready to start?
 
@@ -2065,6 +2065,16 @@ Guides on the work behind Mobile App Development.
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -2080,16 +2090,6 @@ Guide · 11 Nov 2026
 ### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
 An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
-
-Read the guide
-
-Business
-
-Guide · 31 Oct 2026
-
-### [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
-
-This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 Read the guide
 
@@ -3707,11 +3707,11 @@ Print and digital design
 # Graphic design services for small businesses in the US, UK and UAE
 
 Source: https://ndcompany.in/services/graphic-design
-Updated: 2026-12-05
+Updated: 2026-12-14
 
 We are a graphic design team in India designing the graphics a business puts in front of people every day: social media posts, posters, business cards, brochures, ad creatives and packaging. Every piece is built on your brand assets and delivered as print-ready and editable files you keep.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/?service=graphic-design#contact)
 
@@ -3895,7 +3895,7 @@ Yes. Print work is set up in CMYK at the vendor's exact size with bleed, and pac
 
 **Do you use templates or stock designs?**
 
-No. Each piece is designed from your brand assets and brief. Stock photography or illustration is used only where the brief calls for it, and we tell you before any licensed asset goes in.
+No. Each piece is designed from your brand assets and brief. Stock photography or illustration is used only where the brief calls for it, and we tell you before any licensed asset goes in. [See food ad creatives we designed, with each platform's sizes](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 ## Who you will work with
 
@@ -4032,11 +4032,11 @@ Custom logo design
 # Custom logo design for new and growing businesses in the US, UK and UAE
 
 Source: https://ndcompany.in/services/logo-design
-Updated: 2026-12-05
+Updated: 2026-12-14
 
 We design logos from scratch, remotely from India, for businesses in the US, UK and UAE that are starting out or replacing a mark that no longer fits. You receive a primary logo, alternate lockups, a color palette and editable vector files, and the rights to the final design once the project is paid in full.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/?service=logo-design#contact)
 
@@ -4215,7 +4215,7 @@ The business name exactly as it should appear, any tagline, a description of wha
 
 **Which file formats do I get, and do I own the logo?**
 
-You get editable vector files (AI, EPS, SVG and PDF) plus transparent PNG exports for every lockup and color version. Ownership of the final logo transfers to you once the invoice is paid in full. We may show the logo in our portfolio unless you ask us in writing not to.
+You get editable vector files (AI, EPS, SVG and PDF) plus transparent PNG exports for every lockup and color version. Ownership of the final logo transfers to you once the invoice is paid in full. We may show the logo in our portfolio unless you ask us in writing not to. [What each logo file format is for](https://ndcompany.in/blogs/logo-file-types).
 
 **How many logo concepts will I see?**
 
@@ -6497,15 +6497,19 @@ Email us at [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 0
 # About N&D Co.
 
 Source: https://ndcompany.in/about
-Updated: 2026-12-09
+Updated: 2026-12-14
 
 A brand and growth agency working with businesses worldwide, from Barrackpore, Kolkata, West Bengal, India.
 
-Updated 9 December 2026
+Updated 14 December 2026
 
 ## Who we are
 
 N&D Co. is a brand and growth agency in Barrackpore, Kolkata. We design brand identities and logos, build websites, online stores and custom software, and run SEO, performance marketing, social media and video for businesses of every size in India and abroad. [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha) founded the agency on 8 June 2025, after more than five years of work in design and digital.
+
+## Company details
+
+N&D Co. is the trading name of Nexopoliton and Development Company Private Limited, a private limited company registered in India on 8 December 2026 under CIN U62011WR2026PTC298620, with its registered office in Barrackpore, North 24 Parganas, West Bengal, India. The public record is on the [Ministry of Corporate Affairs website](https://www.mca.gov.in/): search the CIN under View Company or LLP Master Data. You may also see us written as N&D Company, ND Company or ND & Co.
 
 ## How we work
 
@@ -6581,11 +6585,11 @@ Pricing
 # Prices for websites, SEO, branding and marketing
 
 Source: https://ndcompany.in/pricing
-Updated: 2026-12-05
+Updated: 2026-12-14
 
 N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India. Starting prices for every service we offer are listed below, in Indian rupees for clients in India, UAE dirhams for clients in the UAE, British pounds for clients in the UK and US dollars everywhere else. Each one links to its service page with the full list of what is included, and your final price is set in a written quote before work starts.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -6830,11 +6834,11 @@ For restaurants, cafes, bars and cloud kitchens
 # Restaurant marketing and branding agency
 
 Source: https://ndcompany.in/restaurant-marketing
-Updated: 2026-12-05
+Updated: 2026-12-14
 
 We design logos and brand identities, run social media and ads, and make offer creatives, menus and websites for food businesses: restaurants, cafes, bars, cloud kitchens and food brands, from Kolkata to Jaipur and Bhopal.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -7019,7 +7023,7 @@ Yes. Our social media plans include a monthly content calendar, designed posts a
 
 **Who pays for the ads?**
 
-You do, directly to Meta or Google from your own ad account. Our fee covers setting up, running and reporting on the campaigns; the ad spend is never part of it.
+You do, directly to Meta or Google from your own ad account. Our fee covers setting up, running and reporting on the campaigns; the ad spend is never part of it. [See 12 restaurant ad examples, with food ads we designed](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 **Do you design menus?**
 
@@ -7042,11 +7046,11 @@ For Shopify store owners
 # Shopify marketing agency in India: SEO, ads and store builds
 
 Source: https://ndcompany.in/shopify-marketing
-Updated: 2026-12-05
+Updated: 2026-12-14
 
 We run SEO and Google and Meta ads for Shopify stores, and build or rebuild the store when it needs it. We work remotely from Kolkata with sellers in India and abroad, in English, with a written quote before anything starts.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -11429,7 +11433,7 @@ Each plan lists it: hosting and the domain on the smallest website plan, and the
 
 **What do other agencies charge?**
 
-Our guides compare published prices: how much a website costs in India in 2026, from the websites of Indian agencies, and what a small business website costs in 2026.
+Our guides compare published prices: how much a website costs in India in 2026, from the websites of Indian agencies, and what a small business website costs in 2026. [See what Indian agencies charge for a website in 2026](https://ndcompany.in/blogs/website-cost-india).
 
 ## More free tools
 
@@ -12731,7 +12735,7 @@ Team
 # Nakshatra Ranjan Saha
 
 Source: https://ndcompany.in/team/nakshatra-ranjan-saha
-Updated: 2026-12-13
+Updated: 2026-12-14
 
 - CEO
 - Founder
@@ -12739,7 +12743,7 @@ Updated: 2026-12-13
 
 Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
-Updated 13 December 2026
+Updated 14 December 2026
 
 ![Nakshatra Ranjan Saha, Founder, CEO & Managing Director of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
@@ -12763,6 +12767,16 @@ Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+Business
+
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
 
 Websites
 
@@ -13556,6 +13570,16 @@ Often at the start, because a script for a 99acres or MagicBricks style site is 
 
 Guides from our blogs on the same kind of work.
 
+Business
+
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
 Websites
 
 Insight · 13 Dec 2026
@@ -13573,16 +13597,6 @@ Guide · 11 Dec 2026
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
 
 Read the guide
 
@@ -14469,6 +14483,16 @@ Guides from our blogs on the same kind of work.
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -14486,16 +14510,6 @@ News · 11 Nov 2026
 The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
 Read the post
-
-Business
-
-Guide · 11 Nov 2026
-
-### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
-
-An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
-
-Read the guide
 
 ## More projects
 
@@ -14747,6 +14761,16 @@ Guides from our blogs on the same kind of work.
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -14764,16 +14788,6 @@ News · 11 Nov 2026
 The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
 Read the post
-
-Business
-
-Guide · 11 Nov 2026
-
-### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
-
-An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
-
-Read the guide
 
 ## More projects
 
@@ -15027,6 +15041,16 @@ Guides from our blogs on the same kind of work.
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
@@ -15044,16 +15068,6 @@ News · 11 Nov 2026
 The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
 Read the post
-
-Business
-
-Guide · 11 Nov 2026
-
-### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
-
-An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
-
-Read the guide
 
 ## More projects
 
@@ -15102,11 +15116,11 @@ Branding · Sea Seven Fish
 # Sea Seven Fish case study: a seafood brand identity from Northeast India
 
 Source: https://ndcompany.in/projects/sea-seven-fish
-Updated: 2026-12-04
+Updated: 2026-12-14
 
 A brand identity for Sea Seven Fish, a seafood wholesaler from Northeast India: 18 logo concepts, a fish with a fin of mountain peaks, a blue palette, a seal and business cards.
 
-Updated 4 December 2026
+Updated 14 December 2026
 
 - **Client:** Sea Seven Fish
 - **Place:** Northeast India
@@ -15172,7 +15186,7 @@ The finished marks are a primary emblem (the fish inside a round badge reading F
 
 Around the logo we set a palette of four colours and two brand fonts. The brand identity document, which goes in the package as its brand guidelines, covers the concepts, the story behind the chosen mark, the palette, the logo variations, the construction geometry and the seal, and the package's README sets out how to use the logo and what not to do with it.
 
-Every logo version comes in full colour, black, white and greyscale, as PNG, JPG and SVG files, with editable Photoshop source files for the three logos. The whole package went to the client as one organised set of folders.
+Every logo version comes in full colour, black, white and greyscale, as PNG, JPG and SVG files, with editable Photoshop source files for the three logos. The whole package went to the client as one organised set of folders. Our [guide to logo file types](https://ndcompany.in/blogs/logo-file-types) explains what each of those files is for.
 
 - A colour palette of four colours with HEX and RGB codes
 - Two brand fonts: League Spartan and Redressed
@@ -16006,11 +16020,11 @@ Marketing · Kebabiyana
 # Restaurant social media, ads, creatives and reels for Kebabiyana
 
 Source: https://ndcompany.in/projects/kebabiyana
-Updated: 2026-12-04
+Updated: 2026-12-14
 
 Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
 
-Updated 4 December 2026
+Updated 14 December 2026
 
 - **Client:** Kebabiyana
 - **Services:** [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing), [Graphic Design](https://ndcompany.in/services/graphic-design), [Video Production & Editing](https://ndcompany.in/services/video-production-editing), [Social Media Management](https://ndcompany.in/services/social-media-management)
@@ -16023,7 +16037,7 @@ Updated 4 December 2026
 
 Kebabiyana is a restaurant, and we handled four parts of its marketing. We ran its ads, designed its [social media posts and ad creatives](https://ndcompany.in/services/graphic-design), edited its reels and [managed its social media](https://ndcompany.in/services/social-media-management).
 
-Two of those designs are on this page. The steamed momo creative at the top sells one dish at one price, "ONLY 59/-", and ends on an "Order now!" button. The BBQ chicken wings creative further down offers a 10% discount on a price of 89 and ends on a "Visit Now!" button.
+Two of those designs are on this page. The steamed momo creative at the top sells one dish at one price, "ONLY 59/-", and ends on an "Order now!" button. The BBQ chicken wings creative further down offers a 10% discount on a price of 89 and ends on a "Visit Now!" button. Both are among the examples in our guide to [restaurant ad ideas](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 In a review on Facebook, Kebabiyana calls our price low and says we "don't compromise on the quality of management and designs".
 
@@ -18532,6 +18546,216 @@ See the project
 Our [software development](https://ndcompany.in/services/software-development) service builds web applications and internal tools. Tell us what you need in a few lines and we will reply with questions or a quote.
 
 [Get a quote](https://ndcompany.in/#contact)
+
+---
+
+[Business](https://ndcompany.in/blogs/topic/business) · Guide
+
+# How to control Google Antigravity from your phone
+
+Source: https://ndcompany.in/blogs/antigravity-remote-control-phone
+Updated: 2026-12-14
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
+
+Published 14 December 2026
+
+8 min read
+
+![Illustration of a desktop monitor with a blue command bar and a ringed planet, linked by a dotted line to a phone showing an approval card with a green tick and a red cross button](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='110'%20y='150'%20width='760'%20height='500'%20rx='24'%20fill='%23090814'/%3e%3crect%20x='130'%20y='170'%20width='720'%20height='460'%20rx='12'%20fill='%23ffffff'/%3e%3crect%20x='430'%20y='650'%20width='120'%20height='110'%20fill='%233f3d56'/%3e%3crect%20x='330'%20y='760'%20width='320'%20height='26'%20rx='13'%20fill='%233f3d56'/%3e%3crect%20x='130'%20y='170'%20width='170'%20height='460'%20fill='%23f2f2f2'/%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='160'%20y='210'%20width='110'%20height='18'%20rx='9'/%3e%3crect%20x='160'%20y='250'%20width='90'%20height='18'%20rx='9'/%3e%3crect%20x='160'%20y='290'%20width='100'%20height='18'%20rx='9'/%3e%3c/g%3e%3cg%20fill='%23e4e4e4'%3e%3crect%20x='340'%20y='220'%20width='320'%20height='20'%20rx='10'/%3e%3crect%20x='340'%20y='260'%20width='260'%20height='20'%20rx='10'/%3e%3crect%20x='340'%20y='300'%20width='300'%20height='20'%20rx='10'/%3e%3crect%20x='340'%20y='500'%20width='340'%20height='20'%20rx='10'/%3e%3crect%20x='340'%20y='540'%20width='260'%20height='20'%20rx='10'/%3e%3c/g%3e%3crect%20x='340'%20y='350'%20width='460'%20height='110'%20rx='14'%20fill='%231a73e8'/%3e%3cpath%20d='M380%20390l24%2015-24%2015'%20stroke='%23ffffff'%20stroke-width='8'%20fill='none'%20stroke-linecap='round'/%3e%3crect%20x='430'%20y='398'%20width='220'%20height='16'%20rx='8'%20fill='%23ffffff'/%3e%3ccircle%20cx='760'%20cy='260'%20r='40'%20fill='none'%20stroke='%23333446'%20stroke-width='6'/%3e%3cellipse%20cx='760'%20cy='260'%20rx='74'%20ry='20'%20fill='none'%20stroke='%23333446'%20stroke-width='5'%20transform='rotate(-20%20760%20260)'/%3e%3cpath%20d='M880%20400c120%200%20160-80%20300-80'%20stroke='%23cccccc'%20stroke-width='8'%20stroke-dasharray='4%2022'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='1170'%20y='150'%20width='300'%20height='620'%20rx='40'%20fill='%23090814'/%3e%3crect%20x='1190'%20y='180'%20width='260'%20height='560'%20rx='22'%20fill='%23ffffff'/%3e%3crect%20x='1215'%20y='220'%20width='150'%20height='20'%20rx='10'%20fill='%23e4e4e4'/%3e%3crect%20x='1215'%20y='260'%20width='110'%20height='20'%20rx='10'%20fill='%23e4e4e4'/%3e%3crect%20x='1210'%20y='310'%20width='220'%20height='250'%20rx='18'%20fill='%23f2f2f2'/%3e%3crect%20x='1230'%20y='335'%20width='180'%20height='56'%20rx='10'%20fill='%233f3d56'/%3e%3crect%20x='1248'%20y='356'%20width='110'%20height='14'%20rx='7'%20fill='%23ffffff'/%3e%3crect%20x='1230'%20y='410'%20width='160'%20height='16'%20rx='8'%20fill='%23cccccc'/%3e%3crect%20x='1230'%20y='440'%20width='120'%20height='16'%20rx='8'%20fill='%23cccccc'/%3e%3crect%20x='1230'%20y='480'%20width='86'%20height='56'%20rx='28'%20fill='%2334a853'/%3e%3cpath%20d='M1255%20508l14%2013%2024-26'%20stroke='%23ffffff'%20stroke-width='8'%20fill='none'%20stroke-linecap='round'/%3e%3crect%20x='1324'%20y='480'%20width='86'%20height='56'%20rx='28'%20fill='%23ffffff'%20stroke='%233f3d56'%20stroke-width='5'/%3e%3cpath%20d='M1352%20494l30%2028m0-28l-30%2028'%20stroke='%23ea4335'%20stroke-width='8'%20stroke-linecap='round'/%3e%3cg%20fill='%23e4e4e4'%3e%3crect%20x='1215'%20y='600'%20width='210'%20height='20'%20rx='10'/%3e%3crect%20x='1215'%20y='640'%20width='170'%20height='20'%20rx='10'/%3e%3c/g%3e%3ccircle%20cx='1440'%20cy='190'%20r='30'%20fill='%23fbbc04'/%3e%3crect%20x='1432'%20y='170'%20width='16'%20height='24'%20rx='8'%20fill='%23ffffff'/%3e%3ccircle%20cx='1440'%20cy='206'%20r='5'%20fill='%23ffffff'/%3e%3c/svg%3e)
+
+Yes, you can control Google Antigravity from your phone, and since 20 August 2026 Google has its own way to do it. Antigravity Remote Control, added in Antigravity App version 2.9.1, opens your desktop sessions in a phone browser at antigravity.google.com once you sign in with the same Google Account. If you would rather keep the phone away from any cloud dashboard, a second route is [CHERNOBYL](https://ndcompany.in/open-source/chernobyl), our free Android app, which drives the Antigravity CLI through a small companion on your own PC. This guide covers both, from Google's documentation read on 1 December 2026 and our own test runs.
+
+Key takeaways
+
+- Google shipped Antigravity Remote Control in App version 2.9.1 on 20 August 2026; [the changelog's](https://antigravity.google/changelog) latest release on 1 December 2026 was 2.36.0.
+- Google's dashboard needs the same Google Account on the phone and the PC, and the PC must be awake and online.
+- CHERNOBYL drives agy through its Agent Client Protocol mode and answers its permission prompts once at a time, with no account and no relay.
+- In our 15 November 2026 run, one Allow on the phone let agy write a file, and Stop ended the reply at 355 characters.
+- CHERNOBYL's Antigravity link is tested on emulators and one PC only; no independent security review has been done.
+
+## What is Antigravity Remote Control?
+
+Antigravity Remote Control is Google's built-in feature for reaching a running Antigravity session from another device. According to [Google's Antigravity changelog](https://antigravity.google/changelog), version 2.9.1 of 20 August 2026 introduced it, "with proactive push notifications when agents complete tasks or require input". It covers both the Antigravity App and the Antigravity CLI, and it is the first thing to try if you already sign in to Antigravity with a Google Account. The official documentation puts it in one sentence:
+
+> "Antigravity Remote Control allows you to securely connect to and drive your Antigravity desktop sessions and CLI instances running across your machines from any web browser."
+>
+> Google Antigravity documentation, [Remote Control](https://antigravity.google/docs/remote-control)
+
+From the phone you can view active conversations, start new tasks, review implementation plans and inspect artifacts, according to the same page. Approvals work too. For example, when the CLI pauses for a yes or no tool confirmation, Google's docs say the prompt can be answered on either side:
+
+> "When the agent pauses for a tool confirmation (y/n) or asks an interactive clarifying question, you can respond from either your local terminal or the remote UI."
+>
+> Google Antigravity documentation, [Remote Control, CLI interactive mode](https://antigravity.google/docs/remote-control)
+
+## How do you turn on Remote Control in the app and the CLI?
+
+Turning it on is a settings switch in the app and a slash command in the CLI. The steps below come from [Google's Remote Control page](https://antigravity.google/docs/remote-control) as it read on 1 December 2026, and they take about 2 minutes on a machine that is already signed in:
+
+1. In the Antigravity App, open Settings (Ctrl and comma on Windows), go to Application and switch on Enable Remote Control. A Device Name is optional.
+2. In the CLI, type /remote-control inside a session, or start one with agy --remote-control. The tunnel lasts as long as that terminal.
+3. For an always-on machine, run agy remote-control start. On Windows it starts at boot only when you run it from an Administrator prompt.
+4. On the phone, open antigravity.google.com, sign in with the same Google Account and pick the machine in the instance switcher.
+5. To get alerts, add the web app to your home screen, which Google says enables push notifications when agents finish or ask for input.
+
+Two limits matter in practice. First, the host machine has to stay awake with an internet connection; the troubleshooting section lists a sleeping or suspended machine as the first cause of a missing instance. Second, an interactive CLI tunnel closes when you exit the terminal, so the daemon is the best practice for a desk PC you leave running. As a result, the app switch or the daemon suits a desk PC, and the interactive command suits one long task you step away from.
+
+## What does a local companion do differently?
+
+A local companion is a program on your own PC that the phone talks to directly, with no vendor dashboard in between. CHERNOBYL is one: a free, GPL-3.0 Android app plus a Windows companion, built by our founder and released on 22 November 2026, with version 0.1.2 out on 24 November 2026. It is an independent project, not made by or affiliated with Google. The companion starts the Antigravity CLI in its Agent Client Protocol mode, which [Google documents as agy acp](https://antigravity.google/docs/cli/acp), a JSON-RPC server that editors such as Zed use.
+
+In practice, the phone needs no Google Account, because it pairs with the PC once by a QR code that works for 5 minutes. Messages between the two are encrypted end to end after pairing, and there is no CHERNOBYL server to store them. The same phone screen also shows Claude Code, Codex and OpenCode sessions, so a mixed setup sits on one list. In contrast, Google's dashboard covers Antigravity alone, and its traffic path is not described on the docs page. The agent itself still sends your prompts to Google, as it does at the desk.
+
+*CHERNOBYL's welcome, approval and approvals screens, from the built-in demo on an Android 15 emulator. Demo data is marked Simulation.*
+
+## Allow once vs always allow: why the phone offers once only
+
+Agy's own permission prompts offer an allow-once answer and broader "always" rules, and the main difference is how long the answer lasts. CHERNOBYL shows Antigravity's prompts inline in the conversation with agy's own labels, but only the once-only options reach the phone, and the companion never writes agy's settings. That is a deliberate trade-off. A rule saved from a small screen in a hurry can widen what an agent runs for weeks, compared to a single answer that covers one command. The same thinking applies to people: our [guide to giving an agency access](https://ndcompany.in/blogs/agency-access-guide) argues for the lowest role that does the job, and an agent deserves the same care. Agy's own allow-list still applies, so writes inside the workspace that agy allows by default run without asking the phone.
+
+## Our methodology
+
+We tested CHERNOBYL against the real Antigravity CLI on one Windows PC with the owner's own sign-in. The first live run, on 12 November 2026 with agy 1.5.6, covered creating a session, approving a command, a follow-up, an interrupt and resuming in a new process, using about 75,000 tokens. On 15 November 2026 we repeated it from the signed release app on an Android emulator. Agy asked "Antigravity wants to run a command: echo hi > note.txt" as an inline card with Allow and Deny. We tapped Allow, the file was written with the text hi, and Stop ended the next reply at 355 characters, with the turn marked interrupted. That turn used 26,465 tokens in and 951 out, and the model sheet listed 6 models that agy reported.
+
+### Limitations of this test
+
+The runs above used emulators and one PC, not a physical phone, so camera scanning and phone makers' battery settings are unconfirmed. The screenshots in this post come from the app's demo mode on 22 November 2026, because the recordings of the live run contain our own machine details and were not published. We did not test Google's Remote Control ourselves; everything said about it comes from Google's pages, quoted and linked. No independent security assessment of CHERNOBYL has been done either, and our own tests are not a substitute for one. Agy may also change its ACP behaviour in a later version, since we verified 1.5.6 only.
+
+## How to set up CHERNOBYL for Antigravity
+
+Setting it up takes four steps and about 15 minutes, most of it downloads. The companion runs on Windows only today, and the Android app needs Android 7.0 or later. Sign in to agy once in a terminal first, because CHERNOBYL uses that sign-in and never copies it:
+
+1. Download the APK, the Windows companion and SHA256SUMS.txt from the [CHERNOBYL releases page on GitHub](https://github.com/NDcompany/Chernobyl/releases), and check the hashes.
+2. Run the setup script from the source folder with the project folders the agent may use, and add -Antigravity.
+3. Open the app, choose Pair with a host and scan the QR code the script prints, then enter the access token it printed.
+4. Pick Antigravity on the New task screen, choose a folder and describe the job.
+
+```plaintext
+powershell -ExecutionPolicy Bypass -File scripts\setup-windows.ps1 -Workspaces 'C:\Projects\my-app' -Exe "$HOME\Downloads\chernobyl-companion-0.1.1-windows-x64.exe" -Antigravity
+```
+
+One gotcha cost us a run. Agy runs commands through Windows PowerShell found on PATH, so a companion started with a trimmed PATH that lacks the WindowsPowerShell folder makes every approved command fail. If approvals succeed on the phone but nothing happens on the PC, check PATH first. If you want an app like this built for your own team, it is the kind of work our [mobile app development](https://ndcompany.in/services/mobile-app-development) service covers, and our [guide to app development costs in India](https://ndcompany.in/blogs/app-development-cost-india) shows what such a build usually costs.
+
+*Home, a running session and the audit history, which stays on the phone. Demo data on an Android 15 emulator.*
+
+Remote access deserves the same care as any login. At home the phone connects over your own Wi-Fi; away from home it needs a tunnel you run yourself, such as Tailscale or ngrok, and the companion then insists on the encrypted session for every command. Our [website security study](https://ndcompany.in/blogs/website-security-study) found that 47% of 76,158 homepages send none of six common security headers, and a tunnel to your PC is a bigger door than a website.
+
+## Questions people ask
+
+### Does Antigravity have an official phone app?
+
+No native app is named in Google's docs. Remote Control is a web dashboard at antigravity.google.com that you can add to a phone's home screen for push notifications, according to [Google's documentation](https://antigravity.google/docs/remote-control) read on 1 December 2026.
+
+### Can I control Antigravity when my PC is asleep?
+
+No. Both routes drive the agent on your own machine, so the PC must be awake and online. For work that continues with the computer off, Google offers separate remote agents in the cloud, which this guide does not cover.
+
+### Can I approve Antigravity commands from my phone?
+
+Yes. Google's Remote Control lets you answer tool confirmations from the browser, and CHERNOBYL shows each agy prompt with the exact command and Allow or Deny, once at a time, on Android.
+
+### Do I need a Google Account on the phone?
+
+For Google's dashboard, yes: the same account as the PC. For CHERNOBYL, no. The phone pairs with your PC by a one-time QR code, and only the PC needs agy signed in.
+
+### Does CHERNOBYL work on an iPhone or a Mac?
+
+Not today. The phone app is Android only, with a separate client for Android 4.4 tablets, and the companion runs on Windows. Google's dashboard works in any modern browser, iPhone included.
+
+- [AI coding agents](https://ndcompany.in/tags#ai-coding-agents)
+- [Google Antigravity](https://ndcompany.in/tags#google-antigravity)
+
+## Share this post
+
+- [Share on X](https://twitter.com/intent/tweet?text=How%20to%20control%20Google%20Antigravity%20from%20your%20phone&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone&via=NDCoofficial)
+- [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone)
+- [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone)
+- [Share on WhatsApp](https://wa.me/?text=How%20to%20control%20Google%20Antigravity%20from%20your%20phone%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone&text=How%20to%20control%20Google%20Antigravity%20from%20your%20phone)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone&title=How%20to%20control%20Google%20Antigravity%20from%20your%20phone)
+- [Share on Threads](https://www.threads.net/intent/post?text=How%20to%20control%20Google%20Antigravity%20from%20your%20phone%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone)
+- [Share on Bluesky](https://bsky.app/intent/compose?text=How%20to%20control%20Google%20Antigravity%20from%20your%20phone%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone)
+- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fantigravity-remote-control-phone-16x9.png&description=How%20to%20control%20Google%20Antigravity%20from%20your%20phone)
+- [Share by email](mailto:?subject=How%20to%20control%20Google%20Antigravity%20from%20your%20phone&body=Google%20added%20Remote%20Control%20to%20Antigravity%20in%20August%202026.%20How%20to%20use%20it%20from%20a%20phone%2C%20and%20how%20to%20drive%20agy%20from%20Android%20with%20no%20cloud%20relay.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fantigravity-remote-control-phone)
+
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
+[Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
+
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
+## Keep reading
+
+Business
+
+Guide · 27 Nov 2026
+
+### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+
+Read the guide
+
+Business
+
+Guide · 25 Nov 2026
+
+### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
+
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+
+Read the guide
+
+Business
+
+Guide · 25 Nov 2026
+
+### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
+
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+
+Read the guide
+
+[More on Business](https://ndcompany.in/blogs/topic/business)
+
+## How we can help
+
+If you would rather have this handled for you, these are the services that cover it.
+
+![Expo logo](https://ndcompany.in/assets/brands/expo.svg)
+
+![Firebase logo](https://ndcompany.in/assets/brands/firebase.svg)
+
+![Android logo](https://ndcompany.in/assets/brands/android.svg)
+
+### [Mobile App Development](https://ndcompany.in/services/mobile-app-development)
+
+Android and iOS apps for restaurants, shops and other businesses, built once and published on both stores.
+
+Learn more
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+![Node.js logo](https://ndcompany.in/assets/brands/nodejs.svg)
+
+![TypeScript logo](https://ndcompany.in/assets/brands/typescript.svg)
+
+### [Software Development](https://ndcompany.in/services/software-development)
+
+Custom web applications, CRMs and internal tools for the way your business runs.
+
+Learn more
+
+## Have a question about your own business?
+
+Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
+
+[Get started](https://ndcompany.in/#contact)
 
 ---
 
@@ -21345,6 +21569,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 25 Nov 2026
 
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
@@ -21360,16 +21594,6 @@ Guide · 25 Nov 2026
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
 The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -22257,6 +22481,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -22272,16 +22506,6 @@ Guide · 25 Nov 2026
 ### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
 The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -22540,6 +22764,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -22555,16 +22789,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -22788,6 +23012,16 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
+Business
+
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
 Websites
 
 Insight · 13 Dec 2026
@@ -22797,16 +23031,6 @@ Insight · 13 Dec 2026
 Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
 
 Read the post
-
-SEO
-
-Guide · 11 Dec 2026
-
-### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
-
-A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 
@@ -23033,6 +23257,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -23048,16 +23282,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -23376,6 +23600,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -23391,16 +23625,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -25099,6 +25323,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -25114,16 +25348,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -26044,6 +26268,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -26059,16 +26293,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -26341,6 +26565,16 @@ ROAS is the revenue an ad platform credits, divided by ad cost, counted by each 
 
 Read the guide
 
+Business
+
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
 Websites
 
 Insight · 13 Dec 2026
@@ -26350,16 +26584,6 @@ Insight · 13 Dec 2026
 Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
 
 Read the post
-
-SEO
-
-Guide · 11 Dec 2026
-
-### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
-
-A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 
@@ -28701,6 +28925,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -28716,16 +28950,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -30197,6 +30421,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -30212,16 +30446,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -30550,6 +30774,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
+Business
+
 Guide · 27 Nov 2026
 
 ### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -30565,16 +30799,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -35905,11 +36129,11 @@ Send the form and the PDF reaches you within 5 working days.
 # Websites, SEO and branding for businesses in the US, UK, Netherlands and UAE
 
 Source: https://ndcompany.in/socials
-Updated: 2026-12-09
+Updated: 2026-12-14
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 9 December 2026
+Updated 14 December 2026
 
 ## Start here
 
@@ -35927,9 +36151,9 @@ Updated 9 December 2026
 
 ## Latest from the blog
 
+- [How to control Google Antigravity from your phone: 14 Dec 2026](https://ndcompany.in/blogs/antigravity-remote-control-phone)
 - [How secure is your website? What 76,158 homepages show: 13 Dec 2026](https://ndcompany.in/blogs/website-security-study)
 - [How to check redirect chains and loops on a whole website: 11 Dec 2026](https://ndcompany.in/blogs/check-redirect-chains)
-- [How to stop contact form spam: what 31,017 website forms use: 9 Dec 2026](https://ndcompany.in/blogs/contact-form-spam)
 
 [All posts](https://ndcompany.in/blogs)
 

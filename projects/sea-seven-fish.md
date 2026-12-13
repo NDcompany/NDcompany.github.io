@@ -3,7 +3,7 @@ title: "Sea Seven Fish seafood logo and brand identity | N&D Co."
 description: "Brand identity for Sea Seven Fish, a seafood brand from Northeast India: 18 logo concepts, the chosen Mountains & Waters mark, colours, fonts and guidelines."
 url: "https://ndcompany.in/projects/sea-seven-fish"
 type: "CreativeWork"
-modified: "2026-12-04"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/projects/sea-seven-fish-16x9.png"
 ---
 
@@ -13,7 +13,7 @@ Branding · Sea Seven Fish
 
 A brand identity for Sea Seven Fish, a seafood wholesaler from Northeast India: 18 logo concepts, a fish with a fin of mountain peaks, a blue palette, a seal and business cards.
 
-Updated 4 December 2026
+Updated 14 December 2026
 
 - **Client:** Sea Seven Fish
 - **Place:** Northeast India
@@ -79,7 +79,7 @@ The finished marks are a primary emblem (the fish inside a round badge reading F
 
 Around the logo we set a palette of four colours and two brand fonts. The brand identity document, which goes in the package as its brand guidelines, covers the concepts, the story behind the chosen mark, the palette, the logo variations, the construction geometry and the seal, and the package's README sets out how to use the logo and what not to do with it.
 
-Every logo version comes in full colour, black, white and greyscale, as PNG, JPG and SVG files, with editable Photoshop source files for the three logos. The whole package went to the client as one organised set of folders.
+Every logo version comes in full colour, black, white and greyscale, as PNG, JPG and SVG files, with editable Photoshop source files for the three logos. The whole package went to the client as one organised set of folders. Our [guide to logo file types](https://ndcompany.in/blogs/logo-file-types) explains what each of those files is for.
 
 - A colour palette of four colours with HEX and RGB codes
 - Two brand fonts: League Spartan and Redressed
@@ -410,7 +410,7 @@ Tell us about your business in a few lines and we will reply with questions or a
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/sea-seven-fish#work"
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "CreativeWork",
@@ -482,7 +482,7 @@ Tell us about your business in a few lines and we will reply with questions or a
         {
           "@type": "CreativeWork",
           "name": "A brand identity system with written rules",
-          "description": "Around the logo we set a palette of four colours and two brand fonts. The brand identity document, which goes in the package as its brand guidelines, covers the concepts, the story behind the chosen mark, the palette, the logo variations, the construction geometry and the seal, and the package's README sets out how to use the logo and what not to do with it. Every logo version comes in full colour, black, white and greyscale, as PNG, JPG and SVG files, with editable Photoshop source files for the three logos. The whole package went to the client as one organised set of folders.",
+          "description": "Around the logo we set a palette of four colours and two brand fonts. The brand identity document, which goes in the package as its brand guidelines, covers the concepts, the story behind the chosen mark, the palette, the logo variations, the construction geometry and the seal, and the package's README sets out how to use the logo and what not to do with it. Every logo version comes in full colour, black, white and greyscale, as PNG, JPG and SVG files, with editable Photoshop source files for the three logos. The whole package went to the client as one organised set of folders. Our guide to logo file types explains what each of those files is for.",
           "about": {
             "@type": "Service",
             "@id": "https://ndcompany.in/services/brand-identity-design#service",

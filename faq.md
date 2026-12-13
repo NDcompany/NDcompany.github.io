@@ -3,7 +3,7 @@ title: "Frequently Asked Questions | N&D Co."
 description: "Every question about working with N&D Co. in one searchable place: pricing, timelines, process and support for every service, and our case studies."
 url: "https://ndcompany.in/faq"
 type: "WebPage"
-modified: "2026-12-05"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/faq.png"
 ---
 
@@ -11,7 +11,7 @@ image: "https://ndcompany.in/assets/share/faq.png"
 
 Every answer in one place, from general questions about how we work to the details of each of our services and case studies. Search below, or filter by topic.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 **What services does N&D Co. offer? General**
 
@@ -79,7 +79,7 @@ Not right now. You can send your CV and a few work samples to hello@ndcompany.in
 
 **How much does a website cost? Website Design & Development**
 
-It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. [See the terms of service](https://ndcompany.in/terms).
+It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. [Get a rough figure from our website cost calculator](https://ndcompany.in/tools/website-cost-calculator).
 
 [Read the full answer on the Website Design & Development page](https://ndcompany.in/services/website-design-development#svc-faq)
 
@@ -1007,7 +1007,7 @@ Yes. Print work is set up in CMYK at the vendor's exact size with bleed, and pac
 
 **Do you use templates or stock designs? Graphic Design**
 
-No. Each piece is designed from your brand assets and brief. Stock photography or illustration is used only where the brief calls for it, and we tell you before any licensed asset goes in.
+No. Each piece is designed from your brand assets and brief. Stock photography or illustration is used only where the brief calls for it, and we tell you before any licensed asset goes in. [See food ad creatives we designed, with each platform's sizes](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 [Home](https://ndcompany.in/)
 
@@ -1053,7 +1053,7 @@ The business name exactly as it should appear, any tagline, a description of wha
 
 **Which file formats do I get, and do I own the logo? Logo Design**
 
-You get editable vector files (AI, EPS, SVG and PDF) plus transparent PNG exports for every lockup and color version. Ownership of the final logo transfers to you once the invoice is paid in full.
+You get editable vector files (AI, EPS, SVG and PDF) plus transparent PNG exports for every lockup and color version. Ownership of the final logo transfers to you once the invoice is paid in full. [What each logo file format is for](https://ndcompany.in/blogs/logo-file-types).
 
 [Read the full answer on the Logo Design page](https://ndcompany.in/services/logo-design#svc-faq)
 
@@ -2237,7 +2237,7 @@ Send a few lines about your business and we will reply with answers or a quote.
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",

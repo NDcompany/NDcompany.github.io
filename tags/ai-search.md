@@ -67,6 +67,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+  14 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
   13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
@@ -75,8 +77,6 @@ Read the guide
   9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
   7 Dec 2026
-- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-  6 Dec 2026
 
 ## Trending tags
 

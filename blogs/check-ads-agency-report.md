@@ -188,6 +188,16 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
+Business
+
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
+
 Websites
 
 Insight · 13 Dec 2026
@@ -197,16 +207,6 @@ Insight · 13 Dec 2026
 Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
 
 Read the post
-
-SEO
-
-Guide · 11 Dec 2026
-
-### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
-
-A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 

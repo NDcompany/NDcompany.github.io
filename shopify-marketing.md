@@ -3,7 +3,7 @@ title: "Shopify Marketing Agency in India: SEO & Ads | N&D Co."
 description: "Shopify marketing agency in India for store owners: Shopify SEO, Google and Meta ads and store builds, each quoted in writing before work starts."
 url: "https://ndcompany.in/shopify-marketing"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/shopify-marketing.png"
 ---
 
@@ -13,7 +13,7 @@ For Shopify store owners
 
 We run SEO and Google and Meta ads for Shopify stores, and build or rebuild the store when it needs it. We work remotely from Kolkata with sellers in India and abroad, in English, with a written quote before anything starts.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -162,7 +162,7 @@ Tell us about your store and what you need, and we will reply with questions or 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",

@@ -3,7 +3,7 @@ title: "Restaurant social media marketing for Kebabiyana | N&D Co."
 description: "We ran ads, designed posts and ad creatives, edited reels and managed social media for Kebabiyana, a restaurant. One creative sells steamed momos at ₹59."
 url: "https://ndcompany.in/projects/kebabiyana"
 type: "CreativeWork"
-modified: "2026-12-04"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/projects/kebabiyana-16x9.png"
 ---
 
@@ -13,7 +13,7 @@ Marketing · Kebabiyana
 
 Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.
 
-Updated 4 December 2026
+Updated 14 December 2026
 
 - **Client:** Kebabiyana
 - **Services:** [Digital Marketing & Performance Marketing](https://ndcompany.in/services/digital-marketing), [Graphic Design](https://ndcompany.in/services/graphic-design), [Video Production & Editing](https://ndcompany.in/services/video-production-editing), [Social Media Management](https://ndcompany.in/services/social-media-management)
@@ -26,7 +26,7 @@ Updated 4 December 2026
 
 Kebabiyana is a restaurant, and we handled four parts of its marketing. We ran its ads, designed its [social media posts and ad creatives](https://ndcompany.in/services/graphic-design), edited its reels and [managed its social media](https://ndcompany.in/services/social-media-management).
 
-Two of those designs are on this page. The steamed momo creative at the top sells one dish at one price, "ONLY 59/-", and ends on an "Order now!" button. The BBQ chicken wings creative further down offers a 10% discount on a price of 89 and ends on a "Visit Now!" button.
+Two of those designs are on this page. The steamed momo creative at the top sells one dish at one price, "ONLY 59/-", and ends on an "Order now!" button. The BBQ chicken wings creative further down offers a 10% discount on a price of 89 and ends on a "Visit Now!" button. Both are among the examples in our guide to [restaurant ad ideas](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 In a review on Facebook, Kebabiyana calls our price low and says we "don't compromise on the quality of management and designs".
 
@@ -197,7 +197,7 @@ Tell us about your business in a few lines and we will reply with questions or a
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/kebabiyana#work"
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "CreativeWork",
@@ -205,7 +205,7 @@ Tell us about your business in a few lines and we will reply with questions or a
       "name": "Restaurant social media, ads, creatives and reels for Kebabiyana",
       "headline": "Restaurant social media, ads, creatives and reels for Kebabiyana",
       "description": "Ads, graphic design, reel editing and social media management for Kebabiyana, a restaurant.",
-      "abstract": "Kebabiyana is a restaurant, and we handled four parts of its marketing. We ran its ads, designed its social media posts and ad creatives, edited its reels and managed its social media. Two of those designs are on this page. The steamed momo creative at the top sells one dish at one price, \"ONLY 59/-\", and ends on an \"Order now!\" button. The BBQ chicken wings creative further down offers a 10% discount on a price of 89 and ends on a \"Visit Now!\" button. In a review on Facebook, Kebabiyana calls our price low and says we \"don't compromise on the quality of management and designs\".",
+      "abstract": "Kebabiyana is a restaurant, and we handled four parts of its marketing. We ran its ads, designed its social media posts and ad creatives, edited its reels and managed its social media. Two of those designs are on this page. The steamed momo creative at the top sells one dish at one price, \"ONLY 59/-\", and ends on an \"Order now!\" button. The BBQ chicken wings creative further down offers a 10% discount on a price of 89 and ends on a \"Visit Now!\" button. Both are among the examples in our guide to restaurant ad ideas. In a review on Facebook, Kebabiyana calls our price low and says we \"don't compromise on the quality of management and designs\".",
       "url": "https://ndcompany.in/projects/kebabiyana",
       "image": [
         "https://ndcompany.in/assets/images/projects/kebabiyana-steamed-momo-poster.webp",

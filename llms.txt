@@ -39,6 +39,7 @@ Every page below is also available as Markdown: add .md to its address (https://
 ## Blogs
 
 - [Blogs](https://ndcompany.in/blogs): Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.
+- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone): Google added Remote Control to Antigravity in August 2026. How to use it from a phone, and how to drive agy from Android with no cloud relay.
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study): We read 76,158 homepages: 88% use HTTPS, but 47% send no security headers and 34% of WordPress sites showing a version run an old branch. What to fix.
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains): How to check redirect chains and loops on a whole website, free: our own site move as the example, real hop counts, and how to fix each chain.
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam): We checked 76,158 homepages: 31,017 have a form and only 14% of those load a captcha. How to stop contact form spam without a puzzle, from our own form.

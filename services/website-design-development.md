@@ -3,7 +3,7 @@ title: "Hire a Web Design and Development Team in India | N&D Co."
 description: "Custom business sites, online stores and web apps built remotely from India for small businesses in the US, UK and UAE, with a written quote first."
 url: "https://ndcompany.in/services/website-design-development"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/website-design-development.png"
 ---
 
@@ -13,7 +13,7 @@ Web design and development
 
 We are a web design and development team in India, building business sites, online stores and web apps remotely for owners in the US, UK and UAE. We design and build custom websites for businesses that need a site to bring in leads, sell products or explain what they do. Each project covers design, development, content placement, mobile testing and launch, with a 7-day support window after handover.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 [Get a quote](https://ndcompany.in/?service=website-design-development#contact)
 
@@ -193,7 +193,7 @@ The site goes live on your domain. For seven days after delivery we fix minor co
 
 **How much does a website cost?**
 
-It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. [See the terms of service](https://ndcompany.in/terms).
+It depends on the number of pages, whether it needs e-commerce or a CMS, and how much custom functionality is involved. We quote each project fixed-price or hourly after a scoping call, and the quote is set in writing before work starts. Projects usually start with a 50% advance, as our terms of service set out, and the balance is due before final delivery. [Get a rough figure from our website cost calculator](https://ndcompany.in/tools/website-cost-calculator).
 
 **How long does it take to build a website?**
 
@@ -426,7 +426,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "VideoObject",

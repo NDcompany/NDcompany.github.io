@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-13"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 13 December 2026
+Updated 14 December 2026
 
 ## Latest posts
+
+Business
+
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
 
 Websites
 
@@ -509,6 +519,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+  14 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
   13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
@@ -517,8 +529,6 @@ Read the guide
   9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
   7 Dec 2026
-- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-  6 Dec 2026
 
 ## Trending tags
 
@@ -637,7 +647,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "Blog",
@@ -650,6 +660,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/antigravity-remote-control-phone#article",
+          "headline": "How to control Google Antigravity from your phone",
+          "description": "Google added Remote Control to Antigravity in August 2026. How to use it from a phone, and how to drive agy from Android with no cloud relay.",
+          "image": "https://ndcompany.in/assets/blog/antigravity-remote-control-phone-16x9.png",
+          "url": "https://ndcompany.in/blogs/antigravity-remote-control-phone",
+          "datePublished": "2026-12-14T00:00:00+05:30",
+          "dateModified": "2026-12-14T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/website-security-study#article",

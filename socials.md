@@ -3,7 +3,7 @@ title: "N&D Co. links: free audit, a call, our work"
 description: "Everything from our social profiles in one place: a free SEO audit, a 15-minute call, our projects, prices, our latest posts and where to follow us."
 url: "https://ndcompany.in/socials"
 type: "WebPage"
-modified: "2026-12-09"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/socials.png"
 ---
 
@@ -13,7 +13,7 @@ image: "https://ndcompany.in/assets/share/socials.png"
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 9 December 2026
+Updated 14 December 2026
 
 ## Start here
 
@@ -31,9 +31,9 @@ Updated 9 December 2026
 
 ## Latest from the blog
 
+- [How to control Google Antigravity from your phone: 14 Dec 2026](https://ndcompany.in/blogs/antigravity-remote-control-phone)
 - [How secure is your website? What 76,158 homepages show: 13 Dec 2026](https://ndcompany.in/blogs/website-security-study)
 - [How to check redirect chains and loops on a whole website: 11 Dec 2026](https://ndcompany.in/blogs/check-redirect-chains)
-- [How to stop contact form spam: what 31,017 website forms use: 9 Dec 2026](https://ndcompany.in/blogs/contact-form-spam)
 
 [All posts](https://ndcompany.in/blogs)
 
@@ -84,7 +84,7 @@ Ask an SEO question in our subreddit, [r/ProperSEO](https://www.reddit.com/r/Pro
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",

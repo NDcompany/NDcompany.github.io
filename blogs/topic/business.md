@@ -3,7 +3,7 @@ title: "Business insights for owners and founders | N&D Co."
 description: "Business insights from N&D Co. for owners and founders: working with agencies and freelancers, budgeting for marketing, choosing tools and lessons learned."
 url: "https://ndcompany.in/blogs/topic/business"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/topic-business.png"
 ---
 
@@ -13,9 +13,19 @@ Topic
 
 Notes on running and growing a business: working with agencies and freelancers, budgeting for marketing, choosing tools, and the lessons we pick up along the way.
 
-Updated 5 December 2026
+Updated 14 December 2026
 
 ## Latest posts
+
+Business
+
+Guide · 14 Dec 2026
+
+### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+
+Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+
+Read the guide
 
 Business
 
@@ -119,6 +129,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+  14 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
   13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
@@ -127,8 +139,6 @@ Read the guide
   9 Dec 2026
 - [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
   7 Dec 2026
-- [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-  6 Dec 2026
 
 ## Trending tags
 
@@ -220,60 +230,66 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to control Google Antigravity from your phone",
+            "url": "https://ndcompany.in/blogs/antigravity-remote-control-phone"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Outsourcing content writing to India: what 21 agency websites tell a buyer",
             "url": "https://ndcompany.in/blogs/outsource-content-writing-india"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How to take card payments on a UAE online store, with or without a trade licence",
             "url": "https://ndcompany.in/blogs/uae-online-store-payments"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Got an email from a \"Shopify expert\"? How to check it before you reply",
             "url": "https://ndcompany.in/blogs/shopify-expert-email-offers"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How much access should you give a developer, SEO or ads agency?",
             "url": "https://ndcompany.in/blogs/agency-access-guide"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How much does app development cost in India? A guide for US and UK buyers",
             "url": "https://ndcompany.in/blogs/app-development-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "The Fiverr fake order scam: a case study of the files, pages and card form",
             "url": "https://ndcompany.in/blogs/fiverr-fake-order-scam"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "NDAs, IP and ownership when you outsource to an agency",
             "url": "https://ndcompany.in/blogs/outsourcing-nda-ip-ownership"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "What do Google Play and the App Store require from a business app in 2026?",
             "url": "https://ndcompany.in/blogs/play-store-app-store-requirements"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "What Indian agencies charge in 2026: prices from 108 agency websites",
             "url": "https://ndcompany.in/blogs/agency-prices-india"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "How to outsource web development to India: costs, contracts and time zones",
             "url": "https://ndcompany.in/blogs/outsource-web-development-india"
           }
@@ -285,7 +301,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "Blog",

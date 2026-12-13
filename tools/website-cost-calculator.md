@@ -95,7 +95,7 @@ Each plan lists it: hosting and the domain on the smallest website plan, and the
 
 **What do other agencies charge?**
 
-Our guides compare published prices: how much a website costs in India in 2026, from the websites of Indian agencies, and what a small business website costs in 2026.
+Our guides compare published prices: how much a website costs in India in 2026, from the websites of Indian agencies, and what a small business website costs in 2026. [See what Indian agencies charge for a website in 2026](https://ndcompany.in/blogs/website-cost-india).
 
 ## More free tools
 
