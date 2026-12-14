@@ -1,11 +1,11 @@
 ---
 title: "Restaurant Names and Logos: 50 Big Chains | N&D Co."
-description: "The logos and names of the 50 largest restaurant chains: 62% use red, 34 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work."
+description: "The logos and names of the 50 largest restaurant chains: 58% use red, 28 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work."
 url: "https://ndcompany.in/blogs/food-restaurant-logo-ideas"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-07T00:00:00+05:30"
-modified: "2026-12-05T00:00:00+05:30"
+modified: "2026-12-14T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/food-restaurant-logo-ideas-16x9.png"
 ---
 
@@ -13,31 +13,31 @@ image: "https://ndcompany.in/assets/blog/food-restaurant-logo-ideas-16x9.png"
 
 # Food logo ideas: what the logos of 50 big restaurant chains tell a small food business
 
-A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 7 November 2026
 
-Updated 5 December 2026
+Updated 14 December 2026
 
-12 min read
+13 min read
 
-![Illustration of a round coffee cup logo shown large and shrunk to three small sizes, beside a grid of 50 tiles, 31 of them red, one per large restaurant chain](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3ccircle%20cx='330'%20cy='440'%20r='190'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='330'%20cy='440'%20r='160'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='5'/%3e%3cpath%20d='M260%20380h140v40a70%2070%200%200%201%20-140%200z'%20fill='%23333446'/%3e%3cpath%20d='M296%20356q-14%20-18%200%20-36M338%20356q-14%20-18%200%20-36'%20stroke='%23e76f51'%20stroke-width='10'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='240'%20y='502'%20width='180'%20height='30'%20rx='15'%20fill='%23e76f51'/%3e%3ccircle%20cx='640'%20cy='700'%20r='70'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='5'/%3e%3ccircle%20cx='640'%20cy='700'%20r='59'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='3'/%3e%3cpath%20d='M614%20678h52v15a26%2026%200%200%201%20-52%200z'%20fill='%23333446'/%3e%3cpath%20d='M627%20669q-5%20-7%200%20-13M643%20669q-5%20-7%200%20-13'%20stroke='%23e76f51'%20stroke-width='4'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='607'%20y='723'%20width='66'%20height='11'%20rx='6'%20fill='%23e76f51'/%3e%3ccircle%20cx='790'%20cy='740'%20r='40'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='4'/%3e%3ccircle%20cx='790'%20cy='740'%20r='34'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='2'/%3e%3cpath%20d='M775%20727h29v8a15%2015%200%200%201%20-29%200z'%20fill='%23333446'/%3e%3cpath%20d='M783%20722q-3%20-4%200%20-8M792%20722q-3%20-4%200%20-8'%20stroke='%23e76f51'%20stroke-width='2'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='771'%20y='753'%20width='38'%20height='6'%20rx='3'%20fill='%23e76f51'/%3e%3ccircle%20cx='890'%20cy='760'%20r='24'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='3'/%3e%3ccircle%20cx='890'%20cy='760'%20r='20'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='2'/%3e%3cpath%20d='M881%20752h18v5a9%209%200%200%201%20-18%200z'%20fill='%23333446'/%3e%3cpath%20d='M886%20749q-2%20-2%200%20-5M891%20749q-2%20-2%200%20-5'%20stroke='%23e76f51'%20stroke-width='2'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='879'%20y='768'%20width='23'%20height='4'%20rx='2'%20fill='%23e76f51'/%3e%3cpath%20d='M780%20130h62v62h-62zM854%20130h62v62h-62zM1002%20130h62v62h-62zM1076%20130h62v62h-62zM1224%20130h62v62h-62zM1298%20130h62v62h-62zM1446%20130h62v62h-62zM780%20204h62v62h-62zM928%20204h62v62h-62zM1002%20204h62v62h-62zM1150%20204h62v62h-62zM1224%20204h62v62h-62zM1372%20204h62v62h-62zM1446%20204h62v62h-62zM854%20278h62v62h-62zM928%20278h62v62h-62zM1076%20278h62v62h-62zM1150%20278h62v62h-62zM1298%20278h62v62h-62zM1372%20278h62v62h-62zM780%20352h62v62h-62zM854%20352h62v62h-62zM1002%20352h62v62h-62zM1076%20352h62v62h-62zM1224%20352h62v62h-62zM1298%20352h62v62h-62zM1446%20352h62v62h-62zM780%20426h62v62h-62zM928%20426h62v62h-62zM1150%20426h62v62h-62zM1372%20426h62v62h-62z'%20fill='%23e76f51'/%3e%3cpath%20d='M928%20130h62v62h-62zM1150%20130h62v62h-62zM1372%20130h62v62h-62zM854%20204h62v62h-62zM1076%20204h62v62h-62zM1298%20204h62v62h-62zM1002%20426h62v62h-62zM1224%20426h62v62h-62zM1446%20426h62v62h-62z'%20fill='%23333446'/%3e%3cpath%20d='M780%20278h62v62h-62zM1002%20278h62v62h-62zM1224%20278h62v62h-62zM1446%20278h62v62h-62zM928%20352h62v62h-62zM1150%20352h62v62h-62zM1372%20352h62v62h-62zM854%20426h62v62h-62zM1076%20426h62v62h-62zM1298%20426h62v62h-62z'%20fill='%23d6d6e3'/%3e%3c/svg%3e)
+![Illustration of a round coffee cup logo shown large and shrunk to three small sizes, beside a grid of 50 tiles, most of them red, one per large restaurant chain](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3ccircle%20cx='330'%20cy='440'%20r='190'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='330'%20cy='440'%20r='160'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='5'/%3e%3cpath%20d='M260%20380h140v40a70%2070%200%200%201%20-140%200z'%20fill='%23333446'/%3e%3cpath%20d='M296%20356q-14%20-18%200%20-36M338%20356q-14%20-18%200%20-36'%20stroke='%23e76f51'%20stroke-width='10'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='240'%20y='502'%20width='180'%20height='30'%20rx='15'%20fill='%23e76f51'/%3e%3ccircle%20cx='640'%20cy='700'%20r='70'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='5'/%3e%3ccircle%20cx='640'%20cy='700'%20r='59'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='3'/%3e%3cpath%20d='M614%20678h52v15a26%2026%200%200%201%20-52%200z'%20fill='%23333446'/%3e%3cpath%20d='M627%20669q-5%20-7%200%20-13M643%20669q-5%20-7%200%20-13'%20stroke='%23e76f51'%20stroke-width='4'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='607'%20y='723'%20width='66'%20height='11'%20rx='6'%20fill='%23e76f51'/%3e%3ccircle%20cx='790'%20cy='740'%20r='40'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='4'/%3e%3ccircle%20cx='790'%20cy='740'%20r='34'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='2'/%3e%3cpath%20d='M775%20727h29v8a15%2015%200%200%201%20-29%200z'%20fill='%23333446'/%3e%3cpath%20d='M783%20722q-3%20-4%200%20-8M792%20722q-3%20-4%200%20-8'%20stroke='%23e76f51'%20stroke-width='2'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='771'%20y='753'%20width='38'%20height='6'%20rx='3'%20fill='%23e76f51'/%3e%3ccircle%20cx='890'%20cy='760'%20r='24'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='3'/%3e%3ccircle%20cx='890'%20cy='760'%20r='20'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='2'/%3e%3cpath%20d='M881%20752h18v5a9%209%200%200%201%20-18%200z'%20fill='%23333446'/%3e%3cpath%20d='M886%20749q-2%20-2%200%20-5M891%20749q-2%20-2%200%20-5'%20stroke='%23e76f51'%20stroke-width='2'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='879'%20y='768'%20width='23'%20height='4'%20rx='2'%20fill='%23e76f51'/%3e%3cpath%20d='M780%20130h62v62h-62zM854%20130h62v62h-62zM1002%20130h62v62h-62zM1076%20130h62v62h-62zM1224%20130h62v62h-62zM1298%20130h62v62h-62zM1446%20130h62v62h-62zM780%20204h62v62h-62zM928%20204h62v62h-62zM1002%20204h62v62h-62zM1150%20204h62v62h-62zM1224%20204h62v62h-62zM1372%20204h62v62h-62zM1446%20204h62v62h-62zM854%20278h62v62h-62zM928%20278h62v62h-62zM1076%20278h62v62h-62zM1150%20278h62v62h-62zM1298%20278h62v62h-62zM1372%20278h62v62h-62zM780%20352h62v62h-62zM854%20352h62v62h-62zM1002%20352h62v62h-62zM1076%20352h62v62h-62zM1224%20352h62v62h-62zM1298%20352h62v62h-62zM1446%20352h62v62h-62zM780%20426h62v62h-62zM928%20426h62v62h-62zM1150%20426h62v62h-62zM1372%20426h62v62h-62z'%20fill='%23e76f51'/%3e%3cpath%20d='M928%20130h62v62h-62zM1150%20130h62v62h-62zM1372%20130h62v62h-62zM854%20204h62v62h-62zM1076%20204h62v62h-62zM1298%20204h62v62h-62zM1002%20426h62v62h-62zM1224%20426h62v62h-62zM1446%20426h62v62h-62z'%20fill='%23333446'/%3e%3cpath%20d='M780%20278h62v62h-62zM1002%20278h62v62h-62zM1224%20278h62v62h-62zM1446%20278h62v62h-62zM928%20352h62v62h-62zM1150%20352h62v62h-62zM1372%20352h62v62h-62zM854%20426h62v62h-62zM1076%20426h62v62h-62zM1298%20426h62v62h-62z'%20fill='%23d6d6e3'/%3e%3c/svg%3e)
 
-The typical food logo among the 50 largest restaurant chains is red lettering that spells out the name, with no symbol and no mascot. Red appears in 31 of the 50 logos (62%), 34 are lettering only, and 47 spell out the full name. On 7 November 2026 we looked at the logo of each of the 50 chains with the most locations, measured the colours by software and judged the rest by eye. This post shows how restaurant names and logos work together in that sample, what the numbers do and do not tell a small business, and which restaurant logo ideas are worth taking from them, with some of our own food and drink logos as examples.
+The typical food logo among the 50 largest restaurant chains is red lettering that spells out the name, with no symbol and no mascot. Red appears in 29 of the 50 logos (58%), 28 are lettering only, and 46 spell out the full name. On 7 November 2026 we looked at the logo of each of the 50 chains with the most locations, measured the colours by software and judged the rest by eye, and on 14 December 2026 we checked every logo again against the one each chain's Wikipedia article shows. This post shows how restaurant names and logos work together in that sample, what the numbers do and do not tell a small business, and which restaurant logo ideas are worth taking from them, with some of our own food and drink logos as examples.
 
 Key takeaways
 
-- Red is in 31 of 50 chains' logos (62%). 38 of 50 use red, orange or yellow. Red and yellow together are rare: only 3 chains.
-- Simple colour schemes dominate: 22 chains use one colour, 16 use two and 12 use three.
-- 34 of 50 are lettering only, 16 have a symbol or icon, and only 3 have a mascot or character.
-- 47 of 50 spell out the full name. The exceptions are McDonald's (the arches), Dairy Queen (DQ) and Vkusno i Tochka.
-- Lettering style is split almost evenly: 12 bold sans, 12 serif and 12 script or handwritten. There is no single style that food logos use.
+- Red is in 29 of 50 chains' logos (58%). 40 of 50 use red, orange or yellow. Red and yellow together are rare: only 1 chain, Sukiya.
+- Simple colour schemes dominate: 18 chains use one colour, 22 use two and 10 use three.
+- 28 of 50 are lettering only, 22 have a symbol or icon, and 7 of those 22 have a mascot or character.
+- 46 of 50 spell out the full name. The exceptions are McDonald's (the arches), Starbucks (the siren), Dairy Queen (DQ) and Vkusno i Tochka.
+- Lettering style varies most: 15 bold sans, 11 script or handwritten, 8 serif, and the other 16 spread across four styles. There is no single style that food logos use.
 
 ## Our methodology
 
-According to Wikipedia's [list of the largest fast food restaurant chains](https://en.wikipedia.org/wiki/List_of_the_largest_fast_food_restaurant_chains), chains are ranked by number of locations. We went down that list in order, keeping the first 50 chains that have a logo on Wikidata. We downloaded each logo file from Wikimedia Commons on 7 November 2026. The colours were measured by software from the files. Everything else, meaning whether there is a symbol, a mascot, what the lettering style is and whether the name is spelled out, we judged by eye and recorded in a spreadsheet. The two sources quoted below, the W3C's WCAG 2.2 and WIPO's trademark page, were read again on 4 December 2026 and each quoted line was checked against its page.
+According to Wikipedia's [list of the largest fast food restaurant chains](https://en.wikipedia.org/wiki/List_of_the_largest_fast_food_restaurant_chains), chains are ranked by number of locations. We went down that list in order, keeping the first 50 chains that have a logo on Wikidata. We downloaded each logo file from Wikimedia Commons on 7 November 2026. On 14 December 2026 we compared each file with the logo in the chain's English Wikipedia article, found that 21 of the files were older or partial versions, replaced those with the article's logo, and measured and judged every logo again. The figures in this post come from that check. The colours were measured by software from the files. Everything else, meaning whether there is a symbol, a mascot, what the lettering style is and whether the name is spelled out, we judged by eye and recorded in a spreadsheet. The two sources quoted below, the W3C's WCAG 2.2 and WIPO's trademark page, were read again on 4 December 2026 and each quoted line was checked against its page.
 
 ### Ethics
 
@@ -45,13 +45,13 @@ We used only public sources: Wikipedia's list, Wikidata and the logo files on Wi
 
 ### Limitations of this study
 
-The limits matter. The Commons file is not always the chain's current logo: Taco Bell's file is an older sign, and Starbucks's is the wordmark without the siren. Chains that have no logo on Wikidata are missing, and Popeyes and Chipotle are two of them. Colour measuring gives the dominant colours, so a small accent can be missed. The sample is 50 large chains, most of them American, not the restaurants around the corner from you. We name the chains because they are public brands, and we show none of their logos.
+The limits matter. A logo in a Wikipedia article can still lag behind what a chain uses on its signs, and some chains use more than one version. Chains that have no logo on Wikidata are missing, and Popeyes and Chipotle are two of them. Colour measuring gives the dominant colours, so a small accent can be missed. The sample is 50 large chains, most of them American, not the restaurants around the corner from you. We name the chains because they are public brands, and we show none of their logos.
 
-Fifty chains is a small sample, so read each share as an estimate for large chains like these. As 95% confidence intervals, worked out with the Wilson score method from the counts in our data: red in 31 of 50 logos (62%, 48% to 74%), red, orange or yellow in 38 (76%, 63% to 86%), lettering only in 34 (68%, 54% to 79%) and the name spelled out in 47 (94%, 84% to 98%). A gap of a few logos between two groups is within that margin.
+Fifty chains is a small sample, so read each share as an estimate for large chains like these. As 95% confidence intervals, worked out with the Wilson score method from the counts in our data: red in 29 of 50 logos (58%, 44% to 71%), red, orange or yellow in 40 (80%, 67% to 89%), lettering only in 28 (56%, 42% to 69%) and the name spelled out in 46 (92%, 81% to 97%). A gap of a few logos between two groups is within that margin.
 
 ## What colours do restaurant chain logos use?
 
-Mostly red. Of the 50 logos, 31 contain red, and 38 contain red, orange or yellow, the warm colours that food brands are known for. White comes second, at 18.
+Mostly red. Of the 50 logos, 29 contain red, and 40 contain red, orange or yellow, the warm colours that food brands are known for. White comes second, at 18.
 
 Colours in the logos of the 50 largest restaurant chains, number of chains
 
@@ -59,19 +59,20 @@ Colours in the logos of the 50 largest restaurant chains, number of chains
 
 | Category | Value |
 | --- | --- |
-| Red | 31 |
+| Red | 29 |
 | White | 18 |
-| Black | 9 |
+| Black | 12 |
+| Orange | 9 |
 | Green | 7 |
-| Blue | 7 |
-| Orange | 7 |
 | Yellow | 6 |
-| Brown | 4 |
+| Blue | 6 |
+| Brown | 3 |
+| Purple | 1 |
 | Pink | 1 |
 
-*A logo can appear in more than one row, so the bars add up to more than 50. Source: N&D Co. survey of 50 restaurant chain logos, 7 November 2026.*
+*A logo can appear in more than one row, so the bars add up to more than 50. Source: N&D Co. survey of 50 restaurant chain logos, checked 14 December 2026.*
 
-Red and yellow together, the pairing many people picture first, appear in only 3 logos: McDonald's, Sukiya, and Checkers and Rally's. Most chains use one colour (22), or two (16). Only 12 use three. Even the biggest names keep the palette small.
+Red and yellow together, the pairing many people picture first, appear in only one logo, Sukiya's. Most chains use two colours (22) or one (18). Only 10 use three. Even the biggest names keep the palette small.
 
 By type of food, the burger chains lean red (9 of 14), pizza chains more so (6 of 8), and all 4 chicken chains use it. Coffee is less sure, with 2 of 4. These groups are small, so read them as a tendency in this sample, not a rule.
 
@@ -88,7 +89,7 @@ One thing the data cannot say is that red works. These are firms with large adve
 
 ## Do restaurant names and logos need a symbol, a mascot or the full name?
 
-Most do not need a symbol. 34 of the 50 are lettering only, 16 have a symbol or icon, and only 3 have a mascot or character: Hardee's and Carl's Jr. share a smiling star, and Panda Express has a panda.
+A little over half do without one. 28 of the 50 are lettering only and 22 have a symbol or icon. Seven of those symbols are mascots or characters: Starbucks's siren, Wendy's girl, the smiling star that Hardee's and Carl's Jr. share, Panda Express's panda, Dodo Pizza's bird and Nando's rooster.
 
 What the logos of the 50 largest restaurant chains are made of, number of chains
 
@@ -96,27 +97,27 @@ What the logos of the 50 largest restaurant chains are made of, number of chains
 
 | Category | Value |
 | --- | --- |
-| Lettering only | 34 |
-| Symbol or icon | 16 |
-| Mascot or character | 3 |
+| Lettering only | 28 |
+| Symbol or icon | 22 |
+| Mascot or character | 7 |
 
-*A mascot is also a symbol, so the 3 mascots are counted inside the 16 symbols. The first two bars add up to 50. Source: N&D Co. survey of 50 restaurant chain logos, 7 November 2026.*
+*A mascot is also a symbol, so the 7 mascots are counted inside the 22 symbols. The first two bars add up to 50. Source: N&D Co. survey of 50 restaurant chain logos, checked 14 December 2026.*
 
-The name is almost always in the logo. 47 of 50 spell it out. Only three do not: McDonald's relies on its arches, Dairy Queen on the letters DQ, and Vkusno i Tochka on a symbol. Each of those has years of advertising behind it. A new cafe does not.
+The name is almost always in the logo. 46 of 50 spell it out. Only four do not: McDonald's relies on its arches, Starbucks on its siren, Dairy Queen on the letters DQ, and Vkusno i Tochka on a symbol. Each of those has years of advertising behind it. A new cafe does not.
 
-Lettering style is where chains differ most, and they differ evenly:
+Lettering style is where chains differ most. Bold sans serif leads, but no style is used by even a third of them:
 
 **Lettering style in the logos of the 50 largest restaurant chains**
 
 | Style | Chains |
 | --- | --- |
-| Bold sans serif | 12 |
-| Serif | 12 |
-| Script or handwritten | 12 |
+| Bold sans serif | 15 |
+| Script or handwritten | 11 |
+| Serif | 8 |
 | Rounded sans serif | 7 |
 | Mixed styles | 5 |
+| No lettering | 3 |
 | Regular sans serif | 1 |
-| No lettering | 1 |
 
 So the restaurant logotype is a free choice. Pick the style that fits your food and your street, then check that it still reads when small.
 
@@ -124,13 +125,13 @@ So the restaurant logotype is a free choice. Pick the style that fits your food 
 
 Four things follow from the numbers, and each one is a decision you can make.
 
-First, keep the logo plain. Chains that serve millions of customers a day use one or two colours and, mostly, their name. A cafe logo or eatery logo that carries a drawing, three colours and a slogan has more to lose when it is shrunk onto a delivery app tile.
+First, keep the logo plain. Chains that serve millions of customers a day use one or two colours and, almost always, their name. A cafe logo or eatery logo that carries a drawing, three colours and a slogan has more to lose when it is shrunk onto a delivery app tile.
 
-Second, put your name in it. With 47 of 50 spelling it out, the name is the logo. If a stranger sees it on a delivery app or a sign for two seconds, the name is what they can search for later.
+Second, put your name in it. With 46 of 50 spelling it out, the name is the logo. If a stranger sees it on a delivery app or a sign for two seconds, the name is what they can search for later.
 
 Third, treat red as a choice, not a given. It is the most common colour here, so in a food court of red signs a different main colour may be what makes you stand out. That is our reasoning, not a finding of the study: the data shows only what chains use.
 
-Fourth, a symbol or mascot is optional. Only 16 chains have a symbol and 3 have a mascot. If you add one, it should have a job, such as showing what you sell, and it should survive in one colour.
+Fourth, a symbol or mascot is optional. 22 chains have a symbol, 7 of them a mascot, and 28 manage with lettering alone. If you add one, it should have a job, such as showing what you sell, and it should survive in one colour.
 
 ## Food logo examples from our own work
 
@@ -156,13 +157,13 @@ The [Koustav Kitchen logo](https://ndcompany.in/projects/koustav-kitchen) is a r
 
 ### A pub logo with brush lettering
 
-The [North East logo](https://ndcompany.in/projects/north-east-pub-and-bar) for a pub and bar in Jaipur sets the name in a red-orange brush script that arches over two beer mugs clinking, with PUB and BAR in thin capitals underneath. It has no frame or badge, so it stands on a sign or a menu on its own. Script lettering is one of the three most common styles in the chain data (12 of 50), and the thin capitals under it keep the descriptor readable.
+The [North East logo](https://ndcompany.in/projects/north-east-pub-and-bar) for a pub and bar in Jaipur sets the name in a red-orange brush script that arches over two beer mugs clinking, with PUB and BAR in thin capitals underneath. It has no frame or badge, so it stands on a sign or a menu on its own. Script lettering is the second most common style in the chain data (11 of 50), and the thin capitals under it keep the descriptor readable.
 
 *North East, a pub and bar in Jaipur: brush script over two beer mugs.*
 
 ### A food chain logo built on a green wordmark
 
-The [Edli Delight logo](https://ndcompany.in/projects/edli-delight) for a South Indian food chain sets edli in heavy, deep green lowercase letters, with delight in white on a green bar below. A drawing of three stacked idlis sits on the right, inside an open brushed ring. Apart from the drawing, it uses two colours, deep green and white, in line with the 16 chains in our study that use two.
+The [Edli Delight logo](https://ndcompany.in/projects/edli-delight) for a South Indian food chain sets edli in heavy, deep green lowercase letters, with delight in white on a green bar below. A drawing of three stacked idlis sits on the right, inside an open brushed ring. Apart from the drawing, it uses two colours, deep green and white, in line with the 22 chains in our study that use two, the most common count.
 
 *Edli Delight, a South Indian food chain: a green wordmark beside a stack of idlis.*
 
@@ -210,19 +211,19 @@ We design logos for restaurants, cafes, cloud kitchens and bars, under our [logo
 
 ### What colour is best for a restaurant logo?
 
-No colour is proven best. In our sample of 50 large chains, red is the most common, in 31 logos, and 38 use red, orange or yellow. That shows what chains use, not that red sells more. In a food court of red signs, another colour may stand out.
+No colour is proven best. In our sample of 50 large chains, red is the most common, in 29 logos, and 40 use red, orange or yellow. That shows what chains use, not that red sells more. In a food court of red signs, another colour may stand out.
 
 ### Does a restaurant logo need a symbol or mascot?
 
-Not usually. Among the 50 chains, 34 logos are lettering only, 16 have a symbol or icon and only 3 have a mascot. If you add a symbol, give it a job, such as showing what you sell, and check that it works in one colour.
+It does not have to. Among the 50 chains, 28 logos are lettering only, 22 have a symbol or icon and 7 have a mascot. If you add a symbol, give it a job, such as showing what you sell, and check that it works in one colour.
 
 ### Should a restaurant logo include the full name?
 
-For a new business, yes. 47 of the 50 chains spell out their name, and the three that do not, McDonald's, Dairy Queen and Vkusno i Tochka, have years of advertising behind them. A stranger who sees your logo for two seconds can search for a name.
+For a new business, yes. 46 of the 50 chains spell out their name, and the four that do not, McDonald's, Starbucks, Dairy Queen and Vkusno i Tochka, have years of advertising behind them. A stranger who sees your logo for two seconds can search for a name.
 
 ### How many colours should a food logo use?
 
-One to three. In our sample 22 chains use one colour, 16 use two and 12 use three. A small palette prints cleanly on cups, receipts and carry bags and survives being shrunk to a delivery app icon.
+One to three. In our sample 18 chains use one colour, 22 use two and 10 use three. A small palette prints cleanly on cups, receipts and carry bags and survives being shrunk to a delivery app icon.
 
 ### What logo files should a restaurant ask the designer for?
 
@@ -252,7 +253,7 @@ The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses
 - [Share on Threads](https://www.threads.net/intent/post?text=Food%20logo%20ideas%3A%20what%20the%20logos%20of%2050%20big%20restaurant%20chains%20tell%20a%20small%20food%20business%20https%3A%2F%2Fndcompany.in%2Fblogs%2Ffood-restaurant-logo-ideas)
 - [Share on Bluesky](https://bsky.app/intent/compose?text=Food%20logo%20ideas%3A%20what%20the%20logos%20of%2050%20big%20restaurant%20chains%20tell%20a%20small%20food%20business%20https%3A%2F%2Fndcompany.in%2Fblogs%2Ffood-restaurant-logo-ideas)
 - [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Ffood-restaurant-logo-ideas&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Ffood-restaurant-logo-ideas-16x9.png&description=Food%20logo%20ideas%3A%20what%20the%20logos%20of%2050%20big%20restaurant%20chains%20tell%20a%20small%20food%20business)
-- [Share by email](mailto:?subject=Food%20logo%20ideas%3A%20what%20the%20logos%20of%2050%20big%20restaurant%20chains%20tell%20a%20small%20food%20business&body=The%20logos%20and%20names%20of%20the%2050%20largest%20restaurant%20chains%3A%2062%25%20use%20red%2C%2034%20are%20lettering%20only.%20Logo%20ideas%20for%20a%20restaurant%2C%20cafe%20or%20eatery%2C%20with%20our%20own%20work.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Ffood-restaurant-logo-ideas)
+- [Share by email](mailto:?subject=Food%20logo%20ideas%3A%20what%20the%20logos%20of%2050%20big%20restaurant%20chains%20tell%20a%20small%20food%20business&body=The%20logos%20and%20names%20of%20the%2050%20largest%20restaurant%20chains%3A%2058%25%20use%20red%2C%2028%20are%20lettering%20only.%20Logo%20ideas%20for%20a%20restaurant%2C%20cafe%20or%20eatery%2C%20with%20our%20own%20work.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Ffood-restaurant-logo-ideas)
 
 ![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
 
@@ -342,7 +343,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "@type": "BlogPosting",
       "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#article",
       "headline": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
-      "description": "The logos and names of the 50 largest restaurant chains: 62% use red, 34 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work.",
+      "description": "The logos and names of the 50 largest restaurant chains: 58% use red, 28 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work.",
       "image": [
         {
           "@type": "ImageObject",
@@ -364,7 +365,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-07T00:00:00+05:30",
-      "dateModified": "2026-12-05T00:00:00+05:30",
+      "dateModified": "2026-12-14T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -392,7 +393,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Branding",
       "keywords": "Logos, Brand guidelines",
       "genre": "Insight",
-      "wordCount": 2674,
+      "wordCount": 2784,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -407,7 +408,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#webpage",
       "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas",
       "name": "Restaurant Names and Logos: 50 Big Chains | N&D Co.",
-      "description": "The logos and names of the 50 largest restaurant chains: 62% use red, 34 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work.",
+      "description": "The logos and names of the 50 largest restaurant chains: 58% use red, 28 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -435,7 +436,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "@type": "Dataset",
       "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#dataset",
       "name": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
-      "description": "The logos and names of the 50 largest restaurant chains: 62% use red, 34 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work. Sample: 50 restaurant chain logos, Worldwide, collected November 2026.",
+      "description": "The logos and names of the 50 largest restaurant chains: 58% use red, 28 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work. Sample: 50 restaurant chain logos, Worldwide, collected November 2026.",
       "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas",
       "creator": {
         "@id": "https://ndcompany.in/#ndco-organization"

@@ -21,7 +21,7 @@ A logo needs a vector master and a set of PNG copies. Vector files (SVG, PDF, EP
 
 Having the files is not the same as owning the logo. In India the copyright stays with an outside designer until they assign it in writing, and an assignment that names no period or territory is read as five years, India only. Canva says logos made from its templates cannot be registered as trade marks ([who owns a logo, in logo vs brand identity](https://ndcompany.in/blogs/logo-vs-brand-identity)).
 
-For ideas, the largest restaurant chains keep it plain: of the 50 with the most locations, 34 use lettering only, 47 spell out the full name and 31 include red ([our study of 50 chain logos](https://ndcompany.in/blogs/food-restaurant-logo-ideas)).
+For ideas, the largest restaurant chains keep it plain: of the 50 with the most locations, 28 use lettering only, 46 spell out the full name and 29 include red ([our study of 50 chain logos](https://ndcompany.in/blogs/food-restaurant-logo-ideas)).
 
 ## Latest posts
 
@@ -41,7 +41,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -173,14 +173,14 @@ See the project
 
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
   14 Dec 2026
+- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
+  14 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
   13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
   9 Dec 2026
-- [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
-  7 Dec 2026
 
 ## Trending tags
 

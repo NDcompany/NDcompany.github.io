@@ -3,7 +3,7 @@ title: "Research: our website studies and open data | N&D Co."
 description: "Every study N&D Co. has run on websites, agencies and prices: headline figures, sample sizes, free CSV data under CC BY 4.0 and how to cite each one."
 url: "https://ndcompany.in/research"
 type: "CollectionPage"
-modified: "2026-12-08"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/research.png"
 ---
 
@@ -13,7 +13,7 @@ Research
 
 We collect our own data on websites, agencies and prices, and publish each study with how we collected it and a CSV file you can reuse. Each entry below gives the headline figures, the sample, when we collected it and how to cite it.
 
-Updated 8 December 2026
+Updated 14 December 2026
 
 ## Using our data
 
@@ -138,8 +138,8 @@ How to cite: N&D Co. (2026). "Hire a WordPress developer in India: what 30 agenc
 
 Sample: 50 restaurant chain logos, Worldwide. Collected November 2026.
 
-- Red is in 31 of 50 chains' logos (62%). 38 of 50 use red, orange or yellow. Red and yellow together are rare: only 3 chains.
-- 34 of 50 are lettering only, 16 have a symbol or icon, and only 3 have a mascot or character.
+- Red is in 29 of 50 chains' logos (58%). 40 of 50 use red, orange or yellow. Red and yellow together are rare: only 1 chain, Sukiya.
+- 28 of 50 are lettering only, 22 have a symbol or icon, and 7 of those 22 have a mascot or character.
 
 [Data file: restaurant-chain-logos-2026.csv](https://ndcompany.in/assets/data/restaurant-chain-logos-2026.csv)
 
@@ -336,7 +336,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-08"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "Dataset",
@@ -656,7 +656,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "@type": "Dataset",
       "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#dataset",
       "name": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
-      "description": "The logos and names of the 50 largest restaurant chains: 62% use red, 34 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work. Sample: 50 restaurant chain logos, Worldwide, collected November 2026.",
+      "description": "The logos and names of the 50 largest restaurant chains: 58% use red, 28 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work. Sample: 50 restaurant chain logos, Worldwide, collected November 2026.",
       "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas",
       "creator": {
         "@id": "https://ndcompany.in/#ndco-organization"

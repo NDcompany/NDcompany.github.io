@@ -3,7 +3,7 @@ title: "Branding tips and guides: logos and identity | N&D Co."
 description: "Branding tips and guides from N&D Co.: what separates a logo from a brand identity, which files you should receive, and what a brand style guide needs."
 url: "https://ndcompany.in/blogs/topic/branding"
 type: "CollectionPage"
-modified: "2026-12-06"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/topic-branding.png"
 ---
 
@@ -13,7 +13,7 @@ Topic
 
 Brand identity work in plain words: what a logo does and does not cover, what a full identity includes, and how a style guide keeps everything consistent once it exists.
 
-Updated 6 December 2026
+Updated 14 December 2026
 
 ## Latest posts
 
@@ -33,7 +33,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -71,14 +71,14 @@ Read the guide
 
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
   14 Dec 2026
+- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
+  14 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
   13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
   9 Dec 2026
-- [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
-  7 Dec 2026
 
 ## Trending tags
 
@@ -205,7 +205,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-06"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "Blog",

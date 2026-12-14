@@ -77,7 +77,7 @@ The logo versions, file formats and sizes a business needs, from a square icon t
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
-  5 Dec 2026
+  14 Dec 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
   4 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
@@ -305,7 +305,7 @@ WCAG in plain words: contrast ratios for text, alt text, labelled form fields an
 Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
 
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
-  5 Dec 2026
+  14 Dec 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
   4 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)

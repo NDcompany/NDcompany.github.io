@@ -303,7 +303,7 @@ Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
-A restaurant logo study is a count of what big chains do: red is in 31 of the 50 biggest chains' logos, and 34 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
+A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
 
@@ -521,14 +521,14 @@ Read the guide
 
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
   14 Dec 2026
+- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
+  14 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
   13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
   9 Dec 2026
-- [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
-  7 Dec 2026
 
 ## Trending tags
 
@@ -1028,11 +1028,11 @@ Send a few lines about your business and what you want to fix or build. We will 
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#article",
           "headline": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
-          "description": "The logos and names of the 50 largest restaurant chains: 62% use red, 34 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work.",
+          "description": "The logos and names of the 50 largest restaurant chains: 58% use red, 28 are lettering only. Logo ideas for a restaurant, cafe or eatery, with our own work.",
           "image": "https://ndcompany.in/assets/blog/food-restaurant-logo-ideas-16x9.png",
           "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas",
           "datePublished": "2026-11-07T00:00:00+05:30",
-          "dateModified": "2026-12-05T00:00:00+05:30",
+          "dateModified": "2026-12-14T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }
