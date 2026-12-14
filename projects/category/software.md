@@ -15,6 +15,14 @@ Web apps, internal software and tools we have built.
 
 Updated 4 December 2026
 
+## What our software work looks like
+
+Each of these replaced work done by hand or built something a client did not have. [Gharonix](https://ndcompany.in/projects/gharonix) had nothing online before we built its property marketplace for Lucknow: buyers search by type, locality and budget on a live map, sellers list for free, and Gharonix's team checks every listing before it goes live. We still run its hosting. Gharonix's team counts 4,500 to 5,300 leads a month across every channel; that is its own count, and the website is one part of it.
+
+For [Bangali Oikya Manch](https://ndcompany.in/projects/bangali-oikya-manch), a community service organisation, we built an applicant portal joined to an internal case management system, and we sponsored it free of charge. By the organisation's own figures, daily cases went from about 5 to 6 by hand to 30 to 40 on a typical day. Many of the people who go to Axn Sony, an advocate with the organisation, are elderly and visit his office instead of using the platform, so we built his office a Windows app, the [Affidavit Generator](https://ndcompany.in/projects/affidavit-generator-software): one form writes all three affidavits from Word templates. By his own figures he now sees 20 to 30 clients a day, against 3 or 4 before.
+
+Some tools are small. For a client in the United States who fills long supplier price lists in Excel, our founder built a [click-to-paste tool](https://ndcompany.in/projects/excel-click-to-paste-tool): copy a value once, and every click on a cell pastes it. It is one .exe with nothing to install, delivered in five builds over three days. Our [software development](https://ndcompany.in/services/software-development) page explains how we work and its starting prices.
+
 ## Software projects
 
 Software
