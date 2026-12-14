@@ -3,7 +3,7 @@ title: "Social media creatives: posts and projects | N&D Co."
 description: "Social media posts, ad creatives and posters for dishes, offers, events and memberships. 1 post and 6 projects from N&D Co."
 url: "https://ndcompany.in/tags/social-media-creatives"
 type: "CollectionPage"
-modified: "2026-12-13"
+modified: "2026-12-14"
 image: "https://ndcompany.in/assets/share/tag-social-media-creatives.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Social media posts, ad creatives and posters for dishes, offers, events and memberships.
 
-Updated 13 December 2026
+Updated 14 December 2026
 
 ## Social media creatives: sizes and calls to action
 
@@ -247,7 +247,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "Blog",
