@@ -5,9 +5,22 @@
 <link href="https://ndcompany.in/blogs" rel="alternate" type="text/html"/>
 <link href="https://ndcompany.in/atom.xml" rel="self" type="application/atom+xml"/>
 <id>https://ndcompany.in/blogs</id>
-<updated>2026-12-14T00:00:00+05:30</updated>
+<updated>2026-12-16T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <icon>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</icon>
+<entry>
+<title>Multilingual website mistakes: what 5,783 sites get wrong</title>
+<link href="https://ndcompany.in/blogs/multilingual-website-mistakes" rel="alternate" type="text/html"/>
+<media:content url="https://ndcompany.in/assets/blog/multilingual-website-mistakes-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
+<id>https://ndcompany.in/blogs/multilingual-website-mistakes</id>
+<published>2026-12-16T00:00:00+05:30</published>
+<updated>2026-12-16T00:00:00+05:30</updated>
+<author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
+<category term="seo" label="SEO" scheme="https://ndcompany.in/blogs/topic/"/>
+<category term="technical-seo" label="Technical SEO" scheme="https://ndcompany.in/tags/"/>
+<category term="website-planning" label="Website planning" scheme="https://ndcompany.in/tags/"/>
+<summary>We read the language versions of 5,783 multilingual homepages: about 1 in 4 sites got at least one hreflang link wrong. The mistakes and how to check yours.</summary>
+</entry>
 <entry>
 <title>How to control Google Antigravity from your phone</title>
 <link href="https://ndcompany.in/blogs/antigravity-remote-control-phone" rel="alternate" type="text/html"/>

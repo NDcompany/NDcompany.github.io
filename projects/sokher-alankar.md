@@ -312,6 +312,16 @@ Yes, if their buyers use WhatsApp. The click-to-chat link takes any number in in
 
 Guides from our blogs on the same kind of work.
 
+SEO
+
+Insight · 16 Dec 2026
+
+### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+
+Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+
+Read the post
+
 Websites
 
 Insight · 13 Dec 2026
@@ -329,16 +339,6 @@ Guide · 11 Dec 2026
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
 
 Read the guide
 

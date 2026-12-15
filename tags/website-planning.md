@@ -3,7 +3,7 @@ title: "Website planning: posts and guides | N&D Co."
 description: "Decisions to settle before anyone designs or builds your site: its one job, its pages, the content you supply, the platform and a written brief."
 url: "https://ndcompany.in/tags/website-planning"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-16"
 image: "https://ndcompany.in/assets/share/tag-website-planning.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Decisions to settle before anyone designs or builds your site: its one job, its pages, the content you supply, the platform and a written brief.
 
-Updated 5 December 2026
+Updated 16 December 2026
 
 ## Planning for phones, platforms and languages
 
@@ -24,6 +24,16 @@ A second language means a second set of pages. An Arabic version needs translate
 If the build goes abroad, mind the time difference. India is UTC+5:30 all year, and its gap to the US changes by an hour when US clocks change, so agree overlap hours before you sign. Start with a small paid pilot before a larger commitment ([outsourcing web development to India](https://ndcompany.in/blogs/outsource-web-development-india)).
 
 ## Latest posts
+
+SEO
+
+Insight · 16 Dec 2026
+
+### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+
+Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+
+Read the post
 
 Websites
 
@@ -117,6 +127,8 @@ Read the guide
 
 ## Recently updated
 
+- [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+  16 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
   14 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -125,8 +137,6 @@ Read the guide
   13 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
-- [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-  9 Dec 2026
 
 ## Trending tags
 
@@ -151,6 +161,18 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 If you would rather have the work done for you, these are the services that cover it.
 
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
 ![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
 
 ![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
@@ -172,18 +194,6 @@ Learn more
 ### [Software Development](https://ndcompany.in/services/software-development)
 
 Custom web applications, CRMs and internal tools for the way your business runs.
-
-Learn more
-
-![Expo logo](https://ndcompany.in/assets/brands/expo.svg)
-
-![Firebase logo](https://ndcompany.in/assets/brands/firebase.svg)
-
-![Android logo](https://ndcompany.in/assets/brands/android.svg)
-
-### [Mobile App Development](https://ndcompany.in/services/mobile-app-development)
-
-Android and iOS apps for restaurants, shops and other businesses, built once and published on both stores.
 
 Learn more
 
@@ -218,54 +228,60 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "Multilingual website mistakes: what 5,783 sites get wrong",
+            "url": "https://ndcompany.in/blogs/multilingual-website-mistakes"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How accessible are US small business websites? A study of 385 sites",
             "url": "https://ndcompany.in/blogs/small-business-website-accessibility-study"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "NDAs, IP and ownership when you outsource to an agency",
             "url": "https://ndcompany.in/blogs/outsourcing-nda-ip-ownership"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Shopify development in India: what partners charge, from Shopify's own directory",
             "url": "https://ndcompany.in/blogs/shopify-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Hire a WordPress developer in India: what 30 agency websites show",
             "url": "https://ndcompany.in/blogs/hire-wordpress-developer-india"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs",
             "url": "https://ndcompany.in/blogs/bilingual-websites-dubai"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How to outsource web development to India: costs, contracts and time zones",
             "url": "https://ndcompany.in/blogs/outsource-web-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "How much does a website cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/website-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "What does a small business website cost in 2026?",
             "url": "https://ndcompany.in/blogs/small-business-website-cost"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "How to plan a business website before you hire anyone",
             "url": "https://ndcompany.in/blogs/plan-a-business-website"
           }
@@ -277,7 +293,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-16"
     },
     {
       "@type": "Blog",

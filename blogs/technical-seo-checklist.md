@@ -383,6 +383,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Insight · 16 Dec 2026
+
+### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+
+Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+
+Read the post
+
+SEO
+
 Guide · 11 Dec 2026
 
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
@@ -398,16 +408,6 @@ Guide · 5 Dec 2026
 ### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
 
 A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
-
-Read the guide
-
-SEO
-
-Guide · 4 Dec 2026
-
-### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-
-Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 

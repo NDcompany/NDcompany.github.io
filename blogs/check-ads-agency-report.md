@@ -188,6 +188,16 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
+SEO
+
+Insight · 16 Dec 2026
+
+### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+
+Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+
+Read the post
+
 Business
 
 Guide · 14 Dec 2026
@@ -197,16 +207,6 @@ Guide · 14 Dec 2026
 Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
 
 Read the guide
-
-Websites
-
-Insight · 13 Dec 2026
-
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
-
-Read the post
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 

@@ -31,9 +31,9 @@ Updated 15 December 2026
 
 ## Latest from the blog
 
+- [Multilingual website mistakes: what 5,783 sites get wrong: 16 Dec 2026](https://ndcompany.in/blogs/multilingual-website-mistakes)
 - [How to control Google Antigravity from your phone: 14 Dec 2026](https://ndcompany.in/blogs/antigravity-remote-control-phone)
 - [How secure is your website? What 76,158 homepages show: 13 Dec 2026](https://ndcompany.in/blogs/website-security-study)
-- [How to check redirect chains and loops on a whole website: 11 Dec 2026](https://ndcompany.in/blogs/check-redirect-chains)
 
 [All posts](https://ndcompany.in/blogs)
 
