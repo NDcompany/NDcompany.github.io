@@ -1,9 +1,9 @@
 ---
 title: "Open-source software by N&D Co. and our founder"
-description: "Free, open-source software by N&D Co. and founder Nakshatra Ranjan Saha: the ShoutingToad SEO Spider, the MailGrab email crawler and the CHERNOBYL app."
+description: "Free, open-source software by N&D Co. and founder Nakshatra Ranjan Saha: the ShoutingToad SEO Spider, the NosyJackdaw research engine, MailGrab and CHERNOBYL."
 url: "https://ndcompany.in/open-source"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-15"
 image: "https://ndcompany.in/assets/share/open-source.png"
 ---
 
@@ -13,7 +13,7 @@ Open source
 
 Code that we and our founder, Nakshatra Ranjan Saha, publish for anyone to use, read and improve.
 
-Updated 5 December 2026
+Updated 15 December 2026
 
 ## All open-source projects
 
@@ -26,6 +26,16 @@ By N&D Co., AGPL-3.0 licence
 ### [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad)
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.
+
+See the project
+
+Rust
+
+By N&D Co., AGPL-3.0 licence
+
+### [NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw)
+
+A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
 
 See the project
 
@@ -66,7 +76,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "@id": "https://ndcompany.in/open-source#webpage",
       "url": "https://ndcompany.in/open-source",
       "name": "Open-source software by N&D Co. and our founder",
-      "description": "Free, open-source software by N&D Co. and founder Nakshatra Ranjan Saha: the ShoutingToad SEO Spider, the MailGrab email crawler and the CHERNOBYL app.",
+      "description": "Free, open-source software by N&D Co. and founder Nakshatra Ranjan Saha: the ShoutingToad SEO Spider, the NosyJackdaw research engine, MailGrab and CHERNOBYL.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -89,12 +99,18 @@ Our [software development](https://ndcompany.in/services/software-development) s
           {
             "@type": "ListItem",
             "position": 2,
+            "name": "NosyJackdaw",
+            "url": "https://ndcompany.in/open-source/nosyjackdaw"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
             "name": "MailGrab",
             "url": "https://ndcompany.in/open-source/mailgrab"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "CHERNOBYL",
             "url": "https://ndcompany.in/open-source/chernobyl"
           }
@@ -106,7 +122,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "BreadcrumbList",

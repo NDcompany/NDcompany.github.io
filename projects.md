@@ -239,6 +239,16 @@ A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site
 
 See the project
 
+Rust
+
+By N&D Co., AGPL-3.0 licence
+
+### [NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw)
+
+A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
+
+See the project
+
 Python
 
 By Nakshatra Ranjan Saha, MIT licence

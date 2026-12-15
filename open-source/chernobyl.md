@@ -3,7 +3,7 @@ title: "CHERNOBYL: approve Claude Code from your phone | N&D Co."
 description: "CHERNOBYL is a free, open-source Android app by Nakshatra Ranjan Saha to watch, steer and approve Claude Code, Codex and other AI agents running on your PC."
 url: "https://ndcompany.in/open-source/chernobyl"
 type: "SoftwareSourceCode"
-modified: "2026-11-30"
+modified: "2026-12-15"
 image: "https://ndcompany.in/assets/open-source/chernobyl-16x9.png"
 ---
 
@@ -15,7 +15,7 @@ Open source · TypeScript and Rust
 
 An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
 
-Updated 30 November 2026
+Updated 15 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** TypeScript and Rust
@@ -241,6 +241,16 @@ A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site
 
 See the project
 
+Rust
+
+By N&D Co., AGPL-3.0 licence
+
+### [NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw)
+
+A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
+
+See the project
+
 Python
 
 By Nakshatra Ranjan Saha, MIT licence
@@ -285,7 +295,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/chernobyl#code"
       },
-      "dateModified": "2026-11-30"
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "SoftwareSourceCode",

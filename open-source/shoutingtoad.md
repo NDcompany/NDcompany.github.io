@@ -3,7 +3,7 @@ title: "ShoutingToad SEO Spider: free, open-source SEO crawler"
 description: "A free, open-source SEO spider for Windows, macOS and Linux. Crawl your site, audit it against 474 checks and export client-ready reports. No account."
 url: "https://ndcompany.in/open-source/shoutingtoad"
 type: "SoftwareSourceCode"
-modified: "2026-11-24"
+modified: "2026-12-15"
 image: "https://ndcompany.in/assets/open-source/shoutingtoad-16x9.png"
 ---
 
@@ -15,7 +15,7 @@ Open source · Rust
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.
 
-Updated 24 November 2026
+Updated 15 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -310,6 +310,16 @@ Yes. The command line can fail a build when a site has Issues at or above a chos
 
 ## More open-source work
 
+Rust
+
+By N&D Co., AGPL-3.0 licence
+
+### [NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw)
+
+A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
+
+See the project
+
 Python
 
 By Nakshatra Ranjan Saha, MIT licence
@@ -364,7 +374,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/shoutingtoad#code"
       },
-      "dateModified": "2026-11-24"
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "SoftwareSourceCode",

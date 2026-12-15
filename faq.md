@@ -3,7 +3,7 @@ title: "Frequently Asked Questions | N&D Co."
 description: "Every question about working with N&D Co. in one searchable place: pricing, timelines, process and support for every service, and our case studies."
 url: "https://ndcompany.in/faq"
 type: "WebPage"
-modified: "2026-12-14"
+modified: "2026-12-15"
 image: "https://ndcompany.in/assets/share/faq.png"
 ---
 
@@ -11,7 +11,7 @@ image: "https://ndcompany.in/assets/share/faq.png"
 
 Every answer in one place, from general questions about how we work to the details of each of our services and case studies. Search below, or filter by topic.
 
-Updated 14 December 2026
+Updated 15 December 2026
 
 **What services does N&D Co. offer? General**
 
@@ -2203,6 +2203,100 @@ Our founder, Nakshatra Ranjan Saha, CEO of N&D Co., designed and built it, and N
 
 [CHERNOBYL](https://ndcompany.in/open-source/chernobyl#work-faq)
 
+**What is NosyJackdaw? NosyJackdaw (open source)**
+
+NosyJackdaw is a free, open-source engine for studying thousands of websites at once.
+
+[Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+**Is NosyJackdaw free, and what is its licence? NosyJackdaw (open source)**
+
+Yes. It is free and open source under the AGPL-3.0-or-later licence, with no account and no paid tier. You may use it for any purpose, including paid work.
+
+[Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+**Which systems does NosyJackdaw run on? NosyJackdaw (open source)**
+
+Version 0.1.0 has builds for 64-bit Windows 10 and 11 and for 64-bit x86 Linux. Each is a zip or tarball with the command line and the desktop app, with nothing to install.
+
+[Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+**Do I need ShoutingToad to use NosyJackdaw? NosyJackdaw (open source)**
+
+Only for crawls, history and link states. NosyJackdaw runs ShoutingToad, our open-source SEO spider, to fetch pages.
+
+[Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+**Does NosyJackdaw respect robots.txt? NosyJackdaw (open source)**
+
+Always. Crawls and archive fetches run through ShoutingToad, and NosyJackdaw never passes its option to ignore robots.txt. There is no setting to switch this off.
+
+[Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+**How much memory does NosyJackdaw need? NosyJackdaw (open source)**
+
+Little. Every stage streams rows to Parquet files in parts instead of holding a whole stage in memory, and the analysis runs in DuckDB under a memory limit of 1 GB by default, spilling to disk beyond…
+
+[Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+**Is NosyJackdaw ready for production use? NosyJackdaw (open source)**
+
+Version 0.1.0 is early development. It is what we use for our own studies, but the job file format and the command line may still change before 1.0, and the Wayback Machine history stage has not yet b…
+
+[Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
+**Who built NosyJackdaw? NosyJackdaw (open source)**
+
+N&D Co. built it for its own website research and publishes it on GitHub, so others can check our methods and run their own studies. It is written in Rust.
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[NosyJackdaw](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
+
 ## Still have a question?
 
 Send a few lines about your business and we will reply with answers or a quote.
@@ -2237,7 +2331,7 @@ Send a few lines about your business and we will reply with answers or a quote.
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-14"
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "BreadcrumbList",
