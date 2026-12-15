@@ -16712,11 +16712,11 @@ Design
 # YouTube thumbnail design samples in seven video genres
 
 Source: https://ndcompany.in/projects/youtube-thumbnail-series
-Updated: 2026-12-04
+Updated: 2026-12-15
 
 Seven YouTube thumbnails for videos on fitness, food, travel, gaming, beauty, money and DIY.
 
-Updated 4 December 2026
+Updated 15 December 2026
 
 - **Service:** [Graphic Design](https://ndcompany.in/services/graphic-design)
 - **Category:** [Design](https://ndcompany.in/projects/category/design)
@@ -16740,6 +16740,8 @@ For the design itself, the tips suggest thinking about who the video is for: a t
 For the file, YouTube's help page on [adding custom thumbnails](https://support.google.com/youtube/answer/72431) recommends 3840 x 2160 pixels for a video thumbnail, a 16:9 shape, a width of at least 640 pixels and a format such as JPG or PNG. It asks for the image to be as large as possible, and the embedded player uses it as the preview image. A video thumbnail uploaded from a mobile device has to stay under 2 MB, and one uploaded from a computer under 50 MB. Custom thumbnails need a verified account, and YouTube may reject one that breaks its Community Guidelines and add a strike to the account.
 
 The same tips suggest judging a thumbnail and title for general audiences by their click-through rate on Home and Suggested in the first 24 hours after publishing. On a computer, YouTube Studio can also [A/B test up to three thumbnails](https://support.google.com/youtube/answer/16391400) on one video, then show all viewers the version with the most watch time.
+
+A December 2026 study by CollabPals, a site where YouTube creators vote on each other's thumbnails, compared real thumbnails from 32 channels in 2,583 tests. In its [YouTube thumbnail study](https://www.collabpals.com/research/youtube-thumbnail-tests), those with both big words and a big face beat those with neither in 85 of 100 head-to-heads, while using six or more words won only 54 of 100. These are creators' picks, not clicks on YouTube, and most of the channels cover business, money, tech or learning.
 
 ## What we did
 
@@ -19652,7 +19654,7 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Fou
 
 Published 9 December 2026
 
-17 min read
+18 min read
 
 ![Illustration of a website contact form with a crossed-out hidden field, two small robots turned away by a shield with a tick, and an inbox tray holding a teal message and a coral one marked with a flag](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M80%20812h1440'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='140'%20y='110'%20width='600'%20height='690'%20rx='22'%20fill='%23090814'/%3e%3crect%20x='160'%20y='130'%20width='560'%20height='650'%20rx='12'%20fill='%23ffffff'/%3e%3cg%20fill='%23cccccc'%3e%3ccircle%20cx='196'%20cy='164'%20r='10'/%3e%3ccircle%20cx='230'%20cy='164'%20r='10'/%3e%3ccircle%20cx='264'%20cy='164'%20r='10'/%3e%3c/g%3e%3cg%20fill='%23f2f2f2'%20stroke='%23d6d6e3'%20stroke-width='3'%3e%3crect%20x='200'%20y='215'%20width='225'%20height='56'%20rx='10'/%3e%3crect%20x='455'%20y='215'%20width='225'%20height='56'%20rx='10'/%3e%3crect%20x='200'%20y='300'%20width='480'%20height='56'%20rx='10'/%3e%3crect%20x='200'%20y='385'%20width='480'%20height='150'%20rx='10'/%3e%3c/g%3e%3cg%20fill='%23cccccc'%3e%3crect%20x='222'%20y='236'%20width='110'%20height='14'%20rx='7'/%3e%3crect%20x='477'%20y='236'%20width='90'%20height='14'%20rx='7'/%3e%3crect%20x='222'%20y='321'%20width='200'%20height='14'%20rx='7'/%3e%3crect%20x='222'%20y='408'%20width='380'%20height='14'%20rx='7'/%3e%3crect%20x='222'%20y='440'%20width='320'%20height='14'%20rx='7'/%3e%3crect%20x='222'%20y='472'%20width='260'%20height='14'%20rx='7'/%3e%3c/g%3e%3crect%20x='200'%20y='565'%20width='480'%20height='50'%20rx='10'%20stroke='%23ccc'%20stroke-width='4'%20stroke-dasharray='14%2010'%20fill='none'/%3e%3cpath%20d='M420%20574l32%2032M452%20574l-32%2032'%20stroke='%23e76f51'%20stroke-width='8'%20stroke-linecap='round'/%3e%3crect%20x='200'%20y='650'%20width='220'%20height='70'%20rx='35'%20fill='%23333446'/%3e%3cpath%20d='M280%20685h60m-16-16l16%2016-16%2016'%20stroke='%23ffffff'%20stroke-width='7'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cg%20fill='%233f3d56'%3e%3crect%20x='800'%20y='150'%20width='110'%20height='90'%20rx='18'/%3e%3crect%20x='852'%20y='118'%20width='6'%20height='34'/%3e%3ccircle%20cx='855'%20cy='114'%20r='10'/%3e%3crect%20x='960'%20y='210'%20width='90'%20height='74'%20rx='16'/%3e%3crect%20x='1002'%20y='182'%20width='6'%20height='30'/%3e%3ccircle%20cx='1005'%20cy='178'%20r='9'/%3e%3c/g%3e%3cg%20fill='%23ffffff'%3e%3ccircle%20cx='832'%20cy='192'%20r='12'/%3e%3ccircle%20cx='878'%20cy='192'%20r='12'/%3e%3ccircle%20cx='986'%20cy='245'%20r='10'/%3e%3ccircle%20cx='1024'%20cy='245'%20r='10'/%3e%3c/g%3e%3cpath%20d='M900%20260c-40%2060-120%20110-180%20120'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='4%2014'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M1000%20330l110%2040v100c0%2070-50%20120-110%20150-60-30-110-80-110-150V370z'%20fill='%23333446'/%3e%3cpath%20d='M955%20480l32%2032%2060-66'%20stroke='%23ffffff'%20stroke-width='14'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M430%20685c160%200%20300-40%20440-150M1110%20520c90%200%20150%2030%20200%20100'%20stroke='%23ccc'%20stroke-width='5'%20stroke-dasharray='2%2016'%20stroke-linecap='round'%20fill='none'/%3e%3cpath%20d='M1180%20640h340v150a10%2010%200%200%201-10%2010h-320a10%2010%200%200%201-10-10z'%20fill='%23f2f2f2'/%3e%3cpath%20d='M1180%20640h340'%20stroke='%233f3d56'%20stroke-width='6'/%3e%3crect%20x='1230'%20y='560'%20width='150'%20height='100'%20rx='8'%20fill='%232a9d8f'/%3e%3cpath%20d='M1230%20568l75%2052%2075-52'%20stroke='%23ffffff'%20stroke-width='6'%20fill='none'%20stroke-linejoin='round'/%3e%3crect%20x='1395'%20y='600'%20width='110'%20height='76'%20rx='8'%20fill='%23e76f51'/%3e%3cpath%20d='M1395%20606l55%2038%2055-38'%20stroke='%23ffffff'%20stroke-width='5'%20fill='none'%20stroke-linejoin='round'/%3e%3cpath%20d='M1488%20600V520'%20stroke='%233f3d56'%20stroke-width='5'/%3e%3cpath%20d='M1488%20520h44l-12%2016%2012%2016h-44z'%20fill='%23e76f51'/%3e%3c/svg%3e)
 
@@ -19816,6 +19818,8 @@ A form plugin is an add-on that draws the form on a WordPress page. Most of the 
 | Formspree | 37 | 0 |
 
 A low share is not a verdict on a plugin. A plugin with its own hidden field, or a service such as HubSpot that checks messages on its own servers, needs no captcha script in the page. Our hand check also found that one of 20 pages we had counted as Contact Form 7 used something else. So treat the table as a picture of what owners switch on, and look up what your own plugin does before you add another layer.
+
+If your form plugin lacks the human check you want, a separate plugin can add it. The free [hCaptcha for WP plugin on WordPress.org](https://wordpress.org/plugins/hcaptcha-for-forms-and-more/) lists Contact Form 7 among the plugins it works with. Its page says it can wait for a visitor to interact with the page before it loads the hCaptcha script, so people who only read the page never download it. We have not tested it ourselves.
 
 ## A checklist for your contact form
 
@@ -26004,7 +26008,7 @@ This post is part of our guide to [outsourcing web development to India](https:/
 
 White label SEO is an arrangement in which an SEO provider does search work for an agency's clients, and the agency sells that work as its own. The client signs with the agency and pays the agency. The agency pays the provider a wholesale price and charges its client whatever it chooses.
 
-Everything the client sees, from the audit and the monthly report to any email about the work, carries the agency's name or no name at all. The provider never sells to the client directly and usually never speaks to it. The name comes from white label goods: a product made by one company and packaged under another's brand.
+Everything the client sees, from the audit and the monthly report to any email about the work, carries the agency's name or no name at all. The provider never sells to the client directly and usually never speaks to it. The name comes from white label goods: a product made by one company and packaged under another's brand. Agencies resell other work the same way: [Warp Edits, a video editing team](https://warpedits.com/), edits videos that marketing agencies deliver as their own.
 
 For an agency, the appeal is that it can offer SEO next to web design, ads or social media without hiring SEO specialists. The risk is that the agency answers to its client for work it did not do itself, so it needs to know exactly how that work is done.
 

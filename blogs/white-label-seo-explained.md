@@ -43,7 +43,7 @@ This post is part of our guide to [outsourcing web development to India](https:/
 
 White label SEO is an arrangement in which an SEO provider does search work for an agency's clients, and the agency sells that work as its own. The client signs with the agency and pays the agency. The agency pays the provider a wholesale price and charges its client whatever it chooses.
 
-Everything the client sees, from the audit and the monthly report to any email about the work, carries the agency's name or no name at all. The provider never sells to the client directly and usually never speaks to it. The name comes from white label goods: a product made by one company and packaged under another's brand.
+Everything the client sees, from the audit and the monthly report to any email about the work, carries the agency's name or no name at all. The provider never sells to the client directly and usually never speaks to it. The name comes from white label goods: a product made by one company and packaged under another's brand. Agencies resell other work the same way: [Warp Edits, a video editing team](https://warpedits.com/), edits videos that marketing agencies deliver as their own.
 
 For an agency, the appeal is that it can offer SEO next to web design, ads or social media without hiring SEO specialists. The risk is that the agency answers to its client for work it did not do itself, so it needs to know exactly how that work is done.
 
@@ -382,7 +382,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Working with an agency, SEO audits",
       "genre": "Guide",
-      "wordCount": 3263,
+      "wordCount": 3286,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

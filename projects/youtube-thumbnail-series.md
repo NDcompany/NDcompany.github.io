@@ -3,7 +3,7 @@ title: "YouTube thumbnail design samples in seven genres | N&D Co."
 description: "Seven sample YouTube thumbnails by N&D Co. for fitness, food, travel, gaming, beauty, money and DIY videos, including a Day 1 and Day 30 fitness split."
 url: "https://ndcompany.in/projects/youtube-thumbnail-series"
 type: "CreativeWork"
-modified: "2026-12-04"
+modified: "2026-12-15"
 image: "https://ndcompany.in/assets/projects/youtube-thumbnail-series-16x9.png"
 ---
 
@@ -13,7 +13,7 @@ Design
 
 Seven YouTube thumbnails for videos on fitness, food, travel, gaming, beauty, money and DIY.
 
-Updated 4 December 2026
+Updated 15 December 2026
 
 - **Service:** [Graphic Design](https://ndcompany.in/services/graphic-design)
 - **Category:** [Design](https://ndcompany.in/projects/category/design)
@@ -37,6 +37,8 @@ For the design itself, the tips suggest thinking about who the video is for: a t
 For the file, YouTube's help page on [adding custom thumbnails](https://support.google.com/youtube/answer/72431) recommends 3840 x 2160 pixels for a video thumbnail, a 16:9 shape, a width of at least 640 pixels and a format such as JPG or PNG. It asks for the image to be as large as possible, and the embedded player uses it as the preview image. A video thumbnail uploaded from a mobile device has to stay under 2 MB, and one uploaded from a computer under 50 MB. Custom thumbnails need a verified account, and YouTube may reject one that breaks its Community Guidelines and add a strike to the account.
 
 The same tips suggest judging a thumbnail and title for general audiences by their click-through rate on Home and Suggested in the first 24 hours after publishing. On a computer, YouTube Studio can also [A/B test up to three thumbnails](https://support.google.com/youtube/answer/16391400) on one video, then show all viewers the version with the most watch time.
+
+A December 2026 study by CollabPals, a site where YouTube creators vote on each other's thumbnails, compared real thumbnails from 32 channels in 2,583 tests. In its [YouTube thumbnail study](https://www.collabpals.com/research/youtube-thumbnail-tests), those with both big words and a big face beat those with neither in 85 of 100 head-to-heads, while using six or more words won only 54 of 100. These are creators' picks, not clicks on YouTube, and most of the channels cover business, money, tech or learning.
 
 ## What we did
 
@@ -162,7 +164,7 @@ Tell us about your business in a few lines and we will reply with questions or a
       "mainEntity": {
         "@id": "https://ndcompany.in/projects/youtube-thumbnail-series#work"
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-15"
     },
     {
       "@type": "CreativeWork",
