@@ -29,7 +29,9 @@ Before and alongside the agency, Nakshatra's work has been writing and code. Fre
 
 Nakshatra studied electrical engineering at Hooghly Institute of Technology on a diploma course from August 2023 to September 2026, after Santinagar High School, and completed Udemy's SEO Strategy 2025 course in December 2025.
 
-Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [OCEANOFANYTHING](https://github.com/OCEANOFANYTHING). His projects on our [open-source page](https://ndcompany.in/open-source) include [MailGrab](https://ndcompany.in/open-source/mailgrab) and [CHERNOBYL](https://ndcompany.in/open-source/chernobyl).
+Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [OCEANOFANYTHING](https://github.com/OCEANOFANYTHING). Projects on our [open-source page](https://ndcompany.in/open-source) include [MailGrab](https://ndcompany.in/open-source/mailgrab) and [CHERNOBYL](https://ndcompany.in/open-source/chernobyl).
+
+Nakshatra Ranjan Saha is also the founder and editor of BuddyMite, which publishes official pet price and recall data: [Nakshatra Ranjan Saha on BuddyMite](https://buddymite.in/team/nakshatra-ranjan-saha/).
 
 - [LinkedIn profile](https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/)
 - [GitHub profile](https://github.com/OCEANOFANYTHING)
@@ -587,7 +589,8 @@ Send a few lines about your business and what you need. We will reply with quest
           "https://x.com/oceanofanything",
           "https://www.instagram.com/oceanofanything/",
           "https://www.facebook.com/nakshatra.ranjan.saha",
-          "https://dev.to/oceanofanythingofficial"
+          "https://dev.to/oceanofanythingofficial",
+          "https://buddymite.in/team/nakshatra-ranjan-saha/"
         ],
         "image": {
           "@type": "ImageObject",

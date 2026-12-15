@@ -6497,11 +6497,11 @@ Email us at [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 0
 # About N&D Co.
 
 Source: https://ndcompany.in/about
-Updated: 2026-12-14
+Updated: 2026-12-15
 
 A brand and growth agency working with businesses worldwide, from Barrackpore, Kolkata, West Bengal, India.
 
-Updated 14 December 2026
+Updated 15 December 2026
 
 ## Who we are
 
@@ -12755,7 +12755,9 @@ Before and alongside the agency, Nakshatra's work has been writing and code. Fre
 
 Nakshatra studied electrical engineering at Hooghly Institute of Technology on a diploma course from August 2023 to September 2026, after Santinagar High School, and completed Udemy's SEO Strategy 2025 course in December 2025.
 
-Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [OCEANOFANYTHING](https://github.com/OCEANOFANYTHING). His projects on our [open-source page](https://ndcompany.in/open-source) include [MailGrab](https://ndcompany.in/open-source/mailgrab) and [CHERNOBYL](https://ndcompany.in/open-source/chernobyl).
+Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [OCEANOFANYTHING](https://github.com/OCEANOFANYTHING). Projects on our [open-source page](https://ndcompany.in/open-source) include [MailGrab](https://ndcompany.in/open-source/mailgrab) and [CHERNOBYL](https://ndcompany.in/open-source/chernobyl).
+
+Nakshatra Ranjan Saha is also the founder and editor of BuddyMite, which publishes official pet price and recall data: [Nakshatra Ranjan Saha on BuddyMite](https://buddymite.in/team/nakshatra-ranjan-saha/).
 
 - [LinkedIn profile](https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/)
 - [GitHub profile](https://github.com/OCEANOFANYTHING)
@@ -36408,11 +36410,11 @@ Send the form and the PDF reaches you within 5 working days.
 # Websites, SEO and branding for businesses in the US, UK, Netherlands and UAE
 
 Source: https://ndcompany.in/socials
-Updated: 2026-12-14
+Updated: 2026-12-15
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 14 December 2026
+Updated 15 December 2026
 
 ## Start here
 

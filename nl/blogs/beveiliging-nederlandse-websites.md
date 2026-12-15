@@ -242,7 +242,8 @@ Vertel ons wat je wilt oplossen, dan sturen we je een paar vragen of meteen een 
           "https://x.com/oceanofanything",
           "https://www.instagram.com/oceanofanything/",
           "https://www.facebook.com/nakshatra.ranjan.saha",
-          "https://dev.to/oceanofanythingofficial"
+          "https://dev.to/oceanofanythingofficial",
+          "https://buddymite.in/team/nakshatra-ranjan-saha/"
         ]
       },
       "publisher": {

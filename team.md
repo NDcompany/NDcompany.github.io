@@ -169,7 +169,8 @@ Send a few lines about your business and what you need. We will reply with quest
                 "https://x.com/oceanofanything",
                 "https://www.instagram.com/oceanofanything/",
                 "https://www.facebook.com/nakshatra.ranjan.saha",
-                "https://dev.to/oceanofanythingofficial"
+                "https://dev.to/oceanofanythingofficial",
+                "https://buddymite.in/team/nakshatra-ranjan-saha/"
               ],
               "image": {
                 "@type": "ImageObject",
