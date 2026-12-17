@@ -3,7 +3,7 @@ title: "AI search: posts and guides | N&D Co."
 description: "How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change."
 url: "https://ndcompany.in/tags/ai-search"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-18"
 image: "https://ndcompany.in/assets/share/tag-ai-search.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
 
-Updated 5 December 2026
+Updated 18 December 2026
 
 ## AI search in short: what sites block and what reaches the answers
 
@@ -24,6 +24,16 @@ An llms.txt file is common and changes little. 20.5% of the sites in that study 
 For a shop, products reach ChatGPT, Gemini and Copilot mostly through Shopify itself rather than the website: Shopify Catalog sends eligible products to those channels and is on by default, and blocking AI crawlers in robots.txt does not stop it. Shopify also serves its own llms.txt at every store, which is why an old redirect from that address stopped working. To see whether any of it brings visitors, check Shopify's Agentic page, GA4's AI Assistant channel and Search Console's generative AI report ([Shopify and AI search](https://ndcompany.in/blogs/shopify-ai-search)).
 
 ## Latest posts
+
+SEO
+
+Guide · 18 Dec 2026
+
+### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+
+A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+
+Read the guide
 
 SEO
 
@@ -67,6 +77,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+  18 Dec 2026
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
   16 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
@@ -75,8 +87,6 @@ Read the guide
   14 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
   13 Dec 2026
-- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
-  11 Dec 2026
 
 ## Trending tags
 
@@ -101,18 +111,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 If you would rather have the work done for you, these are the services that cover it.
 
-![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
-
-![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
-
-![React logo](https://ndcompany.in/assets/brands/react.svg)
-
-### [Website Design & Development](https://ndcompany.in/services/website-design-development)
-
-Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
-
-Learn more
-
 ![Google logo](https://ndcompany.in/assets/brands/google.svg)
 
 ![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
@@ -122,6 +120,18 @@ Learn more
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
@@ -168,24 +178,30 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to check which AI crawlers your robots.txt lets in",
+            "url": "https://ndcompany.in/blogs/check-ai-crawlers-robots-txt"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "SEO for React and single-page apps: how our React site scores 100",
             "url": "https://ndcompany.in/blogs/react-seo-single-page-apps"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do",
             "url": "https://ndcompany.in/blogs/shopify-ai-search"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           }
@@ -197,7 +213,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "Blog",

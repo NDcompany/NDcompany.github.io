@@ -216,6 +216,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 18 Dec 2026
+
+### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+
+A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+
+Read the guide
+
+SEO
+
 Insight · 16 Dec 2026
 
 ### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
@@ -231,16 +241,6 @@ Guide · 11 Dec 2026
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
-
-SEO
-
-Guide · 4 Dec 2026
-
-### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-
-Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 

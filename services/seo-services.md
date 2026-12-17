@@ -304,6 +304,16 @@ Guides on the work behind SEO Services.
 
 SEO
 
+Guide · 18 Dec 2026
+
+### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+
+A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+
+Read the guide
+
+SEO
+
 Insight · 16 Dec 2026
 
 ### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
@@ -319,16 +329,6 @@ Guide · 11 Dec 2026
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
-
-Websites
-
-Guide · 7 Dec 2026
-
-### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
-
-A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
 
 Read the guide
 

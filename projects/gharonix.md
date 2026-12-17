@@ -237,6 +237,16 @@ Guides from our blogs on the same kind of work.
 
 SEO
 
+Guide · 18 Dec 2026
+
+### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+
+A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+
+Read the guide
+
+SEO
+
 Insight · 16 Dec 2026
 
 ### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
@@ -254,16 +264,6 @@ Guide · 14 Dec 2026
 Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
 
 Read the guide
-
-Websites
-
-Insight · 13 Dec 2026
-
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
-
-Read the post
 
 ## More projects
 

@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-17"
+modified: "2026-12-18"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 17 December 2026
+Updated 18 December 2026
 
 ## Working with an agency
 
@@ -108,10 +108,12 @@ The logo versions, file formats and sizes a business needs, from a square icon t
 
 ## Technical SEO
 
-13 posts
+14 posts
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
+- [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+  18 Dec 2026
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
   16 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
@@ -387,6 +389,25 @@ Hacked sites, phishing pages planted on real domains, scam emails aimed at busin
 
 [Everything tagged Website security](https://ndcompany.in/tags/website-security)
 
+## AI search
+
+5 posts
+
+How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
+
+- [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+  18 Dec 2026
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+  5 Dec 2026
+- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+  5 Dec 2026
+
+[Everything tagged AI search](https://ndcompany.in/tags/ai-search)
+
 ## Local SEO
 
 4 posts, 1 project
@@ -406,23 +427,6 @@ Showing up when people nearby search for what you sell, and the relevance, dista
   Software
 
 [Everything tagged Local SEO](https://ndcompany.in/tags/local-seo)
-
-## AI search
-
-4 posts
-
-How ChatGPT, Claude, Perplexity and Google's AI features find and use web pages, and what robots.txt, llms.txt and Content Signals change.
-
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
-- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-  5 Dec 2026
-- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  5 Dec 2026
-
-[Everything tagged AI search](https://ndcompany.in/tags/ai-search)
 
 ## Google Business Profile
 
@@ -768,14 +772,14 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 14,
-            "name": "Local SEO",
-            "url": "https://ndcompany.in/tags/local-seo"
+            "name": "AI search",
+            "url": "https://ndcompany.in/tags/ai-search"
           },
           {
             "@type": "ListItem",
             "position": 15,
-            "name": "AI search",
-            "url": "https://ndcompany.in/tags/ai-search"
+            "name": "Local SEO",
+            "url": "https://ndcompany.in/tags/local-seo"
           },
           {
             "@type": "ListItem",
@@ -917,7 +921,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-17"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "BreadcrumbList",

@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-16"
+modified: "2026-12-18"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 16 December 2026
+Updated 18 December 2026
 
 ## Latest posts
+
+SEO
+
+Guide · 18 Dec 2026
+
+### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+
+A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+
+Read the guide
 
 SEO
 
@@ -529,6 +539,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+  18 Dec 2026
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
   16 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
@@ -537,8 +549,6 @@ Read the guide
   14 Dec 2026
 - [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
   13 Dec 2026
-- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
-  11 Dec 2026
 
 ## Trending tags
 
@@ -657,7 +667,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-16"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "Blog",
@@ -670,6 +680,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/check-ai-crawlers-robots-txt#article",
+          "headline": "How to check which AI crawlers your robots.txt lets in",
+          "description": "How to check which AI crawlers your robots.txt lets in, from GPTBot to ChatGPT search, with the rule behind each and our own file as the example.",
+          "image": "https://ndcompany.in/assets/blog/check-ai-crawlers-robots-txt-16x9.png",
+          "url": "https://ndcompany.in/blogs/check-ai-crawlers-robots-txt",
+          "datePublished": "2026-12-18T00:00:00+05:30",
+          "dateModified": "2026-12-18T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/multilingual-website-mistakes#article",

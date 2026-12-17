@@ -31,9 +31,9 @@ Updated 17 December 2026
 
 ## Latest from the blog
 
+- [How to check which AI crawlers your robots.txt lets in: 18 Dec 2026](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
 - [Multilingual website mistakes: what 5,783 sites get wrong: 16 Dec 2026](https://ndcompany.in/blogs/multilingual-website-mistakes)
 - [How to control Google Antigravity from your phone: 14 Dec 2026](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-- [How secure is your website? What 76,158 homepages show: 13 Dec 2026](https://ndcompany.in/blogs/website-security-study)
 
 [All posts](https://ndcompany.in/blogs)
 
