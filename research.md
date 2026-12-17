@@ -3,7 +3,7 @@ title: "Research: our website studies and open data | N&D Co."
 description: "Every study N&D Co. has run on websites, agencies and prices: headline figures, sample sizes, free CSV data under CC BY 4.0 and how to cite each one."
 url: "https://ndcompany.in/research"
 type: "CollectionPage"
-modified: "2026-12-17"
+modified: "2026-12-18"
 image: "https://ndcompany.in/assets/share/research.png"
 ---
 
@@ -13,11 +13,13 @@ Research
 
 We collect our own data on websites, agencies and prices, and publish each study with how we collected it and a CSV file you can reuse. Each entry below gives the headline figures, the sample, when we collected it and how to cite it.
 
-Updated 17 December 2026
+Updated 18 December 2026
 
 ## Using our data
 
 Every data file is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit N&D Co. and link to the study page. Cite the study page itself, not this list. Each study page explains how we collected the data and what it cannot tell you.
+
+The data files of our published studies are also archived for good on Zenodo, under one DOI that always points to the newest version: [10.5281/zenodo.25358309](https://doi.org/10.5281/zenodo.25358309). Files of newer studies join it once their posts are live.
 
 17 studies so far, newest first.
 
@@ -31,7 +33,7 @@ Sample: 5,783 multilingual sites, Worldwide. Collected November 2026.
 
 [Data file: multilingual-sites-2026.csv](https://ndcompany.in/assets/data/multilingual-sites-2026.csv)
 
-How to cite: N&D Co. (2026). "Multilingual website mistakes: what 5,783 sites get wrong". Data collected November 2026. https://ndcompany.in/blogs/multilingual-website-mistakes
+How to cite: N&D Co. (2026). "Multilingual website mistakes: what 5,783 sites get wrong". Data collected November 2026. https://ndcompany.in/blogs/multilingual-website-mistakes. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
 
@@ -43,7 +45,7 @@ Sample: 76,158 homepages, Worldwide. Collected November 2026.
 
 [Data file: website-security-2026.csv](https://ndcompany.in/assets/data/website-security-2026.csv)
 
-How to cite: N&D Co. (2026). "How secure is your website? What 76,158 homepages show". Data collected November 2026. https://ndcompany.in/blogs/website-security-study
+How to cite: N&D Co. (2026). "How secure is your website? What 76,158 homepages show". Data collected November 2026. https://ndcompany.in/blogs/website-security-study. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
 
@@ -54,7 +56,7 @@ Sample: 76,158 homepages, Worldwide. Collected November 2026.
 
 [Data file: contact-forms-captchas-2026.csv](https://ndcompany.in/assets/data/contact-forms-captchas-2026.csv)
 
-How to cite: N&D Co. (2026). "How to stop contact form spam: what 31,017 website forms use". Data collected November 2026. https://ndcompany.in/blogs/contact-form-spam
+How to cite: N&D Co. (2026). "How to stop contact form spam: what 31,017 website forms use". Data collected November 2026. https://ndcompany.in/blogs/contact-form-spam. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
 
@@ -65,7 +67,7 @@ Sample: 319 designer websites, United States. Collected November 2026.
 
 [Data file: logo-prices-us-2026.csv](https://ndcompany.in/assets/data/logo-prices-us-2026.csv)
 
-How to cite: N&D Co. (2026). "How much does a logo cost? What 319 US designers charge". Data collected November 2026. https://ndcompany.in/blogs/logo-design-cost
+How to cite: N&D Co. (2026). "How much does a logo cost? What 319 US designers charge". Data collected November 2026. https://ndcompany.in/blogs/logo-design-cost. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
 
@@ -77,7 +79,7 @@ Sample: 13,827 homepages, Netherlands. Collected November 2026.
 
 [Data file: website-security-2026.csv](https://ndcompany.in/assets/data/website-security-2026.csv)
 
-How to cite: N&D Co. (2026). "How secure are Dutch websites? What 13,827 .nl homepages show". Data collected November 2026. https://ndcompany.in/blogs/dutch-website-security
+How to cite: N&D Co. (2026). "How secure are Dutch websites? What 13,827 .nl homepages show". Data collected November 2026. https://ndcompany.in/blogs/dutch-website-security. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
 
@@ -88,7 +90,7 @@ Sample: 27 agency websites, India. Collected November 2026.
 
 [Data file: content-writing-india-2026.csv](https://ndcompany.in/assets/data/content-writing-india-2026.csv)
 
-How to cite: N&D Co. (2026). "Outsourcing content writing to India: what 21 agency websites tell a buyer". Data collected November 2026. https://ndcompany.in/blogs/outsource-content-writing-india
+How to cite: N&D Co. (2026). "Outsourcing content writing to India: what 21 agency websites tell a buyer". Data collected November 2026. https://ndcompany.in/blogs/outsource-content-writing-india. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
 
@@ -111,7 +113,7 @@ Sample: 4,564 small business websites, Ten countries. Collected November 2026.
 
 [Data file: ai-crawlers-2026.csv](https://ndcompany.in/assets/data/ai-crawlers-2026.csv)
 
-How to cite: N&D Co. (2026). "How many small business websites block AI crawlers? A study of 4,564 sites". Data collected November 2026. https://ndcompany.in/blogs/ai-crawler-blocking-study
+How to cite: N&D Co. (2026). "How many small business websites block AI crawlers? A study of 4,564 sites". Data collected November 2026. https://ndcompany.in/blogs/ai-crawler-blocking-study. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [How accessible are US small business websites? A study of 385 sites](https://ndcompany.in/blogs/small-business-website-accessibility-study)
 
@@ -122,7 +124,7 @@ Sample: 385 homepages, United States. Collected November 2026.
 
 [Data file: website-accessibility-2026.csv](https://ndcompany.in/assets/data/website-accessibility-2026.csv)
 
-How to cite: N&D Co. (2026). "How accessible are US small business websites? A study of 385 sites". Data collected November 2026. https://ndcompany.in/blogs/small-business-website-accessibility-study
+How to cite: N&D Co. (2026). "How accessible are US small business websites? A study of 385 sites". Data collected November 2026. https://ndcompany.in/blogs/small-business-website-accessibility-study. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
@@ -144,7 +146,7 @@ Sample: 30 agency websites, India. Collected November 2026.
 
 [Data file: wordpress-india-2026.csv](https://ndcompany.in/assets/data/wordpress-india-2026.csv)
 
-How to cite: N&D Co. (2026). "Hire a WordPress developer in India: what 30 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/hire-wordpress-developer-india
+How to cite: N&D Co. (2026). "Hire a WordPress developer in India: what 30 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/hire-wordpress-developer-india. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
 
@@ -155,7 +157,7 @@ Sample: 50 restaurant chain logos, Worldwide. Collected November 2026.
 
 [Data file: restaurant-chain-logos-2026.csv](https://ndcompany.in/assets/data/restaurant-chain-logos-2026.csv)
 
-How to cite: N&D Co. (2026). "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business". Data collected November 2026. https://ndcompany.in/blogs/food-restaurant-logo-ideas
+How to cite: N&D Co. (2026). "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business". Data collected November 2026. https://ndcompany.in/blogs/food-restaurant-logo-ideas. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
 
@@ -166,7 +168,7 @@ Sample: 37 agency websites, India. Collected November 2026.
 
 [Data file: seo-agencies-india-2026.csv](https://ndcompany.in/assets/data/seo-agencies-india-2026.csv)
 
-How to cite: N&D Co. (2026). "How to choose an SEO agency in India: what 37 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/choose-seo-agency-india
+How to cite: N&D Co. (2026). "How to choose an SEO agency in India: what 37 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/choose-seo-agency-india. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
 
@@ -178,7 +180,7 @@ Sample: 901 businesses, Kolkata, India. Collected October 2026.
 
 [Data file: kolkata-websites-2026.csv](https://ndcompany.in/assets/data/kolkata-websites-2026.csv)
 
-How to cite: N&D Co. (2026). "How healthy are Kolkata small-business websites? We checked 901 businesses". Data collected October 2026. https://ndcompany.in/blogs/kolkata-small-business-websites
+How to cite: N&D Co. (2026). "How healthy are Kolkata small-business websites? We checked 901 businesses". Data collected October 2026. https://ndcompany.in/blogs/kolkata-small-business-websites. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
 
@@ -189,7 +191,7 @@ Sample: 108 agency websites, India. Collected October 2026.
 
 [Data file: agency-prices-india-2026.csv](https://ndcompany.in/assets/data/agency-prices-india-2026.csv)
 
-How to cite: N&D Co. (2026). "What Indian agencies charge in 2026: prices from 108 agency websites". Data collected October 2026. https://ndcompany.in/blogs/agency-prices-india
+How to cite: N&D Co. (2026). "What Indian agencies charge in 2026: prices from 108 agency websites". Data collected October 2026. https://ndcompany.in/blogs/agency-prices-india. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
 
@@ -200,7 +202,7 @@ Sample: 43 agency websites, United States. Collected November 2026.
 
 [Data file: us-agency-prices-2026.csv](https://ndcompany.in/assets/data/us-agency-prices-2026.csv)
 
-How to cite: N&D Co. (2026). "How to outsource web development to India: costs, contracts and time zones". Data collected November 2026. https://ndcompany.in/blogs/outsource-web-development-india
+How to cite: N&D Co. (2026). "How to outsource web development to India: costs, contracts and time zones". Data collected November 2026. https://ndcompany.in/blogs/outsource-web-development-india. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
 
@@ -211,7 +213,7 @@ Sample: 76,158 homepages, Worldwide. Collected November 2026.
 
 [Data file: google-business-website-signals-2026.csv](https://ndcompany.in/assets/data/google-business-website-signals-2026.csv)
 
-How to cite: N&D Co. (2026). "Google Business Profile guide: setup, cost, suspensions and removal". Data collected November 2026. https://ndcompany.in/blogs/google-business-profile-guide
+How to cite: N&D Co. (2026). "Google Business Profile guide: setup, cost, suspensions and removal". Data collected November 2026. https://ndcompany.in/blogs/google-business-profile-guide. Data: https://doi.org/10.5281/zenodo.25358309
 
 ## Have a question about your own website?
 
@@ -354,7 +356,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-17"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "Dataset",
@@ -385,6 +387,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/multilingual-website-mistakes#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -416,6 +425,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/website-security-study#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -447,6 +463,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/contact-form-spam#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -479,6 +502,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/logo-design-cost#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -510,6 +540,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/dutch-website-security#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -541,6 +578,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/outsource-content-writing-india#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -604,6 +648,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/ai-crawler-blocking-study#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -635,6 +686,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/small-business-website-accessibility-study#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -699,6 +757,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/hire-wordpress-developer-india#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -730,6 +795,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -761,6 +833,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/choose-seo-agency-india#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -793,6 +872,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/kolkata-small-business-websites#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -824,6 +910,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/agency-prices-india#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -856,6 +949,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/outsource-web-development-india#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
@@ -889,6 +989,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/google-business-profile-guide#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {

@@ -493,7 +493,8 @@ Send a few lines about your business and what you are trying to fix. We will rep
           "https://www.instagram.com/oceanofanything/",
           "https://www.facebook.com/nakshatra.ranjan.saha",
           "https://dev.to/oceanofanythingofficial",
-          "https://buddymite.in/team/nakshatra-ranjan-saha/"
+          "https://buddymite.in/team/nakshatra-ranjan-saha/",
+          "https://orcid.org/0009-0005-1033-3823"
         ]
       },
       "publisher": {

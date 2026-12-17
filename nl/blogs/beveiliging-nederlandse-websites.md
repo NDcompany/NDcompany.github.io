@@ -185,6 +185,8 @@ N&D Co. (2026). "Hoe veilig zijn Nederlandse websites? Wat 13.827 .nl-homepages 
 
 Je mag de gegevens vrij hergebruiken onder [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), met bronvermelding en een link naar deze pagina. [Download de onderzoeksgegevens (CSV)](https://ndcompany.in/assets/data/website-security-2026.csv).
 
+Ook blijvend gearchiveerd op Zenodo, met DOI [10.5281/zenodo.25358309](https://doi.org/10.5281/zenodo.25358309).
+
 ![Nakshatra Ranjan Saha, oprichter van N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
 
 [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
@@ -243,7 +245,8 @@ Vertel ons wat je wilt oplossen, dan sturen we je een paar vragen of meteen een 
           "https://www.instagram.com/oceanofanything/",
           "https://www.facebook.com/nakshatra.ranjan.saha",
           "https://dev.to/oceanofanythingofficial",
-          "https://buddymite.in/team/nakshatra-ranjan-saha/"
+          "https://buddymite.in/team/nakshatra-ranjan-saha/",
+          "https://orcid.org/0009-0005-1033-3823"
         ]
       },
       "publisher": {

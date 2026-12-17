@@ -348,7 +348,8 @@ Send a few lines about your business and what you are trying to fix. We will rep
           "https://www.instagram.com/oceanofanything/",
           "https://www.facebook.com/nakshatra.ranjan.saha",
           "https://dev.to/oceanofanythingofficial",
-          "https://buddymite.in/team/nakshatra-ranjan-saha/"
+          "https://buddymite.in/team/nakshatra-ranjan-saha/",
+          "https://orcid.org/0009-0005-1033-3823"
         ]
       },
       "publisher": {
@@ -431,6 +432,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/small-business-website-accessibility-study#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {

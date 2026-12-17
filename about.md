@@ -3,7 +3,7 @@ title: "About N&D Co. | Nexopoliton and Development Company"
 description: "N&D Co. is the trading name of Nexopoliton and Development Company Private Limited, a brand and growth agency in Barrackpore, Kolkata, for clients worldwide."
 url: "https://ndcompany.in/about"
 type: "AboutPage"
-modified: "2026-12-15"
+modified: "2026-12-18"
 image: "https://ndcompany.in/assets/share/about.png"
 ---
 
@@ -11,7 +11,7 @@ image: "https://ndcompany.in/assets/share/about.png"
 
 A brand and growth agency working with businesses worldwide, from Barrackpore, Kolkata, West Bengal, India.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 ## Who we are
 
@@ -120,7 +120,7 @@ Email [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 09455](
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-15"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "BreadcrumbList",

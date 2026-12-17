@@ -235,9 +235,11 @@ The table behind this post is [a CSV file (restaurant-chain-logos-2026.csv)](htt
 
 How to cite this study
 
-N&D Co. (2026). "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business". Data collected November 2026. https://ndcompany.in/blogs/food-restaurant-logo-ideas
+N&D Co. (2026). "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business". Data collected November 2026. https://ndcompany.in/blogs/food-restaurant-logo-ideas. Data: https://doi.org/10.5281/zenodo.25358309
 
 The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/restaurant-chain-logos-2026.csv).
+
+Also archived for good on Zenodo, with the DOI [10.5281/zenodo.25358309](https://doi.org/10.5281/zenodo.25358309).
 
 - [Logos](https://ndcompany.in/tags/logos)
 - [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
@@ -379,7 +381,8 @@ Send a few lines about your business and what you are trying to fix. We will rep
           "https://www.instagram.com/oceanofanything/",
           "https://www.facebook.com/nakshatra.ranjan.saha",
           "https://dev.to/oceanofanythingofficial",
-          "https://buddymite.in/team/nakshatra-ranjan-saha/"
+          "https://buddymite.in/team/nakshatra-ranjan-saha/",
+          "https://orcid.org/0009-0005-1033-3823"
         ]
       },
       "publisher": {
@@ -462,6 +465,13 @@ Send a few lines about your business and what you are trying to fix. We will rep
       ],
       "subjectOf": {
         "@id": "https://ndcompany.in/blogs/food-restaurant-logo-ideas#article"
+      },
+      "isPartOf": {
+        "@type": "Dataset",
+        "@id": "https://doi.org/10.5281/zenodo.25358309",
+        "name": "N&D Co. research data: web, agency and pricing studies, 2026",
+        "identifier": "https://doi.org/10.5281/zenodo.25358309",
+        "url": "https://doi.org/10.5281/zenodo.25358309"
       }
     },
     {
