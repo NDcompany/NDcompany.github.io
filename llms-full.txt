@@ -35448,11 +35448,11 @@ Research
 # Our research and open data
 
 Source: https://ndcompany.in/research
-Updated: 2026-12-14
+Updated: 2026-12-17
 
 We collect our own data on websites, agencies and prices, and publish each study with how we collected it and a CSV file you can reuse. Each entry below gives the headline figures, the sample, when we collected it and how to cite it.
 
-Updated 14 December 2026
+Updated 17 December 2026
 
 ## Using our data
 
@@ -36758,11 +36758,11 @@ Send the form and the PDF reaches you within 5 working days.
 # Websites, SEO and branding for businesses in the US, UK, Netherlands and UAE
 
 Source: https://ndcompany.in/socials
-Updated: 2026-12-15
+Updated: 2026-12-17
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 15 December 2026
+Updated 17 December 2026
 
 ## Start here
 

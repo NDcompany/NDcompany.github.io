@@ -1,0 +1,25 @@
+measure,base,base_sites,sites,percent,ci95_low,ci95_high
+noindex on the homepage,readable homepages,76049,2000,2.63,2.52,2.75
+canonical tag names another host,readable homepages,76049,571,0.75,0.69,0.81
+unfinished page: any kind,readable homepages,76049,2121,2.79,2.67,2.91
+unfinished page: coming soon or under construction,readable homepages,76049,976,1.28,1.21,1.37
+unfinished page: server or CMS default page,readable homepages,76049,559,0.74,0.68,0.80
+unfinished page: parked or for sale,readable homepages,76049,485,0.64,0.58,0.70
+unfinished page: hosting account suspended,readable homepages,76049,103,0.14,0.11,0.16
+at least one of noindex or canonical elsewhere or unfinished,readable homepages,76049,4537,5.97,5.80,6.14
+robots.txt refused our crawler the homepage,answering websites,79438,525,0.66,0.61,0.72
+homepage redirects to another domain,answering websites,79438,2590,3.26,3.14,3.39
+under 50 words without JavaScript,readable homepages,76049,11191,14.72,14.47,14.97
+no internal link without JavaScript,readable homepages,76049,11141,14.65,14.40,14.90
+no sitemap found,websites reached again,74535,26258,35.23,34.89,35.57
+no sitemap and no internal link,websites reached again,74535,6910,9.27,9.06,9.48
+noindex on a finished homepage,finished homepages,41975,651,1.55,1.44,1.67
+canonical names another host on a finished homepage,finished homepages,41975,341,0.81,0.73,0.90
+noindex or canonical elsewhere on a finished homepage,finished homepages,41975,986,2.35,2.21,2.50
+noindex: Wix homepages,Wix homepages,9381,452,4.82,4.40,5.27
+noindex: WordPress homepages,WordPress homepages,29005,601,2.07,1.91,2.24
+noindex: homepages with no platform detected,homepages with no platform detected,34224,944,2.76,2.59,2.94
+wrong canonical: a different website,canonicals naming another host,571,389,68.13,64.19,71.82
+wrong canonical: same name with another ending or a letter or two off,canonicals naming another host,571,78,13.66,11.09,16.72
+wrong canonical: another host of the same domain,canonicals naming another host,571,60,10.51,8.25,13.29
+wrong canonical: a test or builder address,canonicals naming another host,571,44,7.71,5.79,10.19

@@ -1,0 +1,156 @@
+part,group,measure,base,count,percent,ci95_low,ci95_high
+count,Singapore,restaurants and cafes with a website tag,5890,996,16.9,16.0,17.9
+count,Singapore,restaurants and cafes with only a Facebook or Instagram page,5890,100,1.7,1.4,2.1
+estimate,Singapore,restaurants and cafes with a working website (estimate),5890,,48,,
+count,Ireland,restaurants and cafes with a website tag,6301,1877,29.8,28.7,30.9
+count,Ireland,restaurants and cafes with only a Facebook or Instagram page,6301,268,4.3,3.8,4.8
+estimate,Ireland,restaurants and cafes with a working website (estimate),6301,,57,,
+count,New Zealand,restaurants and cafes with a website tag,8046,2019,25.1,24.2,26.1
+count,New Zealand,restaurants and cafes with only a Facebook or Instagram page,8046,176,2.2,1.9,2.5
+estimate,New Zealand,restaurants and cafes with a working website (estimate),8046,,61,,
+count,United Arab Emirates,restaurants and cafes with a website tag,7317,753,10.3,9.6,11.0
+count,United Arab Emirates,restaurants and cafes with only a Facebook or Instagram page,7317,87,1.2,1.0,1.5
+estimate,United Arab Emirates,restaurants and cafes with a working website (estimate),7317,,28,,
+count,Netherlands,restaurants and cafes with a website tag,22474,15565,69.3,68.7,69.9
+count,Netherlands,restaurants and cafes with only a Facebook or Instagram page,22474,234,1.0,0.9,1.2
+estimate,Netherlands,restaurants and cafes with a working website (estimate),22474,,75,,
+count,United Kingdom,restaurants and cafes with a website tag,68061,18211,26.8,26.4,27.1
+count,United Kingdom,restaurants and cafes with only a Facebook or Instagram page,68061,2026,3.0,2.9,3.1
+estimate,United Kingdom,restaurants and cafes with a working website (estimate),68061,,81,,
+count,Germany,restaurants and cafes with a website tag,134263,67576,50.3,50.1,50.6
+count,Germany,restaurants and cafes with only a Facebook or Instagram page,134263,3695,2.8,2.7,2.8
+estimate,Germany,restaurants and cafes with a working website (estimate),134263,,56,,
+count,Canada,restaurants and cafes with a website tag,36094,12185,33.8,33.3,34.2
+count,Canada,restaurants and cafes with only a Facebook or Instagram page,36094,427,1.2,1.1,1.3
+estimate,Canada,restaurants and cafes with a working website (estimate),36094,,73,,
+count,Australia,restaurants and cafes with a website tag,31336,7278,23.2,22.8,23.7
+count,Australia,restaurants and cafes with only a Facebook or Instagram page,31336,1146,3.7,3.5,3.9
+estimate,Australia,restaurants and cafes with a working website (estimate),31336,,57,,
+count,United States,restaurants and cafes with a website tag,235665,90691,38.5,38.3,38.7
+count,United States,restaurants and cafes with only a Facebook or Instagram page,235665,3859,1.6,1.6,1.7
+estimate,United States,restaurants and cafes with a working website (estimate),235665,,79,,
+count,All 10 countries,restaurants and cafes with a website tag,555447,217151,39.1,39.0,39.2
+count,All 10 countries,restaurants and cafes with only a Facebook or Instagram page,555447,12018,2.2,2.1,2.2
+estimate,All 10 countries,restaurants and cafes with a working website (estimate),555447,,70,,
+homepages,all eatery websites,a menu on or one click from the homepage,10667,7882,73.9,73.0,74.7
+homepages,all eatery websites,menu as a PDF,10667,852,8.0,7.5,8.5
+homepages,all eatery websites,online ordering,10667,4648,43.6,42.6,44.5
+homepages,all eatery websites,a delivery app link,10667,2299,21.6,20.8,22.3
+homepages,all eatery websites,table booking or reservations,10667,3725,34.9,34.0,35.8
+homepages,all eatery websites,opening hours on the page or in its code,10667,6533,61.2,60.3,62.2
+homepages,all eatery websites,a phone number,10667,7287,68.3,67.4,69.2
+homepages,all eatery websites,run by an ordering platform,10667,1465,13.7,13.1,14.4
+homepages,all eatery websites,an Instagram link,10667,4581,42.9,42.0,43.9
+homepages,all eatery websites,a Facebook link,10667,4719,44.2,43.3,45.2
+homepages,all eatery websites,under 50 words before scripts run,10667,1189,11.1,10.6,11.8
+homepages,all eatery websites,a meta description,10667,8122,76.1,75.3,76.9
+homepages,all eatery websites,LocalBusiness or Restaurant markup,10667,3006,28.2,27.3,29.0
+homepages,all eatery websites,an Instagram or Facebook link,10667,5595,52.5,51.5,53.4
+homepages,eatery websites with text,a menu on or one click from the homepage,9478,7632,80.5,79.7,81.3
+homepages,eatery websites with text,menu as a PDF,9478,817,8.6,8.1,9.2
+homepages,eatery websites with text,online ordering,9478,4202,44.3,43.3,45.3
+homepages,eatery websites with text,a delivery app link,9478,2179,23.0,22.2,23.8
+homepages,eatery websites with text,table booking or reservations,9478,3654,38.6,37.6,39.5
+homepages,eatery websites with text,opening hours on the page or in its code,9478,6033,63.7,62.7,64.6
+homepages,eatery websites with text,a phone number,9478,6706,70.8,69.8,71.7
+homepages,eatery websites with text,run by an ordering platform,9478,1461,15.4,14.7,16.2
+homepages,eatery websites with text,an Instagram link,9478,4457,47.0,46.0,48.0
+homepages,eatery websites with text,a Facebook link,9478,4618,48.7,47.7,49.7
+homepages,eatery websites with text,under 50 words before scripts run,9478,0,0.0,0.0,0.0
+homepages,eatery websites with text,a meta description,9478,7188,75.8,75.0,76.7
+homepages,eatery websites with text,LocalBusiness or Restaurant markup,9478,2510,26.5,25.6,27.4
+homepages,eatery websites with text,an Instagram or Facebook link,9478,5453,57.5,56.5,58.5
+homepages,own websites with text,a menu on or one click from the homepage,8017,6174,77.0,76.1,77.9
+homepages,own websites with text,menu as a PDF,8017,816,10.2,9.5,10.9
+homepages,own websites with text,online ordering,8017,2742,34.2,33.2,35.2
+homepages,own websites with text,a delivery app link,8017,823,10.3,9.6,10.9
+homepages,own websites with text,table booking or reservations,8017,3356,41.9,40.8,42.9
+homepages,own websites with text,opening hours on the page or in its code,8017,5420,67.6,66.6,68.6
+homepages,own websites with text,a phone number,8017,6175,77.0,76.1,77.9
+homepages,own websites with text,an Instagram link,8017,4395,54.8,53.7,55.9
+homepages,own websites with text,a Facebook link,8017,4514,56.3,55.2,57.4
+homepages,own websites with text,a meta description,8017,5929,74.0,73.0,74.9
+homepages,own websites with text,LocalBusiness or Restaurant markup,8017,2248,28.0,27.1,29.0
+homepages,own websites with text,an Instagram or Facebook link,8017,5343,66.6,65.6,67.7
+homepages,websites run by an ordering platform,a menu on or one click from the homepage,1461,1458,99.8,99.4,99.9
+homepages,websites run by an ordering platform,menu as a PDF,1461,1,0.1,0.0,0.4
+homepages,websites run by an ordering platform,online ordering,1461,1460,99.9,99.6,100.0
+homepages,websites run by an ordering platform,a delivery app link,1461,1356,92.8,91.4,94.0
+homepages,websites run by an ordering platform,table booking or reservations,1461,298,20.4,18.4,22.5
+homepages,websites run by an ordering platform,opening hours on the page or in its code,1461,613,42.0,39.5,44.5
+homepages,websites run by an ordering platform,a phone number,1461,531,36.3,33.9,38.8
+homepages,websites run by an ordering platform,an Instagram link,1461,62,4.2,3.3,5.4
+homepages,websites run by an ordering platform,a Facebook link,1461,104,7.1,5.9,8.6
+homepages,websites run by an ordering platform,a meta description,1461,1259,86.2,84.3,87.8
+homepages,websites run by an ordering platform,LocalBusiness or Restaurant markup,1461,262,17.9,16.1,20.0
+homepages,websites run by an ordering platform,an Instagram or Facebook link,1461,110,7.5,6.3,9.0
+homepages,own websites: restaurant,a menu on or one click from the homepage,2631,2133,81.1,79.5,82.5
+homepages,own websites: restaurant,menu as a PDF,2631,370,14.1,12.8,15.4
+homepages,own websites: restaurant,online ordering,2631,772,29.3,27.6,31.1
+homepages,own websites: restaurant,a delivery app link,2631,256,9.7,8.7,10.9
+homepages,own websites: restaurant,table booking or reservations,2631,1631,62.0,60.1,63.8
+homepages,own websites: restaurant,opening hours on the page or in its code,2631,1845,70.1,68.3,71.8
+homepages,own websites: restaurant,a phone number,2631,2124,80.7,79.2,82.2
+homepages,own websites: restaurant,an Instagram link,2631,1591,60.5,58.6,62.3
+homepages,own websites: restaurant,a Facebook link,2631,1615,61.4,59.5,63.2
+homepages,own websites: restaurant,a meta description,2631,2020,76.8,75.1,78.4
+homepages,own websites: restaurant,LocalBusiness or Restaurant markup,2631,792,30.1,28.4,31.9
+homepages,own websites: restaurant,an Instagram or Facebook link,2631,1877,71.3,69.6,73.0
+homepages,own websites: cafe,a menu on or one click from the homepage,1369,964,70.4,67.9,72.8
+homepages,own websites: cafe,menu as a PDF,1369,145,10.6,9.1,12.3
+homepages,own websites: cafe,online ordering,1369,265,19.4,17.4,21.5
+homepages,own websites: cafe,a delivery app link,1369,113,8.3,6.9,9.8
+homepages,own websites: cafe,table booking or reservations,1369,522,38.1,35.6,40.7
+homepages,own websites: cafe,opening hours on the page or in its code,1369,863,63.0,60.4,65.6
+homepages,own websites: cafe,a phone number,1369,972,71.0,68.5,73.3
+homepages,own websites: cafe,an Instagram link,1369,899,65.7,63.1,68.1
+homepages,own websites: cafe,a Facebook link,1369,805,58.8,56.2,61.4
+homepages,own websites: cafe,a meta description,1369,972,71.0,68.5,73.3
+homepages,own websites: cafe,LocalBusiness or Restaurant markup,1369,352,25.7,23.5,28.1
+homepages,own websites: cafe,an Instagram or Facebook link,1369,1020,74.5,72.1,76.7
+homepages,own websites: pizzeria,a menu on or one click from the homepage,2230,1754,78.7,76.9,80.3
+homepages,own websites: pizzeria,menu as a PDF,2230,194,8.7,7.6,9.9
+homepages,own websites: pizzeria,online ordering,2230,985,44.2,42.1,46.2
+homepages,own websites: pizzeria,a delivery app link,2230,237,10.6,9.4,12.0
+homepages,own websites: pizzeria,table booking or reservations,2230,679,30.4,28.6,32.4
+homepages,own websites: pizzeria,opening hours on the page or in its code,2230,1502,67.4,65.4,69.3
+homepages,own websites: pizzeria,a phone number,2230,1720,77.1,75.3,78.8
+homepages,own websites: pizzeria,an Instagram link,2230,1089,48.8,46.8,50.9
+homepages,own websites: pizzeria,a Facebook link,2230,1175,52.7,50.6,54.8
+homepages,own websites: pizzeria,a meta description,2230,1628,73.0,71.1,74.8
+homepages,own websites: pizzeria,LocalBusiness or Restaurant markup,2230,610,27.4,25.5,29.2
+homepages,own websites: pizzeria,an Instagram or Facebook link,2230,1384,62.1,60.0,64.1
+homepages,own websites: takeaway,a menu on or one click from the homepage,1196,913,76.3,73.8,78.7
+homepages,own websites: takeaway,menu as a PDF,1196,48,4.0,3.0,5.3
+homepages,own websites: takeaway,online ordering,1196,636,53.2,50.3,56.0
+homepages,own websites: takeaway,a delivery app link,1196,171,14.3,12.4,16.4
+homepages,own websites: takeaway,table booking or reservations,1196,229,19.1,17.0,21.5
+homepages,own websites: takeaway,opening hours on the page or in its code,1196,816,68.2,65.5,70.8
+homepages,own websites: takeaway,a phone number,1196,921,77.0,74.5,79.3
+homepages,own websites: takeaway,an Instagram link,1196,461,38.5,35.8,41.3
+homepages,own websites: takeaway,a Facebook link,1196,524,43.8,41.0,46.6
+homepages,own websites: takeaway,a meta description,1196,866,72.4,69.8,74.9
+homepages,own websites: takeaway,LocalBusiness or Restaurant markup,1196,300,25.1,22.7,27.6
+homepages,own websites: takeaway,an Instagram or Facebook link,1196,621,51.9,49.1,54.7
+homepages,own websites: bar,a menu on or one click from the homepage,591,410,69.4,65.5,73.0
+homepages,own websites: bar,menu as a PDF,591,59,10.0,7.8,12.7
+homepages,own websites: bar,online ordering,591,84,14.2,11.6,17.3
+homepages,own websites: bar,a delivery app link,591,46,7.8,5.9,10.2
+homepages,own websites: bar,table booking or reservations,591,295,49.9,45.9,53.9
+homepages,own websites: bar,opening hours on the page or in its code,591,394,66.7,62.8,70.3
+homepages,own websites: bar,a phone number,591,438,74.1,70.4,77.5
+homepages,own websites: bar,an Instagram link,591,355,60.1,56.1,63.9
+homepages,own websites: bar,a Facebook link,591,395,66.8,62.9,70.5
+homepages,own websites: bar,a meta description,591,443,75.0,71.3,78.3
+homepages,own websites: bar,LocalBusiness or Restaurant markup,591,194,32.8,29.2,36.7
+homepages,own websites: bar,an Instagram or Facebook link,591,441,74.6,71.0,78.0
+homepages,restaurant,run by an ordering platform,3054,166,5.4,4.7,6.3
+homepages,restaurant,under 50 words before scripts run,3054,258,8.4,7.5,9.5
+homepages,cafe,run by an ordering platform,1474,26,1.8,1.2,2.6
+homepages,cafe,under 50 words before scripts run,1474,79,5.4,4.3,6.6
+homepages,pizzeria,run by an ordering platform,3233,640,19.8,18.5,21.2
+homepages,pizzeria,under 50 words before scripts run,3233,365,11.3,10.2,12.4
+homepages,takeaway,run by an ordering platform,2260,624,27.6,25.8,29.5
+homepages,takeaway,under 50 words before scripts run,2260,441,19.5,17.9,21.2
+homepages,bar,run by an ordering platform,646,9,1.4,0.7,2.6
+homepages,bar,under 50 words before scripts run,646,46,7.1,5.4,9.4

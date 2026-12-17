@@ -1,0 +1,293 @@
+section,group,measure,homepages,count,percent_or_points,ci95_low,ci95_high
+share of homepages,All,has a title,190809,188315,98.69,98.64,98.74
+share of homepages,All,has a meta description,190809,149292,78.24,78.06,78.43
+share of homepages,All,exactly one h1,190809,104828,54.94,54.72,55.16
+share of homepages,All,no h1,190809,45230,23.70,23.51,23.90
+share of homepages,All,canonical names the page itself,190809,150403,78.82,78.64,79.01
+share of homepages,All,no canonical,190809,36548,19.15,18.98,19.33
+share of homepages,All,noindex on the homepage,190809,1954,1.02,0.98,1.07
+share of homepages,All,complete Open Graph tags,190809,97629,51.17,50.94,51.39
+share of homepages,All,JSON-LD structured data,190809,121635,63.75,63.53,63.96
+share of homepages,All,LocalBusiness structured data,190809,51933,27.22,27.02,27.42
+share of homepages,All,every image has an alt attribute,180354,147053,81.54,81.36,81.71
+share of homepages,All,at least half of images have alt text,180354,114866,63.69,63.47,63.91
+share of homepages,All,HTML over 500 KB,190809,24241,12.70,12.56,12.85
+share of homepages,All,HTML over 2 MB,190809,962,0.50,0.47,0.54
+share of homepages,All,under 100 words before scripts run,190809,16500,8.65,8.52,8.77
+share of homepages,All,passes all seven basics,190809,71099,37.26,37.05,37.48
+share of homepages,WordPress,has a title,78345,76755,97.97,97.87,98.07
+share of homepages,WordPress,has a meta description,78345,53411,68.17,67.85,68.50
+share of homepages,WordPress,exactly one h1,78345,42370,54.08,53.73,54.43
+share of homepages,WordPress,no h1,78345,19276,24.60,24.30,24.91
+share of homepages,WordPress,canonical names the page itself,78345,75146,95.92,95.78,96.05
+share of homepages,WordPress,no canonical,78345,2458,3.14,3.02,3.26
+share of homepages,WordPress,noindex on the homepage,78345,1009,1.29,1.21,1.37
+share of homepages,WordPress,complete Open Graph tags,78345,36987,47.21,46.86,47.56
+share of homepages,WordPress,JSON-LD structured data,78345,57425,73.30,72.99,73.61
+share of homepages,WordPress,LocalBusiness structured data,78345,12417,15.85,15.60,16.11
+share of homepages,WordPress,every image has an alt attribute,76998,64475,83.74,83.47,83.99
+share of homepages,WordPress,at least half of images have alt text,76998,43101,55.98,55.63,56.33
+share of homepages,WordPress,HTML over 500 KB,78345,2989,3.82,3.68,3.95
+share of homepages,WordPress,HTML over 2 MB,78345,107,0.14,0.11,0.16
+share of homepages,WordPress,under 100 words before scripts run,78345,3156,4.03,3.89,4.17
+share of homepages,WordPress,passes all seven basics,78345,30547,38.99,38.65,39.33
+share of homepages,Wix,has a title,18906,18893,99.93,99.88,99.96
+share of homepages,Wix,has a meta description,18906,16792,88.82,88.36,89.26
+share of homepages,Wix,exactly one h1,18906,8400,44.43,43.72,45.14
+share of homepages,Wix,no h1,18906,5340,28.25,27.61,28.89
+share of homepages,Wix,canonical names the page itself,18906,18822,99.56,99.45,99.64
+share of homepages,Wix,no canonical,18906,26,0.14,0.09,0.20
+share of homepages,Wix,noindex on the homepage,18906,504,2.67,2.45,2.91
+share of homepages,Wix,complete Open Graph tags,18906,9928,52.51,51.80,53.22
+share of homepages,Wix,JSON-LD structured data,18906,18159,96.05,95.76,96.32
+share of homepages,Wix,LocalBusiness structured data,18906,11333,59.94,59.24,60.64
+share of homepages,Wix,every image has an alt attribute,18659,18644,99.92,99.87,99.95
+share of homepages,Wix,at least half of images have alt text,18659,14954,80.14,79.57,80.71
+share of homepages,Wix,HTML over 500 KB,18906,15666,82.86,82.32,83.39
+share of homepages,Wix,HTML over 2 MB,18906,400,2.12,1.92,2.33
+share of homepages,Wix,under 100 words before scripts run,18906,2158,11.41,10.97,11.88
+share of homepages,Wix,passes all seven basics,18906,7352,38.89,38.19,39.58
+share of homepages,Squarespace,has a title,7858,7822,99.54,99.37,99.67
+share of homepages,Squarespace,has a meta description,7858,5519,70.23,69.21,71.24
+share of homepages,Squarespace,exactly one h1,7858,2592,32.99,31.95,34.03
+share of homepages,Squarespace,no h1,7858,2061,26.23,25.27,27.21
+share of homepages,Squarespace,canonical names the page itself,7858,7850,99.90,99.80,99.95
+share of homepages,Squarespace,no canonical,7858,3,0.04,0.01,0.11
+share of homepages,Squarespace,noindex on the homepage,7858,2,0.03,0.01,0.09
+share of homepages,Squarespace,complete Open Graph tags,7858,6576,83.69,82.85,84.49
+share of homepages,Squarespace,JSON-LD structured data,7858,7853,99.94,99.85,99.97
+share of homepages,Squarespace,LocalBusiness structured data,7858,5237,66.65,65.60,67.68
+share of homepages,Squarespace,every image has an alt attribute,7813,7026,89.93,89.24,90.57
+share of homepages,Squarespace,at least half of images have alt text,7813,5566,71.24,70.23,72.23
+share of homepages,Squarespace,HTML over 500 KB,7858,1445,18.39,17.55,19.26
+share of homepages,Squarespace,under 100 words before scripts run,7858,979,12.46,11.75,13.21
+share of homepages,Squarespace,passes all seven basics,7858,1933,24.60,23.66,25.56
+share of homepages,GoDaddy builder,has a title,4284,4277,99.84,99.66,99.92
+share of homepages,GoDaddy builder,has a meta description,4284,3308,77.22,75.94,78.45
+share of homepages,GoDaddy builder,exactly one h1,4284,2662,62.14,60.68,63.58
+share of homepages,GoDaddy builder,no h1,4284,64,1.49,1.17,1.90
+share of homepages,GoDaddy builder,canonical names the page itself,4284,1978,46.17,44.68,47.67
+share of homepages,GoDaddy builder,no canonical,4284,2304,53.78,52.29,55.27
+share of homepages,GoDaddy builder,noindex on the homepage,4284,0,0.00,0.00,0.09
+share of homepages,GoDaddy builder,complete Open Graph tags,4284,4073,95.07,94.39,95.68
+share of homepages,GoDaddy builder,JSON-LD structured data,4284,1379,32.19,30.81,33.60
+share of homepages,GoDaddy builder,LocalBusiness structured data,4284,1352,31.56,30.18,32.97
+share of homepages,GoDaddy builder,every image has an alt attribute,3399,1338,39.36,37.73,41.02
+share of homepages,GoDaddy builder,at least half of images have alt text,3399,2097,61.69,60.05,63.31
+share of homepages,GoDaddy builder,HTML over 500 KB,4284,18,0.42,0.27,0.66
+share of homepages,GoDaddy builder,under 100 words before scripts run,4284,179,4.18,3.62,4.82
+share of homepages,GoDaddy builder,passes all seven basics,4284,1354,31.61,30.23,33.01
+share of homepages,Shopify,has a title,3255,3221,98.96,98.54,99.25
+share of homepages,Shopify,has a meta description,3255,2774,85.22,83.96,86.40
+share of homepages,Shopify,exactly one h1,3255,2410,74.04,72.51,75.52
+share of homepages,Shopify,no h1,3255,271,8.33,7.42,9.32
+share of homepages,Shopify,canonical names the page itself,3255,3229,99.20,98.83,99.45
+share of homepages,Shopify,no canonical,3255,10,0.31,0.17,0.56
+share of homepages,Shopify,noindex on the homepage,3255,2,0.06,0.02,0.22
+share of homepages,Shopify,complete Open Graph tags,3255,2495,76.65,75.17,78.07
+share of homepages,Shopify,JSON-LD structured data,3255,2575,79.11,77.68,80.47
+share of homepages,Shopify,LocalBusiness structured data,3255,183,5.62,4.88,6.47
+share of homepages,Shopify,every image has an alt attribute,3229,2409,74.61,73.08,76.08
+share of homepages,Shopify,at least half of images have alt text,3229,2151,66.62,64.97,68.22
+share of homepages,Shopify,HTML over 500 KB,3255,798,24.52,23.07,26.02
+share of homepages,Shopify,under 100 words before scripts run,3255,63,1.94,1.52,2.47
+share of homepages,Shopify,passes all seven basics,3255,1954,60.03,58.34,61.70
+share of homepages,Jimdo,has a title,1580,1580,100.00,99.76,100.00
+share of homepages,Jimdo,has a meta description,1580,1305,82.59,80.65,84.38
+share of homepages,Jimdo,exactly one h1,1580,633,40.06,37.67,42.50
+share of homepages,Jimdo,no h1,1580,588,37.22,34.87,39.63
+share of homepages,Jimdo,canonical names the page itself,1580,1567,99.18,98.60,99.52
+share of homepages,Jimdo,no canonical,1580,12,0.76,0.43,1.32
+share of homepages,Jimdo,noindex on the homepage,1580,13,0.82,0.48,1.40
+share of homepages,Jimdo,complete Open Graph tags,1580,1349,85.38,83.55,87.04
+share of homepages,Jimdo,JSON-LD structured data,1580,435,27.53,25.39,29.79
+share of homepages,Jimdo,LocalBusiness structured data,1580,145,9.18,7.85,10.70
+share of homepages,Jimdo,every image has an alt attribute,1155,1060,91.77,90.05,93.22
+share of homepages,Jimdo,at least half of images have alt text,1155,339,29.35,26.80,32.04
+share of homepages,Jimdo,HTML over 500 KB,1580,4,0.25,0.10,0.65
+share of homepages,Jimdo,under 100 words before scripts run,1580,246,15.57,13.87,17.44
+share of homepages,Jimdo,passes all seven basics,1580,485,30.70,28.47,33.02
+share of homepages,Joomla,has a title,1170,1160,99.15,98.43,99.54
+share of homepages,Joomla,has a meta description,1170,990,84.62,82.43,86.57
+share of homepages,Joomla,exactly one h1,1170,461,39.40,36.64,42.23
+share of homepages,Joomla,no h1,1170,390,33.33,30.69,36.09
+share of homepages,Joomla,canonical names the page itself,1170,157,13.42,11.58,15.49
+share of homepages,Joomla,no canonical,1170,993,84.87,82.70,86.81
+share of homepages,Joomla,noindex on the homepage,1170,5,0.43,0.18,1.00
+share of homepages,Joomla,complete Open Graph tags,1170,93,7.95,6.53,9.64
+share of homepages,Joomla,JSON-LD structured data,1170,337,28.80,26.28,31.46
+share of homepages,Joomla,LocalBusiness structured data,1170,52,4.44,3.41,5.78
+share of homepages,Joomla,every image has an alt attribute,1156,852,73.70,71.09,76.16
+share of homepages,Joomla,at least half of images have alt text,1156,677,58.56,55.70,61.37
+share of homepages,Joomla,HTML over 500 KB,1170,7,0.60,0.29,1.23
+share of homepages,Joomla,under 100 words before scripts run,1170,93,7.95,6.53,9.64
+share of homepages,Joomla,passes all seven basics,1170,73,6.24,4.99,7.77
+share of homepages,Drupal,has a title,610,603,98.85,97.65,99.44
+share of homepages,Drupal,has a meta description,610,394,64.59,60.71,68.28
+share of homepages,Drupal,exactly one h1,610,316,51.80,47.84,55.74
+share of homepages,Drupal,no h1,610,139,22.79,19.63,26.28
+share of homepages,Drupal,canonical names the page itself,610,426,69.84,66.08,73.34
+share of homepages,Drupal,no canonical,610,42,6.89,5.13,9.18
+share of homepages,Drupal,noindex on the homepage,610,0,0.00,0.00,0.63
+share of homepages,Drupal,complete Open Graph tags,610,111,18.20,15.34,21.45
+share of homepages,Drupal,JSON-LD structured data,610,136,22.30,19.17,25.77
+share of homepages,Drupal,LocalBusiness structured data,610,63,10.33,8.16,13.00
+share of homepages,Drupal,every image has an alt attribute,604,350,57.95,53.97,61.82
+share of homepages,Drupal,at least half of images have alt text,604,325,53.81,49.82,57.75
+share of homepages,Drupal,HTML over 500 KB,610,8,1.31,0.67,2.57
+share of homepages,Drupal,under 100 words before scripts run,610,33,5.41,3.88,7.50
+share of homepages,Drupal,passes all seven basics,610,158,25.90,22.58,29.52
+share of homepages,TYPO3,has a title,573,552,96.34,94.46,97.59
+share of homepages,TYPO3,has a meta description,573,443,77.31,73.71,80.55
+share of homepages,TYPO3,exactly one h1,573,395,68.94,65.03,72.59
+share of homepages,TYPO3,no h1,573,95,16.58,13.76,19.85
+share of homepages,TYPO3,canonical names the page itself,573,444,77.49,73.89,80.72
+share of homepages,TYPO3,no canonical,573,94,16.40,13.60,19.66
+share of homepages,TYPO3,noindex on the homepage,573,4,0.70,0.27,1.78
+share of homepages,TYPO3,complete Open Graph tags,573,86,15.01,12.32,18.17
+share of homepages,TYPO3,JSON-LD structured data,573,193,33.68,29.93,37.65
+share of homepages,TYPO3,LocalBusiness structured data,573,138,24.08,20.76,27.75
+share of homepages,TYPO3,every image has an alt attribute,567,487,85.89,82.78,88.52
+share of homepages,TYPO3,at least half of images have alt text,567,330,58.20,54.10,62.19
+share of homepages,TYPO3,HTML over 500 KB,573,4,0.70,0.27,1.78
+share of homepages,TYPO3,under 100 words before scripts run,573,35,6.11,4.42,8.38
+share of homepages,TYPO3,passes all seven basics,573,256,44.68,40.66,48.77
+share of homepages,Framer,has a title,345,344,99.71,98.38,99.95
+share of homepages,Framer,has a meta description,345,341,98.84,97.06,99.55
+share of homepages,Framer,exactly one h1,345,88,25.51,21.19,30.36
+share of homepages,Framer,no h1,345,55,15.94,12.46,20.18
+share of homepages,Framer,canonical names the page itself,345,338,97.97,95.87,99.01
+share of homepages,Framer,no canonical,345,3,0.87,0.30,2.53
+share of homepages,Framer,noindex on the homepage,345,5,1.45,0.62,3.35
+share of homepages,Framer,complete Open Graph tags,345,285,82.61,78.26,86.24
+share of homepages,Framer,JSON-LD structured data,345,77,22.32,18.24,27.00
+share of homepages,Framer,LocalBusiness structured data,345,60,17.39,13.76,21.74
+share of homepages,Framer,every image has an alt attribute,335,324,96.72,94.22,98.16
+share of homepages,Framer,at least half of images have alt text,335,112,33.43,28.59,38.65
+share of homepages,Framer,HTML over 500 KB,345,112,32.46,27.74,37.57
+share of homepages,Framer,under 100 words before scripts run,345,21,6.09,4.02,9.13
+share of homepages,Framer,passes all seven basics,345,78,22.61,18.51,27.31
+WordPress by SEO plugin,no SEO plugin visible,has a title,46138,45150,97.86,97.72,97.99
+WordPress by SEO plugin,no SEO plugin visible,has a meta description,46138,25009,54.20,53.75,54.66
+WordPress by SEO plugin,no SEO plugin visible,exactly one h1,46138,23780,51.54,51.08,52.00
+WordPress by SEO plugin,no SEO plugin visible,no h1,46138,12205,26.45,26.05,26.86
+WordPress by SEO plugin,no SEO plugin visible,canonical names the page itself,46138,43478,94.23,94.02,94.44
+WordPress by SEO plugin,no SEO plugin visible,no canonical,46138,2185,4.74,4.55,4.93
+WordPress by SEO plugin,no SEO plugin visible,noindex on the homepage,46138,802,1.74,1.62,1.86
+WordPress by SEO plugin,no SEO plugin visible,complete Open Graph tags,46138,15499,33.59,33.16,34.03
+WordPress by SEO plugin,no SEO plugin visible,LocalBusiness structured data,46138,6963,15.09,14.77,15.42
+WordPress by SEO plugin,no SEO plugin visible,every image has an alt attribute,45172,36928,81.75,81.39,82.10
+WordPress by SEO plugin,no SEO plugin visible,at least half of images have alt text,45172,23897,52.90,52.44,53.36
+WordPress by SEO plugin,no SEO plugin visible,HTML over 500 KB,46138,1450,3.14,2.99,3.31
+WordPress by SEO plugin,no SEO plugin visible,HTML over 2 MB,46138,32,0.07,0.05,0.10
+WordPress by SEO plugin,no SEO plugin visible,under 100 words before scripts run,46138,2507,5.43,5.23,5.64
+WordPress by SEO plugin,no SEO plugin visible,passes all seven basics,46138,14330,31.06,30.64,31.48
+WordPress by SEO plugin,Yoast SEO,has a title,20661,20326,98.38,98.20,98.54
+WordPress by SEO plugin,Yoast SEO,has a meta description,20661,17464,84.53,84.03,85.01
+WordPress by SEO plugin,Yoast SEO,exactly one h1,20661,11770,56.97,56.29,57.64
+WordPress by SEO plugin,Yoast SEO,no h1,20661,4698,22.74,22.17,23.32
+WordPress by SEO plugin,Yoast SEO,canonical names the page itself,20661,20229,97.91,97.70,98.10
+WordPress by SEO plugin,Yoast SEO,no canonical,20661,198,0.96,0.83,1.10
+WordPress by SEO plugin,Yoast SEO,noindex on the homepage,20661,110,0.53,0.44,0.64
+WordPress by SEO plugin,Yoast SEO,complete Open Graph tags,20661,15780,76.38,75.79,76.95
+WordPress by SEO plugin,Yoast SEO,LocalBusiness structured data,20661,2262,10.95,10.53,11.38
+WordPress by SEO plugin,Yoast SEO,every image has an alt attribute,20451,17634,86.23,85.75,86.69
+WordPress by SEO plugin,Yoast SEO,at least half of images have alt text,20451,12233,59.82,59.14,60.49
+WordPress by SEO plugin,Yoast SEO,HTML over 500 KB,20661,960,4.65,4.37,4.94
+WordPress by SEO plugin,Yoast SEO,HTML over 2 MB,20661,57,0.28,0.21,0.36
+WordPress by SEO plugin,Yoast SEO,under 100 words before scripts run,20661,413,2.00,1.82,2.20
+WordPress by SEO plugin,Yoast SEO,passes all seven basics,20661,9935,48.09,47.40,48.77
+WordPress by SEO plugin,Rank Math,has a title,6708,6524,97.26,96.84,97.62
+WordPress by SEO plugin,Rank Math,has a meta description,6708,6495,96.82,96.38,97.22
+WordPress by SEO plugin,Rank Math,exactly one h1,6708,4287,63.91,62.75,65.05
+WordPress by SEO plugin,Rank Math,no h1,6708,1239,18.47,17.56,19.42
+WordPress by SEO plugin,Rank Math,canonical names the page itself,6708,6620,98.69,98.39,98.93
+WordPress by SEO plugin,Rank Math,no canonical,6708,72,1.07,0.85,1.35
+WordPress by SEO plugin,Rank Math,noindex on the homepage,6708,73,1.09,0.87,1.37
+WordPress by SEO plugin,Rank Math,complete Open Graph tags,6708,3143,46.85,45.66,48.05
+WordPress by SEO plugin,Rank Math,LocalBusiness structured data,6708,2645,39.43,38.27,40.61
+WordPress by SEO plugin,Rank Math,every image has an alt attribute,6615,5885,88.96,88.19,89.70
+WordPress by SEO plugin,Rank Math,at least half of images have alt text,6615,4312,65.19,64.03,66.32
+WordPress by SEO plugin,Rank Math,HTML over 500 KB,6708,425,6.34,5.78,6.94
+WordPress by SEO plugin,Rank Math,HTML over 2 MB,6708,11,0.16,0.09,0.29
+WordPress by SEO plugin,Rank Math,under 100 words before scripts run,6708,84,1.25,1.01,1.55
+WordPress by SEO plugin,Rank Math,passes all seven basics,6708,4013,59.82,58.65,60.99
+WordPress by SEO plugin,AIOSEO,has a title,4788,4706,98.29,97.88,98.62
+WordPress by SEO plugin,AIOSEO,has a meta description,4788,4394,91.77,90.96,92.52
+WordPress by SEO plugin,AIOSEO,exactly one h1,4788,2501,52.23,50.82,53.65
+WordPress by SEO plugin,AIOSEO,no h1,4788,1123,23.45,22.28,24.68
+WordPress by SEO plugin,AIOSEO,canonical names the page itself,4788,4770,99.62,99.41,99.76
+WordPress by SEO plugin,AIOSEO,no canonical,4788,3,0.06,0.02,0.18
+WordPress by SEO plugin,AIOSEO,noindex on the homepage,4788,24,0.50,0.34,0.74
+WordPress by SEO plugin,AIOSEO,complete Open Graph tags,4788,2524,52.72,51.30,54.13
+WordPress by SEO plugin,AIOSEO,LocalBusiness structured data,4788,533,11.13,10.27,12.05
+WordPress by SEO plugin,AIOSEO,every image has an alt attribute,4710,3986,84.63,83.57,85.63
+WordPress by SEO plugin,AIOSEO,at least half of images have alt text,4710,2627,55.77,54.35,57.19
+WordPress by SEO plugin,AIOSEO,HTML over 500 KB,4788,146,3.05,2.60,3.58
+WordPress by SEO plugin,AIOSEO,HTML over 2 MB,4788,7,0.15,0.07,0.30
+WordPress by SEO plugin,AIOSEO,under 100 words before scripts run,4788,151,3.15,2.70,3.69
+WordPress by SEO plugin,AIOSEO,passes all seven basics,4788,2238,46.74,45.33,48.16
+WordPress by SEO plugin,any SEO plugin,has a title,32207,31605,98.13,97.98,98.27
+WordPress by SEO plugin,any SEO plugin,has a meta description,32207,28402,88.19,87.83,88.53
+WordPress by SEO plugin,any SEO plugin,exactly one h1,32207,18590,57.72,57.18,58.26
+WordPress by SEO plugin,any SEO plugin,no h1,32207,7071,21.95,21.51,22.41
+WordPress by SEO plugin,any SEO plugin,canonical names the page itself,32207,31668,98.33,98.18,98.46
+WordPress by SEO plugin,any SEO plugin,no canonical,32207,273,0.85,0.75,0.95
+WordPress by SEO plugin,any SEO plugin,noindex on the homepage,32207,207,0.64,0.56,0.74
+WordPress by SEO plugin,any SEO plugin,complete Open Graph tags,32207,21488,66.72,66.20,67.23
+WordPress by SEO plugin,any SEO plugin,LocalBusiness structured data,32207,5454,16.93,16.53,17.35
+WordPress by SEO plugin,any SEO plugin,every image has an alt attribute,31826,27547,86.56,86.18,86.93
+WordPress by SEO plugin,any SEO plugin,at least half of images have alt text,31826,19204,60.34,59.80,60.88
+WordPress by SEO plugin,any SEO plugin,HTML over 500 KB,32207,1539,4.78,4.55,5.02
+WordPress by SEO plugin,any SEO plugin,HTML over 2 MB,32207,75,0.23,0.19,0.29
+WordPress by SEO plugin,any SEO plugin,under 100 words before scripts run,32207,649,2.02,1.87,2.17
+WordPress by SEO plugin,any SEO plugin,passes all seven basics,32207,16217,50.35,49.81,50.90
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,has a title,,,1.8,1.5,2.1
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,has a meta description,,,20.5,19.7,21.3
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,exactly one h1,,,-8.5,-9.6,-7.5
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,no h1,,,3.7,2.8,4.6
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,canonical names the page itself,,,4.1,3.7,4.5
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,no canonical,,,-3.4,-3.7,-3.0
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,noindex on the homepage,,,1.4,1.0,1.8
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,complete Open Graph tags,,,3.7,2.6,4.7
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,JSON-LD structured data,,,23.0,22.3,23.6
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,LocalBusiness structured data,,,41.5,40.7,42.3
+"Wix minus WordPress, same trade and country (percentage points)",587 trade and country pairs,every image has an alt attribute,,,15.7,15.2,16.2
+"Wix minus WordPress, same trade and country (percentage points)",587 trade and country pairs,at least half of images have alt text,,,24.4,23.5,25.3
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,HTML over 500 KB,,,78.0,77.3,78.7
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,HTML over 2 MB,,,1.8,1.4,2.1
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,under 100 words before scripts run,,,6.5,5.9,7.1
+"Wix minus WordPress, same trade and country (percentage points)",592 trade and country pairs,passes all seven basics,,,1.5,0.5,2.5
+median,All,median HTML in KB,190809,,128,,
+median,All,median compressed HTML in KB,190809,,25,,
+median,All,median words,190809,,502,,
+median,WordPress,median HTML in KB,78345,,145,,
+median,WordPress,median compressed HTML in KB,78345,,29,,
+median,WordPress,median words,78345,,618,,
+median,Wix,median HTML in KB,18906,,738,,
+median,Wix,median compressed HTML in KB,18906,,149,,
+median,Wix,median words,18906,,308,,
+median,Squarespace,median HTML in KB,7858,,252,,
+median,Squarespace,median compressed HTML in KB,7858,,34,,
+median,Squarespace,median words,7858,,331,,
+median,GoDaddy builder,median HTML in KB,4284,,132,,
+median,GoDaddy builder,median compressed HTML in KB,4284,,20,,
+median,GoDaddy builder,median words,4284,,342,,
+median,Shopify,median HTML in KB,3255,,296,,
+median,Shopify,median compressed HTML in KB,3255,,53,,
+median,Shopify,median words,3255,,730,,
+median,Jimdo,median HTML in KB,1580,,46,,
+median,Jimdo,median compressed HTML in KB,1580,,10,,
+median,Jimdo,median words,1580,,227,,
+median,Joomla,median HTML in KB,1170,,36,,
+median,Joomla,median compressed HTML in KB,1170,,8,,
+median,Joomla,median words,1170,,342,,
+median,Drupal,median HTML in KB,610,,41,,
+median,Drupal,median compressed HTML in KB,610,,12,,
+median,Drupal,median words,610,,350,,
+median,TYPO3,median HTML in KB,573,,46,,
+median,TYPO3,median compressed HTML in KB,573,,10,,
+median,TYPO3,median words,573,,426,,
+median,Framer,median HTML in KB,345,,414,,
+median,Framer,median compressed HTML in KB,345,,35,,
+median,Framer,median words,345,,1116,,
