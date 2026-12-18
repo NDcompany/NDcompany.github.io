@@ -1,9 +1,9 @@
 ---
-title: "ShoutingToad SEO Spider: free, open-source SEO crawler"
-description: "A free, open-source SEO spider for Windows, macOS and Linux. Crawl your site, audit it against 474 checks and export client-ready reports. No account."
+title: "ShoutingToad: free SEO spider for Windows, Mac and Linux"
+description: "A free, open-source SEO spider for Windows, macOS and Linux: 474 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier."
 url: "https://ndcompany.in/open-source/shoutingtoad"
 type: "SoftwareSourceCode"
-modified: "2026-12-15"
+modified: "2026-12-18"
 image: "https://ndcompany.in/assets/open-source/shoutingtoad-16x9.png"
 ---
 
@@ -15,7 +15,7 @@ Open source · Rust
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -308,6 +308,18 @@ Yes. Turn on JavaScript rendering and it uses a Chromium-based browser already o
 
 Yes. The command line can fail a build when a site has Issues at or above a chosen priority, when a named check fires, or only when Issues are new since the last crawl. It can also write a Markdown summary for a pull request and an SEO health badge. In the app, Reports > CI workflow (GitHub Actions) writes a ready-made workflow.
 
+**Does ShoutingToad find orphan pages?**
+
+Yes. An orphan page is one that no other page links to. Turn on crawling of the URLs in your XML sitemaps, and ShoutingToad flags every sitemap URL that the crawl found no link to. It also reports broken internal and external links, redirect chains and loops, and pages buried deep in the site.
+
+**Can I check a list of URLs without crawling the whole site?**
+
+Yes. List mode audits only the URLs you give it and follows no links: paste them into the app, or run shouting-toad list urls.txt --out report from the command line. We use list mode for our own studies, to recheck hundreds of thousands of URLs at a time.
+
+**Can it check my redirects after a site migration?**
+
+Yes. Before launch, write a redirect map of old URLs and their new pages. After launch, shouting-toad validate-redirects redirect_map.csv --out check visits every old URL and lists each one that does not go straight to its mapped page with a 301: temporary redirects, chains, 404s and wrong targets.
+
 ## More open-source work
 
 Rust
@@ -356,8 +368,8 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "@type": "WebPage",
       "@id": "https://ndcompany.in/open-source/shoutingtoad#webpage",
       "url": "https://ndcompany.in/open-source/shoutingtoad",
-      "name": "ShoutingToad SEO Spider: free, open-source SEO crawler",
-      "description": "A free, open-source SEO spider for Windows, macOS and Linux. Crawl your site, audit it against 474 checks and export client-ready reports. No account.",
+      "name": "ShoutingToad: free SEO spider for Windows, Mac and Linux",
+      "description": "A free, open-source SEO spider for Windows, macOS and Linux: 474 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -374,7 +386,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/shoutingtoad#code"
       },
-      "dateModified": "2026-12-15"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "SoftwareSourceCode",

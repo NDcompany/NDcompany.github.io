@@ -1,9 +1,9 @@
 ---
-title: "MailGrab: open-source email scraper in Python | N&D Co."
-description: "MailGrab, by Nakshatra Ranjan Saha, is a free, open-source Python tool that crawls a website for email addresses, checks robots.txt and runs as an MCP server."
+title: "MailGrab: check which emails your site exposes | N&D Co."
+description: "MailGrab is a free, open-source Python tool by Nakshatra Ranjan Saha that lists the email addresses a website publishes, follows robots.txt and runs over MCP."
 url: "https://ndcompany.in/open-source/mailgrab"
 type: "SoftwareSourceCode"
-modified: "2026-12-15"
+modified: "2026-12-18"
 image: "https://ndcompany.in/assets/open-source/mailgrab-16x9.png"
 ---
 
@@ -11,11 +11,11 @@ image: "https://ndcompany.in/assets/open-source/mailgrab-16x9.png"
 
 Open source · Python
 
-# MailGrab: an open-source email extractor in Python
+# MailGrab: see which email addresses your website exposes
 
 A crawler for checking which email addresses your own websites publish, and on which pages. It checks robots.txt by default and also runs as an MCP server.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** Python
@@ -385,6 +385,14 @@ It lowercases every address so case variants count once, drops 10 known placehol
 
 That depends on where you are, whose addresses they are and what you do with them, so ask a lawyer about your own case; this answer is not legal advice. An email address that relates to an identifiable person is personal data under laws such as India's Digital Personal Data Protection Act, 2023 and the EU's GDPR; the FTC's guide to the US CAN-SPAM Act, which covers all commercial email, lists harvesting email addresses among the practices that carry criminal penalties. Use MailGrab to audit your own sites or for research on sites you have permission to crawl, not to build mailing lists.
 
+**How do I check which email addresses my website shows?**
+
+Run MailGrab on your own site with --same-domain, so it stays on your website, and a short delay between requests. It writes every address it finds with the page it was found on, as CSV or JSON. Each line is an address that anyone, including a spammer's crawler, can read from that page.
+
+**How do I hide an address MailGrab finds?**
+
+The safest way is to remove it from the page and use a contact form, which puts no address in the page at all. In our own test of 16 hiding methods, only 3 beat both a page-source reader and a headless browser: a contact form, an image with a plain description as its alt text, and reversed text flipped back by CSS. Two of those 3 make life harder for real visitors.
+
 **Does MailGrab accept bug reports and pull requests?**
 
 Yes. Report bugs as issues in the MailGrab repository on GitHub, or fork it and send a pull request. TODO.md in the repository lists the open items and asks you to claim one with an issue before you start.
@@ -437,8 +445,8 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "@type": "WebPage",
       "@id": "https://ndcompany.in/open-source/mailgrab#webpage",
       "url": "https://ndcompany.in/open-source/mailgrab",
-      "name": "MailGrab: open-source email scraper in Python | N&D Co.",
-      "description": "MailGrab, by Nakshatra Ranjan Saha, is a free, open-source Python tool that crawls a website for email addresses, checks robots.txt and runs as an MCP server.",
+      "name": "MailGrab: check which emails your site exposes | N&D Co.",
+      "description": "MailGrab is a free, open-source Python tool by Nakshatra Ranjan Saha that lists the email addresses a website publishes, follows robots.txt and runs over MCP.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -455,7 +463,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/mailgrab#code"
       },
-      "dateModified": "2026-12-15"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "SoftwareSourceCode",

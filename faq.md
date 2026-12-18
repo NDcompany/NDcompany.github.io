@@ -3,7 +3,7 @@ title: "Frequently Asked Questions | N&D Co."
 description: "Every question about working with N&D Co. in one searchable place: pricing, timelines, process and support for every service, and our case studies."
 url: "https://ndcompany.in/faq"
 type: "WebPage"
-modified: "2026-12-15"
+modified: "2026-12-18"
 image: "https://ndcompany.in/assets/share/faq.png"
 ---
 
@@ -11,7 +11,7 @@ image: "https://ndcompany.in/assets/share/faq.png"
 
 Every answer in one place, from general questions about how we work to the details of each of our services and case studies. Search below, or filter by topic.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 **What services does N&D Co. offer? General**
 
@@ -1995,6 +1995,42 @@ Yes. The command line can fail a build when a site has Issues at or above a chos
 
 [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad#work-faq)
 
+**Does ShoutingToad find orphan pages? ShoutingToad (open source)**
+
+Yes. An orphan page is one that no other page links to. Turn on crawling of the URLs in your XML sitemaps, and ShoutingToad flags every sitemap URL that the crawl found no link to.
+
+[Read the full answer on the ShoutingToad page](https://ndcompany.in/open-source/shoutingtoad#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[ShoutingToad](https://ndcompany.in/open-source/shoutingtoad#work-faq)
+
+**Can I check a list of URLs without crawling the whole site? ShoutingToad (open source)**
+
+Yes. List mode audits only the URLs you give it and follows no links: paste them into the app, or run shouting-toad list urls.txt --out report from the command line.
+
+[Read the full answer on the ShoutingToad page](https://ndcompany.in/open-source/shoutingtoad#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[ShoutingToad](https://ndcompany.in/open-source/shoutingtoad#work-faq)
+
+**Can it check my redirects after a site migration? ShoutingToad (open source)**
+
+Yes. Before launch, write a redirect map of old URLs and their new pages.
+
+[Read the full answer on the ShoutingToad page](https://ndcompany.in/open-source/shoutingtoad#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[ShoutingToad](https://ndcompany.in/open-source/shoutingtoad#work-faq)
+
 **What is MailGrab? MailGrab (open source)**
 
 MailGrab is a free, open-source Python tool that crawls a website and lists the email addresses published on its pages, with the page where each one was found.
@@ -2092,6 +2128,30 @@ It lowercases every address so case variants count once, drops 10 known placehol
 **Is it legal to collect email addresses with MailGrab? MailGrab (open source)**
 
 That depends on where you are, whose addresses they are and what you do with them, so ask a lawyer about your own case; this answer is not legal advice.
+
+[Read the full answer on the MailGrab page](https://ndcompany.in/open-source/mailgrab#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[MailGrab](https://ndcompany.in/open-source/mailgrab#work-faq)
+
+**How do I check which email addresses my website shows? MailGrab (open source)**
+
+Run MailGrab on your own site with --same-domain, so it stays on your website, and a short delay between requests. It writes every address it finds with the page it was found on, as CSV or JSON.
+
+[Read the full answer on the MailGrab page](https://ndcompany.in/open-source/mailgrab#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[MailGrab](https://ndcompany.in/open-source/mailgrab#work-faq)
+
+**How do I hide an address MailGrab finds? MailGrab (open source)**
+
+The safest way is to remove it from the page and use a contact form, which puts no address in the page at all.
 
 [Read the full answer on the MailGrab page](https://ndcompany.in/open-source/mailgrab#work-faq)
 
@@ -2331,7 +2391,7 @@ Send a few lines about your business and we will reply with answers or a quote.
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-15"
+      "dateModified": "2026-12-18"
     },
     {
       "@type": "BreadcrumbList",

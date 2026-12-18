@@ -17576,11 +17576,11 @@ Open source · Rust
 # ShoutingToad SEO Spider: a free, open-source website crawler
 
 Source: https://ndcompany.in/open-source/shoutingtoad
-Updated: 2026-12-15
+Updated: 2026-12-18
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -17873,6 +17873,18 @@ Yes. Turn on JavaScript rendering and it uses a Chromium-based browser already o
 
 Yes. The command line can fail a build when a site has Issues at or above a chosen priority, when a named check fires, or only when Issues are new since the last crawl. It can also write a Markdown summary for a pull request and an SEO health badge. In the app, Reports > CI workflow (GitHub Actions) writes a ready-made workflow.
 
+**Does ShoutingToad find orphan pages?**
+
+Yes. An orphan page is one that no other page links to. Turn on crawling of the URLs in your XML sitemaps, and ShoutingToad flags every sitemap URL that the crawl found no link to. It also reports broken internal and external links, redirect chains and loops, and pages buried deep in the site.
+
+**Can I check a list of URLs without crawling the whole site?**
+
+Yes. List mode audits only the URLs you give it and follows no links: paste them into the app, or run shouting-toad list urls.txt --out report from the command line. We use list mode for our own studies, to recheck hundreds of thousands of URLs at a time.
+
+**Can it check my redirects after a site migration?**
+
+Yes. Before launch, write a redirect map of old URLs and their new pages. After launch, shouting-toad validate-redirects redirect_map.csv --out check visits every old URL and lists each one that does not go straight to its mapped page with a 301: temporary redirects, chains, 404s and wrong targets.
+
 ## More open-source work
 
 Rust
@@ -17920,11 +17932,11 @@ Open source · Rust
 # NosyJackdaw: an open-source engine for website research
 
 Source: https://ndcompany.in/open-source/nosyjackdaw
-Updated: 2026-12-15
+Updated: 2026-12-18
 
 A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -18165,14 +18177,14 @@ Our [software development](https://ndcompany.in/services/software-development) s
 
 Open source · Python
 
-# MailGrab: an open-source email extractor in Python
+# MailGrab: see which email addresses your website exposes
 
 Source: https://ndcompany.in/open-source/mailgrab
-Updated: 2026-12-15
+Updated: 2026-12-18
 
 A crawler for checking which email addresses your own websites publish, and on which pages. It checks robots.txt by default and also runs as an MCP server.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** Python
@@ -18542,6 +18554,14 @@ It lowercases every address so case variants count once, drops 10 known placehol
 
 That depends on where you are, whose addresses they are and what you do with them, so ask a lawyer about your own case; this answer is not legal advice. An email address that relates to an identifiable person is personal data under laws such as India's Digital Personal Data Protection Act, 2023 and the EU's GDPR; the FTC's guide to the US CAN-SPAM Act, which covers all commercial email, lists harvesting email addresses among the practices that carry criminal penalties. Use MailGrab to audit your own sites or for research on sites you have permission to crawl, not to build mailing lists.
 
+**How do I check which email addresses my website shows?**
+
+Run MailGrab on your own site with --same-domain, so it stays on your website, and a short delay between requests. It writes every address it finds with the page it was found on, as CSV or JSON. Each line is an address that anyone, including a spammer's crawler, can read from that page.
+
+**How do I hide an address MailGrab finds?**
+
+The safest way is to remove it from the page and use a contact form, which puts no address in the page at all. In our own test of 16 hiding methods, only 3 beat both a page-source reader and a headless browser: a contact form, an image with a plain description as its alt text, and reversed text flipped back by CSS. Two of those 3 make life harder for real visitors.
+
 **Does MailGrab accept bug reports and pull requests?**
 
 Yes. Report bugs as issues in the MailGrab repository on GitHub, or fork it and send a pull request. TODO.md in the repository lists the open items and asks you to claim one with an issue before you start.
@@ -18593,11 +18613,11 @@ Open source · TypeScript and Rust
 # CHERNOBYL: approve your AI coding agents from your phone
 
 Source: https://ndcompany.in/open-source/chernobyl
-Updated: 2026-12-15
+Updated: 2026-12-18
 
 An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
 
-Updated 15 December 2026
+Updated 18 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** TypeScript and Rust
