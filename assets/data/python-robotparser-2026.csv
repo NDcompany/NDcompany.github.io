@@ -1,0 +1,17 @@
+section,measure,base_files,count,percent,ci95_low,ci95_high
+features of files with rules,"uses * before the end of a path",187664,68766,36.64,36.43,36.86
+features of files with rules,"ends a path with *",187664,52682,28.07,27.87,28.28
+features of files with rules,"uses $ in a path",187664,13828,7.37,7.25,7.49
+features of files with rules,"allows /wp-admin/admin-ajax.php",187664,59452,31.68,31.47,31.89
+features of files with rules,"has more than one User-agent: * group",187664,13817,7.36,7.25,7.48
+features of files with rules,"uses * or $ anywhere in a path",187664,71955,38.34,38.12,38.56
+old vs new parser, agent ExampleBot,"at least one different answer",187664,132388,70.55,70.34,70.75
+old vs new parser, agent ExampleBot,"old parser allows a URL the file blocks",187664,83696,44.60,44.37,44.82
+old vs new parser, agent ExampleBot,"old parser blocks a URL the file allows",187664,71009,37.84,37.62,38.06
+old vs new parser, agent Googlebot,"at least one different answer",187664,130274,69.42,69.21,69.63
+old vs new parser, agent Googlebot,"old parser allows a URL the file blocks",187664,81680,43.52,43.30,43.75
+old vs new parser, agent Googlebot,"old parser blocks a URL the file allows",187664,70740,37.70,37.48,37.91
+differ by cause, agent ExampleBot,"files using * or $",71955,70760,98.34,98.24,98.43
+differ by cause, agent ExampleBot,"no wildcards, allows /wp-admin/admin-ajax.php",48642,48044,98.77,98.67,98.86
+differ by cause, agent ExampleBot,"none of the above, repeated * groups",4886,1468,30.05,28.78,31.35
+differ by cause, agent ExampleBot,"none of the above",62181,12116,19.49,19.18,19.80
