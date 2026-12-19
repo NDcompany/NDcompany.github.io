@@ -3,7 +3,7 @@ title: "Nakshatra Ranjan Saha, Founder, CEO & Managing Director | N&D Co."
 description: "Nakshatra Ranjan Saha is the Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata: profile and articles on SEO, websites and branding."
 url: "https://ndcompany.in/team/nakshatra-ranjan-saha"
 type: "ProfilePage"
-modified: "2026-12-18T00:00:00+05:30"
+modified: "2026-12-20T00:00:00+05:30"
 image: "https://ndcompany.in/assets/share/team.png"
 ---
 
@@ -17,7 +17,7 @@ Team
 
 Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
-Updated 18 December 2026
+Updated 20 December 2026
 
 ![Nakshatra Ranjan Saha, Founder, CEO & Managing Director of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
@@ -43,6 +43,16 @@ Nakshatra Ranjan Saha is also the founder and editor of BuddyMite, which publish
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+Marketing
+
+Guide · 20 Dec 2026
+
+### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+
+Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+
+Read the guide
 
 SEO
 
@@ -591,7 +601,7 @@ Send a few lines about your business and what you need. We will reply with quest
         "@id": "https://ndcompany.in/team/nakshatra-ranjan-saha#breadcrumb"
       },
       "inLanguage": "en-IN",
-      "dateModified": "2026-12-18T00:00:00+05:30",
+      "dateModified": "2026-12-20T00:00:00+05:30",
       "mainEntity": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",

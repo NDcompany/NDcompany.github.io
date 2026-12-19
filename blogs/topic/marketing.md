@@ -3,7 +3,7 @@ title: "Marketing tips and insights for businesses | N&D Co."
 description: "Marketing tips and insights from N&D Co. for small and growing businesses: digital marketing, social media and content, what to try and what to measure."
 url: "https://ndcompany.in/blogs/topic/marketing"
 type: "CollectionPage"
-modified: "2026-12-04"
+modified: "2026-12-20"
 image: "https://ndcompany.in/assets/share/topic-marketing.png"
 ---
 
@@ -13,9 +13,19 @@ Topic
 
 Digital marketing, social media and content for small and growing businesses: what to try, what to measure and what to skip.
 
-Updated 4 December 2026
+Updated 20 December 2026
 
 ## Latest posts
+
+Marketing
+
+Guide · 20 Dec 2026
+
+### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+
+Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+
+Read the guide
 
 Marketing
 
@@ -39,6 +49,8 @@ Read the post
 
 ## Recently updated
 
+- [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+  20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
   18 Dec 2026
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
@@ -47,14 +59,12 @@ Read the post
   14 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
-- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-  13 Dec 2026
 
 ## Trending tags
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
-- [Logos](https://ndcompany.in/tags/logos)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Logos](https://ndcompany.in/tags/logos)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -140,12 +150,18 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "SEO or Google Ads first? What 9,948 websites show",
+            "url": "https://ndcompany.in/blogs/seo-or-google-ads-first"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Your ads report shows a high return but you are losing money: how to check it",
             "url": "https://ndcompany.in/blogs/check-ads-agency-report"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "12 restaurant ad examples and ideas, with food ads from our own work",
             "url": "https://ndcompany.in/blogs/restaurant-ad-ideas"
           }
@@ -157,7 +173,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-20"
     },
     {
       "@type": "Blog",

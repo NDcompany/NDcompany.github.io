@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-18"
+modified: "2026-12-20"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 18 December 2026
+Updated 20 December 2026
 
 ## Latest posts
+
+Marketing
+
+Guide · 20 Dec 2026
+
+### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+
+Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+
+Read the guide
 
 SEO
 
@@ -539,6 +549,8 @@ Read the guide
 
 ## Recently updated
 
+- [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+  20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
   18 Dec 2026
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
@@ -547,14 +559,12 @@ Read the guide
   14 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
-- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-  13 Dec 2026
 
 ## Trending tags
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
-- [Logos](https://ndcompany.in/tags/logos)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Logos](https://ndcompany.in/tags/logos)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -667,7 +677,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-18"
+      "dateModified": "2026-12-20"
     },
     {
       "@type": "Blog",
@@ -680,6 +690,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/seo-or-google-ads-first#article",
+          "headline": "SEO or Google Ads first? What 9,948 websites show",
+          "description": "SEO or Google Ads first? Ads are faster, SEO costs nothing per visit. We checked 9,948 homepages to see how sites with an Ads tag do on SEO basics.",
+          "image": "https://ndcompany.in/assets/blog/seo-or-google-ads-first-16x9.png",
+          "url": "https://ndcompany.in/blogs/seo-or-google-ads-first",
+          "datePublished": "2026-12-20T00:00:00+05:30",
+          "dateModified": "2026-12-20T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/check-ai-crawlers-robots-txt#article",

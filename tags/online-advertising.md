@@ -3,7 +3,7 @@ title: "Online advertising: posts and projects | N&D Co."
 description: "Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales."
 url: "https://ndcompany.in/tags/online-advertising"
 type: "CollectionPage"
-modified: "2026-12-19"
+modified: "2026-12-20"
 image: "https://ndcompany.in/assets/share/tag-online-advertising.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.
 
-Updated 19 December 2026
+Updated 20 December 2026
 
 ## Online ads in short: what to make and how to read the report
 
@@ -24,6 +24,16 @@ The report needs reading with care. The ROAS in Google Ads and Meta Ads Manager 
 For [Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic) we studied competitors' ads before designing anything, then ran the campaigns in the clinic's own Meta ad account, with every creative in Dutch. Our agreement with the clinic lets us show the creatives only.
 
 ## Latest posts
+
+Marketing
+
+Guide · 20 Dec 2026
+
+### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+
+Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+
+Read the guide
 
 Marketing
 
@@ -61,6 +71,8 @@ See the project
 
 ## Recently updated
 
+- [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+  20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
   18 Dec 2026
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
@@ -69,14 +81,12 @@ See the project
   14 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
-- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-  13 Dec 2026
 
 ## Trending tags
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
-- [Logos](https://ndcompany.in/tags/logos)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Logos](https://ndcompany.in/tags/logos)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
@@ -94,6 +104,18 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 ## Rather hand it over?
 
 If you would rather have the work done for you, these are the services that cover it.
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
 
 ![Meta logo](https://ndcompany.in/assets/brands/meta.svg)
 
@@ -116,18 +138,6 @@ Learn more
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
-
-Learn more
-
-![Instagram logo](https://ndcompany.in/assets/brands/instagram.svg)
-
-![Facebook logo](https://ndcompany.in/assets/brands/facebook.svg)
-
-![TikTok logo](https://ndcompany.in/assets/brands/tiktok.svg)
-
-### [Social Media Management](https://ndcompany.in/services/social-media-management)
-
-A monthly content calendar, designed posts and captions, reels, scheduled publishing and replies to your audience.
 
 Learn more
 
@@ -162,18 +172,24 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "SEO or Google Ads first? What 9,948 websites show",
+            "url": "https://ndcompany.in/blogs/seo-or-google-ads-first"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Your ads report shows a high return but you are losing money: how to check it",
             "url": "https://ndcompany.in/blogs/check-ads-agency-report"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "12 restaurant ad examples and ideas, with food ads from our own work",
             "url": "https://ndcompany.in/blogs/restaurant-ad-ideas"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Meta ads for Yek Laser Clinic",
             "url": "https://ndcompany.in/projects/yek-laser-clinic"
           }
@@ -185,7 +201,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-19"
+      "dateModified": "2026-12-20"
     },
     {
       "@type": "Blog",

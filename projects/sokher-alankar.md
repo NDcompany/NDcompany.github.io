@@ -312,6 +312,16 @@ Yes, if their buyers use WhatsApp. The click-to-chat link takes any number in in
 
 Guides from our blogs on the same kind of work.
 
+Marketing
+
+Guide · 20 Dec 2026
+
+### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+
+Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+
+Read the guide
+
 SEO
 
 Guide · 18 Dec 2026
@@ -329,16 +339,6 @@ Insight · 16 Dec 2026
 ### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
 
 Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
-
-Websites
-
-Insight · 13 Dec 2026
-
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
 
 Read the post
 

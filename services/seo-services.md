@@ -302,6 +302,16 @@ See the project
 
 Guides on the work behind SEO Services.
 
+Marketing
+
+Guide · 20 Dec 2026
+
+### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+
+Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+
+Read the guide
+
 SEO
 
 Guide · 18 Dec 2026
@@ -321,16 +331,6 @@ Insight · 16 Dec 2026
 Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
 
 Read the post
-
-SEO
-
-Guide · 11 Dec 2026
-
-### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
-
-A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
 
 ## Ready to start?
 

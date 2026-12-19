@@ -77,6 +77,8 @@ Read the guide
 
 ## Recently updated
 
+- [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+  20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
   18 Dec 2026
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
@@ -85,14 +87,12 @@ Read the guide
   14 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
-- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-  13 Dec 2026
 
 ## Trending tags
 
 - [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
-- [Logos](https://ndcompany.in/tags/logos)
 - [Technical SEO](https://ndcompany.in/tags/technical-seo)
+- [Logos](https://ndcompany.in/tags/logos)
 - [Website costs](https://ndcompany.in/tags/website-costs)
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)

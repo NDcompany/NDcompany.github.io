@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-19"
+modified: "2026-12-20"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 19 December 2026
+Updated 20 December 2026
 
 ## Working with an agency
 
@@ -68,6 +68,45 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 
 [Everything tagged Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
 
+## Technical SEO
+
+15 posts
+
+Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
+
+- [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+  20 Dec 2026
+- [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+  18 Dec 2026
+- [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+  16 Dec 2026
+- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+  13 Dec 2026
+- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+  11 Dec 2026
+- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+  5 Dec 2026
+- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+  4 Dec 2026
+- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
+  5 Dec 2026
+- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+  5 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  5 Dec 2026
+- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
+  5 Dec 2026
+- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+  5 Dec 2026
+- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+  1 Dec 2026
+- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+  5 Dec 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  4 Dec 2026
+
+[Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
+
 ## Logos
 
 5 posts, 9 projects
@@ -105,43 +144,6 @@ The logo versions, file formats and sizes a business needs, from a square icon t
   Branding
 
 [Everything tagged Logos](https://ndcompany.in/tags/logos)
-
-## Technical SEO
-
-14 posts
-
-Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
-
-- [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-  18 Dec 2026
-- [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-  16 Dec 2026
-- [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-  13 Dec 2026
-- [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
-  11 Dec 2026
-- [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-  5 Dec 2026
-- [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
-  4 Dec 2026
-- [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
-  5 Dec 2026
-- [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
-  5 Dec 2026
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  5 Dec 2026
-- [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
-  5 Dec 2026
-- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  5 Dec 2026
-- [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
-  1 Dec 2026
-- [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
-  5 Dec 2026
-- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  4 Dec 2026
-
-[Everything tagged Technical SEO](https://ndcompany.in/tags/technical-seo)
 
 ## Website costs
 
@@ -428,6 +430,24 @@ Showing up when people nearby search for what you sell, and the relevance, dista
 
 [Everything tagged Local SEO](https://ndcompany.in/tags/local-seo)
 
+## Online advertising
+
+3 posts, 1 project
+
+Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.
+
+- [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+  20 Dec 2026
+- [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
+  1 Dec 2026
+- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
+  4 Dec 2026
+
+- [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
+  Marketing
+
+[Everything tagged Online advertising](https://ndcompany.in/tags/online-advertising)
+
 ## Google Business Profile
 
 3 posts
@@ -442,22 +462,6 @@ Claiming, verifying and keeping your free Google listing accurate on Search and 
   5 Dec 2026
 
 [Everything tagged Google Business Profile](https://ndcompany.in/tags/google-business-profile)
-
-## Online advertising
-
-2 posts, 1 project
-
-Google and Meta ads for small businesses: what to advertise, how conversions and ROAS are counted, and how to check an agency's ad report against your own sales.
-
-- [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
-  1 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
-
-- [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
-  Marketing
-
-[Everything tagged Online advertising](https://ndcompany.in/tags/online-advertising)
 
 ## Phishing
 
@@ -700,14 +704,14 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Logos",
-            "url": "https://ndcompany.in/tags/logos"
+            "name": "Technical SEO",
+            "url": "https://ndcompany.in/tags/technical-seo"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Technical SEO",
-            "url": "https://ndcompany.in/tags/technical-seo"
+            "name": "Logos",
+            "url": "https://ndcompany.in/tags/logos"
           },
           {
             "@type": "ListItem",
@@ -784,14 +788,14 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 16,
-            "name": "Google Business Profile",
-            "url": "https://ndcompany.in/tags/google-business-profile"
+            "name": "Online advertising",
+            "url": "https://ndcompany.in/tags/online-advertising"
           },
           {
             "@type": "ListItem",
             "position": 17,
-            "name": "Online advertising",
-            "url": "https://ndcompany.in/tags/online-advertising"
+            "name": "Google Business Profile",
+            "url": "https://ndcompany.in/tags/google-business-profile"
           },
           {
             "@type": "ListItem",
@@ -921,7 +925,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-19"
+      "dateModified": "2026-12-20"
     },
     {
       "@type": "BreadcrumbList",

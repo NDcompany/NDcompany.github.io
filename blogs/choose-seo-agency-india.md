@@ -427,6 +427,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"

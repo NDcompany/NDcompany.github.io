@@ -5,9 +5,22 @@
 <link href="https://ndcompany.in/blogs" rel="alternate" type="text/html"/>
 <link href="https://ndcompany.in/atom.xml" rel="self" type="application/atom+xml"/>
 <id>https://ndcompany.in/blogs</id>
-<updated>2026-12-18T00:00:00+05:30</updated>
+<updated>2026-12-20T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <icon>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</icon>
+<entry>
+<title>SEO or Google Ads first? What 9,948 websites show</title>
+<link href="https://ndcompany.in/blogs/seo-or-google-ads-first" rel="alternate" type="text/html"/>
+<media:content url="https://ndcompany.in/assets/blog/seo-or-google-ads-first-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
+<id>https://ndcompany.in/blogs/seo-or-google-ads-first</id>
+<published>2026-12-20T00:00:00+05:30</published>
+<updated>2026-12-20T00:00:00+05:30</updated>
+<author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
+<category term="marketing" label="Marketing" scheme="https://ndcompany.in/blogs/topic/"/>
+<category term="online-advertising" label="Online advertising" scheme="https://ndcompany.in/tags/"/>
+<category term="technical-seo" label="Technical SEO" scheme="https://ndcompany.in/tags/"/>
+<summary>SEO or Google Ads first? Ads are faster, SEO costs nothing per visit. We checked 9,948 homepages to see how sites with an Ads tag do on SEO basics.</summary>
+</entry>
 <entry>
 <title>How to check which AI crawlers your robots.txt lets in</title>
 <link href="https://ndcompany.in/blogs/check-ai-crawlers-robots-txt" rel="alternate" type="text/html"/>

@@ -3,7 +3,7 @@ title: "Research: our website studies and open data | N&D Co."
 description: "Every study N&D Co. has run on websites, agencies and prices: headline figures, sample sizes, free CSV data under CC BY 4.0 and how to cite each one."
 url: "https://ndcompany.in/research"
 type: "CollectionPage"
-modified: "2026-12-18"
+modified: "2026-12-19"
 image: "https://ndcompany.in/assets/share/research.png"
 ---
 
@@ -13,7 +13,7 @@ Research
 
 We collect our own data on websites, agencies and prices, and publish each study with how we collected it and a CSV file you can reuse. Each entry below gives the headline figures, the sample, when we collected it and how to cite it.
 
-Updated 18 December 2026
+Updated 19 December 2026
 
 ## Using our data
 
@@ -21,7 +21,18 @@ Every data file is free to reuse under [CC BY 4.0](https://creativecommons.org/l
 
 The data files of our published studies are also archived for good on Zenodo, under one DOI that always points to the newest version: [10.5281/zenodo.25358309](https://doi.org/10.5281/zenodo.25358309). Files of newer studies join it once their posts are live.
 
-17 studies so far, newest first.
+18 studies so far, newest first.
+
+## [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+
+Sample: 9,948 homepages, Worldwide. Collected November 2026.
+
+- In our study of 9,948 homepages, 318 (3.2%) carried a Google Ads tag in their own HTML. This is a lower count, because Tag Manager can load the tag out of sight.
+- 87.4% of the advertisers' homepages in our sample had a meta description, against 59.6% of the rest. That was the biggest gap of any basic we checked.
+
+[Data file: seo-ads-homepages-2026.csv](https://ndcompany.in/assets/data/seo-ads-homepages-2026.csv)
+
+How to cite: N&D Co. (2026). "SEO or Google Ads first? What 9,948 websites show". Data collected November 2026. https://ndcompany.in/blogs/seo-or-google-ads-first
 
 ## [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
 
@@ -249,102 +260,108 @@ Send a few lines about your business and what you are trying to fix. We will rep
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "SEO or Google Ads first? What 9,948 websites show",
+            "url": "https://ndcompany.in/blogs/seo-or-google-ads-first"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "Multilingual website mistakes: what 5,783 sites get wrong",
             "url": "https://ndcompany.in/blogs/multilingual-website-mistakes"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How secure is your website? What 76,158 homepages show",
             "url": "https://ndcompany.in/blogs/website-security-study"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How to stop contact form spam: what 31,017 website forms use",
             "url": "https://ndcompany.in/blogs/contact-form-spam"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How much does a logo cost? What 319 US designers charge",
             "url": "https://ndcompany.in/blogs/logo-design-cost"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "Outsourcing content writing to India: what 21 agency websites tell a buyer",
             "url": "https://ndcompany.in/blogs/outsource-content-writing-india"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "White label WordPress development: what 16 providers charge and how a build runs",
             "url": "https://ndcompany.in/blogs/white-label-wordpress-development"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "How accessible are US small business websites? A study of 385 sites",
             "url": "https://ndcompany.in/blogs/small-business-website-accessibility-study"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "Shopify development in India: what partners charge, from Shopify's own directory",
             "url": "https://ndcompany.in/blogs/shopify-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "Hire a WordPress developer in India: what 30 agency websites show",
             "url": "https://ndcompany.in/blogs/hire-wordpress-developer-india"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
             "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "How to choose an SEO agency in India: what 37 agency websites show",
             "url": "https://ndcompany.in/blogs/choose-seo-agency-india"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "name": "What Indian agencies charge in 2026: prices from 108 agency websites",
             "url": "https://ndcompany.in/blogs/agency-prices-india"
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 17,
             "name": "How to outsource web development to India: costs, contracts and time zones",
             "url": "https://ndcompany.in/blogs/outsource-web-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 18,
             "name": "Google Business Profile guide: setup, cost, suspensions and removal",
             "url": "https://ndcompany.in/blogs/google-business-profile-guide"
           }
@@ -356,7 +373,38 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-18"
+      "dateModified": "2026-12-19"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/seo-or-google-ads-first#dataset",
+      "name": "SEO or Google Ads first? What 9,948 websites show",
+      "description": "SEO or Google Ads first? Ads are faster, SEO costs nothing per visit. We checked 9,948 homepages to see how sites with an Ads tag do on SEO basics. Sample: 9,948 homepages, Worldwide, collected November 2026.",
+      "url": "https://ndcompany.in/blogs/seo-or-google-ads-first",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Online advertising",
+        "Technical SEO"
+      ],
+      "temporalCoverage": "2026-11",
+      "spatialCoverage": "Worldwide",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/seo-ads-homepages-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/seo-or-google-ads-first#article"
+      }
     },
     {
       "@type": "Dataset",
@@ -393,6 +441,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -433,6 +484,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -473,6 +527,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -514,6 +571,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -554,6 +614,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -594,6 +657,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -666,6 +732,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -706,6 +775,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -779,6 +851,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -819,6 +894,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -859,6 +937,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -900,6 +981,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -940,6 +1024,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -981,6 +1068,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
@@ -1023,6 +1113,9 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "@id": "https://doi.org/10.5281/zenodo.25358309",
         "name": "N&D Co. research data: web, agency and pricing studies, 2026",
         "description": "The data files behind the studies N&D Co. has published on websites, agencies and prices, one CSV per study, free to reuse under CC BY 4.0.",
+        "creator": {
+          "@id": "https://ndcompany.in/#ndco-organization"
+        },
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
