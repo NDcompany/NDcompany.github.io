@@ -5,9 +5,23 @@
 <link href="https://ndcompany.in/blogs" rel="alternate" type="text/html"/>
 <link href="https://ndcompany.in/atom.xml" rel="self" type="application/atom+xml"/>
 <id>https://ndcompany.in/blogs</id>
-<updated>2026-12-20T00:00:00+05:30</updated>
+<updated>2026-12-21T00:00:00+05:30</updated>
 <author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
 <icon>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</icon>
+<entry>
+<title>How to find orphan pages on your website, with our own site as the test</title>
+<link href="https://ndcompany.in/blogs/find-orphan-pages" rel="alternate" type="text/html"/>
+<media:content url="https://ndcompany.in/assets/blog/find-orphan-pages-16x9.png" medium="image" type="image/png" width="1200" height="675"/>
+<id>https://ndcompany.in/blogs/find-orphan-pages</id>
+<published>2026-12-21T00:00:00+05:30</published>
+<updated>2026-12-21T00:00:00+05:30</updated>
+<author><name>Nakshatra Ranjan Saha</name><uri>https://ndcompany.in/team/nakshatra-ranjan-saha</uri></author>
+<category term="seo" label="SEO" scheme="https://ndcompany.in/blogs/topic/"/>
+<category term="technical-seo" label="Technical SEO" scheme="https://ndcompany.in/tags/"/>
+<category term="seo-audits" label="SEO audits" scheme="https://ndcompany.in/tags/"/>
+<category term="google-search-console" label="Google Search Console" scheme="https://ndcompany.in/tags/"/>
+<summary>An orphan page has no internal links. Compare your crawl with your sitemap and Search Console, step by step, with a free crawler and our own results.</summary>
+</entry>
 <entry>
 <title>SEO or Google Ads first? What 9,948 websites show</title>
 <link href="https://ndcompany.in/blogs/seo-or-google-ads-first" rel="alternate" type="text/html"/>

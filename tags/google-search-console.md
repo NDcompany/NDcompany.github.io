@@ -3,7 +3,7 @@ title: "Google Search Console: posts and guides | N&D Co."
 description: "Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work."
 url: "https://ndcompany.in/tags/google-search-console"
 type: "CollectionPage"
-modified: "2026-12-05"
+modified: "2026-12-21"
 image: "https://ndcompany.in/assets/share/tag-google-search-console.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work.
 
-Updated 5 December 2026
+Updated 21 December 2026
 
 ## Search Console: ownership first, then the reports
 
@@ -24,6 +24,16 @@ Agencies rarely say who will own it. Of 37 Indian SEO agency websites we read on
 Once you own it, the reports do the checking. Page indexing validation typically takes up to about two weeks. After a speed fix goes live, Core Web Vitals validation watches the pages for 28 days, and that report includes indexed pages only ([reading the Core Web Vitals report](https://ndcompany.in/blogs/core-web-vitals-explained)). Visits from Google's AI features are counted in the Performance report under the Web search type ([measuring AI visibility in Search Console](https://ndcompany.in/blogs/optimize-content-for-llms)).
 
 ## Latest posts
+
+SEO
+
+Guide · 21 Dec 2026
+
+### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+
+An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+
+Read the guide
 
 SEO
 
@@ -87,6 +97,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+  21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
@@ -94,8 +106,6 @@ Read the guide
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
   16 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
-- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
 
 ## Trending tags
@@ -107,9 +117,9 @@ Read the guide
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [SEO audits](https://ndcompany.in/tags/seo-audits)
+- [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
-- [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -188,36 +198,42 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to find orphan pages on your website, with our own site as the test",
+            "url": "https://ndcompany.in/blogs/find-orphan-pages"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How long does SEO take? What Google says, and our own first weeks",
             "url": "https://ndcompany.in/blogs/how-long-does-seo-take"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Google's November 2026 core update is complete: what to do now",
             "url": "https://ndcompany.in/blogs/google-core-update-november-2026"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How to choose an SEO agency in India: what 37 agency websites show",
             "url": "https://ndcompany.in/blogs/choose-seo-agency-india"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "Technical SEO checklist for small business websites",
             "url": "https://ndcompany.in/blogs/technical-seo-checklist"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "Core Web Vitals explained for business owners",
             "url": "https://ndcompany.in/blogs/core-web-vitals-explained"
           }
@@ -229,7 +245,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "Blog",

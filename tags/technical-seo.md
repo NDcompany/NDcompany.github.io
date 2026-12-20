@@ -3,7 +3,7 @@ title: "Technical SEO: posts and guides | N&D Co."
 description: "Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages."
 url: "https://ndcompany.in/tags/technical-seo"
 type: "CollectionPage"
-modified: "2026-12-20"
+modified: "2026-12-21"
 image: "https://ndcompany.in/assets/share/tag-technical-seo.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
-Updated 20 December 2026
+Updated 21 December 2026
 
 ## What decides whether Google can index a page
 
@@ -24,6 +24,16 @@ The basics are often missing. Of 316 working Kolkata business websites we checke
 AI search adds crawlers, not new rules. Google says a page must be indexed and eligible for a snippet to appear in AI Overviews, and that you don't need an llms.txt file. OpenAI, Anthropic and Perplexity each run a search crawler separate from their training crawler, so a site can allow OAI-SearchBot and block GPTBot ([which AI crawlers to allow in robots.txt](https://ndcompany.in/blogs/optimize-content-for-llms)).
 
 ## Latest posts
+
+SEO
+
+Guide · 21 Dec 2026
+
+### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+
+An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+
+Read the guide
 
 Marketing
 
@@ -177,6 +187,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+  21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
@@ -184,8 +196,6 @@ Read the guide
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
   16 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
-- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
 
 ## Trending tags
@@ -197,9 +207,9 @@ Read the guide
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [SEO audits](https://ndcompany.in/tags/seo-audits)
+- [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
-- [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -278,90 +288,96 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to find orphan pages on your website, with our own site as the test",
+            "url": "https://ndcompany.in/blogs/find-orphan-pages"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "SEO or Google Ads first? What 9,948 websites show",
             "url": "https://ndcompany.in/blogs/seo-or-google-ads-first"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How to check which AI crawlers your robots.txt lets in",
             "url": "https://ndcompany.in/blogs/check-ai-crawlers-robots-txt"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Multilingual website mistakes: what 5,783 sites get wrong",
             "url": "https://ndcompany.in/blogs/multilingual-website-mistakes"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How secure is your website? What 76,158 homepages show",
             "url": "https://ndcompany.in/blogs/website-security-study"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How to check redirect chains and loops on a whole website",
             "url": "https://ndcompany.in/blogs/check-redirect-chains"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How to find broken links on your website, free, with no page limit",
             "url": "https://ndcompany.in/blogs/find-broken-links"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "SEO for React and single-page apps: how our React site scores 100",
             "url": "https://ndcompany.in/blogs/react-seo-single-page-apps"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do",
             "url": "https://ndcompany.in/blogs/shopify-ai-search"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "How long does SEO take? What Google says, and our own first weeks",
             "url": "https://ndcompany.in/blogs/how-long-does-seo-take"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "How do you optimize content for LLMs?",
             "url": "https://ndcompany.in/blogs/optimize-content-for-llms"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "name": "Technical SEO checklist for small business websites",
             "url": "https://ndcompany.in/blogs/technical-seo-checklist"
           }
@@ -373,7 +389,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-20"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "Blog",

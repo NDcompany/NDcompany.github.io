@@ -212,6 +212,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 21 Dec 2026
+
+### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+
+An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+
+Read the guide
+
+SEO
+
 Insight · 16 Dec 2026
 
 ### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
@@ -227,16 +237,6 @@ Guide · 11 Dec 2026
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
-
-Read the guide
-
-SEO
-
-Guide · 5 Dec 2026
-
-### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-
-A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
 
 Read the guide
 

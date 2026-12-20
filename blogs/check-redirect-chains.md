@@ -205,6 +205,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 21 Dec 2026
+
+### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+
+An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+
+Read the guide
+
+SEO
+
 Guide · 18 Dec 2026
 
 ### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
@@ -222,16 +232,6 @@ Insight · 16 Dec 2026
 Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
 
 Read the post
-
-SEO
-
-Guide · 5 Dec 2026
-
-### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
-
-A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
-
-Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 

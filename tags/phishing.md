@@ -59,6 +59,8 @@ Read the post
 
 ## Recently updated
 
+- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+  21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
@@ -66,8 +68,6 @@ Read the post
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
   16 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
-- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
 
 ## Trending tags
@@ -79,9 +79,9 @@ Read the post
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [SEO audits](https://ndcompany.in/tags/seo-audits)
+- [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
-- [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 
 [All tags](https://ndcompany.in/tags)
 

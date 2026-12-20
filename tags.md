@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-20"
+modified: "2026-12-21"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 20 December 2026
+Updated 21 December 2026
 
 ## Working with an agency
 
@@ -70,10 +70,12 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 
 ## Technical SEO
 
-15 posts
+16 posts
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
+- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+  21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
@@ -238,10 +240,12 @@ Decisions to settle before anyone designs or builds your site: its one job, its 
 
 ## SEO audits
 
-7 posts
+8 posts
 
 What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
 
+- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+  21 Dec 2026
 - [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
   11 Dec 2026
 - [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
@@ -258,6 +262,29 @@ What an SEO audit checks on a website, how its findings are ranked and scored, a
   5 Dec 2026
 
 [Everything tagged SEO audits](https://ndcompany.in/tags/seo-audits)
+
+## Google Search Console
+
+7 posts
+
+Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work.
+
+- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+  21 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  5 Dec 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  5 Dec 2026
+- [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
+  5 Dec 2026
+- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+  5 Dec 2026
+- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+  4 Dec 2026
+- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
+  4 Dec 2026
+
+[Everything tagged Google Search Console](https://ndcompany.in/tags/google-search-console)
 
 ## Social media creatives
 
@@ -348,27 +375,6 @@ How Google measures loading, response to taps and clicks, and layout shifts on r
   4 Dec 2026
 
 [Everything tagged Core Web Vitals](https://ndcompany.in/tags/core-web-vitals)
-
-## Google Search Console
-
-6 posts
-
-Setting up Google's free Search Console with the business as owner, then reading its indexing and Core Web Vitals reports and checking that fixes work.
-
-- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
-  5 Dec 2026
-- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
-  5 Dec 2026
-- [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
-  5 Dec 2026
-- [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
-  5 Dec 2026
-- [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
-  4 Dec 2026
-- [Core Web Vitals explained for business owners](https://ndcompany.in/blogs/core-web-vitals-explained)
-  4 Dec 2026
-
-[Everything tagged Google Search Console](https://ndcompany.in/tags/google-search-console)
 
 ## Website security
 
@@ -740,32 +746,32 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 8,
+            "name": "Google Search Console",
+            "url": "https://ndcompany.in/tags/google-search-console"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
             "name": "Social media creatives",
             "url": "https://ndcompany.in/tags/social-media-creatives"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Web accessibility",
             "url": "https://ndcompany.in/tags/web-accessibility"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "Brand guidelines",
             "url": "https://ndcompany.in/tags/brand-guidelines"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "Core Web Vitals",
             "url": "https://ndcompany.in/tags/core-web-vitals"
-          },
-          {
-            "@type": "ListItem",
-            "position": 12,
-            "name": "Google Search Console",
-            "url": "https://ndcompany.in/tags/google-search-console"
           },
           {
             "@type": "ListItem",
@@ -925,7 +931,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-20"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "BreadcrumbList",

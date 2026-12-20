@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-20"
+modified: "2026-12-21"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 20 December 2026
+Updated 21 December 2026
 
 ## Latest posts
+
+SEO
+
+Guide · 21 Dec 2026
+
+### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+
+An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+
+Read the guide
 
 Marketing
 
@@ -549,6 +559,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+  21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
@@ -556,8 +568,6 @@ Read the guide
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
   16 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
-- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
 
 ## Trending tags
@@ -569,9 +579,9 @@ Read the guide
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [SEO audits](https://ndcompany.in/tags/seo-audits)
+- [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
-- [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -677,7 +687,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-20"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "Blog",
@@ -690,6 +700,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/find-orphan-pages#article",
+          "headline": "How to find orphan pages on your website, with our own site as the test",
+          "description": "An orphan page has no internal links. Compare your crawl with your sitemap and Search Console, step by step, with a free crawler and our own results.",
+          "image": "https://ndcompany.in/assets/blog/find-orphan-pages-16x9.png",
+          "url": "https://ndcompany.in/blogs/find-orphan-pages",
+          "datePublished": "2026-12-21T00:00:00+05:30",
+          "dateModified": "2026-12-21T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/seo-or-google-ads-first#article",

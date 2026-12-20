@@ -31,9 +31,9 @@ Updated 19 December 2026
 
 ## Latest from the blog
 
+- [How to find orphan pages on your website, with our own site as the test: 21 Dec 2026](https://ndcompany.in/blogs/find-orphan-pages)
 - [SEO or Google Ads first? What 9,948 websites show: 20 Dec 2026](https://ndcompany.in/blogs/seo-or-google-ads-first)
 - [How to check which AI crawlers your robots.txt lets in: 18 Dec 2026](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-- [Multilingual website mistakes: what 5,783 sites get wrong: 16 Dec 2026](https://ndcompany.in/blogs/multilingual-website-mistakes)
 
 [All posts](https://ndcompany.in/blogs)
 

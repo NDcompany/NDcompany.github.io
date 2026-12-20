@@ -195,7 +195,7 @@ Google review
 
 Mumtaj Ahmad
 
-4 weeks ago
+a month ago
 
 ## Frequently asked questions
 
@@ -235,6 +235,16 @@ Often at the start, because a script for a 99acres or MagicBricks style site is 
 
 Guides from our blogs on the same kind of work.
 
+SEO
+
+Guide · 21 Dec 2026
+
+### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+
+An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+
+Read the guide
+
 Marketing
 
 Guide · 20 Dec 2026
@@ -254,16 +264,6 @@ Guide · 18 Dec 2026
 A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
 
 Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
 
 ## More projects
 

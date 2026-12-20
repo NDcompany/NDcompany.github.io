@@ -1,9 +1,9 @@
 ---
 title: "SEO audits: posts and guides | N&D Co."
-description: "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 7 posts from N&D Co."
+description: "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 8 posts from N&D Co."
 url: "https://ndcompany.in/tags/seo-audits"
 type: "CollectionPage"
-modified: "2026-12-11"
+modified: "2026-12-21"
 image: "https://ndcompany.in/assets/share/tag-seo-audits.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces.
 
-Updated 11 December 2026
+Updated 21 December 2026
 
 ## SEO audits: scope, scoring and price
 
@@ -24,6 +24,16 @@ Paid one-off audits are rarely priced in India: on the 108 agency websites we re
 A local business needs a different audit: the Business Profile, matching details across directories, reviews and local links, with a dated baseline before anything changes and a repeat every three months ([the local SEO audit checklist](https://ndcompany.in/blogs/local-seo-audit)).
 
 ## Latest posts
+
+SEO
+
+Guide · 21 Dec 2026
+
+### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+
+An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+
+Read the guide
 
 SEO
 
@@ -97,6 +107,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+  21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
@@ -104,8 +116,6 @@ Read the guide
 - [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
   16 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
-- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   14 Dec 2026
 
 ## Trending tags
@@ -117,9 +127,9 @@ Read the guide
 - [Food and drink branding](https://ndcompany.in/tags/food-and-drink-branding)
 - [Website planning](https://ndcompany.in/tags/website-planning)
 - [SEO audits](https://ndcompany.in/tags/seo-audits)
+- [Google Search Console](https://ndcompany.in/tags/google-search-console)
 - [Social media creatives](https://ndcompany.in/tags/social-media-creatives)
 - [Web accessibility](https://ndcompany.in/tags/web-accessibility)
-- [Brand guidelines](https://ndcompany.in/tags/brand-guidelines)
 
 [All tags](https://ndcompany.in/tags)
 
@@ -184,7 +194,7 @@ Send a few lines about your business and what you want to fix or build. We will 
       "@id": "https://ndcompany.in/tags/seo-audits#webpage",
       "url": "https://ndcompany.in/tags/seo-audits",
       "name": "SEO audits: posts and guides | N&D Co.",
-      "description": "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 7 posts from N&D Co.",
+      "description": "What an SEO audit checks on a website, how its findings are ranked and scored, and how to read the report it produces. 8 posts from N&D Co.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -198,42 +208,48 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How to find orphan pages on your website, with our own site as the test",
+            "url": "https://ndcompany.in/blogs/find-orphan-pages"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How to check redirect chains and loops on a whole website",
             "url": "https://ndcompany.in/blogs/check-redirect-chains"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How to find broken links on your website, free, with no page limit",
             "url": "https://ndcompany.in/blogs/find-broken-links"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Google's November 2026 core update is complete: what to do now",
             "url": "https://ndcompany.in/blogs/google-core-update-november-2026"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "White label SEO explained: how agencies resell SEO safely",
             "url": "https://ndcompany.in/blogs/white-label-seo-explained"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How much does SEO cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/seo-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How to run a local SEO audit: a checklist for small businesses",
             "url": "https://ndcompany.in/blogs/local-seo-audit"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "How our free SEO audit works, from request to report",
             "url": "https://ndcompany.in/blogs/free-seo-audit-how-it-works"
           }
@@ -245,7 +261,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-11"
+      "dateModified": "2026-12-21"
     },
     {
       "@type": "Blog",

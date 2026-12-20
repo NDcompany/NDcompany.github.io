@@ -6,8 +6,22 @@
 <atom:link href="https://ndcompany.in/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Insights, quick tips and plain guides from N&amp;D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.</description>
 <language>en-in</language>
-<lastBuildDate>Sat, 19 Dec 2026 18:30:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 18:30:00 GMT</lastBuildDate>
 <image><url>https://ndcompany.in/assets/logo/LOGO-LIGHT.png</url><title>N&amp;D Co. Blogs</title><link>https://ndcompany.in/blogs</link></image>
+<item>
+<title>How to find orphan pages on your website, with our own site as the test</title>
+<link>https://ndcompany.in/blogs/find-orphan-pages</link>
+<guid isPermaLink="true">https://ndcompany.in/blogs/find-orphan-pages</guid>
+<pubDate>Sun, 20 Dec 2026 18:30:00 GMT</pubDate>
+<dc:creator>Nakshatra Ranjan Saha</dc:creator>
+<category>SEO</category>
+<category>Technical SEO</category>
+<category>SEO audits</category>
+<category>Google Search Console</category>
+<description>An orphan page has no internal links. Compare your crawl with your sitemap and Search Console, step by step, with a free crawler and our own results.</description>
+<enclosure url="https://ndcompany.in/assets/pins/find-orphan-pages.jpg" length="85732" type="image/jpeg"/>
+<media:content url="https://ndcompany.in/assets/pins/find-orphan-pages.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+</item>
 <item>
 <title>SEO or Google Ads first? What 9,948 websites show</title>
 <link>https://ndcompany.in/blogs/seo-or-google-ads-first</link>
