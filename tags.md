@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-22"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 22 December 2026
+Updated 23 December 2026
 
 ## Working with an agency
 
@@ -54,7 +54,7 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
 - [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
   4 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
-  5 Dec 2026
+  22 Dec 2026
 - [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
   5 Dec 2026
 - [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
@@ -149,10 +149,12 @@ The logo versions, file formats and sizes a business needs, from a square icon t
 
 ## Website costs
 
-10 posts, 1 project
+11 posts, 1 project
 
 What a website costs to build and run: design and development, domains, hosting, store platforms, payment fees and tax, with the published prices behind each figure.
 
+- [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+  23 Dec 2026
 - [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
   5 Dec 2026
 - [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
@@ -166,7 +168,7 @@ What a website costs to build and run: design and development, domains, hosting,
 - [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
   5 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
-  5 Dec 2026
+  22 Dec 2026
 - [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
   5 Dec 2026
 - [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
@@ -529,6 +531,17 @@ Software that fills standard documents, such as affidavits and declarations, fro
 - [Affidavit generator desktop app for an advocate's office](https://ndcompany.in/projects/affidavit-generator-software)
   Software
 
+## Online payments
+
+2 posts
+
+Payment gateways, checkout methods and payouts for an online store: what each provider asks of a business before it can take cards.
+
+- [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+  23 Dec 2026
+- [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
+  1 Dec 2026
+
 ## Online reviews
 
 2 posts
@@ -645,15 +658,6 @@ Spreadsheet chores in Excel that a small tool can take over: supplier price list
 
 - [Click-to-paste tool for Excel price lists](https://ndcompany.in/projects/excel-click-to-paste-tool)
   Software
-
-## Online payments
-
-1 post
-
-Payment gateways, checkout methods and payouts for an online store: what each provider asks of a business before it can take cards.
-
-- [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
-  1 Dec 2026
 
 ## Property portals
 
@@ -836,80 +840,80 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 23,
+            "name": "Online payments",
+            "url": "https://ndcompany.in/tags#online-payments"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
             "name": "Online reviews",
             "url": "https://ndcompany.in/tags#online-reviews"
           },
           {
             "@type": "ListItem",
-            "position": 24,
+            "position": 25,
             "name": "Payment fraud",
             "url": "https://ndcompany.in/tags#payment-fraud"
           },
           {
             "@type": "ListItem",
-            "position": 25,
+            "position": 26,
             "name": "Trade marks",
             "url": "https://ndcompany.in/tags#trade-marks"
           },
           {
             "@type": "ListItem",
-            "position": 26,
+            "position": 27,
             "name": "WhatsApp orders",
             "url": "https://ndcompany.in/tags#whatsapp-orders"
           },
           {
             "@type": "ListItem",
-            "position": 27,
+            "position": 28,
             "name": "AI coding agents",
             "url": "https://ndcompany.in/tags#ai-coding-agents"
           },
           {
             "@type": "ListItem",
-            "position": 28,
+            "position": 29,
             "name": "Case management",
             "url": "https://ndcompany.in/tags#case-management"
           },
           {
             "@type": "ListItem",
-            "position": 29,
+            "position": 30,
             "name": "Content writing",
             "url": "https://ndcompany.in/tags#content-writing"
           },
           {
             "@type": "ListItem",
-            "position": 30,
+            "position": 31,
             "name": "Data management",
             "url": "https://ndcompany.in/tags#data-management"
           },
           {
             "@type": "ListItem",
-            "position": 31,
+            "position": 32,
             "name": "Desktop automation",
             "url": "https://ndcompany.in/tags#desktop-automation"
           },
           {
             "@type": "ListItem",
-            "position": 32,
+            "position": 33,
             "name": "Fonts",
             "url": "https://ndcompany.in/tags#fonts"
           },
           {
             "@type": "ListItem",
-            "position": 33,
+            "position": 34,
             "name": "Google Antigravity",
             "url": "https://ndcompany.in/tags#google-antigravity"
           },
           {
             "@type": "ListItem",
-            "position": 34,
+            "position": 35,
             "name": "Microsoft Excel",
             "url": "https://ndcompany.in/tags#microsoft-excel"
-          },
-          {
-            "@type": "ListItem",
-            "position": 35,
-            "name": "Online payments",
-            "url": "https://ndcompany.in/tags#online-payments"
           },
           {
             "@type": "ListItem",
@@ -931,7 +935,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-22"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "BreadcrumbList",

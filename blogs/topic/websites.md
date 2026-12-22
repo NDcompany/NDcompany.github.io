@@ -3,7 +3,7 @@ title: "Website tips and guides for businesses | N&D Co."
 description: "Website tips and guides from N&D Co. for business owners: planning a site before you hire anyone, page speed and Core Web Vitals, and what to fix first."
 url: "https://ndcompany.in/blogs/topic/websites"
 type: "CollectionPage"
-modified: "2026-12-13"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/share/topic-websites.png"
 ---
 
@@ -13,9 +13,19 @@ Topic
 
 Planning, building and improving a business website: what to settle before you hire anyone, how page speed affects visitors and search, and what to fix first.
 
-Updated 13 December 2026
+Updated 23 December 2026
 
 ## Latest posts
+
+Websites
+
+Guide · 23 Dec 2026
+
+### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+
+Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+
+Read the guide
 
 Websites
 
@@ -179,16 +189,16 @@ Read the guide
 
 ## Recently updated
 
+- [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+  23 Dec 2026
+- [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+  22 Dec 2026
 - [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
   21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
   18 Dec 2026
-- [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-  16 Dec 2026
-- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
 
 ## Trending tags
 
@@ -280,96 +290,102 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How much does Shopify cost per month? Plans, fees and 25,572 apps",
+            "url": "https://ndcompany.in/blogs/shopify-monthly-cost"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How secure is your website? What 76,158 homepages show",
             "url": "https://ndcompany.in/blogs/website-security-study"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How to stop contact form spam: what 31,017 website forms use",
             "url": "https://ndcompany.in/blogs/contact-form-spam"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How to hide your email address from spam bots: 16 methods tested",
             "url": "https://ndcompany.in/blogs/hide-email-address-from-spammers"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "White label WordPress development: what 16 providers charge and how a build runs",
             "url": "https://ndcompany.in/blogs/white-label-wordpress-development"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How to run a free online store that takes orders on WhatsApp",
             "url": "https://ndcompany.in/blogs/free-online-store-whatsapp-orders"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "How accessible are US small business websites? A study of 385 sites",
             "url": "https://ndcompany.in/blogs/small-business-website-accessibility-study"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "Shopify development in India: what partners charge, from Shopify's own directory",
             "url": "https://ndcompany.in/blogs/shopify-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "Hire a WordPress developer in India: what 30 agency websites show",
             "url": "https://ndcompany.in/blogs/hire-wordpress-developer-india"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "The Quatgio email: a fake client brief that ends at a fake Google sign-in",
             "url": "https://ndcompany.in/blogs/quatgio-scam-email"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs",
             "url": "https://ndcompany.in/blogs/bilingual-websites-dubai"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "How much does a website cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/website-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "name": "What does a small business website cost in 2026?",
             "url": "https://ndcompany.in/blogs/small-business-website-cost"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "name": "How to plan a business website before you hire anyone",
             "url": "https://ndcompany.in/blogs/plan-a-business-website"
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 17,
             "name": "Core Web Vitals explained for business owners",
             "url": "https://ndcompany.in/blogs/core-web-vitals-explained"
           }
@@ -381,7 +397,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-13"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "Blog",

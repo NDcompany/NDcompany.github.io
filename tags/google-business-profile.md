@@ -57,16 +57,16 @@ Read the guide
 
 ## Recently updated
 
+- [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+  23 Dec 2026
+- [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+  22 Dec 2026
 - [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
   21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
   18 Dec 2026
-- [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-  16 Dec 2026
-- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
 
 ## Trending tags
 

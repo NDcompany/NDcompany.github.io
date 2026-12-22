@@ -273,6 +273,16 @@ Learn more
 
 Guides on the work behind E-commerce Solutions.
 
+Websites
+
+Guide · 23 Dec 2026
+
+### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+
+Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+
+Read the guide
+
 SEO
 
 Guide · 2 Dec 2026
@@ -290,16 +300,6 @@ Guide · 25 Nov 2026
 ### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
 A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
-
-The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 

@@ -393,6 +393,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
+Guide · 23 Dec 2026
+
+### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+
+Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+
+Read the guide
+
+Websites
+
 Insight · 13 Dec 2026
 
 ### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
@@ -408,16 +418,6 @@ Guide · 9 Dec 2026
 ### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
 
 In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
-
-Read the guide
-
-Websites
-
-Guide · 7 Dec 2026
-
-### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
-
-A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
 
 Read the guide
 

@@ -198,13 +198,13 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
-SEO
+Websites
 
-Guide · 21 Dec 2026
+Guide · 23 Dec 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
 
 Read the guide
 

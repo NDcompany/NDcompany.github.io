@@ -312,6 +312,16 @@ Yes, if their buyers use WhatsApp. The click-to-chat link takes any number in in
 
 Guides from our blogs on the same kind of work.
 
+Websites
+
+Guide · 23 Dec 2026
+
+### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+
+Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+
+Read the guide
+
 SEO
 
 Guide · 21 Dec 2026
@@ -329,16 +339,6 @@ Guide · 20 Dec 2026
 ### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
 
 Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
 
 Read the guide
 

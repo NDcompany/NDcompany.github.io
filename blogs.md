@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-21"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 21 December 2026
+Updated 23 December 2026
 
 ## Latest posts
+
+Websites
+
+Guide · 23 Dec 2026
+
+### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+
+Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+
+Read the guide
 
 SEO
 
@@ -559,16 +569,16 @@ Read the guide
 
 ## Recently updated
 
+- [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+  23 Dec 2026
+- [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+  22 Dec 2026
 - [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
   21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
   18 Dec 2026
-- [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-  16 Dec 2026
-- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
 
 ## Trending tags
 
@@ -687,7 +697,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-21"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "Blog",
@@ -700,6 +710,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/shopify-monthly-cost#article",
+          "headline": "How much does Shopify cost per month? Plans, fees and 25,572 apps",
+          "description": "Shopify costs $39 a month on Basic before fees and apps. We read 25,572 Shopify App Store pages to show what apps, themes and card fees add.",
+          "image": "https://ndcompany.in/assets/blog/shopify-monthly-cost-16x9.png",
+          "url": "https://ndcompany.in/blogs/shopify-monthly-cost",
+          "datePublished": "2026-12-23T00:00:00+05:30",
+          "dateModified": "2026-12-23T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/find-orphan-pages#article",
@@ -1254,7 +1277,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/agency-prices-india-16x9.png",
           "url": "https://ndcompany.in/blogs/agency-prices-india",
           "datePublished": "2026-10-29T00:00:00+05:30",
-          "dateModified": "2026-12-05T00:00:00+05:30",
+          "dateModified": "2026-12-22T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }

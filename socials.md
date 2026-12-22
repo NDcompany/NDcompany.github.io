@@ -3,7 +3,7 @@ title: "N&D Co. links: free audit, a call, our work"
 description: "Everything from our social profiles in one place: a free SEO audit, a 15-minute call, our projects, prices, our latest posts and where to follow us."
 url: "https://ndcompany.in/socials"
 type: "WebPage"
-modified: "2026-12-19"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/share/socials.png"
 ---
 
@@ -13,7 +13,7 @@ image: "https://ndcompany.in/assets/share/socials.png"
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 19 December 2026
+Updated 23 December 2026
 
 ## Start here
 
@@ -31,9 +31,9 @@ Updated 19 December 2026
 
 ## Latest from the blog
 
+- [How much does Shopify cost per month? Plans, fees and 25,572 apps: 23 Dec 2026](https://ndcompany.in/blogs/shopify-monthly-cost)
 - [How to find orphan pages on your website, with our own site as the test: 21 Dec 2026](https://ndcompany.in/blogs/find-orphan-pages)
 - [SEO or Google Ads first? What 9,948 websites show: 20 Dec 2026](https://ndcompany.in/blogs/seo-or-google-ads-first)
-- [How to check which AI crawlers your robots.txt lets in: 18 Dec 2026](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
 
 [All posts](https://ndcompany.in/blogs)
 
@@ -84,7 +84,7 @@ Ask an SEO question in our subreddit, [r/ProperSEO](https://www.reddit.com/r/Pro
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-19"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "BreadcrumbList",

@@ -39,6 +39,7 @@ Every page below is also available as Markdown: add .md to its address (https://
 ## Blogs
 
 - [Blogs](https://ndcompany.in/blogs): Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses.
+- [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost): Shopify costs $39 a month on Basic before fees and apps. We read 25,572 Shopify App Store pages to show what apps, themes and card fees add.
 - [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages): An orphan page has no internal links. Compare your crawl with your sitemap and Search Console, step by step, with a free crawler and our own results.
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first): SEO or Google Ads first? Ads are faster, SEO costs nothing per visit. We checked 9,948 homepages to see how sites with an Ads tag do on SEO basics.
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt): How to check which AI crawlers your robots.txt lets in, from GPTBot to ChatGPT search, with the rule behind each and our own file as the example.

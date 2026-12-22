@@ -3,7 +3,7 @@ title: "Website costs: posts and projects | N&D Co."
 description: "What a website costs to build and run: design and development, domains, hosting, store platforms, payment fees and tax, with the published prices behind each figure."
 url: "https://ndcompany.in/tags/website-costs"
 type: "CollectionPage"
-modified: "2026-12-22"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/share/tag-website-costs.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 What a website costs to build and run: design and development, domains, hosting, store platforms, payment fees and tax, with the published prices behind each figure.
 
-Updated 22 December 2026
+Updated 23 December 2026
 
 ## Website costs: renewals, fees and market rates
 
@@ -24,6 +24,16 @@ Build prices are harder to compare, because most agencies keep them off their we
 Where builders do publish, location shows in the price. Shopify partners based in India list a median starting price of $500 for a store build, against $1,150 for partners based in the US ([Shopify development prices by country](https://ndcompany.in/blogs/shopify-development-india)). In Dubai, the two agencies that price a bilingual English and Arabic site charge about 1.6 to 1.9 times their English-only price ([bilingual website prices in Dubai](https://ndcompany.in/blogs/bilingual-websites-dubai)).
 
 ## Latest posts
+
+Websites
+
+Guide · 23 Dec 2026
+
+### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+
+Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+
+Read the guide
 
 Websites
 
@@ -141,16 +151,16 @@ See the project
 
 ## Recently updated
 
+- [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+  23 Dec 2026
+- [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+  22 Dec 2026
 - [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
   21 Dec 2026
 - [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
   20 Dec 2026
 - [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
   18 Dec 2026
-- [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-  16 Dec 2026
-- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
 
 ## Trending tags
 
@@ -175,18 +185,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 If you would rather have the work done for you, these are the services that cover it.
 
-![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
-
-![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
-
-![React logo](https://ndcompany.in/assets/brands/react.svg)
-
-### [Website Design & Development](https://ndcompany.in/services/website-design-development)
-
-Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
-
-Learn more
-
 ![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
 
 ![WooCommerce logo](https://ndcompany.in/assets/brands/woocommerce.svg)
@@ -196,6 +194,18 @@ Learn more
 ### [E-commerce Solutions](https://ndcompany.in/services/ecommerce-solutions)
 
 Shopify, WooCommerce or custom stores with the catalog, payments, shipping and tax set up and tested before launch.
+
+Learn more
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 Learn more
 
@@ -242,66 +252,72 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "How much does Shopify cost per month? Plans, fees and 25,572 apps",
+            "url": "https://ndcompany.in/blogs/shopify-monthly-cost"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "White label WordPress development: what 16 providers charge and how a build runs",
             "url": "https://ndcompany.in/blogs/white-label-wordpress-development"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "How to take card payments on a UAE online store, with or without a trade licence",
             "url": "https://ndcompany.in/blogs/uae-online-store-payments"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "How to run a free online store that takes orders on WhatsApp",
             "url": "https://ndcompany.in/blogs/free-online-store-whatsapp-orders"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "Shopify development in India: what partners charge, from Shopify's own directory",
             "url": "https://ndcompany.in/blogs/shopify-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "Hire a WordPress developer in India: what 30 agency websites show",
             "url": "https://ndcompany.in/blogs/hire-wordpress-developer-india"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs",
             "url": "https://ndcompany.in/blogs/bilingual-websites-dubai"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "What Indian agencies charge in 2026: prices from 108 agency websites",
             "url": "https://ndcompany.in/blogs/agency-prices-india"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "How to outsource web development to India: costs, contracts and time zones",
             "url": "https://ndcompany.in/blogs/outsource-web-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "How much does a website cost in India in 2026?",
             "url": "https://ndcompany.in/blogs/website-cost-india"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "What does a small business website cost in 2026?",
             "url": "https://ndcompany.in/blogs/small-business-website-cost"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "Brand identity and free WhatsApp store for Sokher Alankar",
             "url": "https://ndcompany.in/projects/sokher-alankar"
           }
@@ -313,7 +329,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-22"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "Blog",
