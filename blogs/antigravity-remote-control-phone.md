@@ -63,11 +63,11 @@ Two limits matter in practice. First, the host machine has to stay awake with an
 
 ## What does a local companion do differently?
 
-A local companion is a program on your own PC that the phone talks to directly, with no vendor dashboard in between. CHERNOBYL is one: a free, GPL-3.0 Android app plus a Windows companion, built by our founder and released on 22 November 2026, with version 0.1.3 out on 23 December 2026. It is an independent project, not made by or affiliated with Google. The companion starts the Antigravity CLI in its Agent Client Protocol mode, which [Google documents as agy acp](https://antigravity.google/docs/cli/acp), a JSON-RPC server that editors such as Zed use.
+A local companion is a program on your own PC that the phone talks to directly, with no vendor dashboard in between. CHERNOBYL is one: a free, GPL-3.0 Android app plus a Windows companion, built by our founder and released on 22 November 2026. Version 0.2.0, out on 24 December 2026, added a Windows app, so setting it up needs no commands. It is an independent project, not made by or affiliated with Google. The companion starts the Antigravity CLI in its Agent Client Protocol mode, which [Google documents as agy acp](https://antigravity.google/docs/cli/acp), a JSON-RPC server that editors such as Zed use.
 
 In practice, the phone needs no Google Account, because it pairs with the PC once by a QR code that works for 5 minutes. Messages between the two are encrypted end to end after pairing, and there is no CHERNOBYL server to store them. The same phone screen also shows Claude Code, Codex and OpenCode sessions, so a mixed setup sits on one list. In contrast, Google's dashboard covers Antigravity alone, and its traffic path is not described on the docs page. The agent itself still sends your prompts to Google, as it does at the desk.
 
-*CHERNOBYL's welcome, approval and approvals screens, from the built-in demo on an Android 15 emulator. Demo data is marked Simulation.*
+*CHERNOBYL's welcome, approval and approvals screens, from the built-in demo on an Android 15 emulator, in the first version. Pair with a host is now called Connect your computer. Demo data is marked Simulation.*
 
 ## Allow once vs always allow: why the phone offers once only
 
@@ -83,16 +83,14 @@ The runs above used emulators and one PC, not a physical phone, so camera scanni
 
 ## How to set up CHERNOBYL for Antigravity
 
-Setting it up takes four steps and about 15 minutes, most of it downloads. The companion runs on Windows only today, and the Android app needs Android 7.0 or later. Sign in to agy once in a terminal first, because CHERNOBYL uses that sign-in and never copies it:
+Setting it up takes four steps and no commands. The PC side runs on Windows 10 or 11 only today, and the Android app needs Android 7.0 or later. Sign in to agy once in a terminal first, because CHERNOBYL uses that sign-in and never copies it:
 
-1. Download the APK, the Windows companion and SHA256SUMS.txt from the [CHERNOBYL releases page on GitHub](https://github.com/NDcompany/Chernobyl/releases), and check the hashes.
-2. Run the setup script from the source folder with the project folders the agent may use, and add -Antigravity.
-3. Open the app, choose Pair with a host and scan the QR code the script prints. From version 0.1.3 the code carries the access token, so there is nothing to type; keep it to yourself.
+1. Download CHERNOBYL-Setup.exe, the phone app's APK and SHA256SUMS.txt from the [CHERNOBYL releases page on GitHub](https://github.com/NDcompany/Chernobyl/releases), and check the hashes.
+2. Open CHERNOBYL-Setup.exe on the PC, press Add a folder for each project the agent may use, leave Antigravity ticked and press Continue.
+3. Install the APK on the phone and open it. Tap Connect your computer, then Scan the code, and point the camera at the code on the PC. Keep that code to yourself, because whoever scans it can control your agents.
 4. Pick Antigravity on the New task screen, choose a folder and describe the job.
 
-```plaintext
-powershell -ExecutionPolicy Bypass -File scripts\setup-windows.ps1 -Workspaces 'C:\Projects\my-app' -Exe "$HOME\Downloads\chernobyl-companion-0.1.3-windows-x64.exe" -Antigravity
-```
+Windows may warn you the first time, because the file is not signed with a paid certificate yet. Check its hash, then choose More info and Run anyway. If you also use OpenCode, or want to set every option yourself, follow the [guide to the setup script](https://github.com/NDcompany/Chernobyl/wiki/Set-up-with-the-script) instead.
 
 One gotcha cost us a run. Agy runs commands through Windows PowerShell found on PATH, so a companion started with a trimmed PATH that lacks the WindowsPowerShell folder makes every approved command fail. If approvals succeed on the phone but nothing happens on the PC, check PATH first. If you want an app like this built for your own team, it is the kind of work our [mobile app development](https://ndcompany.in/services/mobile-app-development) service covers, and our [guide to app development costs in India](https://ndcompany.in/blogs/app-development-cost-india) shows what such a build usually costs.
 
@@ -278,7 +276,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "AI coding agents, Google Antigravity",
       "genre": "Guide",
-      "wordCount": 1779,
+      "wordCount": 1834,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",
