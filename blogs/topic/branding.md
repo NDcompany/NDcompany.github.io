@@ -3,7 +3,7 @@ title: "Branding tips and guides: logos and identity | N&D Co."
 description: "Branding tips and guides from N&D Co.: what separates a logo from a brand identity, which files you should receive, and what a brand style guide needs."
 url: "https://ndcompany.in/blogs/topic/branding"
 type: "CollectionPage"
-modified: "2026-12-14"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/share/topic-branding.png"
 ---
 
@@ -13,7 +13,7 @@ Topic
 
 Brand identity work in plain words: what a logo does and does not cover, what a full identity includes, and how a style guide keeps everything consistent once it exists.
 
-Updated 14 December 2026
+Updated 23 December 2026
 
 ## Latest posts
 
@@ -71,14 +71,14 @@ Read the guide
 
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
   23 Dec 2026
+- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
+  23 Dec 2026
+- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
+  23 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
   22 Dec 2026
 - [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
   21 Dec 2026
-- [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
-  20 Dec 2026
-- [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-  18 Dec 2026
 
 ## Trending tags
 
@@ -205,7 +205,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-14"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "Blog",

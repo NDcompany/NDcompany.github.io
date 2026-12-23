@@ -20,7 +20,7 @@ Updated 23 December 2026
 - **Built by:** N&D Co.
 - **Language:** Rust
 - **Licence:** AGPL-3.0
-- **Version:** v0.1.0, released on 15 December 2026
+- **Version:** v0.1.1, released on 23 December 2026
 - **Runs on:** Windows 10 and 11 (64-bit), 64-bit x86 Linux
 - **Interfaces:** Command line, desktop app, MCP server
 
@@ -32,7 +32,7 @@ NosyJackdaw is a free, open-source engine for studying thousands of websites at 
 
 We built it at N&D Co. for the research behind our [blog](https://ndcompany.in/blogs) and our [SEO services](https://ndcompany.in/services/seo-services), after our own study scripts kept running into the same problems: memory, flaky networks, studies that waited silently on a person, and classes nobody had checked. It is written in Rust, with [DuckDB](https://duckdb.org/) built in for the analysis, and it uses [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad), our open-source SEO spider, as its crawler.
 
-Version 0.1.0 is the first public build and is early development: the job file format and the command line may still change before 1.0. It runs on Windows and Linux and is licensed under the AGPL-3.0.
+Version 0.1.1 is early development: the job file format and the command line may still change before 1.0. It runs on Windows and Linux and is licensed under the AGPL-3.0.
 
 ## Links, versions and releases
 
@@ -42,7 +42,7 @@ Version 0.1.0 is the first public build and is early development: the job file f
 | --- | --- |
 | Source code | [The NosyJackdaw repository on GitHub](https://github.com/NDcompany/NosyJackdaw) |
 | Documentation | [The NosyJackdaw documentation](https://github.com/NDcompany/NosyJackdaw/wiki) |
-| Current version | v0.1.0, released on 15 December 2026: [release notes for v0.1.0](https://github.com/NDcompany/NosyJackdaw/releases/tag/v0.1.0) |
+| Current version | v0.1.1, released on 23 December 2026: [release notes for v0.1.1](https://github.com/NDcompany/NosyJackdaw/releases/tag/v0.1.1) |
 | All releases | [Every NosyJackdaw release on GitHub](https://github.com/NDcompany/NosyJackdaw/releases) |
 | Commit history | [Every NosyJackdaw commit on GitHub](https://github.com/NDcompany/NosyJackdaw/commits/main), from the first on 3 December 2026 |
 | Licence | [The AGPL-3.0 licence](https://github.com/NDcompany/NosyJackdaw/blob/main/LICENSE) |
@@ -59,7 +59,7 @@ Every build is on the [NosyJackdaw releases page](https://github.com/NDcompany/N
 2. Run nosyjackdaw --version in a terminal to check it works, or open nosyjackdaw-app for the desktop app.
 3. For crawls, install [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad) too and set SHOUTING_TOAD_BIN to its path.
 
-The builds are not code-signed, so Windows may warn before the first run. Check the file against SHA256SUMS.txt if you want to be sure it is the one we published. You can also build NosyJackdaw from source with Rust; the first build compiles DuckDB and takes a while.
+The builds are not code-signed, so Windows may warn before the first run. Check the file against SHA256SUMS.txt if you want to be sure it is the one we published. Since version 0.1.1, GitHub Actions builds the files from the tagged source, and each release comes with a build attestation and a list of every dependency (SBOM). You can also build NosyJackdaw from source with Rust; the first build compiles DuckDB and takes a while.
 
 ## How a study runs
 
@@ -137,7 +137,7 @@ The repository ships the rules of our 2026 industries study as an example: 116 c
 
 ## Ask questions in SQL and build reports
 
-Every dataset is a folder of Parquet files that any data tool can read. Inside NosyJackdaw, DuckDB runs your SQL over them under a memory limit (1 GB by default), spilling to disk beyond it. Queries are read-only: a statement that writes files, attaches databases or reads files directly is refused, which matters when an AI agent writes the SQL.
+Every dataset is a folder of Parquet files that any data tool can read. Inside NosyJackdaw, DuckDB runs your SQL over them under a memory limit (1 GB by default), spilling to disk beyond it. Since version 0.1.1 this works without an internet connection; 0.1.0 downloaded a DuckDB extension at the first query. Queries are read-only: a statement that writes files, attaches databases or reads files directly is refused, which matters when an AI agent writes the SQL.
 
 A study file keeps the dataset bindings and queries together, so a new wave needs one command to analyse. A report file then turns the results into an HTML page with SVG charts and no scripts, the CSV files and a plain-text summary ready to paste into a message.
 
@@ -190,7 +190,7 @@ Yes. It is free and open source under the AGPL-3.0-or-later licence, with no acc
 
 **Which systems does NosyJackdaw run on?**
 
-Version 0.1.0 has builds for 64-bit Windows 10 and 11 and for 64-bit x86 Linux. Each is a zip or tarball with the command line and the desktop app, with nothing to install. It can also be built from source with Rust; the first build compiles DuckDB and takes a while.
+Version 0.1.1 has builds for 64-bit Windows 10 and 11 and for 64-bit x86 Linux with glibc 2.35 or newer, such as Ubuntu 22.04. Each is a zip or tarball with the command line and the desktop app, with nothing to install. It can also be built from source with Rust; the first build compiles DuckDB and takes a while.
 
 **Do I need ShoutingToad to use NosyJackdaw?**
 
@@ -206,7 +206,7 @@ Little. Every stage streams rows to Parquet files in parts instead of holding a 
 
 **Is NosyJackdaw ready for production use?**
 
-Version 0.1.0 is early development. It is what we use for our own studies, but the job file format and the command line may still change before 1.0, and the Wayback Machine history stage has not yet been tested against the live archive.
+Version 0.1.1 is early development. It is what we use for our own studies, but the job file format and the command line may still change before 1.0, and the Wayback Machine history stage has not yet been tested against the live archive.
 
 **Who built NosyJackdaw?**
 
@@ -285,12 +285,12 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "@id": "https://ndcompany.in/open-source/nosyjackdaw#code",
       "name": "NosyJackdaw",
       "description": "A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.",
-      "abstract": "NosyJackdaw is a free, open-source engine for studying thousands of websites at once. You describe a study as a job file: which sites, which checks and how often. NosyJackdaw collects the data once, on one machine with little memory, stores it as Parquet files and lets you ask it as many questions as you like in SQL, from the command line, a desktop app or an AI agent over the Model Context Protocol (MCP). We built it at N&D Co. for the research behind our blog and our SEO services, after our own study scripts kept running into the same problems: memory, flaky networks, studies that waited silently on a person, and classes nobody had checked. It is written in Rust, with DuckDB built in for the analysis, and it uses ShoutingToad, our open-source SEO spider, as its crawler. Version 0.1.0 is the first public build and is early development: the job file format and the command line may still change before 1.0. It runs on Windows and Linux and is licensed under the AGPL-3.0.",
+      "abstract": "NosyJackdaw is a free, open-source engine for studying thousands of websites at once. You describe a study as a job file: which sites, which checks and how often. NosyJackdaw collects the data once, on one machine with little memory, stores it as Parquet files and lets you ask it as many questions as you like in SQL, from the command line, a desktop app or an AI agent over the Model Context Protocol (MCP). We built it at N&D Co. for the research behind our blog and our SEO services, after our own study scripts kept running into the same problems: memory, flaky networks, studies that waited silently on a person, and classes nobody had checked. It is written in Rust, with DuckDB built in for the analysis, and it uses ShoutingToad, our open-source SEO spider, as its crawler. Version 0.1.1 is early development: the job file format and the command line may still change before 1.0. It runs on Windows and Linux and is licensed under the AGPL-3.0.",
       "url": "https://ndcompany.in/open-source/nosyjackdaw",
       "codeRepository": "https://github.com/NDcompany/NosyJackdaw",
       "programmingLanguage": "Rust",
       "license": "https://github.com/NDcompany/NosyJackdaw/blob/main/LICENSE",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "dateCreated": "2026-12-03",
       "image": [
         "https://ndcompany.in/assets/images/open-source/nosyjackdaw-v1.webp",

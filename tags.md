@@ -118,7 +118,7 @@ The logo versions, file formats and sizes a business needs, from a square icon t
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
-  14 Dec 2026
+  23 Dec 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
   4 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
@@ -188,7 +188,7 @@ What a website costs to build and run: design and development, domains, hosting,
 Logos, posters and promotions for restaurants, cafes, cloud kitchens and bars.
 
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
+  23 Dec 2026
 
 - [Ads, design, reels and social media for Kebabiyana](https://ndcompany.in/projects/kebabiyana)
   Marketing
@@ -295,7 +295,7 @@ Setting up Google's free Search Console with the business as owner, then reading
 Social media posts, ad creatives and posters for dishes, offers, events and memberships.
 
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
+  23 Dec 2026
 
 - [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
   Marketing
@@ -342,7 +342,7 @@ WCAG in plain words: contrast ratios for text, alt text, labelled form fields an
 Brand style guides that others can follow without asking you: logo rules, colour codes, fonts, voice and templates, kept as one current version.
 
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
-  14 Dec 2026
+  23 Dec 2026
 - [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
   4 Dec 2026
 - [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
@@ -449,7 +449,7 @@ Google and Meta ads for small businesses: what to advertise, how conversions and
 - [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
   1 Dec 2026
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  4 Dec 2026
+  23 Dec 2026
 
 - [Meta ads for Yek Laser Clinic](https://ndcompany.in/projects/yek-laser-clinic)
   Marketing

@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/restaurant-ad-ideas"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-11T00:00:00+05:30"
-modified: "2026-12-04T00:00:00+05:30"
+modified: "2026-12-23T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/restaurant-ad-ideas-16x9.png"
 ---
 
@@ -19,13 +19,13 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Fou
 
 Published 11 November 2026
 
-Updated 4 December 2026
+Updated 23 December 2026
 
-13 min read
+14 min read
 
 ![Illustration of three food ad frames in different shapes, each with a plate of momos, two of them with dashed boxes marking the area to keep free of text](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='130'%20y='130'%20width='440'%20height='550'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='350'%20cy='350'%20r='150'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='350'%20cy='350'%20r='108'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='305'%20cy='330'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(-22%20305%20330)'/%3e%3cellipse%20cx='360'%20cy='314'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(5%20360%20314)'/%3e%3cellipse%20cx='400'%20cy='350'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(25%20400%20350)'/%3e%3cellipse%20cx='330'%20cy='374'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(-10%20330%20374)'/%3e%3cellipse%20cx='385'%20cy='390'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(18%20385%20390)'/%3e%3ccircle%20cx='480'%20cy='230'%20r='58'%20fill='%23e76f51'/%3e%3ccircle%20cx='480'%20cy='230'%20r='34'%20fill='%23ffffff'/%3e%3crect%20x='240'%20y='570'%20width='220'%20height='56'%20rx='28'%20fill='%23333446'/%3e%3cpath%20d='M330%20598h60m-20-14l20%2014l-20%2014'%20stroke='%23ffffff'%20stroke-width='7'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='700'%20y='90'%20width='310'%20height='560'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M704%2094h302v78h-302zM704%20454h302v192h-302z'%20fill='%23e4e4e4'/%3e%3crect%20x='756'%20y='172'%20width='198'%20height='282'%20fill='none'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3ccircle%20cx='855'%20cy='313'%20r='86'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='855'%20cy='313'%20r='61'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='829'%20cy='301'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(-22%20829%20301)'/%3e%3cellipse%20cx='861'%20cy='292'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(5%20861%20292)'/%3e%3cellipse%20cx='883'%20cy='313'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(25%20883%20313)'/%3e%3cellipse%20cx='844'%20cy='327'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(-10%20844%20327)'/%3e%3cellipse%20cx='875'%20cy='336'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(18%20875%20336)'/%3e%3crect%20x='810'%20y='400'%20width='90'%20height='26'%20rx='13'%20fill='%23333446'/%3e%3crect%20x='1130'%20y='250'%20width='340'%20height='340'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='1164'%20y='284'%20width='272'%20height='272'%20fill='none'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3ccircle%20cx='1300'%20cy='420'%20r='100'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='1300'%20cy='420'%20r='72'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='1270'%20cy='406'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(-22%201270%20406)'/%3e%3cellipse%20cx='1307'%20cy='396'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(5%201307%20396)'/%3e%3cellipse%20cx='1333'%20cy='420'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(25%201333%20420)'/%3e%3cellipse%20cx='1287'%20cy='436'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(-10%201287%20436)'/%3e%3cellipse%20cx='1323'%20cy='447'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(18%201323%20447)'/%3e%3cpath%20d='M130%20760h1340'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
 
-The best restaurant advertisement examples are simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad examples and ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. The sizes each platform asks for, and a short checklist, come at the end.
+The best restaurant advertisement examples are simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad examples and ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. Ad text you can copy, the sizes each platform asks for and a short checklist come at the end.
 
 Key takeaways
 
@@ -33,7 +33,7 @@ Key takeaways
 - Meta recommends a 4:5 image at 1440 by 1800 pixels for Facebook and Instagram feed ads, and 9:16 at 1440 by 2560 for Stories and [Reels](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (archived copy of Meta's page).
 - In Stories and Reels, Meta suggests leaving at least 14% at the top, 35% at the bottom and 6% at each side free of text and logos, [on its Reels page](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels).
 - Google's [Performance Max image rules](https://support.google.com/google-ads/answer/14530211?hl=en) need square and landscape images, and Google recommends at least one image without text overlays for each shape.
-- Bar ads that show alcohol fall under [Meta's alcohol rules](https://web.archive.org/web/20261031051301/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) (archived copy): no one under 18, higher ages in some countries, and no alcohol ads at all in others.
+- Bar ads that show alcohol fall under [Meta's alcohol rules](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/): no one under 18, higher ages in some countries, and no alcohol ads at all in others.
 
 ## 1. A simple restaurant advertisement example: one dish, one price, one button
 
@@ -51,7 +51,7 @@ A discount gives people a reason to act this week rather than someday. Our BBQ c
 
 Weekend hours, a happy hour or a slow weekday evening are easy to fill with a fixed-time offer. The [Pio Bhai offer creative for Dream Bar](https://ndcompany.in/projects/dream-bar), a bar and restaurant in Barrackpore, Kolkata, puts every line of the offer in the left half of a black square: the name, "Saturday & Sunday", 8:00 PM to 10:00 PM and the address. A tall glass of beer fills the right half, and a round yellow stamp reads "Special 30% off offer". No text crosses the photo, so both stay readable.
 
-If your ad shows alcohol, check the platform rules first. According to [Meta's alcohol ad policy](https://web.archive.org/web/20261031051301/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) (archived copy), such ads may not target anyone under 18, higher ages apply in some countries (21 in the US) and alcohol ads are banned in others, including the UAE, Bangladesh and some Indian states. Google's [Business Profile posts policy](https://support.google.com/business/answer/7662907?hl=en) lets bars post but asks them to leave alcohol out of the content. This is a summary of the platforms' pages, not legal advice.
+If your ad shows alcohol, check the platform rules first. According to [Meta's alcohol ad policy](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/), such ads may not target anyone under 18, higher ages apply in some countries (21 in the US) and alcohol ads are banned in others, including the UAE, Bangladesh and some Indian states. Google's [Business Profile posts policy](https://support.google.com/business/answer/7662907?hl=en) lets bars post but asks them to leave alcohol out of the content. This is a summary of the platforms' pages, not legal advice.
 
 *Dream Bar's Pio Bhai offer: days, hours and address on the left, the drink on the right.*
 
@@ -114,6 +114,27 @@ The [same Google page](https://support.google.com/google-ads/answer/14530211?hl=
 ## 12. A free offer post on your Google Business Profile
 
 The offer you run on Instagram can also go on your Google listing, at no cost. According to Google's help page on [Business Profile posts](https://support.google.com/business/answer/7662907?hl=en), an offer needs a title, dates and a time, and can add a description, photo or video, coupon code, link and terms. Posts older than six months are archived unless they have a date range, and a phone number in the description may get the post rejected if Google cannot connect it to the business. Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en) ask for JPG or PNG files between 10 KB and 5 MB, 720 by 720 pixels recommended, in focus and well lit, without heavy filters.
+
+## Restaurant advertisement text examples you can copy
+
+The pictures above do most of the work, but someone still has to write the words. These are lines we wrote as patterns. Put your own details in the brackets, and use a line only if it is true of your place.
+
+**Restaurant ad text to fill in, by what you are advertising**
+
+| What you advertise | Headline | Main text | Button or last line |
+| --- | --- | --- | --- |
+| A new restaurant | We're open on [street] | [Cuisine], made to order, [time] to [time] every day. | Get directions |
+| One dish | [Dish] for [price] | One plate, one price, tonight from [time]. | Order now |
+| Weekday lunch | Set lunch for [price] | [Main], [side] and a drink, Monday to Friday, [time] to [time]. | Visit now |
+| A family meal | Dinner for four, [price] | [Dish], [dish], rice and dessert to share. Order by [time]. | Order now |
+| A weekly event | Brunch every Saturday | [Time] to [time] at [address]. Children eat for [price]. | Book a table |
+| A festival menu | The [festival] menu is here | [Number] dishes, served [date] to [date] only. | Book a table |
+| Direct orders | [Dish] at your door | Message us on [number]. We deliver within [distance]. | Send a message |
+| A slow evening | [Day] is [dish] night | [Price] a plate, [time] to [time], dine-in only. | Visit now |
+
+Check the headline again once the brackets are filled. Meta's page recommends [27 characters for a Facebook feed ad headline](https://web.archive.org/web/20260916154230/https://www.facebook.com/business/ads-guide/update/image/facebook-feed) (archived copy), so a long street or dish name may need a shorter line.
+
+A newspaper ad or a printed flyer has no button, so the last line has to carry the address or phone number. For a made-up restaurant it could read: "Now open in Lake Town. Home-style Bengali food, cooked to order, from noon to 10 pm every day. Ask for the fish thali. To book a table, call [number]."
 
 ## What size should a food ad be on each platform?
 
@@ -325,7 +346,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-11T00:00:00+05:30",
-      "dateModified": "2026-12-04T00:00:00+05:30",
+      "dateModified": "2026-12-23T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -355,7 +376,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Marketing",
       "keywords": "Social media creatives, Food and drink branding, Online advertising",
       "genre": "Tips",
-      "wordCount": 2768,
+      "wordCount": 3073,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

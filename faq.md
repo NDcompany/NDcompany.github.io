@@ -2289,7 +2289,7 @@ Yes. It is free and open source under the AGPL-3.0-or-later licence, with no acc
 
 **Which systems does NosyJackdaw run on? NosyJackdaw (open source)**
 
-Version 0.1.0 has builds for 64-bit Windows 10 and 11 and for 64-bit x86 Linux. Each is a zip or tarball with the command line and the desktop app, with nothing to install.
+Version 0.1.1 has builds for 64-bit Windows 10 and 11 and for 64-bit x86 Linux with glibc 2.35 or newer, such as Ubuntu 22.04.
 
 [Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
 
@@ -2337,7 +2337,7 @@ Little. Every stage streams rows to Parquet files in parts instead of holding a 
 
 **Is NosyJackdaw ready for production use? NosyJackdaw (open source)**
 
-Version 0.1.0 is early development. It is what we use for our own studies, but the job file format and the command line may still change before 1.0, and the Wayback Machine history stage has not yet b…
+Version 0.1.1 is early development. It is what we use for our own studies, but the job file format and the command line may still change before 1.0, and the Wayback Machine history stage has not yet b…
 
 [Read the full answer on the NosyJackdaw page](https://ndcompany.in/open-source/nosyjackdaw#work-faq)
 

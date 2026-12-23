@@ -17985,7 +17985,7 @@ Updated 23 December 2026
 - **Built by:** N&D Co.
 - **Language:** Rust
 - **Licence:** AGPL-3.0
-- **Version:** v0.1.0, released on 15 December 2026
+- **Version:** v0.1.1, released on 23 December 2026
 - **Runs on:** Windows 10 and 11 (64-bit), 64-bit x86 Linux
 - **Interfaces:** Command line, desktop app, MCP server
 
@@ -17997,7 +17997,7 @@ NosyJackdaw is a free, open-source engine for studying thousands of websites at 
 
 We built it at N&D Co. for the research behind our [blog](https://ndcompany.in/blogs) and our [SEO services](https://ndcompany.in/services/seo-services), after our own study scripts kept running into the same problems: memory, flaky networks, studies that waited silently on a person, and classes nobody had checked. It is written in Rust, with [DuckDB](https://duckdb.org/) built in for the analysis, and it uses [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad), our open-source SEO spider, as its crawler.
 
-Version 0.1.0 is the first public build and is early development: the job file format and the command line may still change before 1.0. It runs on Windows and Linux and is licensed under the AGPL-3.0.
+Version 0.1.1 is early development: the job file format and the command line may still change before 1.0. It runs on Windows and Linux and is licensed under the AGPL-3.0.
 
 ## Links, versions and releases
 
@@ -18007,7 +18007,7 @@ Version 0.1.0 is the first public build and is early development: the job file f
 | --- | --- |
 | Source code | [The NosyJackdaw repository on GitHub](https://github.com/NDcompany/NosyJackdaw) |
 | Documentation | [The NosyJackdaw documentation](https://github.com/NDcompany/NosyJackdaw/wiki) |
-| Current version | v0.1.0, released on 15 December 2026: [release notes for v0.1.0](https://github.com/NDcompany/NosyJackdaw/releases/tag/v0.1.0) |
+| Current version | v0.1.1, released on 23 December 2026: [release notes for v0.1.1](https://github.com/NDcompany/NosyJackdaw/releases/tag/v0.1.1) |
 | All releases | [Every NosyJackdaw release on GitHub](https://github.com/NDcompany/NosyJackdaw/releases) |
 | Commit history | [Every NosyJackdaw commit on GitHub](https://github.com/NDcompany/NosyJackdaw/commits/main), from the first on 3 December 2026 |
 | Licence | [The AGPL-3.0 licence](https://github.com/NDcompany/NosyJackdaw/blob/main/LICENSE) |
@@ -18024,7 +18024,7 @@ Every build is on the [NosyJackdaw releases page](https://github.com/NDcompany/N
 2. Run nosyjackdaw --version in a terminal to check it works, or open nosyjackdaw-app for the desktop app.
 3. For crawls, install [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad) too and set SHOUTING_TOAD_BIN to its path.
 
-The builds are not code-signed, so Windows may warn before the first run. Check the file against SHA256SUMS.txt if you want to be sure it is the one we published. You can also build NosyJackdaw from source with Rust; the first build compiles DuckDB and takes a while.
+The builds are not code-signed, so Windows may warn before the first run. Check the file against SHA256SUMS.txt if you want to be sure it is the one we published. Since version 0.1.1, GitHub Actions builds the files from the tagged source, and each release comes with a build attestation and a list of every dependency (SBOM). You can also build NosyJackdaw from source with Rust; the first build compiles DuckDB and takes a while.
 
 ## How a study runs
 
@@ -18102,7 +18102,7 @@ The repository ships the rules of our 2026 industries study as an example: 116 c
 
 ## Ask questions in SQL and build reports
 
-Every dataset is a folder of Parquet files that any data tool can read. Inside NosyJackdaw, DuckDB runs your SQL over them under a memory limit (1 GB by default), spilling to disk beyond it. Queries are read-only: a statement that writes files, attaches databases or reads files directly is refused, which matters when an AI agent writes the SQL.
+Every dataset is a folder of Parquet files that any data tool can read. Inside NosyJackdaw, DuckDB runs your SQL over them under a memory limit (1 GB by default), spilling to disk beyond it. Since version 0.1.1 this works without an internet connection; 0.1.0 downloaded a DuckDB extension at the first query. Queries are read-only: a statement that writes files, attaches databases or reads files directly is refused, which matters when an AI agent writes the SQL.
 
 A study file keeps the dataset bindings and queries together, so a new wave needs one command to analyse. A report file then turns the results into an HTML page with SVG charts and no scripts, the CSV files and a plain-text summary ready to paste into a message.
 
@@ -18155,7 +18155,7 @@ Yes. It is free and open source under the AGPL-3.0-or-later licence, with no acc
 
 **Which systems does NosyJackdaw run on?**
 
-Version 0.1.0 has builds for 64-bit Windows 10 and 11 and for 64-bit x86 Linux. Each is a zip or tarball with the command line and the desktop app, with nothing to install. It can also be built from source with Rust; the first build compiles DuckDB and takes a while.
+Version 0.1.1 has builds for 64-bit Windows 10 and 11 and for 64-bit x86 Linux with glibc 2.35 or newer, such as Ubuntu 22.04. Each is a zip or tarball with the command line and the desktop app, with nothing to install. It can also be built from source with Rust; the first build compiles DuckDB and takes a while.
 
 **Do I need ShoutingToad to use NosyJackdaw?**
 
@@ -18171,7 +18171,7 @@ Little. Every stage streams rows to Parquet files in parts instead of holding a 
 
 **Is NosyJackdaw ready for production use?**
 
-Version 0.1.0 is early development. It is what we use for our own studies, but the job file format and the command line may still change before 1.0, and the Wayback Machine history stage has not yet been tested against the live archive.
+Version 0.1.1 is early development. It is what we use for our own studies, but the job file format and the command line may still change before 1.0, and the Wayback Machine history stage has not yet been tested against the live archive.
 
 **Who built NosyJackdaw?**
 
@@ -28161,7 +28161,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # 12 restaurant ad examples and ideas, with food ads from our own work
 
 Source: https://ndcompany.in/blogs/restaurant-ad-ideas
-Updated: 2026-12-04
+Updated: 2026-12-23
 
 A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
@@ -28169,13 +28169,13 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Fou
 
 Published 11 November 2026
 
-Updated 4 December 2026
+Updated 23 December 2026
 
-13 min read
+14 min read
 
 ![Illustration of three food ad frames in different shapes, each with a plate of momos, two of them with dashed boxes marking the area to keep free of text](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='130'%20y='130'%20width='440'%20height='550'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='350'%20cy='350'%20r='150'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='350'%20cy='350'%20r='108'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='305'%20cy='330'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(-22%20305%20330)'/%3e%3cellipse%20cx='360'%20cy='314'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(5%20360%20314)'/%3e%3cellipse%20cx='400'%20cy='350'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(25%20400%20350)'/%3e%3cellipse%20cx='330'%20cy='374'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(-10%20330%20374)'/%3e%3cellipse%20cx='385'%20cy='390'%20rx='28'%20ry='22'%20fill='%23e76f51'%20transform='rotate(18%20385%20390)'/%3e%3ccircle%20cx='480'%20cy='230'%20r='58'%20fill='%23e76f51'/%3e%3ccircle%20cx='480'%20cy='230'%20r='34'%20fill='%23ffffff'/%3e%3crect%20x='240'%20y='570'%20width='220'%20height='56'%20rx='28'%20fill='%23333446'/%3e%3cpath%20d='M330%20598h60m-20-14l20%2014l-20%2014'%20stroke='%23ffffff'%20stroke-width='7'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='700'%20y='90'%20width='310'%20height='560'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3cpath%20d='M704%2094h302v78h-302zM704%20454h302v192h-302z'%20fill='%23e4e4e4'/%3e%3crect%20x='756'%20y='172'%20width='198'%20height='282'%20fill='none'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3ccircle%20cx='855'%20cy='313'%20r='86'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='855'%20cy='313'%20r='61'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='829'%20cy='301'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(-22%20829%20301)'/%3e%3cellipse%20cx='861'%20cy='292'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(5%20861%20292)'/%3e%3cellipse%20cx='883'%20cy='313'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(25%20883%20313)'/%3e%3cellipse%20cx='844'%20cy='327'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(-10%20844%20327)'/%3e%3cellipse%20cx='875'%20cy='336'%20rx='16'%20ry='13'%20fill='%23e76f51'%20transform='rotate(18%20875%20336)'/%3e%3crect%20x='810'%20y='400'%20width='90'%20height='26'%20rx='13'%20fill='%23333446'/%3e%3crect%20x='1130'%20y='250'%20width='340'%20height='340'%20rx='28'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='1164'%20y='284'%20width='272'%20height='272'%20fill='none'%20stroke='%23e76f51'%20stroke-width='6'%20stroke-dasharray='16%2012'/%3e%3ccircle%20cx='1300'%20cy='420'%20r='100'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='1300'%20cy='420'%20r='72'%20fill='%23e4e4e4'/%3e%3cellipse%20cx='1270'%20cy='406'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(-22%201270%20406)'/%3e%3cellipse%20cx='1307'%20cy='396'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(5%201307%20396)'/%3e%3cellipse%20cx='1333'%20cy='420'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(25%201333%20420)'/%3e%3cellipse%20cx='1287'%20cy='436'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(-10%201287%20436)'/%3e%3cellipse%20cx='1323'%20cy='447'%20rx='19'%20ry='15'%20fill='%23e76f51'%20transform='rotate(18%201323%20447)'/%3e%3cpath%20d='M130%20760h1340'%20stroke='%23333446'%20stroke-width='12'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
 
-The best restaurant advertisement examples are simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad examples and ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. The sizes each platform asks for, and a short checklist, come at the end.
+The best restaurant advertisement examples are simple: one dish shown large, one reason to come now (a price, a discount or a time), and one thing to do next, such as Order now or Visit now. Below are 12 restaurant ad examples and ideas for Instagram, Facebook and Google. The first eight come with a real example: a social media creative or ad creative our team designed for a restaurant, cafe or bar. The last four come with the platform rule they depend on. We describe only what the images show. We make no claim about the sales or reach of any of them, because we do not have those figures to publish. Ad text you can copy, the sizes each platform asks for and a short checklist come at the end.
 
 Key takeaways
 
@@ -28183,7 +28183,7 @@ Key takeaways
 - Meta recommends a 4:5 image at 1440 by 1800 pixels for Facebook and Instagram feed ads, and 9:16 at 1440 by 2560 for Stories and [Reels](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels) (archived copy of Meta's page).
 - In Stories and Reels, Meta suggests leaving at least 14% at the top, 35% at the bottom and 6% at each side free of text and logos, [on its Reels page](https://web.archive.org/web/20261108031519/https://www.facebook.com/business/ads-guide/update/video/instagram-reels).
 - Google's [Performance Max image rules](https://support.google.com/google-ads/answer/14530211?hl=en) need square and landscape images, and Google recommends at least one image without text overlays for each shape.
-- Bar ads that show alcohol fall under [Meta's alcohol rules](https://web.archive.org/web/20261031051301/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) (archived copy): no one under 18, higher ages in some countries, and no alcohol ads at all in others.
+- Bar ads that show alcohol fall under [Meta's alcohol rules](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/): no one under 18, higher ages in some countries, and no alcohol ads at all in others.
 
 ## 1. A simple restaurant advertisement example: one dish, one price, one button
 
@@ -28201,7 +28201,7 @@ A discount gives people a reason to act this week rather than someday. Our BBQ c
 
 Weekend hours, a happy hour or a slow weekday evening are easy to fill with a fixed-time offer. The [Pio Bhai offer creative for Dream Bar](https://ndcompany.in/projects/dream-bar), a bar and restaurant in Barrackpore, Kolkata, puts every line of the offer in the left half of a black square: the name, "Saturday & Sunday", 8:00 PM to 10:00 PM and the address. A tall glass of beer fills the right half, and a round yellow stamp reads "Special 30% off offer". No text crosses the photo, so both stay readable.
 
-If your ad shows alcohol, check the platform rules first. According to [Meta's alcohol ad policy](https://web.archive.org/web/20261031051301/https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/) (archived copy), such ads may not target anyone under 18, higher ages apply in some countries (21 in the US) and alcohol ads are banned in others, including the UAE, Bangladesh and some Indian states. Google's [Business Profile posts policy](https://support.google.com/business/answer/7662907?hl=en) lets bars post but asks them to leave alcohol out of the content. This is a summary of the platforms' pages, not legal advice.
+If your ad shows alcohol, check the platform rules first. According to [Meta's alcohol ad policy](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/), such ads may not target anyone under 18, higher ages apply in some countries (21 in the US) and alcohol ads are banned in others, including the UAE, Bangladesh and some Indian states. Google's [Business Profile posts policy](https://support.google.com/business/answer/7662907?hl=en) lets bars post but asks them to leave alcohol out of the content. This is a summary of the platforms' pages, not legal advice.
 
 *Dream Bar's Pio Bhai offer: days, hours and address on the left, the drink on the right.*
 
@@ -28264,6 +28264,27 @@ The [same Google page](https://support.google.com/google-ads/answer/14530211?hl=
 ## 12. A free offer post on your Google Business Profile
 
 The offer you run on Instagram can also go on your Google listing, at no cost. According to Google's help page on [Business Profile posts](https://support.google.com/business/answer/7662907?hl=en), an offer needs a title, dates and a time, and can add a description, photo or video, coupon code, link and terms. Posts older than six months are archived unless they have a date range, and a phone number in the description may get the post rejected if Google cannot connect it to the business. Google's [photo guidelines](https://support.google.com/business/answer/6103862?hl=en) ask for JPG or PNG files between 10 KB and 5 MB, 720 by 720 pixels recommended, in focus and well lit, without heavy filters.
+
+## Restaurant advertisement text examples you can copy
+
+The pictures above do most of the work, but someone still has to write the words. These are lines we wrote as patterns. Put your own details in the brackets, and use a line only if it is true of your place.
+
+**Restaurant ad text to fill in, by what you are advertising**
+
+| What you advertise | Headline | Main text | Button or last line |
+| --- | --- | --- | --- |
+| A new restaurant | We're open on [street] | [Cuisine], made to order, [time] to [time] every day. | Get directions |
+| One dish | [Dish] for [price] | One plate, one price, tonight from [time]. | Order now |
+| Weekday lunch | Set lunch for [price] | [Main], [side] and a drink, Monday to Friday, [time] to [time]. | Visit now |
+| A family meal | Dinner for four, [price] | [Dish], [dish], rice and dessert to share. Order by [time]. | Order now |
+| A weekly event | Brunch every Saturday | [Time] to [time] at [address]. Children eat for [price]. | Book a table |
+| A festival menu | The [festival] menu is here | [Number] dishes, served [date] to [date] only. | Book a table |
+| Direct orders | [Dish] at your door | Message us on [number]. We deliver within [distance]. | Send a message |
+| A slow evening | [Day] is [dish] night | [Price] a plate, [time] to [time], dine-in only. | Visit now |
+
+Check the headline again once the brackets are filled. Meta's page recommends [27 characters for a Facebook feed ad headline](https://web.archive.org/web/20260916154230/https://www.facebook.com/business/ads-guide/update/image/facebook-feed) (archived copy), so a long street or dish name may need a shorter line.
+
+A newspaper ad or a printed flyer has no button, so the last line has to carry the address or phone number. For a made-up restaurant it could read: "Now open in Lake Town. Home-style Bengali food, cooked to order, from noon to 10 pm every day. Ask for the fish thali. To book a table, call [number]."
 
 ## What size should a food ad be on each platform?
 
@@ -29043,7 +29064,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # Food logo ideas: what the logos of 50 big restaurant chains tell a small food business
 
 Source: https://ndcompany.in/blogs/food-restaurant-logo-ideas
-Updated: 2026-12-14
+Updated: 2026-12-23
 
 A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
@@ -29051,9 +29072,9 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Fou
 
 Published 7 November 2026
 
-Updated 14 December 2026
+Updated 23 December 2026
 
-13 min read
+15 min read
 
 ![Illustration of a round coffee cup logo shown large and shrunk to three small sizes, beside a grid of 50 tiles, most of them red, one per large restaurant chain](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3ccircle%20cx='330'%20cy='440'%20r='190'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3ccircle%20cx='330'%20cy='440'%20r='160'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='5'/%3e%3cpath%20d='M260%20380h140v40a70%2070%200%200%201%20-140%200z'%20fill='%23333446'/%3e%3cpath%20d='M296%20356q-14%20-18%200%20-36M338%20356q-14%20-18%200%20-36'%20stroke='%23e76f51'%20stroke-width='10'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='240'%20y='502'%20width='180'%20height='30'%20rx='15'%20fill='%23e76f51'/%3e%3ccircle%20cx='640'%20cy='700'%20r='70'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='5'/%3e%3ccircle%20cx='640'%20cy='700'%20r='59'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='3'/%3e%3cpath%20d='M614%20678h52v15a26%2026%200%200%201%20-52%200z'%20fill='%23333446'/%3e%3cpath%20d='M627%20669q-5%20-7%200%20-13M643%20669q-5%20-7%200%20-13'%20stroke='%23e76f51'%20stroke-width='4'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='607'%20y='723'%20width='66'%20height='11'%20rx='6'%20fill='%23e76f51'/%3e%3ccircle%20cx='790'%20cy='740'%20r='40'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='4'/%3e%3ccircle%20cx='790'%20cy='740'%20r='34'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='2'/%3e%3cpath%20d='M775%20727h29v8a15%2015%200%200%201%20-29%200z'%20fill='%23333446'/%3e%3cpath%20d='M783%20722q-3%20-4%200%20-8M792%20722q-3%20-4%200%20-8'%20stroke='%23e76f51'%20stroke-width='2'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='771'%20y='753'%20width='38'%20height='6'%20rx='3'%20fill='%23e76f51'/%3e%3ccircle%20cx='890'%20cy='760'%20r='24'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='3'/%3e%3ccircle%20cx='890'%20cy='760'%20r='20'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='2'/%3e%3cpath%20d='M881%20752h18v5a9%209%200%200%201%20-18%200z'%20fill='%23333446'/%3e%3cpath%20d='M886%20749q-2%20-2%200%20-5M891%20749q-2%20-2%200%20-5'%20stroke='%23e76f51'%20stroke-width='2'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='879'%20y='768'%20width='23'%20height='4'%20rx='2'%20fill='%23e76f51'/%3e%3cpath%20d='M780%20130h62v62h-62zM854%20130h62v62h-62zM1002%20130h62v62h-62zM1076%20130h62v62h-62zM1224%20130h62v62h-62zM1298%20130h62v62h-62zM1446%20130h62v62h-62zM780%20204h62v62h-62zM928%20204h62v62h-62zM1002%20204h62v62h-62zM1150%20204h62v62h-62zM1224%20204h62v62h-62zM1372%20204h62v62h-62zM1446%20204h62v62h-62zM854%20278h62v62h-62zM928%20278h62v62h-62zM1076%20278h62v62h-62zM1150%20278h62v62h-62zM1298%20278h62v62h-62zM1372%20278h62v62h-62zM780%20352h62v62h-62zM854%20352h62v62h-62zM1002%20352h62v62h-62zM1076%20352h62v62h-62zM1224%20352h62v62h-62zM1298%20352h62v62h-62zM1446%20352h62v62h-62zM780%20426h62v62h-62zM928%20426h62v62h-62zM1150%20426h62v62h-62zM1372%20426h62v62h-62z'%20fill='%23e76f51'/%3e%3cpath%20d='M928%20130h62v62h-62zM1150%20130h62v62h-62zM1372%20130h62v62h-62zM854%20204h62v62h-62zM1076%20204h62v62h-62zM1298%20204h62v62h-62zM1002%20426h62v62h-62zM1224%20426h62v62h-62zM1446%20426h62v62h-62z'%20fill='%23333446'/%3e%3cpath%20d='M780%20278h62v62h-62zM1002%20278h62v62h-62zM1224%20278h62v62h-62zM1446%20278h62v62h-62zM928%20352h62v62h-62zM1150%20352h62v62h-62zM1372%20352h62v62h-62zM854%20426h62v62h-62zM1076%20426h62v62h-62zM1298%20426h62v62h-62z'%20fill='%23d6d6e3'/%3e%3c/svg%3e)
 
@@ -29152,6 +29173,67 @@ Lettering style is where chains differ most. Bold sans serif leads, but no style
 | Regular sans serif | 1 |
 
 So the restaurant logotype is a free choice. Pick the style that fits your food and your street, then check that it still reads when small.
+
+## 50 restaurant names and logos, chain by chain
+
+These are the 50 chains with the most locations, in the order of [Wikipedia's list](https://en.wikipedia.org/wiki/List_of_the_largest_fast_food_restaurant_chains), with the main colours of each logo and whether it has a symbol. We don't show the logos themselves, because they belong to the chains.
+
+If you are still choosing a name, look at the words. 13 of the 50 names say what is sold in plain words: four have pizza in them, two burger, two subs, and one each donuts, taco, coffee, tea and bread. A few more only hint at it, such as Dairy Queen and Cinnabon.
+
+**Names, colours and symbols in the logos of the 50 largest restaurant chains**
+
+| Restaurant name | Food | Main logo colours | Symbol |
+| --- | --- | --- | --- |
+| McDonald's | Burgers | Yellow | Symbol |
+| Starbucks | Coffee | Green and white | Mascot |
+| Subway | Sandwiches | Green and yellow | Lettering only |
+| KFC | Chicken | Red | Lettering only |
+| Domino's | Pizza | Blue and red | Symbol |
+| Burger King | Burgers | White, orange and red | Symbol |
+| Pizza Hut | Pizza | Black and red | Symbol |
+| Dunkin' Donuts | Coffee | Orange | Lettering only |
+| Krispy Kreme | Desserts | Green and red | Lettering only |
+| Hunt Brothers Pizza | Pizza | White, green and red | Lettering only |
+| Taco Bell | Mexican | Purple and black | Symbol |
+| Baskin-Robbins | Desserts | Brown and pink | Symbol |
+| Dairy Queen | Desserts | Red and white | Lettering only |
+| Wendy's | Burgers | Red and white | Mascot |
+| Tim Hortons | Coffee | Red | Lettering only |
+| Papa John's | Pizza | Red | Lettering only |
+| Little Caesars | Pizza | Orange | Lettering only |
+| Costa Coffee | Coffee | Red | Lettering only |
+| Hey Tea | Other | Black | Lettering only |
+| Hardee's | Burgers | Black and yellow | Mascot |
+| Carl's Jr. | Burgers | Black and yellow | Mascot |
+| Sonic Drive-In | Burgers | White, red and blue | Lettering only |
+| Arby's | Sandwiches | Red | Symbol |
+| Chick-fil-A | Chicken | Red | Symbol |
+| Jimmy John's | Sandwiches | Black, white and red | Lettering only |
+| Jersey Mike's Subs | Sandwiches | Blue, red and white | Lettering only |
+| Jack in the Box | Burgers | Red and white | Symbol |
+| Panera Bread | Sandwiches | Green | Lettering only |
+| Panda Express | Asian | White, red and black | Mascot |
+| Auntie Anne's | Other | Blue and orange | Symbol |
+| Sukiya | Asian | Red, white and yellow | Symbol |
+| Naixue | Other | Green and white | Lettering only |
+| Jollibee | Chicken | Red | Lettering only |
+| MOS Burger | Burgers | Red | Symbol |
+| Dodo Pizza | Pizza | Orange and black | Mascot |
+| Cinnabon | Desserts | Blue and white | Lettering only |
+| Five Guys | Burgers | Red | Lettering only |
+| Quiznos | Sandwiches | Green | Lettering only |
+| Ichibanya | Asian | Brown, yellow and orange | Symbol |
+| Papa Murphy's | Pizza | Red and white | Lettering only |
+| Telepizza | Pizza | Red and white | Lettering only |
+| Firehouse Subs | Sandwiches | Red, white and black | Lettering only |
+| Bob's | Burgers | Red and white | Lettering only |
+| A&W Restaurants | Burgers | White, orange and brown | Lettering only |
+| Culver's | Burgers | Blue | Lettering only |
+| Vkusno i Tochka | Burgers | Orange and red | Symbol |
+| Nando's | Chicken | Red and black | Mascot |
+| Checkers and Rally's | Burgers | Black and red | Symbol |
+| Wetherspoons | Other | Black | Lettering only |
+| Qdoba | Mexican | Orange | Lettering only |
 
 ## What do these restaurant names and logos mean for a small food business?
 

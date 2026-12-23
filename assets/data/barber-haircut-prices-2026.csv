@@ -1,0 +1,71 @@
+country,item,unit,base,value,lower_quartile,upper_quartile,ci95_low,ci95_high
+all,phone number,percent of barber homepages,936,80.2,,,77.6,82.7
+all,online booking button or link,percent of barber homepages,936,79.7,,,77.0,82.2
+all,street address,percent of barber homepages,936,80.6,,,77.9,83.0
+all,opening hours,percent of barber homepages,936,64.3,,,61.2,67.3
+all,any price on the homepage,percent of barber homepages,936,39.7,,,36.7,42.9
+all,men's haircut price on the homepage or a price page,percent of barber homepages,936,52.2,,,49.0,55.4
+all,email address,percent of barber homepages,936,42.3,,,39.2,45.5
+all,says walk-ins are welcome,percent of barber homepages,936,31.8,,,28.9,34.9
+all,customer reviews or testimonials,percent of barber homepages,936,28.1,,,25.3,31.1
+US,phone number,percent of barber homepages,298,89.9,,,86.0,92.9
+US,online booking button or link,percent of barber homepages,298,82.9,,,78.2,86.7
+US,street address,percent of barber homepages,298,93.3,,,89.9,95.6
+US,opening hours,percent of barber homepages,298,66.4,,,60.9,71.6
+US,any price on the homepage,percent of barber homepages,298,39.9,,,34.5,45.6
+US,men's haircut price on the homepage or a price page,percent of barber homepages,298,50.3,,,44.7,56.0
+US,email address,percent of barber homepages,298,35.9,,,30.7,41.5
+US,says walk-ins are welcome,percent of barber homepages,298,29.2,,,24.3,34.6
+US,customer reviews or testimonials,percent of barber homepages,298,24.5,,,20.0,29.7
+US,median price of a standard men's haircut,USD,150,35,30.00,41.00,35,40
+CA,phone number,percent of barber homepages,123,84.6,,,77.1,89.9
+CA,online booking button or link,percent of barber homepages,123,83.7,,,76.2,89.2
+CA,street address,percent of barber homepages,123,84.6,,,77.1,89.9
+CA,opening hours,percent of barber homepages,123,66.7,,,57.9,74.4
+CA,any price on the homepage,percent of barber homepages,123,51.2,,,42.5,59.9
+CA,men's haircut price on the homepage or a price page,percent of barber homepages,123,58.5,,,49.7,66.9
+CA,email address,percent of barber homepages,123,48.8,,,40.1,57.5
+CA,says walk-ins are welcome,percent of barber homepages,123,38.2,,,30.1,47.0
+CA,customer reviews or testimonials,percent of barber homepages,123,34.1,,,26.4,42.9
+CA,median price of a standard men's haircut,CAD,72,33.5,29.00,39.12,30,35
+GB,phone number,percent of barber homepages,121,79.3,,,71.3,85.6
+GB,online booking button or link,percent of barber homepages,121,70.2,,,61.6,77.7
+GB,street address,percent of barber homepages,121,81.8,,,74.0,87.7
+GB,opening hours,percent of barber homepages,121,70.2,,,61.6,77.7
+GB,any price on the homepage,percent of barber homepages,121,47.9,,,39.2,56.8
+GB,men's haircut price on the homepage or a price page,percent of barber homepages,121,67.8,,,59.0,75.4
+GB,email address,percent of barber homepages,121,46.3,,,37.6,55.1
+GB,says walk-ins are welcome,percent of barber homepages,121,33.1,,,25.3,41.8
+GB,customer reviews or testimonials,percent of barber homepages,121,29.8,,,22.3,38.4
+GB,median price of a standard men's haircut,GBP,82,20,16.00,23.25,18.5,21
+AU,phone number,percent of barber homepages,105,79.0,,,70.3,85.7
+AU,online booking button or link,percent of barber homepages,105,74.3,,,65.2,81.7
+AU,street address,percent of barber homepages,105,77.1,,,68.2,84.1
+AU,opening hours,percent of barber homepages,105,64.8,,,55.3,73.2
+AU,any price on the homepage,percent of barber homepages,105,36.2,,,27.6,45.7
+AU,men's haircut price on the homepage or a price page,percent of barber homepages,105,51.4,,,42.0,60.8
+AU,email address,percent of barber homepages,105,49.5,,,40.1,58.9
+AU,says walk-ins are welcome,percent of barber homepages,105,33.3,,,25.0,42.8
+AU,customer reviews or testimonials,percent of barber homepages,105,27.6,,,20.0,36.8
+AU,median price of a standard men's haircut,AUD,54,50,40.00,55.75,45,50
+NZ,phone number,percent of barber homepages,61,73.8,,,61.6,83.2
+NZ,online booking button or link,percent of barber homepages,61,77.0,,,65.1,85.8
+NZ,street address,percent of barber homepages,61,86.9,,,76.2,93.2
+NZ,opening hours,percent of barber homepages,61,75.4,,,63.3,84.5
+NZ,any price on the homepage,percent of barber homepages,61,47.5,,,35.5,59.8
+NZ,men's haircut price on the homepage or a price page,percent of barber homepages,61,65.6,,,53.0,76.3
+NZ,email address,percent of barber homepages,61,54.1,,,41.7,66.0
+NZ,says walk-ins are welcome,percent of barber homepages,61,49.2,,,37.1,61.4
+NZ,customer reviews or testimonials,percent of barber homepages,61,26.2,,,16.8,38.4
+NZ,median price of a standard men's haircut,NZD,40,40,35.00,45.00,38,43
+IE,phone number,percent of barber homepages,40,82.5,,,68.0,91.3
+IE,online booking button or link,percent of barber homepages,40,85.0,,,70.9,92.9
+IE,street address,percent of barber homepages,40,87.5,,,73.9,94.5
+IE,opening hours,percent of barber homepages,40,70.0,,,54.6,81.9
+IE,any price on the homepage,percent of barber homepages,40,42.5,,,28.5,57.8
+IE,men's haircut price on the homepage or a price page,percent of barber homepages,40,50.0,,,35.2,64.8
+IE,email address,percent of barber homepages,40,70.0,,,54.6,81.9
+IE,says walk-ins are welcome,percent of barber homepages,40,27.5,,,16.1,42.8
+IE,customer reviews or testimonials,percent of barber homepages,40,37.5,,,24.2,53.0
+US;CA;GB;AU;NZ,skin fade price as a share of the standard cut (median; read by script),percent,129,111,105,119,,
+US;CA;GB;AU;NZ,child's cut price as a share of the standard cut (median; read by script),percent,138,83,75,91,,

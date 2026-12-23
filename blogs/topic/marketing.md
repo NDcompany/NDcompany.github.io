@@ -3,7 +3,7 @@ title: "Marketing tips and insights for businesses | N&D Co."
 description: "Marketing tips and insights from N&D Co. for small and growing businesses: digital marketing, social media and content, what to try and what to measure."
 url: "https://ndcompany.in/blogs/topic/marketing"
 type: "CollectionPage"
-modified: "2026-12-20"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/share/topic-marketing.png"
 ---
 
@@ -13,7 +13,7 @@ Topic
 
 Digital marketing, social media and content for small and growing businesses: what to try, what to measure and what to skip.
 
-Updated 20 December 2026
+Updated 23 December 2026
 
 ## Latest posts
 
@@ -51,14 +51,14 @@ Read the post
 
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
   23 Dec 2026
+- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
+  23 Dec 2026
+- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
+  23 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
   22 Dec 2026
 - [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
   21 Dec 2026
-- [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
-  20 Dec 2026
-- [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-  18 Dec 2026
 
 ## Trending tags
 
@@ -173,7 +173,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-20"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "Blog",
