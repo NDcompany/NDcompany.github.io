@@ -3,7 +3,7 @@ title: "NosyJackdaw: open-source website research engine"
 description: "NosyJackdaw is a free, open-source Rust engine for studying thousands of websites: DNS, TLS, crawls and hand-checked classes, stored as Parquet, asked in SQL."
 url: "https://ndcompany.in/open-source/nosyjackdaw"
 type: "SoftwareSourceCode"
-modified: "2026-12-23"
+modified: "2026-12-24"
 image: "https://ndcompany.in/assets/open-source/nosyjackdaw-16x9.png"
 ---
 
@@ -15,7 +15,7 @@ Open source · Rust
 
 A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -220,7 +220,7 @@ By N&D Co., AGPL-3.0 licence
 
 ### [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad)
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 477 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.
 
 See the project
 
@@ -278,7 +278,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/nosyjackdaw#code"
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     },
     {
       "@type": "SoftwareSourceCode",

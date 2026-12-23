@@ -3,7 +3,7 @@ title: "Open-source software by N&D Co. and our founder"
 description: "Free, open-source software by N&D Co. and founder Nakshatra Ranjan Saha: the ShoutingToad SEO Spider, the NosyJackdaw research engine, MailGrab and CHERNOBYL."
 url: "https://ndcompany.in/open-source"
 type: "CollectionPage"
-modified: "2026-12-23"
+modified: "2026-12-24"
 image: "https://ndcompany.in/assets/share/open-source.png"
 ---
 
@@ -13,7 +13,7 @@ Open source
 
 Code that we and our founder, Nakshatra Ranjan Saha, publish for anyone to use, read and improve.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 ## All open-source projects
 
@@ -25,7 +25,7 @@ By N&D Co., AGPL-3.0 licence
 
 ### [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad)
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 477 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.
 
 See the project
 
@@ -122,7 +122,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     },
     {
       "@type": "BreadcrumbList",

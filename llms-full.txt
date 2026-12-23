@@ -12735,7 +12735,7 @@ Team
 # Nakshatra Ranjan Saha
 
 Source: https://ndcompany.in/team/nakshatra-ranjan-saha
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 - CEO
 - Founder
@@ -12743,7 +12743,7 @@ Updated: 2026-12-23
 
 Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 ![Nakshatra Ranjan Saha, Founder, CEO & Managing Director of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
@@ -17608,24 +17608,24 @@ Open source · Rust
 # ShoutingToad SEO Spider: a free, open-source website crawler
 
 Source: https://ndcompany.in/open-source/shoutingtoad
-Updated: 2026-12-23
+Updated: 2026-12-24
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 477 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
 - **Licence:** AGPL-3.0
-- **Version:** v1.2.0, released on 23 December 2026
+- **Version:** v1.3.0, released on 23 December 2026
 - **Runs on:** Windows 10 and 11, macOS 11 or newer, 64-bit x86 Linux
-- **Checks:** 477 built-in checks in 30 categories
+- **Checks:** 480 built-in checks in 30 categories
 
 [Download ShoutingToad](https://github.com/NDcompany/ShoutingToad/releases/latest)[ShoutingToad on GitHub](https://github.com/NDcompany/ShoutingToad)[ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki)
 
 ## Overview
 
-ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 477 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it.
+ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 480 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it.
 
 It is free and open source under the AGPL-3.0 licence, with no account, no licence key and no paid tier. It runs on Windows, macOS and Linux as a desktop app, and the same program works from the command line, so you can run an audit on every deploy in GitHub Actions or any other CI.
 
@@ -17639,7 +17639,7 @@ We built ShoutingToad at N&D Co., the team behind our [SEO services](https://ndc
 | --- | --- |
 | Source code | [The ShoutingToad repository on GitHub](https://github.com/NDcompany/ShoutingToad) |
 | Documentation | [The ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki) |
-| Current version | v1.2.0, released on 23 December 2026: [release notes for v1.2.0](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.2.0) |
+| Current version | v1.3.0, released on 23 December 2026: [release notes for v1.3.0](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.3.0) |
 | All releases | [Every ShoutingToad release on GitHub](https://github.com/NDcompany/ShoutingToad/releases) |
 | Commit history | [Every ShoutingToad commit on GitHub](https://github.com/NDcompany/ShoutingToad/commits/main), from the first on 23 November 2026 |
 | Licence | [The AGPL-3.0 licence](https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE) |
@@ -17694,7 +17694,7 @@ Spider settings control how the crawl behaves: the URL limit (100,000 by default
 
 ## What does ShoutingToad check?
 
-ShoutingToad runs 477 built-in checks in 30 categories: 149 Issues, 226 Warnings and 102 Opportunities. Each has an id, such as titles.duplicate, a type and a priority. Help > All 477 checks lists them in the app with what each means and how to fix it, and the command shouting-toad checks prints the full list as CSV.
+ShoutingToad runs 480 built-in checks in 30 categories: 150 Issues, 228 Warnings and 102 Opportunities. Each has an id, such as titles.duplicate, a type and a priority. Help > All 480 checks lists them in the app with what each means and how to fix it, and the command shouting-toad checks prints the full list as CSV.
 
 **ShoutingToad checks by category**
 
@@ -17721,17 +17721,17 @@ ShoutingToad runs 477 built-in checks in 30 categories: 149 Issues, 226 Warnings
 | Robots.txt | 11 | Missing, unreachable or invalid files, site-wide blocks and Sitemap lines |
 | Resources | 11 | Broken, redirected or heavy CSS and JavaScript, and third-party scripts |
 | Content | 10 | Thin, duplicate and placeholder content, soft 404s and readability |
+| Mobile | 10 | Viewport, zoom, plugins, frames, touch icons and the layout on a phone screen |
 | AI Search | 9 | What AI crawlers can reach, read and quote |
 | Rendering | 9 | Content, links and tags that change after JavaScript, plus script errors |
 | H1 | 7 | The main H1 heading of each page |
-| Mobile | 7 | Viewport, zoom, plugins, frames and touch icons |
 | Pagination | 6 | rel next and prev links and the pages they point to |
 | H2 | 5 | H2 subheadings |
 | Headings | 4 | The order of heading levels |
 | Meta Keywords | 3 | Leftover keyword tags |
 | AMP | 3 | AMP pages and their links |
 
-Response Codes count most HTTP statuses as a check of their own, for internal and external URLs, and most Structured Data checks are one per property, which is why those two are the biggest. 24 checks need an optional feature to fire: the Rendering checks and three Accessibility checks need JavaScript rendering on, and the Core Web Vitals checks need a free Chrome UX Report API key.
+Response Codes count most HTTP statuses as a check of their own, for internal and external URLs, and most Structured Data checks are one per property, which is why those two are the biggest. 27 checks need an optional feature to fire: the Rendering checks and three Accessibility checks need JavaScript rendering on, three Mobile checks need the --phone option, and the Core Web Vitals checks need a free Chrome UX Report API key.
 
 *The list of every check in the app, in version 1.1.1, which had 476. Select one to see its type, priority, id and fix.*
 
@@ -17819,6 +17819,16 @@ shouting-toad crawl https://staging.example.com --out seo-report \
 
 Version 1.2.0 added page-data. It joins page exports from Search Console, GA4 and Bing Webmaster Tools to a crawl you already saved and writes one row per page, most clicks first, with its status, issues, position and sessions. It also lists pages that get traffic but that the crawl did not find. The command only reads the files, so it needs no account or API key. The [command line guide](https://github.com/NDcompany/ShoutingToad/wiki/Command-Line) says which export to download.
 
+### Does a page work on a phone?
+
+Version 1.3.0 added --phone, which opens every page on a screen 390 pixels wide in the Chrome or Edge on your computer. It reports pages that scroll sideways, links and buttons too small to tap, and pages where most of the text is small. render_details.csv names the elements behind each finding. It loads the pictures too, so the crawl is slower.
+
+The --screenshots option does the same and also saves a full-page picture of every page on a desktop and on a phone. On a site that rebuilds its page after the screen size changes, a phone picture can show only the first screen, so take that page again. The guide on [phone layout and screenshots](https://github.com/NDcompany/ShoutingToad/wiki/JavaScript-Rendering#phone-layout-and-screenshots) explains both.
+
+```bash
+shouting-toad list urls.txt --screenshots pictures --out report
+```
+
 ### Many sites and archived pages
 
 Version 1.1.1 added commands for bigger and older sources. Each one is explained in the guide pages on [crawling many sites](https://github.com/NDcompany/ShoutingToad/wiki/Crawling-Many-Sites) and [archived pages](https://github.com/NDcompany/ShoutingToad/wiki/Archived-Pages).
@@ -17898,7 +17908,7 @@ Questions about a technical audit for your own site? Our [technical SEO checklis
 
 **What is ShoutingToad SEO Spider?**
 
-ShoutingToad SEO Spider is a free, open-source website crawler for SEO audits. It visits every page of a site the way a search engine does and checks each one against 477 built-in checks in 30 categories, from broken links and redirects to titles, canonicals, structured data, accessibility and AI search readiness. It runs on Windows, macOS and Linux, as a desktop app or from the command line.
+ShoutingToad SEO Spider is a free, open-source website crawler for SEO audits. It visits every page of a site the way a search engine does and checks each one against 480 built-in checks in 30 categories, from broken links and redirects to titles, canonicals, structured data, accessibility and AI search readiness. It runs on Windows, macOS and Linux, as a desktop app or from the command line.
 
 **Is ShoutingToad really free? Is there a URL limit?**
 
@@ -17987,11 +17997,11 @@ Open source · Rust
 # NosyJackdaw: an open-source engine for website research
 
 Source: https://ndcompany.in/open-source/nosyjackdaw
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -18196,7 +18206,7 @@ By N&D Co., AGPL-3.0 licence
 
 ### [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad)
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 477 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.
 
 See the project
 
@@ -18235,11 +18245,11 @@ Open source · Python
 # MailGrab: see which email addresses your website exposes
 
 Source: https://ndcompany.in/open-source/mailgrab
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 A crawler for checking which email addresses your own websites publish, and on which pages. It checks robots.txt by default and also runs as an MCP server.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** Python
@@ -18629,7 +18639,7 @@ By N&D Co., AGPL-3.0 licence
 
 ### [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad)
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 477 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.
 
 See the project
 
@@ -18668,11 +18678,11 @@ Open source · TypeScript and Rust
 # CHERNOBYL: approve your AI coding agents from your phone
 
 Source: https://ndcompany.in/open-source/chernobyl
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** TypeScript and Rust
@@ -18894,7 +18904,7 @@ By N&D Co., AGPL-3.0 licence
 
 ### [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad)
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 477 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.
 
 See the project
 
@@ -20363,13 +20373,15 @@ Send a few lines about your business and what you are trying to fix. We will rep
 # How to control Google Antigravity from your phone
 
 Source: https://ndcompany.in/blogs/antigravity-remote-control-phone
-Updated: 2026-12-14
+Updated: 2026-12-24
 
 Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 14 December 2026
+
+Updated 24 December 2026
 
 8 min read
 
@@ -20399,7 +20411,7 @@ From the phone you can view active conversations, start new tasks, review implem
 >
 > Google Antigravity documentation, [Remote Control, CLI interactive mode](https://antigravity.google/docs/remote-control)
 
-## How do you turn on Remote Control in the app and the CLI?
+## How do you turn on Remote Control in Antigravity?
 
 Turning it on is a settings switch in the app and a slash command in the CLI. The steps below come from [Google's Remote Control page](https://antigravity.google/docs/remote-control) as it read on 1 December 2026, and they take about 2 minutes on a machine that is already signed in:
 
@@ -20413,7 +20425,7 @@ Two limits matter in practice. First, the host machine has to stay awake with an
 
 ## What does a local companion do differently?
 
-A local companion is a program on your own PC that the phone talks to directly, with no vendor dashboard in between. CHERNOBYL is one: a free, GPL-3.0 Android app plus a Windows companion, built by our founder and released on 22 November 2026, with version 0.1.2 out on 24 November 2026. It is an independent project, not made by or affiliated with Google. The companion starts the Antigravity CLI in its Agent Client Protocol mode, which [Google documents as agy acp](https://antigravity.google/docs/cli/acp), a JSON-RPC server that editors such as Zed use.
+A local companion is a program on your own PC that the phone talks to directly, with no vendor dashboard in between. CHERNOBYL is one: a free, GPL-3.0 Android app plus a Windows companion, built by our founder and released on 22 November 2026, with version 0.1.3 out on 23 December 2026. It is an independent project, not made by or affiliated with Google. The companion starts the Antigravity CLI in its Agent Client Protocol mode, which [Google documents as agy acp](https://antigravity.google/docs/cli/acp), a JSON-RPC server that editors such as Zed use.
 
 In practice, the phone needs no Google Account, because it pairs with the PC once by a QR code that works for 5 minutes. Messages between the two are encrypted end to end after pairing, and there is no CHERNOBYL server to store them. The same phone screen also shows Claude Code, Codex and OpenCode sessions, so a mixed setup sits on one list. In contrast, Google's dashboard covers Antigravity alone, and its traffic path is not described on the docs page. The agent itself still sends your prompts to Google, as it does at the desk.
 
@@ -20437,11 +20449,11 @@ Setting it up takes four steps and about 15 minutes, most of it downloads. The c
 
 1. Download the APK, the Windows companion and SHA256SUMS.txt from the [CHERNOBYL releases page on GitHub](https://github.com/NDcompany/Chernobyl/releases), and check the hashes.
 2. Run the setup script from the source folder with the project folders the agent may use, and add -Antigravity.
-3. Open the app, choose Pair with a host and scan the QR code the script prints, then enter the access token it printed.
+3. Open the app, choose Pair with a host and scan the QR code the script prints. From version 0.1.3 the code carries the access token, so there is nothing to type; keep it to yourself.
 4. Pick Antigravity on the New task screen, choose a folder and describe the job.
 
 ```plaintext
-powershell -ExecutionPolicy Bypass -File scripts\setup-windows.ps1 -Workspaces 'C:\Projects\my-app' -Exe "$HOME\Downloads\chernobyl-companion-0.1.1-windows-x64.exe" -Antigravity
+powershell -ExecutionPolicy Bypass -File scripts\setup-windows.ps1 -Workspaces 'C:\Projects\my-app' -Exe "$HOME\Downloads\chernobyl-companion-0.1.3-windows-x64.exe" -Antigravity
 ```
 
 One gotcha cost us a run. Agy runs commands through Windows PowerShell found on PATH, so a companion started with a trimmed PATH that lacks the WindowsPowerShell folder makes every approved command fail. If approvals succeed on the phone but nothing happens on the PC, check PATH first. If you want an app like this built for your own team, it is the kind of work our [mobile app development](https://ndcompany.in/services/mobile-app-development) service covers, and our [guide to app development costs in India](https://ndcompany.in/blogs/app-development-cost-india) shows what such a build usually costs.
@@ -36757,11 +36769,11 @@ Research
 # Our research and open data
 
 Source: https://ndcompany.in/research
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 We collect our own data on websites, agencies and prices, and publish each study with how we collected it and a CSV file you can reuse. Each entry below gives the headline figures, the sample, when we collected it and how to cite it.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 ## Using our data
 
@@ -38091,11 +38103,11 @@ Send the form and the PDF reaches you within 5 working days.
 # Websites, SEO and branding for businesses in the US, UK, Netherlands and UAE
 
 Source: https://ndcompany.in/socials
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 ## Start here
 

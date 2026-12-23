@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-23"
+modified: "2026-12-24"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 ## Working with an agency
 
@@ -594,7 +594,7 @@ Taking orders in a WhatsApp chat instead of a checkout: click-to-chat links with
 Watching, steering and approving coding agents such as Claude Code, Codex, OpenCode and Antigravity from a phone or tablet.
 
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
+  24 Dec 2026
 
 ## Case management
 
@@ -648,7 +648,7 @@ Naming brand fonts with their licences, choosing fallbacks for documents and web
 Google's coding agent app and its agy CLI: Remote Control, the Agent Client Protocol and permission prompts.
 
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  14 Dec 2026
+  24 Dec 2026
 
 ## Microsoft Excel
 
@@ -935,7 +935,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     },
     {
       "@type": "BreadcrumbList",

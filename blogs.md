@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-23"
+modified: "2026-12-24"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,7 +13,7 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 ## Latest posts
 
@@ -569,6 +569,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+  24 Dec 2026
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
   23 Dec 2026
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
@@ -577,8 +579,6 @@ Read the guide
   23 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
   22 Dec 2026
-- [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
-  21 Dec 2026
 
 ## Trending tags
 
@@ -697,7 +697,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     },
     {
       "@type": "Blog",
@@ -783,7 +783,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           "image": "https://ndcompany.in/assets/blog/antigravity-remote-control-phone-16x9.png",
           "url": "https://ndcompany.in/blogs/antigravity-remote-control-phone",
           "datePublished": "2026-12-14T00:00:00+05:30",
-          "dateModified": "2026-12-14T00:00:00+05:30",
+          "dateModified": "2026-12-24T00:00:00+05:30",
           "author": {
             "@id": "https://ndcompany.in/#founder"
           }

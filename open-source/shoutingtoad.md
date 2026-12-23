@@ -1,9 +1,9 @@
 ---
 title: "ShoutingToad: free SEO spider for Windows, Mac and Linux"
-description: "A free, open-source SEO spider for Windows, macOS and Linux: 477 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier."
+description: "A free, open-source SEO spider for Windows, macOS and Linux: 480 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier."
 url: "https://ndcompany.in/open-source/shoutingtoad"
 type: "SoftwareSourceCode"
-modified: "2026-12-23"
+modified: "2026-12-24"
 image: "https://ndcompany.in/assets/open-source/shoutingtoad-16x9.png"
 ---
 
@@ -13,22 +13,22 @@ Open source · Rust
 
 # ShoutingToad SEO Spider: a free, open-source website crawler
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 477 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
 - **Licence:** AGPL-3.0
-- **Version:** v1.2.0, released on 23 December 2026
+- **Version:** v1.3.0, released on 23 December 2026
 - **Runs on:** Windows 10 and 11, macOS 11 or newer, 64-bit x86 Linux
-- **Checks:** 477 built-in checks in 30 categories
+- **Checks:** 480 built-in checks in 30 categories
 
 [Download ShoutingToad](https://github.com/NDcompany/ShoutingToad/releases/latest)[ShoutingToad on GitHub](https://github.com/NDcompany/ShoutingToad)[ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki)
 
 ## Overview
 
-ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 477 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it.
+ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 480 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it.
 
 It is free and open source under the AGPL-3.0 licence, with no account, no licence key and no paid tier. It runs on Windows, macOS and Linux as a desktop app, and the same program works from the command line, so you can run an audit on every deploy in GitHub Actions or any other CI.
 
@@ -42,7 +42,7 @@ We built ShoutingToad at N&D Co., the team behind our [SEO services](https://ndc
 | --- | --- |
 | Source code | [The ShoutingToad repository on GitHub](https://github.com/NDcompany/ShoutingToad) |
 | Documentation | [The ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki) |
-| Current version | v1.2.0, released on 23 December 2026: [release notes for v1.2.0](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.2.0) |
+| Current version | v1.3.0, released on 23 December 2026: [release notes for v1.3.0](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.3.0) |
 | All releases | [Every ShoutingToad release on GitHub](https://github.com/NDcompany/ShoutingToad/releases) |
 | Commit history | [Every ShoutingToad commit on GitHub](https://github.com/NDcompany/ShoutingToad/commits/main), from the first on 23 November 2026 |
 | Licence | [The AGPL-3.0 licence](https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE) |
@@ -97,7 +97,7 @@ Spider settings control how the crawl behaves: the URL limit (100,000 by default
 
 ## What does ShoutingToad check?
 
-ShoutingToad runs 477 built-in checks in 30 categories: 149 Issues, 226 Warnings and 102 Opportunities. Each has an id, such as titles.duplicate, a type and a priority. Help > All 477 checks lists them in the app with what each means and how to fix it, and the command shouting-toad checks prints the full list as CSV.
+ShoutingToad runs 480 built-in checks in 30 categories: 150 Issues, 228 Warnings and 102 Opportunities. Each has an id, such as titles.duplicate, a type and a priority. Help > All 480 checks lists them in the app with what each means and how to fix it, and the command shouting-toad checks prints the full list as CSV.
 
 **ShoutingToad checks by category**
 
@@ -124,17 +124,17 @@ ShoutingToad runs 477 built-in checks in 30 categories: 149 Issues, 226 Warnings
 | Robots.txt | 11 | Missing, unreachable or invalid files, site-wide blocks and Sitemap lines |
 | Resources | 11 | Broken, redirected or heavy CSS and JavaScript, and third-party scripts |
 | Content | 10 | Thin, duplicate and placeholder content, soft 404s and readability |
+| Mobile | 10 | Viewport, zoom, plugins, frames, touch icons and the layout on a phone screen |
 | AI Search | 9 | What AI crawlers can reach, read and quote |
 | Rendering | 9 | Content, links and tags that change after JavaScript, plus script errors |
 | H1 | 7 | The main H1 heading of each page |
-| Mobile | 7 | Viewport, zoom, plugins, frames and touch icons |
 | Pagination | 6 | rel next and prev links and the pages they point to |
 | H2 | 5 | H2 subheadings |
 | Headings | 4 | The order of heading levels |
 | Meta Keywords | 3 | Leftover keyword tags |
 | AMP | 3 | AMP pages and their links |
 
-Response Codes count most HTTP statuses as a check of their own, for internal and external URLs, and most Structured Data checks are one per property, which is why those two are the biggest. 24 checks need an optional feature to fire: the Rendering checks and three Accessibility checks need JavaScript rendering on, and the Core Web Vitals checks need a free Chrome UX Report API key.
+Response Codes count most HTTP statuses as a check of their own, for internal and external URLs, and most Structured Data checks are one per property, which is why those two are the biggest. 27 checks need an optional feature to fire: the Rendering checks and three Accessibility checks need JavaScript rendering on, three Mobile checks need the --phone option, and the Core Web Vitals checks need a free Chrome UX Report API key.
 
 *The list of every check in the app, in version 1.1.1, which had 476. Select one to see its type, priority, id and fix.*
 
@@ -222,6 +222,16 @@ shouting-toad crawl https://staging.example.com --out seo-report \
 
 Version 1.2.0 added page-data. It joins page exports from Search Console, GA4 and Bing Webmaster Tools to a crawl you already saved and writes one row per page, most clicks first, with its status, issues, position and sessions. It also lists pages that get traffic but that the crawl did not find. The command only reads the files, so it needs no account or API key. The [command line guide](https://github.com/NDcompany/ShoutingToad/wiki/Command-Line) says which export to download.
 
+### Does a page work on a phone?
+
+Version 1.3.0 added --phone, which opens every page on a screen 390 pixels wide in the Chrome or Edge on your computer. It reports pages that scroll sideways, links and buttons too small to tap, and pages where most of the text is small. render_details.csv names the elements behind each finding. It loads the pictures too, so the crawl is slower.
+
+The --screenshots option does the same and also saves a full-page picture of every page on a desktop and on a phone. On a site that rebuilds its page after the screen size changes, a phone picture can show only the first screen, so take that page again. The guide on [phone layout and screenshots](https://github.com/NDcompany/ShoutingToad/wiki/JavaScript-Rendering#phone-layout-and-screenshots) explains both.
+
+```bash
+shouting-toad list urls.txt --screenshots pictures --out report
+```
+
 ### Many sites and archived pages
 
 Version 1.1.1 added commands for bigger and older sources. Each one is explained in the guide pages on [crawling many sites](https://github.com/NDcompany/ShoutingToad/wiki/Crawling-Many-Sites) and [archived pages](https://github.com/NDcompany/ShoutingToad/wiki/Archived-Pages).
@@ -301,7 +311,7 @@ Questions about a technical audit for your own site? Our [technical SEO checklis
 
 **What is ShoutingToad SEO Spider?**
 
-ShoutingToad SEO Spider is a free, open-source website crawler for SEO audits. It visits every page of a site the way a search engine does and checks each one against 477 built-in checks in 30 categories, from broken links and redirects to titles, canonicals, structured data, accessibility and AI search readiness. It runs on Windows, macOS and Linux, as a desktop app or from the command line.
+ShoutingToad SEO Spider is a free, open-source website crawler for SEO audits. It visits every page of a site the way a search engine does and checks each one against 480 built-in checks in 30 categories, from broken links and redirects to titles, canonicals, structured data, accessibility and AI search readiness. It runs on Windows, macOS and Linux, as a desktop app or from the command line.
 
 **Is ShoutingToad really free? Is there a URL limit?**
 
@@ -392,7 +402,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "@id": "https://ndcompany.in/open-source/shoutingtoad#webpage",
       "url": "https://ndcompany.in/open-source/shoutingtoad",
       "name": "ShoutingToad: free SEO spider for Windows, Mac and Linux",
-      "description": "A free, open-source SEO spider for Windows, macOS and Linux: 477 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier.",
+      "description": "A free, open-source SEO spider for Windows, macOS and Linux: 480 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -409,19 +419,19 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/shoutingtoad#code"
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     },
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://ndcompany.in/open-source/shoutingtoad#code",
       "name": "ShoutingToad",
-      "description": "A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 477 checks, with reports you can hand to a client.",
-      "abstract": "ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 477 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it. It is free and open source under the AGPL-3.0 licence, with no account, no licence key and no paid tier. It runs on Windows, macOS and Linux as a desktop app, and the same program works from the command line, so you can run an audit on every deploy in GitHub Actions or any other CI. We built ShoutingToad at N&D Co., the team behind our SEO services, and released it so anyone can use it, read the code and improve it. It is written in Rust and custom made: the crawler, the audit engine, the reports and the desktop app are our own code, built on the open-source Rust libraries listed further down.",
+      "description": "A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.",
+      "abstract": "ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 480 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it. It is free and open source under the AGPL-3.0 licence, with no account, no licence key and no paid tier. It runs on Windows, macOS and Linux as a desktop app, and the same program works from the command line, so you can run an audit on every deploy in GitHub Actions or any other CI. We built ShoutingToad at N&D Co., the team behind our SEO services, and released it so anyone can use it, read the code and improve it. It is written in Rust and custom made: the crawler, the audit engine, the reports and the desktop app are our own code, built on the open-source Rust libraries listed further down.",
       "url": "https://ndcompany.in/open-source/shoutingtoad",
       "codeRepository": "https://github.com/NDcompany/ShoutingToad",
       "programmingLanguage": "Rust",
       "license": "https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "dateCreated": "2026-11-23",
       "image": [
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-v3.webp",

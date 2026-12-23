@@ -3,7 +3,7 @@ title: "Frequently Asked Questions | N&D Co."
 description: "Every question about working with N&D Co. in one searchable place: pricing, timelines, process and support for every service, and our case studies."
 url: "https://ndcompany.in/faq"
 type: "WebPage"
-modified: "2026-12-23"
+modified: "2026-12-24"
 image: "https://ndcompany.in/assets/share/faq.png"
 ---
 
@@ -11,7 +11,7 @@ image: "https://ndcompany.in/assets/share/faq.png"
 
 Every answer in one place, from general questions about how we work to the details of each of our services and case studies. Search below, or filter by topic.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 **What services does N&D Co. offer? General**
 
@@ -2391,7 +2391,7 @@ Send a few lines about your business and we will reply with answers or a quote.
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     },
     {
       "@type": "BreadcrumbList",
