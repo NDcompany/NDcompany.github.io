@@ -6497,11 +6497,11 @@ Email us at [hello@ndcompany.in](mailto:hello@ndcompany.in) or call [+91 89021 0
 # About N&D Co.
 
 Source: https://ndcompany.in/about
-Updated: 2026-12-18
+Updated: 2026-12-23
 
 A brand and growth agency working with businesses worldwide, from Barrackpore, Kolkata, West Bengal, India.
 
-Updated 18 December 2026
+Updated 23 December 2026
 
 ## Who we are
 
@@ -12759,6 +12759,8 @@ Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [
 
 Nakshatra Ranjan Saha is also the founder and editor of BuddyMite, which publishes official pet price and recall data: [Nakshatra Ranjan Saha on BuddyMite](https://buddymite.in/team/nakshatra-ranjan-saha/).
 
+Nakshatra Ranjan Saha also edits PromptCherry, a blog of AI prompts shown with their real test results: [PromptCherry](https://promptcherry.blogspot.com/).
+
 - [LinkedIn profile](https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/)
 - [GitHub profile](https://github.com/OCEANOFANYTHING)
 - [X profile](https://x.com/oceanofanything)
@@ -17756,6 +17758,8 @@ That takes about 90 extra requests for five pages, four at a time. It is on by d
 ### The AI title and description writer
 
 Tools > Title & description writer suggests titles and meta descriptions for indexable pages whose title or description is missing, too short or too long. The default provider, Offline rules, uses no AI at all and reuses text already on the page, so nothing leaves your computer. You can also connect OpenAI or any compatible server, including local models in Ollama or LM Studio, Anthropic Claude or Google Gemini with your own API key. Keys stay in memory and are never written to disk. It only suggests text and never changes your website, and the suggestions export to CSV.
+
+What a local model can do depends on your computer. Our founder [tested eight local model setups on two laptops](https://scriptxeno.github.io/posts/local-llm-for-coding-tested/) with small coding tasks, which shows the speeds to expect on that kind of machine.
 
 ## JavaScript rendering and Core Web Vitals
 

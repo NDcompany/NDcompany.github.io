@@ -33,6 +33,8 @@ Nakshatra Ranjan Saha also writes open-source software, published on GitHub as [
 
 Nakshatra Ranjan Saha is also the founder and editor of BuddyMite, which publishes official pet price and recall data: [Nakshatra Ranjan Saha on BuddyMite](https://buddymite.in/team/nakshatra-ranjan-saha/).
 
+Nakshatra Ranjan Saha also edits PromptCherry, a blog of AI prompts shown with their real test results: [PromptCherry](https://promptcherry.blogspot.com/).
+
 - [LinkedIn profile](https://www.linkedin.com/in/nakshatra-ranjan-saha-93a31b262/)
 - [GitHub profile](https://github.com/OCEANOFANYTHING)
 - [X profile](https://x.com/oceanofanything)

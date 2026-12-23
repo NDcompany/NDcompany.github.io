@@ -162,6 +162,8 @@ That takes about 90 extra requests for five pages, four at a time. It is on by d
 
 Tools > Title & description writer suggests titles and meta descriptions for indexable pages whose title or description is missing, too short or too long. The default provider, Offline rules, uses no AI at all and reuses text already on the page, so nothing leaves your computer. You can also connect OpenAI or any compatible server, including local models in Ollama or LM Studio, Anthropic Claude or Google Gemini with your own API key. Keys stay in memory and are never written to disk. It only suggests text and never changes your website, and the suggestions export to CSV.
 
+What a local model can do depends on your computer. Our founder [tested eight local model setups on two laptops](https://scriptxeno.github.io/posts/local-llm-for-coding-tested/) with small coding tasks, which shows the speeds to expect on that kind of machine.
+
 ## JavaScript rendering and Core Web Vitals
 
 Some sites build their pages with JavaScript, so the HTML a crawler first receives is nearly empty. Turn on JavaScript rendering and ShoutingToad opens each page in a Chromium-based browser already on your computer (Chrome, Chromium, Edge or Brave; it downloads nothing), headless, in a temporary profile that is deleted afterwards. The Rendered tab shows the raw HTML and the rendered page side by side, and nine Rendering checks flag content and links that only exist after JavaScript, titles, H1s, canonicals and robots tags that JavaScript changes, plus JavaScript errors and timeouts. Links that appear only after rendering are followed too.

@@ -1,0 +1,54 @@
+country,item,unit,base,value,lower_quartile,upper_quartile,ci95_low,ci95_high
+all,any price on the homepage or price pages,percent of salon websites,7226,45.1,,,44.0,46.3
+United States,women's cut,USD,276,57,45,75,55,60
+United States,cut and blow-dry,USD,139,60,45,80,55,65
+United States,men's cut,USD,312,37,30,45,35,40
+United States,child cut,USD,203,30,25,38.5,25,33
+United States,blow-dry,USD,432,45,35,55,45,45
+United States,root touch-up,USD,250,85,70,100,80,85
+United States,full colour,USD,344,100,80,125,95,103
+United States,half highlights,USD,360,125,95,150,120,130
+United States,full highlights,USD,345,165,130,200,160,175
+United States,balayage,USD,317,180,145,225,175,195
+Canada,women's cut,CAD,110,60,47,70,55,65
+Canada,cut and blow-dry,CAD,79,60,49.5,74,55,65
+Canada,men's cut,CAD,134,37,30,45,35,40
+Canada,child cut,CAD,94,30,25,40,30,35
+Canada,blow-dry,CAD,214,45,36.25,50,42.48,45
+Canada,root touch-up,CAD,144,85,70,95.5,80,90
+Canada,full colour,CAD,137,120,95,140,110,125
+Canada,half highlights,CAD,134,140,106.25,170,128,150
+Canada,full highlights,CAD,129,175,145,211,165,189
+Canada,balayage,CAD,130,225,180,263.75,200,240
+Australia,women's cut,AUD,113,80,62,110,75,90
+Australia,cut and blow-dry,AUD,96,96,70,127.625,85,110
+Australia,men's cut,AUD,130,53.75,40,65.75,50,55
+Australia,child cut,AUD,78,40,30,50,35,45
+Australia,blow-dry,AUD,159,60,45.5,70,55,65
+Australia,root touch-up,AUD,146,105,80,130,98,115
+Australia,full colour,AUD,60,126,95,160,115,149
+Australia,half highlights,AUD,94,175,135,230,160,199
+Australia,full highlights,AUD,88,232.5,185,300.25,200,260
+Australia,balayage,AUD,112,250,170.25,300,210,267
+United Kingdom,women's cut,GBP,53,44,38,57,40,54
+United Kingdom,cut and blow-dry,GBP,210,45,37,58,42,48
+United Kingdom,men's cut,GBP,126,25,20,35,24,30
+United Kingdom,child cut,GBP,64,18.25,12.75,26.75,15,22.95
+United Kingdom,blow-dry,GBP,206,30,25,37,28,30
+United Kingdom,root touch-up,GBP,153,48,40,60,45,52.5
+United Kingdom,full colour,GBP,150,65,52.125,80,60,69
+United Kingdom,half highlights,GBP,134,75,61.25,90.75,70,80
+United Kingdom,full highlights,GBP,139,91,75,117,87,99
+United Kingdom,balayage,GBP,138,108.5,85.75,137.25,100,120
+all,women's cut / men's cut,median ratio at the same salon,444,1.56,,,1.5,1.6
+all,"women's cut / men's cut, no wash or blow-dry named",median ratio at the same salon,276,1.52,,,1.5,1.59
+all,full highlights / half highlights,median ratio at the same salon,614,1.29,,,1.27,1.31
+all,balayage / full highlights,median ratio at the same salon,406,1.08,,,1.06,1.12
+all,full colour / root touch-up,median ratio at the same salon,391,1.29,,,1.27,1.33
+all,child cut / men's cut,median ratio at the same salon,287,0.82,,,0.8,0.86
+all,cut and blow-dry / blow-dry,median ratio at the same salon,373,1.57,,,1.5,1.6
+all,women's cut dearer than men's cut,percent of salons with both prices,444,95.5,,,93.1,97.1
+all,same price for both cuts,percent of salons with both prices,444,4.1,,,2.6,6.3
+all,women's cut at least double men's cut,percent of salons with both prices,444,11.3,,,8.6,14.5
+all,"women's cut dearer, no wash or blow-dry named",percent of salons with both prices,276,95.7,,,92.6,97.5
+all,balayage dearer than full highlights,percent of salons with both prices,406,61.8,,,57.0,66.4
