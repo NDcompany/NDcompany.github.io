@@ -1,0 +1,5 @@
+monthly_price_usd,packages,agencies,median_price,packages_stating_posts,median_posts_a_month,posts_ci95_low,posts_ci95_high,median_networks,median_price_per_post,price_per_post_ci95_low,price_per_post_ci95_high,video_pct_of_agencies,video_ci95_low,video_ci95_high,replies_pct_of_agencies,replies_ci95_low,replies_ci95_high,paid_ads_pct_of_agencies,paid_ads_ci95_low,paid_ads_ci95_high,report_pct_of_agencies,report_ci95_low,report_ci95_high
+all,179,101,500.0,150,13.0,12.0,16.0,2.0,37.0,28.8,45.0,36.1,27.4,45.8,38.4,29.6,48.2,24.2,16.9,33.4,51.3,41.7,60.8
+under 300,47,38,199.0,40,12.0,10.0,14.0,2.0,16.1,11.2,21.8,25.4,14.3,41.1,32.9,20.1,48.8,12.7,5.5,26.8,57.0,41.4,71.4
+300 to 699,59,45,499.0,56,13.0,12.0,16.7,2.0,34.1,27.2,41.6,37.8,25.1,52.4,41.1,28.0,55.6,28.9,17.7,43.4,60.0,45.5,73.0
+700 or more,73,51,1120.0,54,19.0,13.0,20.0,2.0,72.1,59.9,103.1,52.1,38.8,65.2,47.1,34.1,60.5,36.1,24.3,49.8,50.3,37.1,63.5

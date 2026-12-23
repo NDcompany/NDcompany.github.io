@@ -3,7 +3,7 @@ title: "MailGrab: check which emails your site exposes | N&D Co."
 description: "MailGrab is a free, open-source Python tool by Nakshatra Ranjan Saha that lists the email addresses a website publishes, follows robots.txt and runs over MCP."
 url: "https://ndcompany.in/open-source/mailgrab"
 type: "SoftwareSourceCode"
-modified: "2026-12-18"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/open-source/mailgrab-16x9.png"
 ---
 
@@ -15,7 +15,7 @@ Open source · Python
 
 A crawler for checking which email addresses your own websites publish, and on which pages. It checks robots.txt by default and also runs as an MCP server.
 
-Updated 18 December 2026
+Updated 23 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** Python
@@ -405,7 +405,7 @@ By N&D Co., AGPL-3.0 licence
 
 ### [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad)
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 476 checks, with reports you can hand to a client.
 
 See the project
 
@@ -463,7 +463,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/mailgrab#code"
       },
-      "dateModified": "2026-12-18"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "SoftwareSourceCode",

@@ -1,0 +1,353 @@
+market,homepage_shows,websites,count,percent,ci95_low,ci95_high
+all,phone number,1847,1754,95.0,93.9,95.9
+all,email,1847,962,52.1,49.8,54.4
+all,WhatsApp link,1847,408,22.1,20.3,24.0
+all,booking button or link,1847,1294,70.1,67.9,72.1
+all,any price,1847,298,16.1,14.5,17.9
+all,fee or price page,1847,333,18.0,16.3,19.8
+all,opening hours,1847,1402,75.9,73.9,77.8
+all,address or map,1847,1602,86.7,85.1,88.2
+all,reviews or testimonials,1847,1265,68.5,66.3,70.6
+all,business schema,1847,831,45.0,42.7,47.3
+all,facebook or instagram,1847,1333,72.2,70.1,74.2
+all,a price or a fee page,1847,536,29.0,27.0,31.1
+all,emergency,1847,1079,58.4,56.2,60.6
+all,names a dentist,1847,1363,73.8,71.7,75.7
+all,insurance or public cover,1847,828,44.8,42.6,47.1
+all,payment plan or finance,1847,513,27.8,25.8,29.9
+all,new patients,1847,829,44.9,42.6,47.2
+all,nervous patients or sedation,1847,839,45.4,43.2,47.7
+all,implants,1847,1400,75.8,73.8,77.7
+all,whitening,1847,1311,71.0,68.9,73.0
+all,clear aligners,1847,1049,56.8,54.5,59.0
+all,"no phone, email, booking or whatsapp",1847,40,2.2,1.6,2.9
+US,phone number,398,394,99.0,97.4,99.6
+US,email,398,126,31.7,27.3,36.4
+US,WhatsApp link,398,4,1.0,0.4,2.6
+US,booking button or link,398,305,76.6,72.2,80.5
+US,any price,398,74,18.6,15.1,22.7
+US,fee or price page,398,6,1.5,0.7,3.2
+US,opening hours,398,350,87.9,84.4,90.8
+US,address or map,398,392,98.5,96.8,99.3
+US,reviews or testimonials,398,333,83.7,79.7,87.0
+US,business schema,398,245,61.6,56.7,66.2
+US,facebook or instagram,398,320,80.4,76.2,84.0
+US,a price or a fee page,398,78,19.6,16.0,23.8
+US,emergency,398,279,70.1,65.4,74.4
+US,names a dentist,398,358,89.9,86.6,92.5
+US,insurance or public cover,398,261,65.6,60.8,70.1
+US,payment plan or finance,398,206,51.8,46.9,56.6
+US,new patients,398,301,75.6,71.2,79.6
+US,nervous patients or sedation,398,196,49.2,44.4,54.1
+US,implants,398,301,75.6,71.2,79.6
+US,whitening,398,252,63.3,58.5,67.9
+US,clear aligners,398,243,61.1,56.2,65.7
+US,"no phone, email, booking or whatsapp",398,3,0.8,0.3,2.2
+CA,phone number,158,156,98.7,95.5,99.7
+CA,email,158,94,59.5,51.7,66.8
+CA,WhatsApp link,158,1,0.6,0.1,3.5
+CA,booking button or link,158,116,73.4,66.0,79.7
+CA,any price,158,14,8.9,5.4,14.3
+CA,fee or price page,158,13,8.2,4.9,13.6
+CA,opening hours,158,132,83.5,77.0,88.5
+CA,address or map,158,153,96.8,92.8,98.6
+CA,reviews or testimonials,158,94,59.5,51.7,66.8
+CA,business schema,158,89,56.3,48.5,63.8
+CA,facebook or instagram,158,118,74.7,67.4,80.8
+CA,a price or a fee page,158,24,15.2,10.4,21.6
+CA,emergency,158,119,75.3,68.0,81.4
+CA,names a dentist,158,119,75.3,68.0,81.4
+CA,insurance or public cover,158,107,67.7,60.1,74.5
+CA,payment plan or finance,158,46,29.1,22.6,36.6
+CA,new patients,158,121,76.6,69.4,82.5
+CA,nervous patients or sedation,158,94,59.5,51.7,66.8
+CA,implants,158,122,77.2,70.1,83.1
+CA,whitening,158,116,73.4,66.0,79.7
+CA,clear aligners,158,95,60.1,52.3,67.4
+CA,"no phone, email, booking or whatsapp",158,1,0.6,0.1,3.5
+NZ,phone number,153,144,94.1,89.2,96.9
+NZ,email,153,97,63.4,55.5,70.6
+NZ,WhatsApp link,153,6,3.9,1.8,8.3
+NZ,booking button or link,153,123,80.4,73.4,85.9
+NZ,any price,153,31,20.3,14.7,27.3
+NZ,fee or price page,153,25,16.3,11.3,23.0
+NZ,opening hours,153,112,73.2,65.7,79.6
+NZ,address or map,153,137,89.5,83.7,93.5
+NZ,reviews or testimonials,153,96,62.7,54.9,70.0
+NZ,business schema,153,62,40.5,33.1,48.4
+NZ,facebook or instagram,153,85,55.6,47.6,63.2
+NZ,a price or a fee page,153,47,30.7,24.0,38.4
+NZ,emergency,153,103,67.3,59.5,74.2
+NZ,names a dentist,153,79,51.6,43.8,59.4
+NZ,insurance or public cover,153,62,40.5,33.1,48.4
+NZ,payment plan or finance,153,53,34.6,27.6,42.5
+NZ,new patients,153,70,45.8,38.1,53.7
+NZ,nervous patients or sedation,153,87,56.9,48.9,64.4
+NZ,implants,153,113,73.9,66.4,80.2
+NZ,whitening,153,101,66.0,58.2,73.0
+NZ,clear aligners,153,65,42.5,34.9,50.4
+NZ,"no phone, email, booking or whatsapp",153,5,3.3,1.4,7.4
+IN,phone number,147,143,97.3,93.2,98.9
+IN,email,147,87,59.2,51.1,66.8
+IN,WhatsApp link,147,65,44.2,36.4,52.3
+IN,booking button or link,147,95,64.6,56.6,71.9
+IN,any price,147,13,8.8,5.2,14.5
+IN,fee or price page,147,10,6.8,3.7,12.1
+IN,opening hours,147,109,74.1,66.5,80.5
+IN,address or map,147,120,81.6,74.6,87.1
+IN,reviews or testimonials,147,120,81.6,74.6,87.1
+IN,business schema,147,61,41.5,33.8,49.6
+IN,facebook or instagram,147,100,68.0,60.1,75.0
+IN,a price or a fee page,147,20,13.6,9.0,20.1
+IN,emergency,147,63,42.9,35.1,50.9
+IN,names a dentist,147,134,91.2,85.5,94.8
+IN,insurance or public cover,147,8,5.4,2.8,10.4
+IN,payment plan or finance,147,11,7.5,4.2,12.9
+IN,new patients,147,28,19.0,13.5,26.2
+IN,nervous patients or sedation,147,48,32.7,25.6,40.6
+IN,implants,147,137,93.2,87.9,96.3
+IN,whitening,147,110,74.8,67.2,81.2
+IN,clear aligners,147,101,68.7,60.8,75.6
+IN,"no phone, email, booking or whatsapp",147,2,1.4,0.4,4.8
+MY,phone number,143,133,93.0,87.6,96.2
+MY,email,143,77,53.8,45.7,61.8
+MY,WhatsApp link,143,97,67.8,59.8,74.9
+MY,booking button or link,143,87,60.8,52.7,68.5
+MY,any price,143,18,12.6,8.1,19.0
+MY,fee or price page,143,14,9.8,5.9,15.8
+MY,opening hours,143,111,77.6,70.1,83.7
+MY,address or map,143,113,79.0,71.6,84.9
+MY,reviews or testimonials,143,109,76.2,68.6,82.5
+MY,business schema,143,71,49.7,41.6,57.7
+MY,facebook or instagram,143,116,81.1,73.9,86.7
+MY,a price or a fee page,143,27,18.9,13.3,26.1
+MY,emergency,143,43,30.1,23.2,38.0
+MY,names a dentist,143,111,77.6,70.1,83.7
+MY,insurance or public cover,143,9,6.3,3.3,11.5
+MY,payment plan or finance,143,18,12.6,8.1,19.0
+MY,new patients,143,26,18.2,12.7,25.3
+MY,nervous patients or sedation,143,57,39.9,32.2,48.0
+MY,implants,143,116,81.1,73.9,86.7
+MY,whitening,143,122,85.3,78.6,90.2
+MY,clear aligners,143,99,69.2,61.2,76.2
+MY,"no phone, email, booking or whatsapp",143,3,2.1,0.7,6.0
+IE,phone number,133,131,98.5,94.7,99.6
+IE,email,133,89,66.9,58.5,74.3
+IE,WhatsApp link,133,11,8.3,4.7,14.2
+IE,booking button or link,133,92,69.2,60.9,76.4
+IE,any price,133,28,21.1,15.0,28.7
+IE,fee or price page,133,113,85.0,77.9,90.0
+IE,opening hours,133,105,78.9,71.3,85.0
+IE,address or map,133,104,78.2,70.4,84.4
+IE,reviews or testimonials,133,79,59.4,50.9,67.4
+IE,business schema,133,46,34.6,27.0,43.0
+IE,facebook or instagram,133,96,72.2,64.0,79.1
+IE,a price or a fee page,133,117,88.0,81.4,92.5
+IE,emergency,133,77,57.9,49.4,65.9
+IE,names a dentist,133,78,58.6,50.1,66.7
+IE,insurance or public cover,133,52,39.1,31.2,47.6
+IE,payment plan or finance,133,22,16.5,11.2,23.8
+IE,new patients,133,39,29.3,22.3,37.6
+IE,nervous patients or sedation,133,65,48.9,40.5,57.3
+IE,implants,133,80,60.2,51.7,68.1
+IE,whitening,133,80,60.2,51.7,68.1
+IE,clear aligners,133,61,45.9,37.6,54.3
+IE,"no phone, email, booking or whatsapp",133,1,0.8,0.1,4.1
+ZA,phone number,132,126,95.5,90.4,97.9
+ZA,email,132,91,68.9,60.6,76.2
+ZA,WhatsApp link,132,49,37.1,29.4,45.6
+ZA,booking button or link,132,70,53.0,44.6,61.3
+ZA,any price,132,6,4.5,2.1,9.6
+ZA,fee or price page,132,11,8.3,4.7,14.3
+ZA,opening hours,132,73,55.3,46.8,63.5
+ZA,address or map,132,104,78.8,71.1,84.9
+ZA,reviews or testimonials,132,74,56.1,47.5,64.2
+ZA,business schema,132,34,25.8,19.1,33.8
+ZA,facebook or instagram,132,86,65.2,56.7,72.7
+ZA,a price or a fee page,132,17,12.9,8.2,19.7
+ZA,emergency,132,53,40.2,32.2,48.7
+ZA,names a dentist,132,106,80.3,72.7,86.2
+ZA,insurance or public cover,132,48,36.4,28.7,44.8
+ZA,payment plan or finance,132,10,7.6,4.2,13.4
+ZA,new patients,132,30,22.7,16.4,30.6
+ZA,nervous patients or sedation,132,55,41.7,33.6,50.2
+ZA,implants,132,77,58.3,49.8,66.4
+ZA,whitening,132,100,75.8,67.8,82.3
+ZA,clear aligners,132,42,31.8,24.5,40.2
+ZA,"no phone, email, booking or whatsapp",132,2,1.5,0.4,5.4
+AU,phone number,115,114,99.1,95.2,99.8
+AU,email,115,62,53.9,44.8,62.7
+AU,WhatsApp link,115,1,0.9,0.2,4.8
+AU,booking button or link,115,95,82.6,74.7,88.5
+AU,any price,115,35,30.4,22.8,39.4
+AU,fee or price page,115,15,13.0,8.1,20.4
+AU,opening hours,115,99,86.1,78.6,91.3
+AU,address or map,115,109,94.8,89.1,97.6
+AU,reviews or testimonials,115,57,49.6,40.6,58.6
+AU,business schema,115,56,48.7,39.8,57.7
+AU,facebook or instagram,115,77,67.0,57.9,74.9
+AU,a price or a fee page,115,47,40.9,32.3,50.0
+AU,emergency,115,95,82.6,74.7,88.5
+AU,names a dentist,115,74,64.3,55.3,72.5
+AU,insurance or public cover,115,73,63.5,54.4,71.7
+AU,payment plan or finance,115,47,40.9,32.3,50.0
+AU,new patients,115,55,47.8,38.9,56.9
+AU,nervous patients or sedation,115,53,46.1,37.3,55.2
+AU,implants,115,94,81.7,73.7,87.7
+AU,whitening,115,99,86.1,78.6,91.3
+AU,clear aligners,115,70,60.9,51.7,69.3
+AU,"no phone, email, booking or whatsapp",115,0,0.0,0.0,3.2
+GB,phone number,100,89,89.0,81.4,93.7
+GB,email,100,53,53.0,43.3,62.5
+GB,WhatsApp link,100,10,10.0,5.5,17.4
+GB,booking button or link,100,58,58.0,48.2,67.2
+GB,any price,100,38,38.0,29.1,47.8
+GB,fee or price page,100,77,77.0,67.8,84.2
+GB,opening hours,100,74,74.0,64.6,81.6
+GB,address or map,100,86,86.0,77.9,91.5
+GB,reviews or testimonials,100,84,84.0,75.6,89.9
+GB,business schema,100,38,38.0,29.1,47.8
+GB,facebook or instagram,100,68,68.0,58.3,76.3
+GB,a price or a fee page,100,84,84.0,75.6,89.9
+GB,emergency,100,71,71.0,61.5,79.0
+GB,names a dentist,100,51,51.0,41.3,60.6
+GB,insurance or public cover,100,53,53.0,43.3,62.5
+GB,payment plan or finance,100,51,51.0,41.3,60.6
+GB,new patients,100,59,59.0,49.2,68.1
+GB,nervous patients or sedation,100,59,59.0,49.2,68.1
+GB,implants,100,78,78.0,68.9,85.0
+GB,whitening,100,75,75.0,65.7,82.5
+GB,clear aligners,100,61,61.0,51.2,70.0
+GB,"no phone, email, booking or whatsapp",100,6,6.0,2.8,12.5
+SG,phone number,92,78,84.8,76.1,90.7
+SG,email,92,43,46.7,36.9,56.9
+SG,WhatsApp link,92,58,63.0,52.8,72.2
+SG,booking button or link,92,69,75.0,65.3,82.7
+SG,any price,92,14,15.2,9.3,23.9
+SG,fee or price page,92,12,13.0,7.6,21.4
+SG,opening hours,92,64,69.6,59.5,78.0
+SG,address or map,92,82,89.1,81.1,94.0
+SG,reviews or testimonials,92,22,23.9,16.4,33.6
+SG,business schema,92,41,44.6,34.8,54.7
+SG,facebook or instagram,92,67,72.8,63.0,80.9
+SG,a price or a fee page,92,24,26.1,18.2,35.9
+SG,emergency,92,43,46.7,36.9,56.9
+SG,names a dentist,92,68,73.9,64.1,81.8
+SG,insurance or public cover,92,58,63.0,52.8,72.2
+SG,payment plan or finance,92,10,10.9,6.0,18.9
+SG,new patients,92,18,19.6,12.7,28.8
+SG,nervous patients or sedation,92,29,31.5,22.9,41.6
+SG,implants,92,83,90.2,82.4,94.8
+SG,whitening,92,64,69.6,59.5,78.0
+SG,clear aligners,92,73,79.3,70.0,86.4
+SG,"no phone, email, booking or whatsapp",92,2,2.2,0.6,7.6
+AE,phone number,68,63,92.6,83.9,96.8
+AE,email,68,37,54.4,42.7,65.7
+AE,WhatsApp link,68,42,61.8,49.9,72.4
+AE,booking button or link,68,47,69.1,57.4,78.8
+AE,any price,68,12,17.6,10.4,28.4
+AE,fee or price page,68,12,17.6,10.4,28.4
+AE,opening hours,68,50,73.5,62.0,82.6
+AE,address or map,68,54,79.4,68.4,87.3
+AE,reviews or testimonials,68,49,72.1,60.4,81.3
+AE,business schema,68,31,45.6,34.3,57.3
+AE,facebook or instagram,68,55,80.9,70.0,88.5
+AE,a price or a fee page,68,15,22.1,13.8,33.3
+AE,emergency,68,38,55.9,44.1,67.1
+AE,names a dentist,68,51,75.0,63.6,83.8
+AE,insurance or public cover,68,32,47.1,35.7,58.8
+AE,payment plan or finance,68,13,19.1,11.5,30.0
+AE,new patients,68,15,22.1,13.8,33.3
+AE,nervous patients or sedation,68,28,41.2,30.3,53.0
+AE,implants,68,52,76.5,65.1,85.0
+AE,whitening,68,55,80.9,70.0,88.5
+AE,clear aligners,68,44,64.7,52.8,75.0
+AE,"no phone, email, booking or whatsapp",68,1,1.5,0.3,7.9
+PK,phone number,39,36,92.3,79.7,97.3
+PK,email,39,18,46.2,31.6,61.4
+PK,WhatsApp link,39,29,74.4,58.9,85.4
+PK,booking button or link,39,29,74.4,58.9,85.4
+PK,any price,39,2,5.1,1.4,16.9
+PK,fee or price page,39,6,15.4,7.2,29.7
+PK,opening hours,39,29,74.4,58.9,85.4
+PK,address or map,39,34,87.2,73.3,94.4
+PK,reviews or testimonials,39,32,82.1,67.3,91.0
+PK,business schema,39,21,53.8,38.6,68.4
+PK,facebook or instagram,39,31,79.5,64.5,89.2
+PK,a price or a fee page,39,6,15.4,7.2,29.7
+PK,emergency,39,27,69.2,53.6,81.4
+PK,names a dentist,39,35,89.7,76.4,95.9
+PK,insurance or public cover,39,1,2.6,0.5,13.2
+PK,payment plan or finance,39,4,10.3,4.1,23.6
+PK,new patients,39,9,23.1,12.6,38.3
+PK,nervous patients or sedation,39,19,48.7,33.9,63.8
+PK,implants,39,35,89.7,76.4,95.9
+PK,whitening,39,36,92.3,79.7,97.3
+PK,clear aligners,39,29,74.4,58.9,85.4
+PK,"no phone, email, booking or whatsapp",39,0,0.0,0.0,9.0
+KE,phone number,35,33,94.3,81.4,98.4
+KE,email,35,24,68.6,52.0,81.4
+KE,WhatsApp link,35,15,42.9,28.0,59.1
+KE,booking button or link,35,27,77.1,61.0,87.9
+KE,any price,35,1,2.9,0.5,14.5
+KE,fee or price page,35,2,5.7,1.6,18.6
+KE,opening hours,35,29,82.9,67.3,91.9
+KE,address or map,35,25,71.4,54.9,83.7
+KE,reviews or testimonials,35,26,74.3,57.9,85.8
+KE,business schema,35,6,17.1,8.1,32.7
+KE,facebook or instagram,35,21,60.0,43.6,74.4
+KE,a price or a fee page,35,3,8.6,3.0,22.4
+KE,emergency,35,15,42.9,28.0,59.1
+KE,names a dentist,35,19,54.3,38.2,69.5
+KE,insurance or public cover,35,17,48.6,33.0,64.4
+KE,payment plan or finance,35,3,8.6,3.0,22.4
+KE,new patients,35,8,22.9,12.1,39.0
+KE,nervous patients or sedation,35,6,17.1,8.1,32.7
+KE,implants,35,25,71.4,54.9,83.7
+KE,whitening,35,28,80.0,64.1,90.0
+KE,clear aligners,35,12,34.3,20.8,50.8
+KE,"no phone, email, booking or whatsapp",35,2,5.7,1.6,18.6
+GB and IE,phone number,233,220,94.4,90.7,96.7
+all except GB and IE,phone number,1614,1534,95.0,93.9,96.0
+GB and IE,email,233,142,60.9,54.6,67.0
+all except GB and IE,email,1614,820,50.8,48.4,53.2
+GB and IE,WhatsApp link,233,21,9.0,6.0,13.4
+all except GB and IE,WhatsApp link,1614,387,24.0,22.0,26.1
+GB and IE,booking button or link,233,150,64.4,58.0,70.2
+all except GB and IE,booking button or link,1614,1144,70.9,68.6,73.0
+GB and IE,any price,233,66,28.3,22.9,34.4
+all except GB and IE,any price,1614,232,14.4,12.7,16.2
+GB and IE,fee or price page,233,190,81.5,76.1,86.0
+all except GB and IE,fee or price page,1614,143,8.9,7.6,10.3
+GB and IE,opening hours,233,179,76.8,71.0,81.8
+all except GB and IE,opening hours,1614,1223,75.8,73.6,77.8
+GB and IE,address or map,233,190,81.5,76.1,86.0
+all except GB and IE,address or map,1614,1412,87.5,85.8,89.0
+GB and IE,reviews or testimonials,233,163,70.0,63.8,75.5
+all except GB and IE,reviews or testimonials,1614,1102,68.3,66.0,70.5
+GB and IE,business schema,233,84,36.1,30.2,42.4
+all except GB and IE,business schema,1614,747,46.3,43.9,48.7
+GB and IE,facebook or instagram,233,164,70.4,64.2,75.9
+all except GB and IE,facebook or instagram,1614,1169,72.4,70.2,74.6
+GB and IE,a price or a fee page,233,201,86.3,81.3,90.1
+all except GB and IE,a price or a fee page,1614,335,20.8,18.8,22.8
+GB and IE,emergency,233,148,63.5,57.2,69.4
+all except GB and IE,emergency,1614,931,57.7,55.3,60.1
+GB and IE,names a dentist,233,129,55.4,48.9,61.6
+all except GB and IE,names a dentist,1614,1234,76.5,74.3,78.5
+GB and IE,insurance or public cover,233,105,45.1,38.8,51.5
+all except GB and IE,insurance or public cover,1614,723,44.8,42.4,47.2
+GB and IE,payment plan or finance,233,73,31.3,25.7,37.5
+all except GB and IE,payment plan or finance,1614,440,27.3,25.1,29.5
+GB and IE,new patients,233,98,42.1,35.9,48.5
+all except GB and IE,new patients,1614,731,45.3,42.9,47.7
+GB and IE,nervous patients or sedation,233,124,53.2,46.8,59.5
+all except GB and IE,nervous patients or sedation,1614,715,44.3,41.9,46.7
+GB and IE,implants,233,158,67.8,61.6,73.5
+all except GB and IE,implants,1614,1242,77.0,74.8,78.9
+GB and IE,whitening,233,155,66.5,60.2,72.3
+all except GB and IE,whitening,1614,1156,71.6,69.4,73.8
+GB and IE,clear aligners,233,122,52.4,46.0,58.7
+all except GB and IE,clear aligners,1614,927,57.4,55.0,59.8
+GB and IE,"no phone, email, booking or whatsapp",233,7,3.0,1.5,6.1
+all except GB and IE,"no phone, email, booking or whatsapp",1614,33,2.0,1.5,2.9

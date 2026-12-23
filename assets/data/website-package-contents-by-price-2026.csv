@@ -1,0 +1,10 @@
+group,packages,agencies,median_price_usd,median_price_ci95,median_pages,median_pages_ci95,pages_middle_half,median_price_per_page_usd,median_price_per_page_ci95
+all,252,152,1632,1468 to 2000,8,6 to 10,5 to 12,204,180 to 275
+price under 500,40,30,350,274 to 399,5,5 to 6,3.5 to 10,50,37 to 70
+price 500 to 999,46,36,749,600 to 799,5,5 to 10,5 to 10,110,80 to 160
+price 1000 to 1999,53,45,1499,1400 to 1500,7,5 to 10,5 to 10,200,150 to 290
+price 2000 to 3999,66,59,2550,2500 to 2975,8,6 to 10,5 to 12,367,268 to 400
+price 4000 or more,47,39,5000,4999 to 5995,12,10 to 15,8 to 20,500,400 to 533
+2 to 5 pages,98,83,1115,900 to 1499,5,5 to 5,5 to 5,240,199 to 333
+6 to 10 pages,78,71,2000,1500 to 2499,10,10 to 10,8 to 10,225,150 to 300
+11 to 20 pages,53,45,2500,1999 to 3000,15,15 to 20,15 to 20,167,125 to 208

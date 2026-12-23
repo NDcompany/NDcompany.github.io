@@ -1,5 +1,5 @@
 ---
-title: "Arabic websites in Dubai: 40 agencies checked | N&D Co."
+title: "Arabic and bilingual website design in Dubai | N&D Co."
 description: "Of 37 Dubai agency websites we could read, 20 say they build Arabic sites but only 7 have an Arabic version themselves. Prices, bilingual costs, a checklist."
 url: "https://ndcompany.in/blogs/bilingual-websites-dubai"
 type: "BlogPosting"
@@ -356,7 +356,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "@type": "WebPage",
       "@id": "https://ndcompany.in/blogs/bilingual-websites-dubai#webpage",
       "url": "https://ndcompany.in/blogs/bilingual-websites-dubai",
-      "name": "Arabic websites in Dubai: 40 agencies checked | N&D Co.",
+      "name": "Arabic and bilingual website design in Dubai | N&D Co.",
       "description": "Of 37 Dubai agency websites we could read, 20 say they build Arabic sites but only 7 have an Arabic version themselves. Prices, bilingual costs, a checklist.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"

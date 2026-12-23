@@ -1,9 +1,9 @@
 ---
 title: "ShoutingToad: free SEO spider for Windows, Mac and Linux"
-description: "A free, open-source SEO spider for Windows, macOS and Linux: 474 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier."
+description: "A free, open-source SEO spider for Windows, macOS and Linux: 476 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier."
 url: "https://ndcompany.in/open-source/shoutingtoad"
 type: "SoftwareSourceCode"
-modified: "2026-12-18"
+modified: "2026-12-23"
 image: "https://ndcompany.in/assets/open-source/shoutingtoad-16x9.png"
 ---
 
@@ -13,22 +13,22 @@ Open source · Rust
 
 # ShoutingToad SEO Spider: a free, open-source website crawler
 
-A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.
+A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 476 checks, with reports you can hand to a client.
 
-Updated 18 December 2026
+Updated 23 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
 - **Licence:** AGPL-3.0
-- **Version:** v1.0.0, released on 24 November 2026
+- **Version:** v1.1.1, released on 23 December 2026
 - **Runs on:** Windows 10 and 11, macOS 11 or newer, 64-bit x86 Linux
-- **Checks:** 474 built-in checks in 30 categories
+- **Checks:** 476 built-in checks in 30 categories
 
 [Download ShoutingToad](https://github.com/NDcompany/ShoutingToad/releases/latest)[ShoutingToad on GitHub](https://github.com/NDcompany/ShoutingToad)[ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki)
 
 ## Overview
 
-ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 474 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it.
+ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 476 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it.
 
 It is free and open source under the AGPL-3.0 licence, with no account, no licence key and no paid tier. It runs on Windows, macOS and Linux as a desktop app, and the same program works from the command line, so you can run an audit on every deploy in GitHub Actions or any other CI.
 
@@ -42,7 +42,7 @@ We built ShoutingToad at N&D Co., the team behind our [SEO services](https://ndc
 | --- | --- |
 | Source code | [The ShoutingToad repository on GitHub](https://github.com/NDcompany/ShoutingToad) |
 | Documentation | [The ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki) |
-| Current version | v1.0.0, released on 24 November 2026: [release notes for v1.0.0](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.0.0) |
+| Current version | v1.1.1, released on 23 December 2026: [release notes for v1.1.1](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.1.1) |
 | All releases | [Every ShoutingToad release on GitHub](https://github.com/NDcompany/ShoutingToad/releases) |
 | Commit history | [Every ShoutingToad commit on GitHub](https://github.com/NDcompany/ShoutingToad/commits/main), from the first on 23 November 2026 |
 | Licence | [The AGPL-3.0 licence](https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE) |
@@ -61,8 +61,9 @@ Every build is on the [ShoutingToad releases page](https://github.com/NDcompany/
 1. Windows: run the installer. "Install for me only" needs no admin rights, and it adds Start menu shortcuts, opens .shoutingtoad files and can put the command line on your PATH. The portable zip needs no install: unzip it and run shouting-toad.exe.
 2. macOS: unzip the app, drag ShoutingToad.app to Applications, then right-click it and choose Open the first time.
 3. Linux: extract the tarball and run ./install_linux.sh, or run it as root to install it for every user.
+4. Homebrew: brew install oceanofanything/tap/shouting-toad. Scoop users on Windows can add [our bucket](https://github.com/OCEANOFANYTHING/homebrew-tap).
 
-The builds are not code-signed or notarised, so Windows SmartScreen and macOS warn before the first run. Check the file against SHA256SUMS.txt if you want to be sure it is the one we published. ShoutingToad never updates itself: to update, download the new release, and the Windows installer replaces the program in place, keeping your settings and saved crawls.
+The builds are not code-signed or notarised, so Windows SmartScreen and macOS warn before the first run. To be sure a file is the one we published, check it against SHA256SUMS.txt, or run gh attestation verify with the file name and --repo NDcompany/ShoutingToad, which proves that this repository built it. ShoutingToad never updates itself: to update, download the new release, and the Windows installer replaces the program in place, keeping your settings and saved crawls.
 
 On Linux you can also install straight from GitHub with one command:
 
@@ -92,17 +93,17 @@ The table lists every crawled URL with its status, indexability, title and title
 
 ### Spider settings and list mode
 
-Spider settings control how the crawl behaves: the URL limit (100,000 by default, up to 5,000,000), depth, threads, the delay between requests, the timeout, the user agent (with presets for Googlebot on phones and desktops, Bingbot and Chrome), robots.txt, subdomains, external link checks, include and exclude patterns, and custom search and extraction with regular expressions. List mode audits exactly the URLs you paste in (or a text file of URLs on the command line), without following links, and gives you the same tables, panels and reports.
+Spider settings control how the crawl behaves: the URL limit (100,000 by default, up to 5,000,000), depth, threads, the delay between requests to the same host, the timeout, the user agent (with presets for Googlebot on phones and desktops, Bingbot and Chrome), robots.txt, subdomains, external link checks, include and exclude patterns, and custom search and extraction with regular expressions. List mode audits exactly the URLs you paste in (or a text file of URLs on the command line), without following links on the page, and gives you the same tables, panels and reports. A URL that redirects is followed to its final page.
 
 ## What does ShoutingToad check?
 
-ShoutingToad runs 474 built-in checks in 30 categories: 149 Issues, 223 Warnings and 102 Opportunities. Each has an id, such as titles.duplicate, a type and a priority. Help > All 474 checks lists them in the app with what each means and how to fix it, and the command shouting-toad checks prints the full list as CSV.
+ShoutingToad runs 476 built-in checks in 30 categories: 149 Issues, 225 Warnings and 102 Opportunities. Each has an id, such as titles.duplicate, a type and a priority. Help > All 476 checks lists them in the app with what each means and how to fix it, and the command shouting-toad checks prints the full list as CSV.
 
 **ShoutingToad checks by category**
 
 | Category | Checks | What it covers |
 | --- | --- | --- |
-| Response Codes | 56 | Redirect and error codes, failed requests and robots.txt blocks, internal and external |
+| Response Codes | 58 | Redirect and error codes, failed requests, robots.txt blocks, rate limits and bot checks, internal and external |
 | Structured Data | 69 | JSON-LD errors and the required or recommended properties of common types |
 | Security | 25 | HTTPS, mixed content, security headers and cookie flags |
 | Links | 22 | Broken links, anchor text, inlinks, crawl depth and link attributes |
@@ -135,7 +136,7 @@ ShoutingToad runs 474 built-in checks in 30 categories: 149 Issues, 223 Warnings
 
 Response Codes count most HTTP statuses as a check of their own, for internal and external URLs, and most Structured Data checks are one per property, which is why those two are the biggest. 24 checks need an optional feature to fire: the Rendering checks and three Accessibility checks need JavaScript rendering on, and the Core Web Vitals checks need a free Chrome UX Report API key.
 
-*Help > All 474 checks: every check in the app. Select one to see its type, priority, id and fix.*
+*The list of every check in the app, in version 1.1.1. Select one to see its type, priority, id and fix.*
 
 ## Reports you can hand to a client
 
@@ -191,7 +192,7 @@ Tools > Internal link finder lists pages that mention another page's H1 or title
 
 ## Command line, CI and rule packs
 
-The crawl, the audit, the reports, crawl comparison and the migration tools also run from the command line. Each crawl writes report.html, the CSV files, accessibility.html, ai_bots.csv and a crawl.shoutingtoad file that opens in the app.
+The crawl, the audit, the reports, crawl comparison and the migration tools also run from the command line. Each crawl writes report.html, the CSV files, accessibility.html, ai_bots.csv and a crawl.shoutingtoad file that opens in the app. Since version 1.1.1 it also writes robots.csv, hosts.csv, tech.csv (the platforms and tools each site uses), schema.csv and run.json, which records the version, settings and timings. --exports picks the files you want.
 
 ```bash
 shouting-toad crawl https://example.com --out report --max-urls 5000
@@ -204,7 +205,7 @@ shouting-toad validate-redirects migration/redirect_map.csv --out redirect-check
 
 ### An SEO quality gate for every deploy
 
-In CI, ShoutingToad can stop a deploy that would harm search: --fail-on high exits with code 2 when the site has Issues at that priority, --fail-on-check fails on checks you name, and --baseline with --fail-on-new fails only on Issues that are new since the last crawl, so a site with known problems can still ship. --summary-md writes a Markdown summary for a pull request, and --badge writes an SEO health badge for your README. In the app, Reports > CI workflow (GitHub Actions) writes a ready-made GitHub Actions workflow that runs on every push to main, every week and on demand.
+In CI, ShoutingToad can stop a deploy that would harm search: --fail-on high exits with code 2 when the site has Issues at that priority, --fail-on-check fails on checks you name, and --baseline with --fail-on-new fails only on Issues that are new since the last crawl, so a site with known problems can still ship. Exit code 3 means that more than 3% of the URLs failed because of the machine's own network or DNS, so a bad connection does not look like a broken site. --summary-md writes a Markdown summary for a pull request, and --badge writes an SEO health badge for your README. In the app, Reports > CI workflow (GitHub Actions) writes a ready-made GitHub Actions workflow that runs on every push to main, every week and on demand.
 
 ```bash
 shouting-toad crawl https://staging.example.com --out seo-report \
@@ -213,6 +214,16 @@ shouting-toad crawl https://staging.example.com --out seo-report \
 ```
 
 *Reports > CI workflow (GitHub Actions): a workflow written for you.*
+
+### Many sites and archived pages
+
+Version 1.1.1 added commands for bigger and older sources. Each one is explained in the guide pages on [crawling many sites](https://github.com/NDcompany/ShoutingToad/wiki/Crawling-Many-Sites) and [archived pages](https://github.com/NDcompany/ShoutingToad/wiki/Archived-Pages).
+
+- --resume continues a run that stopped, and --format ndjson writes one line per URL during the crawl.
+- list --per-site-pages also fetches the price, booking, contact and similar pages of each site in your list.
+- wayback list, wayback history and wayback download work with the Wayback Machine, and list --wayback with a year runs every check on the archived copies.
+- list --warc audits the responses in a WARC file, and list --cc-index looks URLs up in Common Crawl. Neither sends a request to the sites themselves.
+- --save-html keeps every fetched page, so reextract can run new searches over them offline.
 
 ### Rule packs: checks of your own
 
@@ -230,14 +241,14 @@ when = { selector = 'a[href*="shop.example.com"]' }
 
 ## Privacy and crawling responsibly
 
-- No telemetry, no account and no licence server. ShoutingToad sends requests only to the site you crawl, the external links and files that site uses (unless you turn external checks off) and, if you choose to use them, your AI provider and Google's Chrome UX Report API.
+- No telemetry, no account and no licence server. ShoutingToad sends requests only to the site you crawl, the external links and files that site uses (unless you turn external checks off) and, if you choose to use them, your AI provider, Google's Chrome UX Report API, the Internet Archive or Common Crawl, and a DNS server you name.
 - It never checks for updates in the background.
 - API keys stay in memory and are never written to disk. In the app, crawls are saved only when you save them.
 - robots.txt is read before the first page and respected by default. Turning that off shows a warning, and should only be done on sites you own or have permission to audit.
 - It identifies itself as ShoutingToad in its user agent, with a link to the project, unless you choose another.
-- It does not solve CAPTCHAs or try to get around a site's bot protection.
+- It does not solve CAPTCHAs or try to get around a site's bot protection. Such pages are listed as Blocked by a Bot Check, and links to sites that refuse crawlers are not reported as broken.
 
-The defaults are 6 threads with no delay between requests, which suits your own site. If a server answers 429, too many requests, the whole crawl pauses for the time the server asks, between 1 and 30 seconds, then tries the URL again. For a site you do not own, the user guide recommends 1 or 2 threads and a delay of at least one second.
+The defaults are 6 threads with no delay between requests, which suits your own site. If a server answers 429, too many requests, ShoutingToad pauses requests to that host only, for as long as the server asks (up to 300 seconds by default), then tries the URL again. URLs still refused get another try at the end of the crawl, and any that never get through are listed as not checked, not as broken. For a site you do not own, the user guide recommends 1 or 2 threads and a delay of at least one second.
 
 ## How we built and tested ShoutingToad
 
@@ -245,14 +256,16 @@ The defaults are 6 threads with no delay between requests, which suits your own 
 
 | Part | Built with |
 | --- | --- |
-| Language | Rust (2021 edition, Rust 1.87 or newer to build), about 24,000 lines of code plus about 5,500 lines of tests |
+| Language | Rust (2021 edition, Rust 1.87 or newer to build), about 43,500 lines of code plus about 10,600 lines of tests |
 | Desktop app | egui and eframe, one window on Windows, macOS and Linux |
 | Crawler | reqwest with rustls and HTTP/2, gzip and Brotli; HTML parsed with scraper, sitemaps with roxmltree |
 | Audit engine | Each check is its own test over every page, run in parallel; near duplicates found by simhash |
 | JavaScript rendering | Your installed Chromium-based browser, driven through the Chrome DevTools Protocol by our own client on 127.0.0.1 |
-| Releases | Built for four targets by GitHub Actions; the Windows, Linux and Apple Silicon builds are smoke-tested with a real crawl before release |
+| Releases | Built for four targets by GitHub Actions; the Windows, Linux and Intel Mac builds are smoke-tested with a real crawl before release |
 
 ### What we measured
+
+We took these measurements on version 1.0.0 and have not repeated them on 1.1.1.
 
 - A crawl of books.toscrape.com, a public practice site, from our development PC at 8 threads: 3,125 URLs in about two minutes, about 26 URLs a second. On a live site, speed depends mostly on the server and your connection.
 - A synthetic test site served from the same computer, with every network delay removed: 60,010 URLs in 28.4 seconds at 32 threads on a 16-core PC, about 2,100 URLs a second, with the four starter packs loaded (516 checks).
@@ -260,14 +273,15 @@ The defaults are 6 threads with no delay between requests, which suits your own 
 - Memory: about 50 KB per crawled page, because the whole crawl is kept in memory.
 - JavaScript rendering on quotes.toscrape.com/js, from the same PC: 481 URLs in about two minutes with four browser tabs, about 4 URLs a second.
 
-Before release we crawled public sites and checked the findings by hand, ran 25 end-to-end test cases against a local site built to trigger the checks, and ran every command against real sites. Writing the 26-page user guide, with its screenshots, turned up about 40 more problems, all fixed before version 1.0.0.
+Before release we crawled public sites and checked the findings by hand, ran 25 end-to-end test cases against a local site built to trigger the checks, and ran every command against real sites. Writing the user guide, with its screenshots, turned up about 40 more problems, all fixed before version 1.0.0.
 
 ### Known limits
 
 - The whole crawl is kept in memory, so crawls of hundreds of thousands of URLs need several GB of RAM.
 - Builds are not code-signed or notarised, so Windows and macOS warn before the first run.
+- We have not yet run the Apple Silicon build of version 1.1.1 on such a Mac.
 - The prebuilt Linux version is for 64-bit x86 only; other processors can build from source.
-- Sites behind strong bot protection may answer 403 or 429, and ShoutingToad will not try to get past it.
+- Sites behind strong bot protection may refuse a crawler, and ShoutingToad will not try to get past it. It lists those pages as Blocked by a Bot Check.
 - Core Web Vitals need your own Google API key, and the Chrome UX Report has data only for pages with enough Chrome users.
 - The internal link finder matches exact phrases only.
 - The accessibility report covers part of WCAG 2.2 and cannot replace a manual review.
@@ -278,7 +292,7 @@ Questions about a technical audit for your own site? Our [technical SEO checklis
 
 **What is ShoutingToad SEO Spider?**
 
-ShoutingToad SEO Spider is a free, open-source website crawler for SEO audits. It visits every page of a site the way a search engine does and checks each one against 474 built-in checks in 30 categories, from broken links and redirects to titles, canonicals, structured data, accessibility and AI search readiness. It runs on Windows, macOS and Linux, as a desktop app or from the command line.
+ShoutingToad SEO Spider is a free, open-source website crawler for SEO audits. It visits every page of a site the way a search engine does and checks each one against 476 built-in checks in 30 categories, from broken links and redirects to titles, canonicals, structured data, accessibility and AI search readiness. It runs on Windows, macOS and Linux, as a desktop app or from the command line.
 
 **Is ShoutingToad really free? Is there a URL limit?**
 
@@ -290,11 +304,11 @@ Windows 10 and 11 (64-bit), macOS 11 or newer on Apple Silicon and Intel, and 64
 
 **Why does Windows or macOS warn me when I open it?**
 
-The builds are not code-signed on Windows or notarised on macOS, because signing costs money and this is a free project. On Windows, SmartScreen shows "Windows protected your PC": choose More info, then Run anyway. On a Mac, right-click the app and choose Open the first time. Each release publishes SHA-256 checksums so you can check the file is the one we published.
+The builds are not code-signed on Windows or notarised on macOS, because signing costs money and this is a free project. On Windows, SmartScreen shows "Windows protected your PC": choose More info, then Run anyway. On a Mac, right-click the app and choose Open the first time. Each release publishes SHA-256 checksums and a GitHub attestation, so you can check that the file is the one our repository built.
 
 **Does ShoutingToad send my data anywhere?**
 
-No. It has no telemetry, no account and no licence server, and it never checks for updates in the background. It sends requests only to the site you crawl, the external links and files that site uses (unless you turn external checks off) and, if you choose to use them, your AI provider for the title writer and Google's Chrome UX Report API for Core Web Vitals. API keys stay in memory and are never written to disk.
+No. It has no telemetry, no account and no licence server, and it never checks for updates in the background. It sends requests only to the site you crawl, the external links and files that site uses (unless you turn external checks off) and, if you choose to use them, your AI provider for the title writer, Google's Chrome UX Report API for Core Web Vitals, the Internet Archive or Common Crawl for archived pages, and a DNS server you name. API keys stay in memory and are never written to disk.
 
 **Does it respect robots.txt?**
 
@@ -369,7 +383,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "@id": "https://ndcompany.in/open-source/shoutingtoad#webpage",
       "url": "https://ndcompany.in/open-source/shoutingtoad",
       "name": "ShoutingToad: free SEO spider for Windows, Mac and Linux",
-      "description": "A free, open-source SEO spider for Windows, macOS and Linux: 474 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier.",
+      "description": "A free, open-source SEO spider for Windows, macOS and Linux: 476 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -386,19 +400,19 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/shoutingtoad#code"
       },
-      "dateModified": "2026-12-18"
+      "dateModified": "2026-12-23"
     },
     {
       "@type": "SoftwareSourceCode",
       "@id": "https://ndcompany.in/open-source/shoutingtoad#code",
       "name": "ShoutingToad",
-      "description": "A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 474 checks, with reports you can hand to a client.",
-      "abstract": "ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 474 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it. It is free and open source under the AGPL-3.0 licence, with no account, no licence key and no paid tier. It runs on Windows, macOS and Linux as a desktop app, and the same program works from the command line, so you can run an audit on every deploy in GitHub Actions or any other CI. We built ShoutingToad at N&D Co., the team behind our SEO services, and released it so anyone can use it, read the code and improve it. It is written in Rust and custom made: the crawler, the audit engine, the reports and the desktop app are our own code, built on the open-source Rust libraries listed further down.",
+      "description": "A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 476 checks, with reports you can hand to a client.",
+      "abstract": "ShoutingToad SEO Spider is a website crawler that finds the SEO and UX problems on a site. Point it at a website and it visits every page the way a search engine does, then checks each one against 476 built-in checks in 30 categories: broken links, redirects, titles, descriptions, headings, canonicals, hreflang, structured data, security headers, performance, accessibility and AI search readiness. Every finding says what is wrong, why it matters and how to fix it. It is free and open source under the AGPL-3.0 licence, with no account, no licence key and no paid tier. It runs on Windows, macOS and Linux as a desktop app, and the same program works from the command line, so you can run an audit on every deploy in GitHub Actions or any other CI. We built ShoutingToad at N&D Co., the team behind our SEO services, and released it so anyone can use it, read the code and improve it. It is written in Rust and custom made: the crawler, the audit engine, the reports and the desktop app are our own code, built on the open-source Rust libraries listed further down.",
       "url": "https://ndcompany.in/open-source/shoutingtoad",
       "codeRepository": "https://github.com/NDcompany/ShoutingToad",
       "programmingLanguage": "Rust",
       "license": "https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE",
-      "version": "v1.0.0",
+      "version": "v1.1.1",
       "dateCreated": "2026-11-23",
       "image": [
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-v3.webp",
@@ -406,7 +420,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-urls.webp",
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-issue.webp",
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-serp.webp",
-        "https://ndcompany.in/assets/images/open-source/shoutingtoad-checks.webp",
+        "https://ndcompany.in/assets/images/open-source/shoutingtoad-checks-v2.webp",
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-report.webp",
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-wcag.webp",
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-ai.webp",

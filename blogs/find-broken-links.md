@@ -154,7 +154,7 @@ The main difference is who can fix them. An internal broken link is your own mis
 
 After the fixes, crawl again and compare the two runs, because a fix can break something else. If you would rather we did it, our [SEO service](https://ndcompany.in/services/seo-services) includes a full crawl and a fix list, and our [free SEO audit](https://ndcompany.in/blogs/free-seo-audit-how-it-works) shows what we check first. For a whole site rebuilt with working links from the start, see our [website design and development service](https://ndcompany.in/services/website-design-development).
 
-ShoutingToad is free and open source under the AGPL-3.0 licence, and its [project page](https://ndcompany.in/open-source/shoutingtoad) has the downloads, the 474 checks it runs and the source code. You can run the same crawl on your own site with the command above.
+ShoutingToad is free and open source under the AGPL-3.0 licence, and its [project page](https://ndcompany.in/open-source/shoutingtoad) has the downloads, the full list of checks and the source code. You can run the same crawl on your own site with the command above.
 
 ## Questions people ask
 
