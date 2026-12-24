@@ -314,33 +314,33 @@ Guides from our blogs on the same kind of work.
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 20 Nov 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
-
-Read the guide
-
-SEO
-
-Guide · 21 Dec 2026
-
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
-
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
-Marketing
+Websites
 
-Guide · 20 Dec 2026
+Insight · 5 Nov 2026
 
-### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
 
-Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
-Read the guide
+Read the post
+
+Business
+
+Insight · 29 Oct 2026
+
+### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
+
+Read the post
 
 ## More projects
 

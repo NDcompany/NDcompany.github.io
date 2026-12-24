@@ -175,31 +175,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
-
-Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
-
-SEO
-
 Guide · 11 Dec 2026
 
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+
+Read the guide
+
+SEO
+
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
+Guide · 26 Nov 2026
+
+### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+
+SEO is a process of months, not weeks. What Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our relaunched site saw in its first three weeks.
 
 Read the guide
 

@@ -232,11 +232,21 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Insight · 14 Nov 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+Blocking AI crawlers is rare among small businesses: only 3 in 100 websites that let Google in block one, and two thirds of those blocks are the managed robots.txt from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
+
+Read the post
+
+SEO
+
+Guide · 30 Oct 2026
+
+### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+
+LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
 
 Read the guide
 
@@ -249,16 +259,6 @@ Guide · 18 Dec 2026
 A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
 
 Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 

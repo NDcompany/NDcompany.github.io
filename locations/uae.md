@@ -3,7 +3,7 @@ title: "Web Design & Digital Marketing in Dubai and the UAE | N&D Co."
 description: "N&D Co. builds websites in Arabic and English, online stores, brand identities and SEO for businesses in Dubai and the UAE, remotely from Kolkata."
 url: "https://ndcompany.in/locations/uae"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/locations-uae.png"
 ---
 
@@ -13,7 +13,7 @@ Serving Dubai and the UAE from Kolkata
 
 We are a brand and growth agency based in Kolkata, India, taking on projects for businesses in Dubai and across the UAE, fully remotely. Websites in Arabic and English, online stores, brand identities, SEO and marketing, with a written quote before any work starts.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -217,7 +217,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

@@ -414,11 +414,11 @@ Web design and development
 # Website design and development for small businesses in the US, UK and UAE
 
 Source: https://ndcompany.in/services/website-design-development
-Updated: 2026-12-14
+Updated: 2026-12-25
 
 We are a web design and development team in India, building business sites, online stores and web apps remotely for owners in the US, UK and UAE. We design and build custom websites for businesses that need a site to bring in leads, sell products or explain what they do. Each project covers design, development, content placement, mobile testing and launch, with a 7-day support window after handover.
 
-Updated 14 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/?service=website-design-development#contact)
 
@@ -606,7 +606,7 @@ A Starter site usually takes 1 to 2 weeks from kickoff to launch, a Business sit
 
 **What do I need to provide before you start on the website?**
 
-Your logo and any brand files, the text and images for each page, access to your domain and hosting accounts, and a list of pages or features you want. If you do not have content yet, we can add website copywriting to the project scope.
+Your logo and any brand files, the text and images for each page, access to your domain and hosting accounts, and a list of pages or features you want. If you do not have content yet, we can add website copywriting to the project scope. [How to plan a business website](https://ndcompany.in/blogs/plan-a-business-website).
 
 **Do you build with WordPress or custom code?**
 
@@ -614,7 +614,7 @@ Both, depending on the project. WordPress or another CMS fits sites where you wi
 
 **Will my website be mobile friendly?**
 
-Yes. Every site is designed mobile-first and tested on phones before launch. Responsive layout is part of the standard scope on every project.
+Yes. Every site is designed mobile-first and tested on phones before launch. Responsive layout is part of the standard scope on every project. [What Core Web Vitals measure](https://ndcompany.in/blogs/core-web-vitals-explained).
 
 **Can we talk during US hours?**
 
@@ -765,11 +765,11 @@ Search engine optimization
 # SEO services for small businesses in the US, UK and UAE
 
 Source: https://ndcompany.in/services/seo-services
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We are an SEO team in India doing technical, on-page and off-page SEO for small businesses in the US, UK and UAE that want more visitors from Google search than paid ads alone bring. The work runs monthly: fixing crawl and speed problems, writing and improving pages for the searches your customers make, and reporting what changed.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Request an audit](https://ndcompany.in/?service=seo-services#contact)
 
@@ -913,7 +913,7 @@ billed monthly
 
 Fits multi-location companies and online stores with large catalogs.
 
-Every quote is set in writing before work starts. Prefer to talk first? +91 89021 09455, Monday to Saturday, 9:00 AM to 6:00 PM IST.
+Every quote is set in writing before work starts. Prefer to talk first? +91 89021 09455, Monday to Saturday, 9:00 AM to 6:00 PM IST. In the Netherlands? Our Dutch page has prices in euro: [SEO-bureau Nijmegen](https://ndcompany.in/nl/seo-bureau-nijmegen).
 
 ## How we work
 
@@ -954,19 +954,19 @@ Pricing depends on the size of the site, how competitive your market is, and how
 
 **How long does SEO take to show results?**
 
-Technical fixes are usually picked up by Google within a few weeks. Ranking and traffic changes for competitive phrases take several months, which is why the service is monthly rather than a one-off. We do not guarantee specific rankings, because Google controls those, but we report every month on what moved.
+Technical fixes are usually picked up by Google within a few weeks. Ranking and traffic changes for competitive phrases take several months, which is why the service is monthly rather than a one-off. We do not guarantee specific rankings, because Google controls those, but we report every month on what moved. [What Google says about how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take).
 
 **Do you offer an SEO audit?**
 
-Yes, as the first step of every SEO package. We crawl the site, review Search Console data if you have it and check how competitors rank, then send a written audit with a proposed monthly scope. If you want a first look before deciding, the free SEO audit on this site covers the basics.
+Yes, as the first step of every SEO package. We crawl the site, review Search Console data if you have it and check how competitors rank, then send a written audit with a proposed monthly scope. If you want a first look before deciding, the free SEO audit on this site covers the basics. [How our free SEO audit works](https://ndcompany.in/blogs/free-seo-audit-how-it-works).
 
 **What do you need from me to start SEO?**
 
-Access to your website admin or to a developer who can make changes, and to Google Search Console and Analytics if they exist. We also need a short list of the products or services that matter most and the cities or areas you serve. Everything else comes out of the audit.
+Access to your website admin or to a developer who can make changes, and to Google Search Console and Analytics if they exist. We also need a short list of the products or services that matter most and the cities or areas you serve. Everything else comes out of the audit. [How to give an agency access to your accounts safely](https://ndcompany.in/blogs/agency-access-guide).
 
 **What is the difference between technical, on-page and off-page SEO?**
 
-Technical SEO makes sure Google can crawl, index and load your pages: speed, mobile rendering, sitemaps, redirects and structured data. On-page SEO is the content and markup on each page: titles, headings, copy and internal links. Off-page SEO is what happens elsewhere on the web: links from other sites, directory listings and your Google Business Profile. The audit shows where the biggest gaps are.
+Technical SEO makes sure Google can crawl, index and load your pages: speed, mobile rendering, sitemaps, redirects and structured data. On-page SEO is the content and markup on each page: titles, headings, copy and internal links. Off-page SEO is what happens elsewhere on the web: links from other sites, directory listings and your Google Business Profile. The audit shows where the biggest gaps are. [How to check redirect chains and fix them](https://ndcompany.in/blogs/check-redirect-chains).
 
 **Can you guarantee first-page rankings?**
 
@@ -974,7 +974,7 @@ No. Google decides rankings, and they move with competitors and algorithm update
 
 **Do you do local SEO?**
 
-Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site. It is part of the off-page scope for any business that serves a physical area, in any city or country we can read the local search results for.
+Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site. It is part of the off-page scope for any business that serves a physical area, in any city or country we can read the local search results for. [Our Google Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide).
 
 **Can we talk during US hours?**
 
@@ -2106,11 +2106,11 @@ Complete visual identity
 # Brand identity design for startups and small businesses in the US, UK and UAE
 
 Source: https://ndcompany.in/services/brand-identity-design
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We design the visual system your business is recognized by, remotely from India: logo, color palette, typography, and the rules for using them together on everything from a business card to a website. You receive editable vector files and a guidelines document, so any designer or printer can reproduce the identity correctly.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Start your brand](https://ndcompany.in/?service=brand-identity-design#contact)
 
@@ -2297,7 +2297,7 @@ A description of your business, who your customers are, and any existing materia
 
 **What is the difference between a logo and a brand identity?**
 
-A logo is one mark. A brand identity is the whole visual system around it: color palette, typography, graphic elements, imagery style and the rules for combining them. A logo on its own leaves every later design decision open; an identity settles them in advance.
+A logo is one mark. A brand identity is the whole visual system around it: color palette, typography, graphic elements, imagery style and the rules for combining them. A logo on its own leaves every later design decision open; an identity settles them in advance. [Logo or brand identity: which one you need](https://ndcompany.in/blogs/logo-vs-brand-identity).
 
 **Do you use templates or stock logos?**
 
@@ -2305,7 +2305,7 @@ No. Every identity is designed custom for the business, starting from a written 
 
 **Will I own the logo and brand files?**
 
-Yes. On full payment, ownership of the final deliverables transfers to you, including the editable vector files. You are free to register the mark as a trademark and to give the files to any designer, printer or developer. We may show the work in our portfolio unless you ask in writing that we do not.
+Yes. On full payment, ownership of the final deliverables transfers to you, including the editable vector files. You are free to register the mark as a trademark and to give the files to any designer, printer or developer. We may show the work in our portfolio unless you ask in writing that we do not. [What each logo file format is for](https://ndcompany.in/blogs/logo-file-types).
 
 ## Who you will work with
 
@@ -3099,11 +3099,11 @@ Planning and posting
 # Social media management and content creation for businesses in the US, UK and UAE
 
 Source: https://ndcompany.in/services/social-media-management
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We plan your content calendar, design and write the posts, publish them on schedule and reply to comments and messages, working remotely from India for businesses in the US, UK and UAE. Your pages stay active without you doing it at night. The service is for businesses that want a consistent presence on Instagram, Facebook and LinkedIn.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/?service=social-media-management#contact)
 
@@ -3292,7 +3292,7 @@ Yes, during our working hours, Monday to Saturday, 9:00 AM to 6:00 PM IST (7:30 
 
 **Do you create the videos and graphics, or do I supply them?**
 
-We design the graphics and edit reels from the footage and photos you supply. Longer videos are quoted under Video Production & Editing (we film only in and around Kolkata, and edit remotely for everyone else), and larger design jobs such as packaging or print collateral under Graphic Design.
+We design the graphics and edit reels from the footage and photos you supply. Longer videos are quoted under Video Production & Editing (we film only in and around Kolkata, and edit remotely for everyone else), and larger design jobs such as packaging or print collateral under Graphic Design. [See 12 restaurant ad examples](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 ## Who you will work with
 
@@ -4547,7 +4547,7 @@ billed monthly
 
 For e-commerce catalogs, site rewrites or paid-campaign content.
 
-Every quote is set in writing before work starts. Prefer to talk first? +91 89021 09455, Monday to Saturday, 9:00 AM to 6:00 PM IST.
+Every quote is set in writing before work starts. Prefer to talk first? +91 89021 09455, Monday to Saturday, 9:00 AM to 6:00 PM IST. In the Netherlands? Our Dutch page has prices in euro: [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven).
 
 ## How we work
 
@@ -4744,11 +4744,11 @@ Outsourcing for US businesses and agencies
 # Outsource web development, design and marketing to India
 
 Source: https://ndcompany.in/locations/usa
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We are a brand and growth agency in Kolkata, India, working with US businesses and agencies fully remotely: custom websites, e-commerce stores, brand identities, SEO and marketing. Prices are set in US dollars for the US market, every project is quoted in writing before work starts, and the work moves while your office sleeps.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -4941,11 +4941,11 @@ Serving UK businesses from India
 # Web design, SEO and marketing for UK businesses, done remotely from India
 
 Source: https://ndcompany.in/locations/uk
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We are a brand and growth agency based in Kolkata, India, taking on projects for businesses and agencies in the UK fully remotely: websites, online stores, brand identities, SEO and marketing. Every project starts with a written quote, and our office day is live every UK morning.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5114,11 +5114,11 @@ Serving the Netherlands from Kolkata
 # Web design and digital marketing for businesses in the Netherlands
 
 Source: https://ndcompany.in/locations/netherlands
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We are a brand and growth agency based in Kolkata, India, working with businesses in the Netherlands fully remotely. Websites, webshops, brand identities, SEO and marketing, in English, with a written quote before any work starts.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5184,9 +5184,41 @@ Dashboards with your own figures from € 499.
 
 Brand guidelines for an existing logo from € 299.
 
+### [SEO-bureau Nijmegen](https://ndcompany.in/nl/seo-bureau-nijmegen)
+
+Monthly SEO for businesses in Nijmegen from € 199, with Dutch articles and a monthly report.
+
+### [SEO-bureau Zoetermeer](https://ndcompany.in/nl/seo-bureau-zoetermeer)
+
+Monthly SEO for businesses in Zoetermeer from € 199, link building included.
+
+### [SEO Roosendaal](https://ndcompany.in/nl/seo-roosendaal)
+
+SEO for businesses in Roosendaal with customers on both sides of the border, from € 199 a month.
+
 ### [Social media video laten maken](https://ndcompany.in/nl/social-media-video-laten-maken)
 
 Reels and short videos from your own footage, from € 79.
+
+### [Maatwerkwebsite laten maken](https://ndcompany.in/nl/maatwerk-website-laten-maken)
+
+A design of your own instead of a template, in WordPress or in code, from € 349.
+
+### [Website voor aannemers](https://ndcompany.in/nl/aannemer-website-laten-maken)
+
+Websites for contractors, with project photos, work area and a quote form, from € 349.
+
+### [Website laten maken in Friesland](https://ndcompany.in/nl/website-laten-maken-friesland)
+
+Websites for businesses in Friesland, made remotely, from € 349.
+
+### [Website laten maken in Zoetermeer](https://ndcompany.in/nl/website-laten-maken-zoetermeer)
+
+Websites for businesses in Zoetermeer, made remotely, from € 349.
+
+### [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven)
+
+Four English SEO articles a month from € 189, in British or American English.
 
 ## What we can build for you
 
@@ -5307,11 +5339,11 @@ Serving Dubai and the UAE from Kolkata
 # Web design and digital marketing for businesses in Dubai and the UAE
 
 Source: https://ndcompany.in/locations/uae
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We are a brand and growth agency based in Kolkata, India, taking on projects for businesses in Dubai and across the UAE, fully remotely. Websites in Arabic and English, online stores, brand identities, SEO and marketing, with a written quote before any work starts.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5476,11 +5508,11 @@ Serving Bangladesh from Kolkata
 # Web design and digital marketing for businesses in Bangladesh
 
 Source: https://ndcompany.in/locations/bangladesh
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We are a brand and growth agency in Kolkata, West Bengal, half an hour behind Dhaka and a shared language away. We design brand identities, build websites and e-commerce stores, and run SEO and marketing for businesses in Bangladesh, fully remotely.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -5627,11 +5659,11 @@ From Kolkata, across India
 # A brand and growth agency serving businesses across India
 
 Source: https://ndcompany.in/locations/india
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 We are based in Barrackpore, Kolkata, and work with businesses all over India remotely: brand identities, websites, e-commerce stores, custom software, SEO and marketing. Every project starts with a written quote and ends with you owning the final deliverables.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -6585,11 +6617,11 @@ Pricing
 # Prices for websites, SEO, branding and marketing
 
 Source: https://ndcompany.in/pricing
-Updated: 2026-12-14
+Updated: 2026-12-25
 
 N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India. Starting prices for every service we offer are listed below, in Indian rupees for clients in India, UAE dirhams for clients in the UAE, British pounds for clients in the UK and US dollars everywhere else. Each one links to its service page with the full list of what is included, and your final price is set in a written quote before work starts.
 
-Updated 14 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -6834,11 +6866,11 @@ For restaurants, cafes, bars and cloud kitchens
 # Restaurant marketing and branding agency
 
 Source: https://ndcompany.in/restaurant-marketing
-Updated: 2026-12-14
+Updated: 2026-12-25
 
 We design logos and brand identities, run social media and ads, and make offer creatives, menus and websites for food businesses: restaurants, cafes, bars, cloud kitchens and food brands, from Kolkata to Jaipur and Bhopal.
 
-Updated 14 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -7046,11 +7078,11 @@ For Shopify store owners
 # Shopify marketing agency in India: SEO, ads and store builds
 
 Source: https://ndcompany.in/shopify-marketing
-Updated: 2026-12-14
+Updated: 2026-12-25
 
 We run SEO and Google and Meta ads for Shopify stores, and build or rebuild the store when it needs it. We work remotely from Kolkata with sellers in India and abroad, in English, with a written quote before anything starts.
 
-Updated 14 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -13634,33 +13666,33 @@ Often at the start, because a script for a 99acres or MagicBricks style site is 
 
 Guides from our blogs on the same kind of work.
 
-Business
+SEO
 
-Guide · 25 Dec 2026
+Guide · 30 Oct 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+SEO for a school is the work of giving each search parents make, from fees to admissions, one clear page, plus an accurate Business Profile per campus. What to publish, fix and avoid, with our Kolkata data on schools and coaching centres.
 
 Read the guide
 
 Websites
 
-Guide · 23 Dec 2026
+Insight · 30 Oct 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
 
-Read the guide
+Read the post
 
-SEO
+Branding
 
-Guide · 21 Dec 2026
+Guide · 6 Dec 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
 
 Read the guide
 
@@ -14016,33 +14048,33 @@ Guides from our blogs on the same kind of work.
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 20 Nov 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
-
-Read the guide
-
-SEO
-
-Guide · 21 Dec 2026
-
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
-
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
 
 Read the guide
 
-Marketing
+Websites
 
-Guide · 20 Dec 2026
+Insight · 5 Nov 2026
 
-### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
 
-Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
-Read the guide
+Read the post
+
+Business
+
+Insight · 29 Oct 2026
+
+### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
+
+Read the post
 
 ## More projects
 
@@ -14547,16 +14579,6 @@ Guides from our blogs on the same kind of work.
 
 Business
 
-Guide · 25 Dec 2026
-
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
-
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
 Guide · 14 Dec 2026
 
 ### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
@@ -14574,6 +14596,16 @@ Guide · 24 Nov 2026
 App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 Read the guide
+
+Business
+
+News · 11 Nov 2026
+
+### [The Fiverr fake order scam: a case study of the files, pages and card form](https://ndcompany.in/blogs/fiverr-fake-order-scam)
+
+The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
+
+Read the post
 
 ## More projects
 
@@ -14825,31 +14857,31 @@ Guides from our blogs on the same kind of work.
 
 Business
 
-Guide · 25 Dec 2026
-
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
-
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
-
-Read the guide
-
-Business
-
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
 App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
+
+Read the guide
+
+Business
+
+News · 11 Nov 2026
+
+### [The Fiverr fake order scam: a case study of the files, pages and card form](https://ndcompany.in/blogs/fiverr-fake-order-scam)
+
+The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
+
+Read the post
+
+Business
+
+Guide · 11 Nov 2026
+
+### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
+
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 
@@ -15105,31 +15137,31 @@ Guides from our blogs on the same kind of work.
 
 Business
 
-Guide · 25 Dec 2026
-
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
-
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
-
-Read the guide
-
-Business
-
 Guide · 24 Nov 2026
 
 ### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
 App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
+
+Read the guide
+
+Business
+
+News · 11 Nov 2026
+
+### [The Fiverr fake order scam: a case study of the files, pages and card form](https://ndcompany.in/blogs/fiverr-fake-order-scam)
+
+The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
+
+Read the post
+
+Business
+
+Guide · 11 Nov 2026
+
+### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
+
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 
@@ -15485,26 +15517,6 @@ Guides from our blogs on the same kind of work.
 
 Branding
 
-Guide · 6 Dec 2026
-
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-Marketing
-
-Tips · 11 Nov 2026
-
-### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-
-A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
-
-Read the post
-
-Branding
-
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -15512,6 +15524,26 @@ Insight · 7 Nov 2026
 A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
+
+Branding
+
+Guide · 3 Nov 2026
+
+### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
+
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+
+Read the guide
+
+Branding
+
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
 
 ## More projects
 
@@ -15761,16 +15793,6 @@ Guides from our blogs on the same kind of work.
 
 Branding
 
-Guide · 6 Dec 2026
-
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-Branding
-
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -15786,6 +15808,16 @@ Guide · 3 Nov 2026
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+
+Read the guide
+
+Branding
+
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -16009,13 +16041,13 @@ Guides from our blogs on the same kind of work.
 
 Marketing
 
-Guide · 20 Dec 2026
+Tips · 11 Nov 2026
 
-### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
-Read the guide
+Read the post
 
 Marketing
 
@@ -16027,13 +16059,13 @@ ROAS is the revenue an ad platform credits, divided by ad cost, counted by each 
 
 Read the guide
 
-Business
+Marketing
 
-Guide · 25 Nov 2026
+Guide · 20 Dec 2026
 
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
 
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
 
 Read the guide
 
@@ -16176,33 +16208,33 @@ Guides from our blogs on the same kind of work.
 
 Marketing
 
-Guide · 20 Dec 2026
+Tips · 11 Nov 2026
 
-### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
-Read the guide
+Read the post
 
-Marketing
+Branding
 
-Guide · 25 Nov 2026
+Guide · 23 Oct 2026
 
-### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
+### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
 
-ROAS is the revenue an ad platform credits, divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
-
-Read the guide
-
-Business
-
-Guide · 25 Nov 2026
-
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
-
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
+
+SEO
+
+News · 17 Nov 2026
+
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+
+A core update is a broad change to how Google ranks pages; the November 2026 one ran from 10 to 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
+
+Read the post
 
 ## More projects
 
@@ -16326,33 +16358,33 @@ Guides from our blogs on the same kind of work.
 
 Marketing
 
-Guide · 20 Dec 2026
+Tips · 11 Nov 2026
 
-### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
 
-Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
 
-Read the guide
+Read the post
 
-Marketing
+SEO
 
-Guide · 25 Nov 2026
+Guide · 31 Oct 2026
 
-### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
+### [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
 
-ROAS is the revenue an ad platform credits, divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
 Read the guide
 
 Business
 
-Guide · 25 Nov 2026
+Insight · 29 Oct 2026
 
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
 
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
 
-Read the guide
+Read the post
 
 ## More projects
 
@@ -16843,16 +16875,6 @@ The colours change too: the fitness frame splits between a red-lit gym and a yel
 
 Guides from our blogs on the same kind of work.
 
-Marketing
-
-Tips · 11 Nov 2026
-
-### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-
-A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
-
-Read the post
-
 Branding
 
 Guide · 23 Oct 2026
@@ -16862,6 +16884,16 @@ Guide · 23 Oct 2026
 A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
+
+Marketing
+
+Tips · 11 Nov 2026
+
+### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
+
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+
+Read the post
 
 ## More projects
 
@@ -16954,6 +16986,16 @@ Guides from our blogs on the same kind of work.
 
 Branding
 
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
+
+Branding
+
 Guide · 6 Dec 2026
 
 ### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
@@ -16971,16 +17013,6 @@ Insight · 7 Nov 2026
 A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
-
-Branding
-
-Guide · 3 Nov 2026
-
-### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-
-A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
 
 ## More projects
 
@@ -17073,6 +17105,16 @@ Guides from our blogs on the same kind of work.
 
 Branding
 
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
+
+Branding
+
 Guide · 6 Dec 2026
 
 ### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
@@ -17090,16 +17132,6 @@ Insight · 7 Nov 2026
 A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
-
-Branding
-
-Guide · 3 Nov 2026
-
-### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-
-A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
 
 ## More projects
 
@@ -17191,6 +17223,16 @@ Guides from our blogs on the same kind of work.
 
 Branding
 
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
+
+Branding
+
 Guide · 6 Dec 2026
 
 ### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
@@ -17208,16 +17250,6 @@ Insight · 7 Nov 2026
 A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
-
-Branding
-
-Guide · 3 Nov 2026
-
-### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-
-A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
 
 ## More projects
 
@@ -17308,6 +17340,16 @@ Guides from our blogs on the same kind of work.
 
 Branding
 
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
+
+Branding
+
 Guide · 6 Dec 2026
 
 ### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
@@ -17325,16 +17367,6 @@ Insight · 7 Nov 2026
 A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
-
-Branding
-
-Guide · 3 Nov 2026
-
-### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
-
-A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
 
 ## More projects
 
@@ -19088,21 +19120,21 @@ Read the guide
 
 Business
 
-Guide · 27 Nov 2026
+Guide · 24 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 Read the guide
 
 Business
 
-Guide · 25 Nov 2026
+Guide · 11 Nov 2026
 
-### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
+### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 
@@ -19397,33 +19429,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Websites
+Business
 
-Insight · 13 Dec 2026
+Guide · 25 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
-
-Read the post
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
 Websites
 
-Guide · 7 Dec 2026
+Guide · 20 Nov 2026
 
-### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
+
+Read the guide
+
+Websites
+
+Guide · 7 Nov 2026
+
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
+
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 
@@ -19634,31 +19666,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
-
-Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
-
-SEO
-
 Guide · 11 Dec 2026
 
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+
+Read the guide
+
+SEO
+
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
+Guide · 26 Nov 2026
+
+### [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+
+SEO is a process of months, not weeks. What Google itself says about crawling, indexing and core updates, what a study of a million new pages found, and what our relaunched site saw in its first three weeks.
 
 Read the guide
 
@@ -19932,13 +19964,13 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
-Business
+SEO
 
-Guide · 25 Dec 2026
+Guide · 18 Dec 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
 
 Read the guide
 
@@ -20186,31 +20218,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 4 Dec 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Insight · 14 Nov 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+Blocking AI crawlers is rare among small businesses: only 3 in 100 websites that let Google in block one, and two thirds of those blocks are the managed robots.txt from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
 
 Read the post
 
 SEO
 
-Guide · 11 Dec 2026
+Guide · 2 Dec 2026
 
-### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+### [Shopify and AI search: llms.txt, ChatGPT shopping and what store owners can do](https://ndcompany.in/blogs/shopify-ai-search)
 
-A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+A Shopify store needs no llms.txt work to show up in AI search: Shopify serves the file already, and Shopify Catalog is the route products take into ChatGPT, Gemini and Copilot. What to change and how to measure AI visits.
 
 Read the guide
 
@@ -20510,31 +20542,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
-
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
-
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
-
-Read the guide
-
-SEO
-
 Guide · 11 Dec 2026
 
 ### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
 A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+
+Read the guide
+
+SEO
+
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 
@@ -20730,21 +20762,21 @@ Read the guide
 
 Business
 
-Guide · 27 Nov 2026
+Guide · 24 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 Read the guide
 
 Business
 
-Guide · 25 Nov 2026
+Guide · 11 Nov 2026
 
-### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
+### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 
@@ -21069,13 +21101,13 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Insight · 1 Dec 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
-Read the guide
+Read the post
 
 Websites
 
@@ -21322,6 +21354,26 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
+
+SEO
+
+Guide · 25 Oct 2026
+
+### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
+
+Read the guide
+
+SEO
+
 Guide · 21 Dec 2026
 
 ### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
@@ -21329,26 +21381,6 @@ Guide · 21 Dec 2026
 An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
 
 Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
-
-Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -21650,31 +21682,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
-
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
-
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
-
-Read the guide
-
-Websites
-
-Insight · 13 Dec 2026
-
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
-
-Read the post
-
-Websites
-
 Guide · 7 Dec 2026
 
 ### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
 
 A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
+
+Read the guide
+
+Websites
+
+Insight · 1 Dec 2026
+
+### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+
+Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
+
+Read the post
+
+Websites
+
+Guide · 25 Nov 2026
+
+### [White label WordPress development: what 16 providers charge and how a build runs](https://ndcompany.in/blogs/white-label-wordpress-development)
+
+White label WordPress development is a site a partner builds and your agency sells under its own name. What 16 providers publish about prices, staging, NDAs and plugin licences, and the checks to run before you resell.
 
 Read the guide
 
@@ -21908,26 +21940,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
-
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
-
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
-
-Read the guide
-
-Websites
-
-Insight · 13 Dec 2026
-
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
-
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
-
-Read the post
-
-Websites
-
 Guide · 9 Dec 2026
 
 ### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
@@ -21935,6 +21947,26 @@ Guide · 9 Dec 2026
 In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
 
 Read the guide
+
+Websites
+
+News · 5 Nov 2026
+
+### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
+
+The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
+
+Read the post
+
+Websites
+
+Insight · 1 Dec 2026
+
+### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
+
+Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
+
+Read the post
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -22192,6 +22224,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Branding
 
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
+
+Branding
+
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -22207,16 +22249,6 @@ Guide · 3 Nov 2026
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
-
-Branding
-
-Guide · 23 Oct 2026
-
-### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-
-A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -22468,6 +22500,26 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 25 Oct 2026
+
+### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
+
+Read the guide
+
+SEO
+
+Guide · 11 Dec 2026
+
+### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
+
+A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
+
+Read the guide
+
+SEO
+
 Guide · 21 Dec 2026
 
 ### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
@@ -22475,26 +22527,6 @@ Guide · 21 Dec 2026
 An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
 
 Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
-
-Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -22773,33 +22805,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Insight · 14 Nov 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
-
-Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+Blocking AI crawlers is rare among small businesses: only 3 in 100 websites that let Google in block one, and two thirds of those blocks are the managed robots.txt from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
 
 Read the post
+
+SEO
+
+Guide · 25 Oct 2026
+
+### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
+
+Read the guide
+
+SEO
+
+Guide · 23 Oct 2026
+
+### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -23065,11 +23097,21 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Insight · 14 Nov 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [How many small business websites block AI crawlers? A study of 4,564 sites](https://ndcompany.in/blogs/ai-crawler-blocking-study)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
+Blocking AI crawlers is rare among small businesses: only 3 in 100 websites that let Google in block one, and two thirds of those blocks are the managed robots.txt from one Cloudflare setting. ChatGPT search is blocked by 3 in 1,000.
+
+Read the post
+
+SEO
+
+Guide · 30 Oct 2026
+
+### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+
+LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
 
 Read the guide
 
@@ -23082,16 +23124,6 @@ Guide · 18 Dec 2026
 A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
 
 Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -23342,16 +23374,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
-
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
-
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
-
-Read the guide
-
-Websites
-
 Insight · 13 Dec 2026
 
 ### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
@@ -23362,13 +23384,23 @@ Read the post
 
 Websites
 
-Guide · 9 Dec 2026
+News · 5 Nov 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
 
-Read the guide
+Read the post
+
+Websites
+
+Insight · 30 Oct 2026
+
+### [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+
+52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
+
+Read the post
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -23608,21 +23640,11 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
-Guide · 25 Dec 2026
+Guide · 25 Nov 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
@@ -23630,11 +23652,21 @@ Business
 
 Guide · 25 Nov 2026
 
-### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
+### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
+
+Business
+
+Insight · 29 Oct 2026
+
+### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
+
+Read the post
 
 [More on Business](https://ndcompany.in/blogs/topic/business)
 
@@ -23899,6 +23931,26 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 30 Oct 2026
+
+### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+
+LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
+
+Read the guide
+
+SEO
+
+Guide · 23 Oct 2026
+
+### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+
+Read the guide
+
+SEO
+
 Guide · 21 Dec 2026
 
 ### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
@@ -23906,26 +23958,6 @@ Guide · 21 Dec 2026
 An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
 
 Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
-
-Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -24251,33 +24283,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 7 Nov 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 7 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
+
+Read the guide
+
+Websites
+
+Insight · 5 Nov 2026
+
+### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
+
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
 Read the post
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -24518,35 +24550,35 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Business
+Websites
 
-Guide · 25 Dec 2026
+Guide · 23 Dec 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
 
 Read the guide
 
 Business
 
-Guide · 27 Nov 2026
+Guide · 27 Oct 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+Outsourcing web development to India is a way to pay a fraction of US prices: US agencies that publish prices start monthly SEO at a median of $975, Indian agencies pricing in dollars at $213. Who owns the code, how to pay and how to start small.
 
 Read the guide
+
+Business
+
+Insight · 29 Oct 2026
+
+### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
+
+Read the post
 
 [More on Business](https://ndcompany.in/blogs/topic/business)
 
@@ -24803,31 +24835,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
-Guide · 25 Dec 2026
+News · 11 Nov 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [The Fiverr fake order scam: a case study of the files, pages and card form](https://ndcompany.in/blogs/fiverr-fake-order-scam)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+The Fiverr fake order scam is a message from a brand-new account that claims an order and sends a file leading to a bank card form. Seven reached us within an hour of our gig going live. Here are the code, the pages and where to report them.
 
-Read the guide
+Read the post
+
+Websites
+
+News · 5 Nov 2026
+
+### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
+
+The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
+
+Read the post
 
 Business
 
-Guide · 14 Dec 2026
+Guide · 27 Oct 2026
 
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+### [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
 
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
-
-Read the guide
-
-Business
-
-Guide · 27 Nov 2026
-
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+Outsourcing web development to India is a way to pay a fraction of US prices: US agencies that publish prices start monthly SEO at a median of $975, Indian agencies pricing in dollars at $213. Who owns the code, how to pay and how to start small.
 
 Read the guide
 
@@ -25043,16 +25075,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Marketing
 
-Guide · 20 Dec 2026
-
-### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
-
-Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
-
-Read the guide
-
-Marketing
-
 Tips · 11 Nov 2026
 
 ### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
@@ -25061,13 +25083,23 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
+Marketing
+
+Guide · 20 Dec 2026
+
+### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
+
+Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
+
+Read the guide
+
 Business
 
-Guide · 25 Dec 2026
+Guide · 25 Nov 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
@@ -25294,33 +25326,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Business
+Websites
 
-Guide · 25 Dec 2026
+News · 5 Nov 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
 
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
-
-Read the guide
+Read the post
 
 Business
 
-Guide · 27 Nov 2026
+Insight · 29 Oct 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
+
+Read the post
+
+Business
+
+Guide · 27 Oct 2026
+
+### [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
+
+Outsourcing web development to India is a way to pay a fraction of US prices: US agencies that publish prices start monthly SEO at a median of $975, Indian agencies pricing in dollars at $213. Who owns the code, how to pay and how to start small.
 
 Read the guide
 
@@ -25639,33 +25671,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
-Guide · 25 Dec 2026
+Guide · 31 Oct 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 Read the guide
 
 Business
 
-Guide · 27 Nov 2026
+Guide · 11 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
+
+Business
+
+Insight · 29 Oct 2026
+
+### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
+
+Read the post
 
 [More on Business](https://ndcompany.in/blogs/topic/business)
 
@@ -25954,31 +25986,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 7 Nov 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 7 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
-Read the post
+Read the guide
 
 Websites
 
-Guide · 9 Dec 2026
+Guide · 25 Oct 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
 Read the guide
 
@@ -26373,23 +26405,23 @@ Read the guide
 
 SEO
 
-Guide · 18 Dec 2026
+Guide · 31 Oct 2026
 
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
+### [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
 
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 11 Nov 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+White label SEO is a service one company does and another sells under its own name. We read 16 provider websites: 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts.
 
-Read the post
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -26695,16 +26727,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
-
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
-
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
 Guide · 18 Dec 2026
 
 ### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
@@ -26715,13 +26737,23 @@ Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 4 Dec 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
-Read the post
+Read the guide
+
+SEO
+
+Guide · 30 Oct 2026
+
+### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
+
+LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
+
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -27362,33 +27394,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
-Guide · 25 Dec 2026
+Guide · 25 Nov 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
 
 Read the guide
 
 Business
 
-Guide · 27 Nov 2026
+Guide · 11 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
+
+Websites
+
+News · 5 Nov 2026
+
+### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
+
+The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
+
+Read the post
 
 [More on Business](https://ndcompany.in/blogs/topic/business)
 
@@ -27672,31 +27704,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 25 Oct 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [What does a small business website cost in 2026?](https://ndcompany.in/blogs/small-business-website-cost)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+A small business website is a one-off build plus yearly running costs. The build price, then .com renewals, hosting after the introductory term, store and card fees, email and the ADA, with a two-year example.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 23 Oct 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
-Read the post
+Read the guide
 
 Websites
 
-Guide · 9 Dec 2026
+Guide · 7 Nov 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 
@@ -27989,33 +28021,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 31 Oct 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 6 Nov 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+Choosing an SEO agency in India is a matter of four checks on its own website: ranking promises, links sold by count, minimum terms and who owns your Google accounts. We read 37 agency websites to see how many pass.
 
-Read the post
+Read the guide
+
+SEO
+
+Guide · 26 Oct 2026
+
+### [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
+
+A local SEO audit is a check of what decides whether nearby searchers find you. Seven checks in order, each with the Google or Bing rule behind it: competitors, the profile, matching details, your site, reviews, links and a baseline.
+
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -28307,31 +28339,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
-Guide · 25 Dec 2026
+Guide · 27 Oct 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+Outsourcing web development to India is a way to pay a fraction of US prices: US agencies that publish prices start monthly SEO at a median of $975, Indian agencies pricing in dollars at $213. Who owns the code, how to pay and how to start small.
 
 Read the guide
 
-Business
+Websites
 
-Guide · 27 Nov 2026
+Guide · 7 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
+
+Read the guide
+
+Websites
+
+Guide · 7 Nov 2026
+
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
+
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 Read the guide
 
@@ -28635,13 +28667,13 @@ ROAS is the revenue an ad platform credits, divided by ad cost, counted by each 
 
 Read the guide
 
-Business
+Branding
 
-Guide · 25 Dec 2026
+Guide · 23 Oct 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
 
@@ -28931,33 +28963,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 7 Nov 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 25 Oct 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
+
+Read the guide
+
+Websites
+
+Insight · 5 Nov 2026
+
+### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
+
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
 Read the post
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -29222,33 +29254,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 25 Oct 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 7 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
+
+Read the guide
+
+Websites
+
+Insight · 5 Nov 2026
+
+### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
+
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
 Read the post
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -29614,16 +29646,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Branding
 
-Guide · 6 Dec 2026
-
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-Branding
-
 Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
@@ -29639,6 +29661,16 @@ Guide · 23 Oct 2026
 ### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
 
 A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
+
+Branding
+
+Guide · 23 Oct 2026
+
+### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
+
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
 
@@ -29913,33 +29945,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 31 Oct 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 30 Oct 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
 
-Read the post
+Read the guide
+
+SEO
+
+Guide · 23 Oct 2026
+
+### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -30158,33 +30190,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Websites
+Business
 
-Guide · 23 Dec 2026
+Guide · 25 Nov 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Insight · 5 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
 Read the post
 
 Websites
 
-Guide · 9 Dec 2026
+Guide · 7 Dec 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
 
 Read the guide
 
@@ -30436,31 +30468,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 25 Oct 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 7 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
-Read the post
+Read the guide
 
 Websites
 
-Guide · 9 Dec 2026
+Guide · 7 Nov 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 Read the guide
 
@@ -30758,11 +30790,11 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Branding
 
-Guide · 6 Dec 2026
+Guide · 23 Oct 2026
 
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
 
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -30780,9 +30812,9 @@ Branding
 
 Guide · 23 Oct 2026
 
-### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
 
-A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
 
@@ -31053,33 +31085,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
-Guide · 25 Dec 2026
+Guide · 24 Nov 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 Read the guide
 
 Business
 
-Guide · 27 Nov 2026
+Guide · 11 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
+
+Business
+
+Insight · 29 Oct 2026
+
+### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
+
+An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
+
+Read the post
 
 [More on Business](https://ndcompany.in/blogs/topic/business)
 
@@ -31365,31 +31397,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 11 Nov 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [White label SEO explained: how agencies resell SEO safely](https://ndcompany.in/blogs/white-label-seo-explained)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+White label SEO is a service one company does and another sells under its own name. We read 16 provider websites: 15 offer reports under your brand, 3 publish a monthly price and none says who keeps the client's Google accounts.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 23 Oct 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+A Google Business Profile is the free listing behind your place on Google Search and Maps. Setup, verification, owners and managers, reviews within Google's rules, suspensions, removal, the IDs and API, and our check of 76,158 websites.
+
+Read the guide
+
+SEO
+
+News · 17 Nov 2026
+
+### [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+
+A core update is a broad change to how Google ranks pages; the November 2026 one ran from 10 to 24 November. What Google says, what 51 pages claim, how to check a drop, and what recovery offers cost.
 
 Read the post
 
@@ -31666,6 +31698,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 23 Oct 2026
+
+### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
+
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
+
+Read the guide
+
+SEO
+
 Guide · 21 Dec 2026
 
 ### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
@@ -31683,16 +31725,6 @@ Guide · 18 Dec 2026
 A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
 
 Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -31950,31 +31982,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 23 Oct 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+A Google Business Profile is the free listing behind your place on Google Search and Maps. Setup, verification, owners and managers, reviews within Google's rules, suspensions, removal, the IDs and API, and our check of 76,158 websites.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 26 Oct 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+A local SEO audit is a check of what decides whether nearby searchers find you. Seven checks in order, each with the Google or Bing rule behind it: competitors, the profile, matching details, your site, reviews, links and a baseline.
+
+Read the guide
+
+Websites
+
+Insight · 30 Oct 2026
+
+### [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+
+52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
 
 Read the post
 
@@ -32247,33 +32279,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Websites
+SEO
 
-Guide · 23 Dec 2026
+Guide · 25 Oct 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
 
 Read the guide
 
-Websites
+SEO
 
-Insight · 13 Dec 2026
+Guide · 23 Oct 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
-Read the post
+Read the guide
 
-Websites
+SEO
 
-Guide · 9 Dec 2026
+Guide · 4 Dec 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 
@@ -32559,33 +32591,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Business
 
-Guide · 25 Dec 2026
+Guide · 27 Oct 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How to outsource web development to India: costs, contracts and time zones](https://ndcompany.in/blogs/outsource-web-development-india)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+Outsourcing web development to India is a way to pay a fraction of US prices: US agencies that publish prices start monthly SEO at a median of $975, Indian agencies pricing in dollars at $213. Who owns the code, how to pay and how to start small.
 
 Read the guide
 
 Business
 
-Guide · 27 Nov 2026
+Guide · 25 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
+
+Websites
+
+Insight · 5 Nov 2026
+
+### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
+
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
+
+Read the post
 
 [More on Business](https://ndcompany.in/blogs/topic/business)
 
@@ -32912,33 +32944,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Business
+Websites
 
-Guide · 25 Dec 2026
+Guide · 25 Oct 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
-
-Read the guide
-
-Business
-
-Guide · 14 Dec 2026
-
-### [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-
-Antigravity Remote Control is the Google feature, added on 20 August 2026, that opens your desktop sessions in a phone browser. How to turn it on, and how to drive agy from Android through a local companion with no account.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
 Read the guide
 
-Business
+Websites
 
-Guide · 27 Nov 2026
+Guide · 7 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
+
+Read the guide
+
+Websites
+
+Guide · 7 Nov 2026
+
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
+
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 Read the guide
 
@@ -33218,33 +33250,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 23 Oct 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+A Google Business Profile is the free listing behind your place on Google Search and Maps. Setup, verification, owners and managers, reviews within Google's rules, suspensions, removal, the IDs and API, and our check of 76,158 websites.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 30 Oct 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+SEO for a school is the work of giving each search parents make, from fees to admissions, one clear page, plus an accurate Business Profile per campus. What to publish, fix and avoid, with our Kolkata data on schools and coaching centres.
 
-Read the post
+Read the guide
+
+SEO
+
+Guide · 25 Oct 2026
+
+### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
+
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -33487,33 +33519,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 7 Nov 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 7 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
+
+Read the guide
+
+Websites
+
+Insight · 5 Nov 2026
+
+### [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
+
+A bilingual website is a second set of pages, right to left, and it costs more. 20 of 37 Dubai agencies say they build Arabic sites; only 7 have an Arabic version of their own. Prices and a checklist.
 
 Read the post
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
-
-Read the guide
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 
@@ -33770,31 +33802,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 23 Oct 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 7 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
-Read the post
+Read the guide
 
 Websites
 
-Guide · 9 Dec 2026
+Guide · 7 Nov 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
 Read the guide
 
@@ -34091,33 +34123,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 23 Oct 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 11 Dec 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How to check redirect chains and loops on a whole website](https://ndcompany.in/blogs/check-redirect-chains)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+A redirect chain is a redirect that leads to another redirect before the page. How to find every chain and loop on a site for free, with our own October 2026 site move as the worked example and the hop counts we measured.
 
-Read the post
+Read the guide
+
+SEO
+
+Guide · 5 Dec 2026
+
+### [How to find broken links on your website, free, with no page limit](https://ndcompany.in/blogs/find-broken-links)
+
+A broken link is a link whose target answers with an error or not at all. How to find every one on your site for free with an open-source crawler, what it found on ours, and the false alarms that are not broken at all.
+
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -34534,6 +34566,26 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
+Guide · 4 Dec 2026
+
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
+
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
+
+Read the guide
+
+SEO
+
+Guide · 25 Oct 2026
+
+### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
+
+Read the guide
+
+SEO
+
 Guide · 21 Dec 2026
 
 ### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
@@ -34541,26 +34593,6 @@ Guide · 21 Dec 2026
 An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
 
 Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
-
-Read the guide
-
-SEO
-
-Insight · 16 Dec 2026
-
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
-
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
-
-Read the post
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -34987,31 +35019,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Guide · 7 Nov 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Guide · 7 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Hire a WordPress developer in India: what 30 agency websites show](https://ndcompany.in/blogs/hire-wordpress-developer-india)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+This guide is the result of reading the websites of 30 Indian web development agencies. Only 4 publish an hourly rate and only 8 say you own the code, so here is what to ask and put in writing.
 
-Read the post
+Read the guide
 
 Websites
 
-Guide · 9 Dec 2026
+Guide · 25 Oct 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [How much does a website cost in India in 2026?](https://ndcompany.in/blogs/website-cost-india)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+A website in India is a one-off build plus yearly running costs. The build price, then what quotes leave out: domain and hosting renewals, store and gateway fees, the UPI charge, email and GST.
 
 Read the guide
 
@@ -35778,33 +35810,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Websites
+SEO
 
-Guide · 23 Dec 2026
+Guide · 23 Oct 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
 Read the guide
 
 Websites
 
-Insight · 13 Dec 2026
+Insight · 30 Oct 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
 
 Read the post
 
 Websites
 
-Guide · 9 Dec 2026
+Guide · 23 Oct 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 Read the guide
 
@@ -36261,33 +36293,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 30 Oct 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+SEO for a school is the work of giving each search parents make, from fees to admissions, one clear page, plus an accurate Business Profile per campus. What to publish, fix and avoid, with our Kolkata data on schools and coaching centres.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 26 Oct 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+A local SEO audit is a check of what decides whether nearby searchers find you. Seven checks in order, each with the Google or Bing rule behind it: competitors, the profile, matching details, your site, reviews, links and a baseline.
 
-Read the post
+Read the guide
+
+SEO
+
+Guide · 31 Oct 2026
+
+### [How much does SEO cost in India in 2026?](https://ndcompany.in/blogs/seo-cost-india)
+
+The usual SEO price in India is a monthly fee. Fifteen agencies published one: a median of ₹15,000 for the cheapest tier and ₹25,000 across 37 packages. What the fee buys, which quotes to doubt, GST, and what you can do for free.
+
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 
@@ -36697,16 +36729,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Branding
 
-Guide · 6 Dec 2026
-
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-Branding
-
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -36722,6 +36744,16 @@ Guide · 3 Nov 2026
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+
+Read the guide
+
+Branding
+
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 
@@ -36975,11 +37007,11 @@ Research
 # Our research and open data
 
 Source: https://ndcompany.in/research
-Updated: 2026-12-24
+Updated: 2026-12-25
 
 We collect our own data on websites, agencies and prices, and publish each study with how we collected it and a CSV file you can reuse. Each entry below gives the headline figures, the sample, when we collected it and how to cite it.
 
-Updated 24 December 2026
+Updated 25 December 2026
 
 ## Using our data
 
@@ -38309,11 +38341,11 @@ Send the form and the PDF reaches you within 5 working days.
 # Websites, SEO and branding for businesses in the US, UK, Netherlands and UAE
 
 Source: https://ndcompany.in/socials
-Updated: 2026-12-24
+Updated: 2026-12-25
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 24 December 2026
+Updated 25 December 2026
 
 ## Start here
 

@@ -3,7 +3,7 @@ title: "Web Design & Digital Marketing in Bangladesh | N&D Co."
 description: "N&D Co. serves businesses in Bangladesh remotely from Kolkata: websites, e-commerce, branding, SEO and marketing, in Bengali and English, in your timezone."
 url: "https://ndcompany.in/locations/bangladesh"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/locations-bangladesh.png"
 ---
 
@@ -13,7 +13,7 @@ Serving Bangladesh from Kolkata
 
 We are a brand and growth agency in Kolkata, West Bengal, half an hour behind Dhaka and a shared language away. We design brand identities, build websites and e-commerce stores, and run SEO and marketing for businesses in Bangladesh, fully remotely.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -199,7 +199,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

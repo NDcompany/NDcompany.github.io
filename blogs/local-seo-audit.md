@@ -232,33 +232,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 23 Oct 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+A Google Business Profile is the free listing behind your place on Google Search and Maps. Setup, verification, owners and managers, reviews within Google's rules, suspensions, removal, the IDs and API, and our check of 76,158 websites.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 30 Oct 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How do schools and colleges do SEO?](https://ndcompany.in/blogs/seo-for-educational-institutions)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+SEO for a school is the work of giving each search parents make, from fees to admissions, one clear page, plus an accurate Business Profile per campus. What to publish, fix and avoid, with our Kolkata data on schools and coaching centres.
 
-Read the post
+Read the guide
+
+SEO
+
+Guide · 25 Oct 2026
+
+### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
+
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
+
+Read the guide
 
 [More on SEO](https://ndcompany.in/blogs/topic/seo)
 

@@ -224,6 +224,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Branding
 
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
+
+Branding
+
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -239,16 +249,6 @@ Guide · 3 Nov 2026
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
 
 A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
-
-Read the guide
-
-Branding
-
-Guide · 23 Oct 2026
-
-### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
-
-A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
 
 Read the guide
 

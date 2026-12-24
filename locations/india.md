@@ -3,7 +3,7 @@ title: "Web Design & Digital Marketing Agency in India | N&D Co."
 description: "Brand and growth agency in Kolkata serving businesses across India, from West Bengal to the Seven Sisters: websites, e-commerce, SEO, branding and marketing."
 url: "https://ndcompany.in/locations/india"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/locations-india.png"
 ---
 
@@ -13,7 +13,7 @@ From Kolkata, across India
 
 We are based in Barrackpore, Kolkata, and work with businesses all over India remotely: brand identities, websites, e-commerce stores, custom software, SEO and marketing. Every project starts with a written quote and ends with you owning the final deliverables.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -221,7 +221,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

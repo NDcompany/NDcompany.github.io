@@ -160,21 +160,21 @@ Read the guide
 
 Business
 
-Guide · 27 Nov 2026
+Guide · 24 Nov 2026
 
-### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+### [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
 
-Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+App development cost in India is the build price plus the running costs after launch. Our starting prices, what 22 Indian agencies publish, official US and UK developer pay, and the store fees, backend, SMS, maps, commissions and yearly updates.
 
 Read the guide
 
 Business
 
-Guide · 25 Nov 2026
+Guide · 11 Nov 2026
 
-### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
+### [NDAs, IP and ownership when you outsource to an agency](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership)
 
-A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
+An IP assignment is the signed document that makes outsourced code yours; paying the agency does not. What US, UK and Indian law say about ownership, the five-year default in India, what an NDA covers and a checklist to sign before work starts.
 
 Read the guide
 

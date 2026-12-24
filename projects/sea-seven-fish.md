@@ -314,26 +314,6 @@ Guides from our blogs on the same kind of work.
 
 Branding
 
-Guide · 6 Dec 2026
-
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-Marketing
-
-Tips · 11 Nov 2026
-
-### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-
-A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
-
-Read the post
-
-Branding
-
 Insight · 7 Nov 2026
 
 ### [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
@@ -341,6 +321,26 @@ Insight · 7 Nov 2026
 A restaurant logo study is a count of what big chains do: red is in 29 of the 50 biggest chains' logos, and 28 are lettering only. What that means for a cafe, restaurant or cloud kitchen logo, and a checklist before you approve one.
 
 Read the post
+
+Branding
+
+Guide · 3 Nov 2026
+
+### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
+
+A logo file is your logo saved in a format software can open, and this guide is the list of which to use where. SVG, PNG, JPG, PDF, AI, EPS, WebP and favicons: what each is for, which to send a printer or web developer, logo sizes, and the 59 files in a brand package we delivered.
+
+Read the guide
+
+Branding
+
+Guide · 23 Oct 2026
+
+### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
+
+A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
 
 ## More projects
 

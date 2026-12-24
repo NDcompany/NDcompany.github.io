@@ -237,33 +237,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Websites
+SEO
 
-Guide · 23 Dec 2026
+Guide · 25 Oct 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How our free SEO audit works, from request to report](https://ndcompany.in/blogs/free-seo-audit-how-it-works)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+Our free SEO audit is a check of up to ten pages of your site, emailed as a PDF within 5 working days. The form, the safety checks, what we read, how findings are ranked and what happens to your details.
 
 Read the guide
 
-Websites
+SEO
 
-Insight · 13 Dec 2026
+Guide · 23 Oct 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [Technical SEO checklist for small business websites](https://ndcompany.in/blogs/technical-seo-checklist)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
+A technical SEO checklist is a set of twelve checks, in order, that show if Google can crawl, index and show your pages, with October 2026 Core Web Vitals data for the US and UK.
 
-Read the post
+Read the guide
 
-Websites
+SEO
 
-Guide · 9 Dec 2026
+Guide · 4 Dec 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [SEO for React and single-page apps: how our React site scores 100](https://ndcompany.in/blogs/react-seo-single-page-apps)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+Our site is a client-rendered React app that scores 100 on Lighthouse. How we send crawlable HTML for every page, when a plain single-page app is fine, and what React, Next.js, Vue and Angular sites score on real phones.
 
 Read the guide
 

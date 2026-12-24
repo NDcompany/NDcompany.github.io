@@ -3,7 +3,7 @@ title: "Web Design and SEO for UK Businesses, from India | N&D Co."
 description: "N&D Co. builds websites, online stores and brand identities and runs SEO for UK businesses and agencies, remotely from India, live every UK morning."
 url: "https://ndcompany.in/locations/uk"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/locations-uk.png"
 ---
 
@@ -13,7 +13,7 @@ Serving UK businesses from India
 
 We are a brand and growth agency based in Kolkata, India, taking on projects for businesses and agencies in the UK fully remotely: websites, online stores, brand identities, SEO and marketing. Every project starts with a written quote, and our office day is live every UK morning.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -221,7 +221,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

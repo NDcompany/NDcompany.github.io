@@ -250,13 +250,13 @@ A restaurant ad is a simple promise: one dish, one reason to act and one button.
 
 Read the post
 
-Business
+SEO
 
-Guide · 25 Dec 2026
+Guide · 18 Dec 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
 
 Read the guide
 

@@ -256,13 +256,13 @@ ROAS is the revenue an ad platform credits, divided by ad cost, counted by each 
 
 Read the guide
 
-Business
+Branding
 
-Guide · 25 Dec 2026
+Guide · 23 Oct 2026
 
-### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
 
-A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
 

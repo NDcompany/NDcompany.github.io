@@ -289,13 +289,13 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
+Insight · 1 Dec 2026
 
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
+### [How secure are Dutch websites? What 13,827 .nl homepages show](https://ndcompany.in/blogs/dutch-website-security)
 
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
+Dutch website security is the gap between encryption and protection. In our 2026 sample of 13,827 .nl homepages, 91.4% use HTTPS, yet 55.5% send none of six security headers, and WordPress sites are the weak spot.
 
-Read the guide
+Read the post
 
 Websites
 

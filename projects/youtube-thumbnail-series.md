@@ -78,16 +78,6 @@ The colours change too: the fitness frame splits between a red-lit gym and a yel
 
 Guides from our blogs on the same kind of work.
 
-Marketing
-
-Tips · 11 Nov 2026
-
-### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-
-A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
-
-Read the post
-
 Branding
 
 Guide · 23 Oct 2026
@@ -97,6 +87,16 @@ Guide · 23 Oct 2026
 A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
+
+Marketing
+
+Tips · 11 Nov 2026
+
+### [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
+
+A restaurant ad is a simple promise: one dish, one reason to act and one button. These are twelve ideas for Instagram, Facebook and Google, from a one-dish price post to a free Google offer, shown with our own food creatives and each platform's sizes.
+
+Read the post
 
 ## More projects
 

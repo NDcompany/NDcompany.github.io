@@ -3,7 +3,7 @@ title: "Research: our website studies and open data | N&D Co."
 description: "Every study N&D Co. has run on websites, agencies and prices: headline figures, sample sizes, free CSV data under CC BY 4.0 and how to cite each one."
 url: "https://ndcompany.in/research"
 type: "CollectionPage"
-modified: "2026-12-24"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/research.png"
 ---
 
@@ -13,7 +13,7 @@ Research
 
 We collect our own data on websites, agencies and prices, and publish each study with how we collected it and a CSV file you can reuse. Each entry below gives the headline figures, the sample, when we collected it and how to cite it.
 
-Updated 24 December 2026
+Updated 25 December 2026
 
 ## Using our data
 
@@ -390,7 +390,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "Dataset",

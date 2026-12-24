@@ -188,7 +188,7 @@ billed monthly
 
 For e-commerce catalogs, site rewrites or paid-campaign content.
 
-Every quote is set in writing before work starts. Prefer to talk first? +91 89021 09455, Monday to Saturday, 9:00 AM to 6:00 PM IST.
+Every quote is set in writing before work starts. Prefer to talk first? +91 89021 09455, Monday to Saturday, 9:00 AM to 6:00 PM IST. In the Netherlands? Our Dutch page has prices in euro: [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven).
 
 ## How we work
 

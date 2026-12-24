@@ -224,31 +224,31 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 SEO
 
-Guide · 21 Dec 2026
+Guide · 23 Oct 2026
 
-### [How to find orphan pages on your website, with our own site as the test](https://ndcompany.in/blogs/find-orphan-pages)
+### [Google Business Profile guide: setup, cost, suspensions and removal](https://ndcompany.in/blogs/google-business-profile-guide)
 
-An orphan page is a page that no other page on your site links to. We crawled our own 165 pages with a free crawler and checked Search Console's list: 1 orphan, and why we kept it.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
+A Google Business Profile is the free listing behind your place on Google Search and Maps. Setup, verification, owners and managers, reviews within Google's rules, suspensions, removal, the IDs and API, and our check of 76,158 websites.
 
 Read the guide
 
 SEO
 
-Insight · 16 Dec 2026
+Guide · 26 Oct 2026
 
-### [Multilingual website mistakes: what 5,783 sites get wrong](https://ndcompany.in/blogs/multilingual-website-mistakes)
+### [How to run a local SEO audit: a checklist for small businesses](https://ndcompany.in/blogs/local-seo-audit)
 
-Hreflang is the tag that links translations. We read 13,614 language versions on 5,783 multilingual homepages: about 1 in 4 sites got one wrong, most often a translation that names the main page as its canonical.
+A local SEO audit is a check of what decides whether nearby searchers find you. Seven checks in order, each with the Google or Bing rule behind it: competitors, the profile, matching details, your site, reviews, links and a baseline.
+
+Read the guide
+
+Websites
+
+Insight · 30 Oct 2026
+
+### [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+
+52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
 
 Read the post
 

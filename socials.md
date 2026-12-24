@@ -3,7 +3,7 @@ title: "N&D Co. links: free audit, a call, our work"
 description: "Everything from our social profiles in one place: a free SEO audit, a 15-minute call, our projects, prices, our latest posts and where to follow us."
 url: "https://ndcompany.in/socials"
 type: "WebPage"
-modified: "2026-12-24"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/socials.png"
 ---
 
@@ -13,7 +13,7 @@ image: "https://ndcompany.in/assets/share/socials.png"
 
 You came from one of our profiles. Here is where to go next.
 
-Updated 24 December 2026
+Updated 25 December 2026
 
 ## Start here
 
@@ -84,7 +84,7 @@ Ask an SEO question in our subreddit, [r/ProperSEO](https://www.reddit.com/r/Pro
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

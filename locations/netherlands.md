@@ -3,7 +3,7 @@ title: "Web Design & Marketing in the Netherlands | N&D Co."
 description: "N&D Co. works remotely with businesses in the Netherlands: websites, webshops, branding, SEO and marketing, with hours overlapping most of the Dutch workday."
 url: "https://ndcompany.in/locations/netherlands"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/locations-netherlands.png"
 ---
 
@@ -13,7 +13,7 @@ Serving the Netherlands from Kolkata
 
 We are a brand and growth agency based in Kolkata, India, working with businesses in the Netherlands fully remotely. Websites, webshops, brand identities, SEO and marketing, in English, with a written quote before any work starts.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -79,9 +79,41 @@ Dashboards with your own figures from € 499.
 
 Brand guidelines for an existing logo from € 299.
 
+### [SEO-bureau Nijmegen](https://ndcompany.in/nl/seo-bureau-nijmegen)
+
+Monthly SEO for businesses in Nijmegen from € 199, with Dutch articles and a monthly report.
+
+### [SEO-bureau Zoetermeer](https://ndcompany.in/nl/seo-bureau-zoetermeer)
+
+Monthly SEO for businesses in Zoetermeer from € 199, link building included.
+
+### [SEO Roosendaal](https://ndcompany.in/nl/seo-roosendaal)
+
+SEO for businesses in Roosendaal with customers on both sides of the border, from € 199 a month.
+
 ### [Social media video laten maken](https://ndcompany.in/nl/social-media-video-laten-maken)
 
 Reels and short videos from your own footage, from € 79.
+
+### [Maatwerkwebsite laten maken](https://ndcompany.in/nl/maatwerk-website-laten-maken)
+
+A design of your own instead of a template, in WordPress or in code, from € 349.
+
+### [Website voor aannemers](https://ndcompany.in/nl/aannemer-website-laten-maken)
+
+Websites for contractors, with project photos, work area and a quote form, from € 349.
+
+### [Website laten maken in Friesland](https://ndcompany.in/nl/website-laten-maken-friesland)
+
+Websites for businesses in Friesland, made remotely, from € 349.
+
+### [Website laten maken in Zoetermeer](https://ndcompany.in/nl/website-laten-maken-zoetermeer)
+
+Websites for businesses in Zoetermeer, made remotely, from € 349.
+
+### [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven)
+
+Four English SEO articles a month from € 189, in British or American English.
 
 ## What we can build for you
 
@@ -241,7 +273,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

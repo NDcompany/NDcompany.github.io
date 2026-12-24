@@ -259,33 +259,33 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
-Websites
+Business
 
-Insight · 13 Dec 2026
+Guide · 25 Nov 2026
 
-### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
+### [How to take card payments on a UAE online store, with or without a trade licence](https://ndcompany.in/blogs/uae-online-store-payments)
 
-Website security is the set of protections a site gives its visitors. In November 2026 we read 76,158 homepages: 88% load over HTTPS, yet 47% send none of six security headers, and the platform is the biggest factor, from 0.2% of Wix sites to 62% of WordPress sites.
-
-Read the post
-
-Websites
-
-Guide · 9 Dec 2026
-
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
-
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+A UAE trade licence is the document Shopify Payments, Stripe and most UAE gateways ask for first. We compare ten providers, the licence routes, mada, Apple Pay and the new dirham sign.
 
 Read the guide
 
 Websites
 
-Guide · 7 Dec 2026
+Guide · 20 Nov 2026
 
-### [How to hide your email address from spam bots: 16 methods tested](https://ndcompany.in/blogs/hide-email-address-from-spammers)
+### [How to run a free online store that takes orders on WhatsApp](https://ndcompany.in/blogs/free-online-store-whatsapp-orders)
 
-A contact form is the only method that puts no address on the page. We tested 16 ways to show an email address against our open-source crawler and a headless browser: 10 leaked to one, 7 to the other, and only 3 beat both.
+A free Blogger store with an Order on WhatsApp button and a product code on every piece is the setup we built for a solo jewellery maker. Here it is, step by step.
+
+Read the guide
+
+Websites
+
+Guide · 7 Nov 2026
+
+### [Shopify development in India: what partners charge, from Shopify's own directory](https://ndcompany.in/blogs/shopify-development-india)
+
+Shopify development in India is a little under half the US price: the median India-based partner in the Shopify partner directory starts a store build at $500, against $1,150 for US-based ones. We read 160 profiles for prices, tiers and reviews.
 
 Read the guide
 

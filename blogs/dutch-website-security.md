@@ -217,16 +217,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Websites
 
-Guide · 23 Dec 2026
-
-### [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
-
-Shopify Basic is a $39-a-month plan in the US, and card fees start at 2.9% + 30 cents. The middle paid app starts at $9.99. We read 25,572 app pages in the Shopify App Store and every theme price to show the real monthly bill.
-
-Read the guide
-
-Websites
-
 Insight · 13 Dec 2026
 
 ### [How secure is your website? What 76,158 homepages show](https://ndcompany.in/blogs/website-security-study)
@@ -237,13 +227,23 @@ Read the post
 
 Websites
 
-Guide · 9 Dec 2026
+News · 5 Nov 2026
 
-### [How to stop contact form spam: what 31,017 website forms use](https://ndcompany.in/blogs/contact-form-spam)
+### [The Quatgio email: a fake client brief that ends at a fake Google sign-in](https://ndcompany.in/blogs/quatgio-scam-email)
 
-In November 2026 we read 76,158 random homepages: 40.7% have a form, and only 14.1% of those load a captcha script. A hidden trap field is the first fix, and this is what we built for our own form on a static site.
+The Quatgio email is a fake client brief aimed at agencies: a "vendor sourcing" firm offered us a US client, answered our reply in 2 minutes 34 seconds, and sent a booking link that ends at a page made to look like Google sign-in.
 
-Read the guide
+Read the post
+
+Websites
+
+Insight · 30 Oct 2026
+
+### [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
+
+52% of Kolkata businesses on Google Maps list no website, more than one listed link in ten is dead, and 61 is the median mobile speed score of the working sites. What we found and what to fix first.
+
+Read the post
 
 [More on Websites](https://ndcompany.in/blogs/topic/websites)
 

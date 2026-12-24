@@ -332,16 +332,6 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 Branding
 
-Guide · 6 Dec 2026
-
-### [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
-
-We read the prices 319 US logo designers publish on their own websites. $129 is the median cheapest package, most list two concepts and three revisions, and a sales page promise does not make the logo yours.
-
-Read the guide
-
-Branding
-
 Guide · 3 Nov 2026
 
 ### [Logo file types and formats: which to use where](https://ndcompany.in/blogs/logo-file-types)
@@ -357,6 +347,16 @@ Guide · 23 Oct 2026
 ### [Logo vs brand identity: what you are paying for](https://ndcompany.in/blogs/logo-vs-brand-identity)
 
 A logo is one mark; a brand identity is the system around it. What each job should hand over, the sizes and files a logo needs, how to compare quotes, and who owns the logo in the US and UK.
+
+Read the guide
+
+Branding
+
+Guide · 23 Oct 2026
+
+### [What goes into a brand style guide, and how to use one](https://ndcompany.in/blogs/brand-style-guide)
+
+A brand style guide is the written rulebook for your logo, colours, fonts, images and words. What goes in it, the logo sizes platforms use, colour pairs that pass WCAG, font licences and how to use it day to day.
 
 Read the guide
 

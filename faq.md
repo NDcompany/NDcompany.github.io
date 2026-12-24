@@ -3,7 +3,7 @@ title: "Frequently Asked Questions | N&D Co."
 description: "Every question about working with N&D Co. in one searchable place: pricing, timelines, process and support for every service, and our case studies."
 url: "https://ndcompany.in/faq"
 type: "WebPage"
-modified: "2026-12-24"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/faq.png"
 ---
 
@@ -11,7 +11,7 @@ image: "https://ndcompany.in/assets/share/faq.png"
 
 Every answer in one place, from general questions about how we work to the details of each of our services and case studies. Search below, or filter by topic.
 
-Updated 24 December 2026
+Updated 25 December 2026
 
 **What services does N&D Co. offer? General**
 
@@ -103,7 +103,7 @@ A Starter site usually takes 1 to 2 weeks from kickoff to launch, a Business sit
 
 **What do I need to provide before you start on the website? Website Design & Development**
 
-Your logo and any brand files, the text and images for each page, access to your domain and hosting accounts, and a list of pages or features you want.
+Your logo and any brand files, the text and images for each page, access to your domain and hosting accounts, and a list of pages or features you want. [How to plan a business website](https://ndcompany.in/blogs/plan-a-business-website).
 
 [Read the full answer on the Website Design & Development page](https://ndcompany.in/services/website-design-development#svc-faq)
 
@@ -127,7 +127,7 @@ Both, depending on the project. WordPress or another CMS fits sites where you wi
 
 **Will my website be mobile friendly? Website Design & Development**
 
-Yes. Every site is designed mobile-first and tested on phones before launch. Responsive layout is part of the standard scope on every project.
+Yes. Every site is designed mobile-first and tested on phones before launch. Responsive layout is part of the standard scope on every project. [What Core Web Vitals measure](https://ndcompany.in/blogs/core-web-vitals-explained).
 
 [Home](https://ndcompany.in/)
 
@@ -173,7 +173,7 @@ Pricing depends on the size of the site, how competitive your market is, and how
 
 **How long does SEO take to show results? SEO Services**
 
-Technical fixes are usually picked up by Google within a few weeks. Ranking and traffic changes for competitive phrases take several months, which is why the service is monthly rather than a one-off.
+Technical fixes are usually picked up by Google within a few weeks. Ranking and traffic changes for competitive phrases take several months, which is why the service is monthly rather than a one-off. [What Google says about how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take).
 
 [Read the full answer on the SEO Services page](https://ndcompany.in/services/seo-services#svc-faq)
 
@@ -185,7 +185,7 @@ Technical fixes are usually picked up by Google within a few weeks. Ranking and 
 
 **Do you offer an SEO audit? SEO Services**
 
-Yes, as the first step of every SEO package. We crawl the site, review Search Console data if you have it and check how competitors rank, then send a written audit with a proposed monthly scope.
+Yes, as the first step of every SEO package. We crawl the site, review Search Console data if you have it and check how competitors rank, then send a written audit with a proposed monthly scope. [How our free SEO audit works](https://ndcompany.in/blogs/free-seo-audit-how-it-works).
 
 [Read the full answer on the SEO Services page](https://ndcompany.in/services/seo-services#svc-faq)
 
@@ -197,7 +197,7 @@ Yes, as the first step of every SEO package. We crawl the site, review Search Co
 
 **What do you need from me to start SEO? SEO Services**
 
-Access to your website admin or to a developer who can make changes, and to Google Search Console and Analytics if they exist.
+Access to your website admin or to a developer who can make changes, and to Google Search Console and Analytics if they exist. [How to give an agency access to your accounts safely](https://ndcompany.in/blogs/agency-access-guide).
 
 [Read the full answer on the SEO Services page](https://ndcompany.in/services/seo-services#svc-faq)
 
@@ -209,7 +209,7 @@ Access to your website admin or to a developer who can make changes, and to Goog
 
 **What is the difference between technical, on-page and off-page SEO? SEO Services**
 
-Technical SEO makes sure Google can crawl, index and load your pages: speed, mobile rendering, sitemaps, redirects and structured data.
+Technical SEO makes sure Google can crawl, index and load your pages: speed, mobile rendering, sitemaps, redirects and structured data. [How to check redirect chains and fix them](https://ndcompany.in/blogs/check-redirect-chains).
 
 [Read the full answer on the SEO Services page](https://ndcompany.in/services/seo-services#svc-faq)
 
@@ -233,7 +233,7 @@ No. Google decides rankings, and they move with competitors and algorithm update
 
 **Do you do local SEO? SEO Services**
 
-Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site.
+Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site. [Our Google Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide).
 
 [Read the full answer on the SEO Services page](https://ndcompany.in/services/seo-services#svc-faq)
 
@@ -589,7 +589,7 @@ A description of your business, who your customers are, and any existing materia
 
 **What is the difference between a logo and a brand identity? Brand Identity Design**
 
-A logo is one mark. A brand identity is the whole visual system around it: color palette, typography, graphic elements, imagery style and the rules for combining them.
+A logo is one mark. A brand identity is the whole visual system around it: color palette, typography, graphic elements, imagery style and the rules for combining them. [Logo or brand identity: which one you need](https://ndcompany.in/blogs/logo-vs-brand-identity).
 
 [Read the full answer on the Brand Identity Design page](https://ndcompany.in/services/brand-identity-design#svc-faq)
 
@@ -613,7 +613,7 @@ No. Every identity is designed custom for the business, starting from a written 
 
 **Will I own the logo and brand files? Brand Identity Design**
 
-Yes. On full payment, ownership of the final deliverables transfers to you, including the editable vector files.
+Yes. On full payment, ownership of the final deliverables transfers to you, including the editable vector files. [What each logo file format is for](https://ndcompany.in/blogs/logo-file-types).
 
 [Read the full answer on the Brand Identity Design page](https://ndcompany.in/services/brand-identity-design#svc-faq)
 
@@ -853,7 +853,7 @@ Yes, during our working hours, Monday to Saturday, 9:00 AM to 6:00 PM IST (7:30 
 
 **Do you create the videos and graphics, or do I supply them? Social Media Management**
 
-We design the graphics and edit reels from the footage and photos you supply.
+We design the graphics and edit reels from the footage and photos you supply. [See 12 restaurant ad examples](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 [Read the full answer on the Social Media Management page](https://ndcompany.in/services/social-media-management#svc-faq)
 
@@ -2391,7 +2391,7 @@ Send a few lines about your business and we will reply with answers or a quote.
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

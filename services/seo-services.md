@@ -3,7 +3,7 @@ title: "SEO Services for US, UK and UAE Small Businesses | N&D Co."
 description: "Technical, on-page and local SEO from an India-based team for small businesses in the US, UK and UAE, with a monthly report and a written quote first."
 url: "https://ndcompany.in/services/seo-services"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/seo-services.png"
 ---
 
@@ -13,7 +13,7 @@ Search engine optimization
 
 We are an SEO team in India doing technical, on-page and off-page SEO for small businesses in the US, UK and UAE that want more visitors from Google search than paid ads alone bring. The work runs monthly: fixing crawl and speed problems, writing and improving pages for the searches your customers make, and reporting what changed.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Request an audit](https://ndcompany.in/?service=seo-services#contact)
 
@@ -157,7 +157,7 @@ billed monthly
 
 Fits multi-location companies and online stores with large catalogs.
 
-Every quote is set in writing before work starts. Prefer to talk first? +91 89021 09455, Monday to Saturday, 9:00 AM to 6:00 PM IST.
+Every quote is set in writing before work starts. Prefer to talk first? +91 89021 09455, Monday to Saturday, 9:00 AM to 6:00 PM IST. In the Netherlands? Our Dutch page has prices in euro: [SEO-bureau Nijmegen](https://ndcompany.in/nl/seo-bureau-nijmegen).
 
 ## How we work
 
@@ -198,19 +198,19 @@ Pricing depends on the size of the site, how competitive your market is, and how
 
 **How long does SEO take to show results?**
 
-Technical fixes are usually picked up by Google within a few weeks. Ranking and traffic changes for competitive phrases take several months, which is why the service is monthly rather than a one-off. We do not guarantee specific rankings, because Google controls those, but we report every month on what moved.
+Technical fixes are usually picked up by Google within a few weeks. Ranking and traffic changes for competitive phrases take several months, which is why the service is monthly rather than a one-off. We do not guarantee specific rankings, because Google controls those, but we report every month on what moved. [What Google says about how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take).
 
 **Do you offer an SEO audit?**
 
-Yes, as the first step of every SEO package. We crawl the site, review Search Console data if you have it and check how competitors rank, then send a written audit with a proposed monthly scope. If you want a first look before deciding, the free SEO audit on this site covers the basics.
+Yes, as the first step of every SEO package. We crawl the site, review Search Console data if you have it and check how competitors rank, then send a written audit with a proposed monthly scope. If you want a first look before deciding, the free SEO audit on this site covers the basics. [How our free SEO audit works](https://ndcompany.in/blogs/free-seo-audit-how-it-works).
 
 **What do you need from me to start SEO?**
 
-Access to your website admin or to a developer who can make changes, and to Google Search Console and Analytics if they exist. We also need a short list of the products or services that matter most and the cities or areas you serve. Everything else comes out of the audit.
+Access to your website admin or to a developer who can make changes, and to Google Search Console and Analytics if they exist. We also need a short list of the products or services that matter most and the cities or areas you serve. Everything else comes out of the audit. [How to give an agency access to your accounts safely](https://ndcompany.in/blogs/agency-access-guide).
 
 **What is the difference between technical, on-page and off-page SEO?**
 
-Technical SEO makes sure Google can crawl, index and load your pages: speed, mobile rendering, sitemaps, redirects and structured data. On-page SEO is the content and markup on each page: titles, headings, copy and internal links. Off-page SEO is what happens elsewhere on the web: links from other sites, directory listings and your Google Business Profile. The audit shows where the biggest gaps are.
+Technical SEO makes sure Google can crawl, index and load your pages: speed, mobile rendering, sitemaps, redirects and structured data. On-page SEO is the content and markup on each page: titles, headings, copy and internal links. Off-page SEO is what happens elsewhere on the web: links from other sites, directory listings and your Google Business Profile. The audit shows where the biggest gaps are. [How to check redirect chains and fix them](https://ndcompany.in/blogs/check-redirect-chains).
 
 **Can you guarantee first-page rankings?**
 
@@ -218,7 +218,7 @@ No. Google decides rankings, and they move with competitors and algorithm update
 
 **Do you do local SEO?**
 
-Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site. It is part of the off-page scope for any business that serves a physical area, in any city or country we can read the local search results for.
+Yes. Local SEO covers your Google Business Profile, consistent name, address and phone details across directories, and location-specific pages on your site. It is part of the off-page scope for any business that serves a physical area, in any city or country we can read the local search results for. [Our Google Business Profile guide](https://ndcompany.in/blogs/google-business-profile-guide).
 
 **Can we talk during US hours?**
 
@@ -411,7 +411,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "VideoObject",

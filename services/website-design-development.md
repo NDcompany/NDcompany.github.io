@@ -3,7 +3,7 @@ title: "Hire a Web Design and Development Team in India | N&D Co."
 description: "Custom business sites, online stores and web apps built remotely from India for small businesses in the US, UK and UAE, with a written quote first."
 url: "https://ndcompany.in/services/website-design-development"
 type: "Service"
-modified: "2026-12-14"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/website-design-development.png"
 ---
 
@@ -13,7 +13,7 @@ Web design and development
 
 We are a web design and development team in India, building business sites, online stores and web apps remotely for owners in the US, UK and UAE. We design and build custom websites for businesses that need a site to bring in leads, sell products or explain what they do. Each project covers design, development, content placement, mobile testing and launch, with a 7-day support window after handover.
 
-Updated 14 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/?service=website-design-development#contact)
 
@@ -201,7 +201,7 @@ A Starter site usually takes 1 to 2 weeks from kickoff to launch, a Business sit
 
 **What do I need to provide before you start on the website?**
 
-Your logo and any brand files, the text and images for each page, access to your domain and hosting accounts, and a list of pages or features you want. If you do not have content yet, we can add website copywriting to the project scope.
+Your logo and any brand files, the text and images for each page, access to your domain and hosting accounts, and a list of pages or features you want. If you do not have content yet, we can add website copywriting to the project scope. [How to plan a business website](https://ndcompany.in/blogs/plan-a-business-website).
 
 **Do you build with WordPress or custom code?**
 
@@ -209,7 +209,7 @@ Both, depending on the project. WordPress or another CMS fits sites where you wi
 
 **Will my website be mobile friendly?**
 
-Yes. Every site is designed mobile-first and tested on phones before launch. Responsive layout is part of the standard scope on every project.
+Yes. Every site is designed mobile-first and tested on phones before launch. Responsive layout is part of the standard scope on every project. [What Core Web Vitals measure](https://ndcompany.in/blogs/core-web-vitals-explained).
 
 **Can we talk during US hours?**
 
@@ -426,7 +426,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-14"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "VideoObject",

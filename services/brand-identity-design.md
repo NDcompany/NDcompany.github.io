@@ -3,7 +3,7 @@ title: "Brand Identity Design for Startups, Done Remotely | N&D Co."
 description: "Brand identity design for startups and small businesses in the US, UK and UAE: logo, color palette, typography and guidelines, delivered as editable files."
 url: "https://ndcompany.in/services/brand-identity-design"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/brand-identity-design.png"
 ---
 
@@ -13,7 +13,7 @@ Complete visual identity
 
 We design the visual system your business is recognized by, remotely from India: logo, color palette, typography, and the rules for using them together on everything from a business card to a website. You receive editable vector files and a guidelines document, so any designer or printer can reproduce the identity correctly.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Start your brand](https://ndcompany.in/?service=brand-identity-design#contact)
 
@@ -200,7 +200,7 @@ A description of your business, who your customers are, and any existing materia
 
 **What is the difference between a logo and a brand identity?**
 
-A logo is one mark. A brand identity is the whole visual system around it: color palette, typography, graphic elements, imagery style and the rules for combining them. A logo on its own leaves every later design decision open; an identity settles them in advance.
+A logo is one mark. A brand identity is the whole visual system around it: color palette, typography, graphic elements, imagery style and the rules for combining them. A logo on its own leaves every later design decision open; an identity settles them in advance. [Logo or brand identity: which one you need](https://ndcompany.in/blogs/logo-vs-brand-identity).
 
 **Do you use templates or stock logos?**
 
@@ -208,7 +208,7 @@ No. Every identity is designed custom for the business, starting from a written 
 
 **Will I own the logo and brand files?**
 
-Yes. On full payment, ownership of the final deliverables transfers to you, including the editable vector files. You are free to register the mark as a trademark and to give the files to any designer, printer or developer. We may show the work in our portfolio unless you ask in writing that we do not.
+Yes. On full payment, ownership of the final deliverables transfers to you, including the editable vector files. You are free to register the mark as a trademark and to give the files to any designer, printer or developer. We may show the work in our portfolio unless you ask in writing that we do not. [What each logo file format is for](https://ndcompany.in/blogs/logo-file-types).
 
 ## Who you will work with
 
@@ -419,7 +419,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "VideoObject",

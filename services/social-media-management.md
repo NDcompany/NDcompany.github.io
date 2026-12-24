@@ -3,7 +3,7 @@ title: "Social Media Management for Small Businesses | N&D Co."
 description: "Content calendars, post design, scheduling, replies and monthly reports for small businesses in the US, UK and UAE, run remotely by an India-based team."
 url: "https://ndcompany.in/services/social-media-management"
 type: "Service"
-modified: "2026-12-05"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/social-media-management.png"
 ---
 
@@ -13,7 +13,7 @@ Planning and posting
 
 We plan your content calendar, design and write the posts, publish them on schedule and reply to comments and messages, working remotely from India for businesses in the US, UK and UAE. Your pages stay active without you doing it at night. The service is for businesses that want a consistent presence on Instagram, Facebook and LinkedIn.
 
-Updated 5 December 2026
+Updated 25 December 2026
 
 [Get a quote](https://ndcompany.in/?service=social-media-management#contact)
 
@@ -202,7 +202,7 @@ Yes, during our working hours, Monday to Saturday, 9:00 AM to 6:00 PM IST (7:30 
 
 **Do you create the videos and graphics, or do I supply them?**
 
-We design the graphics and edit reels from the footage and photos you supply. Longer videos are quoted under Video Production & Editing (we film only in and around Kolkata, and edit remotely for everyone else), and larger design jobs such as packaging or print collateral under Graphic Design.
+We design the graphics and edit reels from the footage and photos you supply. Longer videos are quoted under Video Production & Editing (we film only in and around Kolkata, and edit remotely for everyone else), and larger design jobs such as packaging or print collateral under Graphic Design. [See 12 restaurant ad examples](https://ndcompany.in/blogs/restaurant-ad-ideas).
 
 ## Who you will work with
 
@@ -385,7 +385,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-05"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "VideoObject",
