@@ -3,7 +3,7 @@ title: "ShoutingToad: free SEO spider for Windows, Mac and Linux"
 description: "A free, open-source SEO spider for Windows, macOS and Linux: 480 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier."
 url: "https://ndcompany.in/open-source/shoutingtoad"
 type: "SoftwareSourceCode"
-modified: "2026-12-24"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/open-source/shoutingtoad-16x9.png"
 ---
 
@@ -15,12 +15,12 @@ Open source · Rust
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 480 checks, with reports you can hand to a client.
 
-Updated 24 December 2026
+Updated 25 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
 - **Licence:** AGPL-3.0
-- **Version:** v1.3.0, released on 23 December 2026
+- **Version:** v1.3.1, released on 24 December 2026
 - **Runs on:** Windows 10 and 11, macOS 11 or newer, 64-bit x86 Linux
 - **Checks:** 480 built-in checks in 30 categories
 
@@ -42,7 +42,7 @@ We built ShoutingToad at N&D Co., the team behind our [SEO services](https://ndc
 | --- | --- |
 | Source code | [The ShoutingToad repository on GitHub](https://github.com/NDcompany/ShoutingToad) |
 | Documentation | [The ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki) |
-| Current version | v1.3.0, released on 23 December 2026: [release notes for v1.3.0](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.3.0) |
+| Current version | v1.3.1, released on 24 December 2026: [release notes for v1.3.1](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.3.1) |
 | All releases | [Every ShoutingToad release on GitHub](https://github.com/NDcompany/ShoutingToad/releases) |
 | Commit history | [Every ShoutingToad commit on GitHub](https://github.com/NDcompany/ShoutingToad/commits/main), from the first on 23 November 2026 |
 | Licence | [The AGPL-3.0 licence](https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE) |
@@ -419,7 +419,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/shoutingtoad#code"
       },
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "SoftwareSourceCode",
@@ -431,7 +431,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "codeRepository": "https://github.com/NDcompany/ShoutingToad",
       "programmingLanguage": "Rust",
       "license": "https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE",
-      "version": "v1.3.0",
+      "version": "v1.3.1",
       "dateCreated": "2026-11-23",
       "image": [
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-v3.webp",

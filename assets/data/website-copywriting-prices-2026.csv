@@ -1,0 +1,15 @@
+group,websites,median,lower_quartile,upper_quartile,ci95_low,ci95_high
+"one page of website copy, dollars",101,150.0,75.0,250.0,129.0,150.0
+"one page, without websites that share a package template",83,150.0,75.0,265.0,130.0,199.0
+"package of five pages, dollars",34,499.0,342.25,786.75,449.0,574.5
+"count: one page under $50",14,,,,,
+"count: one page $50 to $99",22,,,,,
+"count: one page $100 to $199",32,,,,,
+"count: one page $200 to $499",20,,,,,
+"count: one page $500 or more",13,,,,,
+"count: one page under $160",61,,,,,
+"count: page price with a stated length",26,,,,,
+"count: five-page package under $300",8,,,,,
+"count: five-page package $1,000 or more",8,,,,,
+"count: same package wording",13,,,,,
+"count: same prices, $129, $499 and $849",7,,,,,

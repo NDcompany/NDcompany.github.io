@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-24"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,7 +13,7 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 24 December 2026
+Updated 25 December 2026
 
 ## Working with an agency
 
@@ -486,6 +486,17 @@ Fake sign-in pages, fake orders and fake client briefs built to take passwords o
 
 [Everything tagged Phishing](https://ndcompany.in/tags/phishing)
 
+## AI coding agents
+
+2 posts
+
+Watching, steering and approving coding agents such as Claude Code, Codex, OpenCode and Antigravity from a phone or tablet.
+
+- [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+  25 Dec 2026
+- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
+  24 Dec 2026
+
 ## App stores
 
 2 posts
@@ -587,15 +598,6 @@ Taking orders in a WhatsApp chat instead of a checkout: click-to-chat links with
 - [Brand identity and free WhatsApp store for Sokher Alankar](https://ndcompany.in/projects/sokher-alankar)
   Websites
 
-## AI coding agents
-
-1 post
-
-Watching, steering and approving coding agents such as Claude Code, Codex, OpenCode and Antigravity from a phone or tablet.
-
-- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  24 Dec 2026
-
 ## Case management
 
 1 project
@@ -604,6 +606,15 @@ Software that keeps everything about a case in one record, from intake and docum
 
 - [Case management platform for Bangali Oikya Manch](https://ndcompany.in/projects/bangali-oikya-manch)
   Software
+
+## Claude Code
+
+1 post
+
+Anthropic's coding agent: Remote Control, permission prompts and the hooks that can answer them.
+
+- [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+  25 Dec 2026
 
 ## Content writing
 
@@ -816,62 +827,62 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 19,
+            "name": "AI coding agents",
+            "url": "https://ndcompany.in/tags#ai-coding-agents"
+          },
+          {
+            "@type": "ListItem",
+            "position": 20,
             "name": "App stores",
             "url": "https://ndcompany.in/tags#app-stores"
           },
           {
             "@type": "ListItem",
-            "position": 20,
+            "position": 21,
             "name": "Blogger",
             "url": "https://ndcompany.in/tags#blogger"
           },
           {
             "@type": "ListItem",
-            "position": 21,
+            "position": 22,
             "name": "Community platforms",
             "url": "https://ndcompany.in/tags#community-platforms"
           },
           {
             "@type": "ListItem",
-            "position": 22,
+            "position": 23,
             "name": "Document generation",
             "url": "https://ndcompany.in/tags#document-generation"
           },
           {
             "@type": "ListItem",
-            "position": 23,
+            "position": 24,
             "name": "Online payments",
             "url": "https://ndcompany.in/tags#online-payments"
           },
           {
             "@type": "ListItem",
-            "position": 24,
+            "position": 25,
             "name": "Online reviews",
             "url": "https://ndcompany.in/tags#online-reviews"
           },
           {
             "@type": "ListItem",
-            "position": 25,
+            "position": 26,
             "name": "Payment fraud",
             "url": "https://ndcompany.in/tags#payment-fraud"
           },
           {
             "@type": "ListItem",
-            "position": 26,
+            "position": 27,
             "name": "Trade marks",
             "url": "https://ndcompany.in/tags#trade-marks"
           },
           {
             "@type": "ListItem",
-            "position": 27,
+            "position": 28,
             "name": "WhatsApp orders",
             "url": "https://ndcompany.in/tags#whatsapp-orders"
-          },
-          {
-            "@type": "ListItem",
-            "position": 28,
-            "name": "AI coding agents",
-            "url": "https://ndcompany.in/tags#ai-coding-agents"
           },
           {
             "@type": "ListItem",
@@ -882,48 +893,54 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 30,
+            "name": "Claude Code",
+            "url": "https://ndcompany.in/tags#claude-code"
+          },
+          {
+            "@type": "ListItem",
+            "position": 31,
             "name": "Content writing",
             "url": "https://ndcompany.in/tags#content-writing"
           },
           {
             "@type": "ListItem",
-            "position": 31,
+            "position": 32,
             "name": "Data management",
             "url": "https://ndcompany.in/tags#data-management"
           },
           {
             "@type": "ListItem",
-            "position": 32,
+            "position": 33,
             "name": "Desktop automation",
             "url": "https://ndcompany.in/tags#desktop-automation"
           },
           {
             "@type": "ListItem",
-            "position": 33,
+            "position": 34,
             "name": "Fonts",
             "url": "https://ndcompany.in/tags#fonts"
           },
           {
             "@type": "ListItem",
-            "position": 34,
+            "position": 35,
             "name": "Google Antigravity",
             "url": "https://ndcompany.in/tags#google-antigravity"
           },
           {
             "@type": "ListItem",
-            "position": 35,
+            "position": 36,
             "name": "Microsoft Excel",
             "url": "https://ndcompany.in/tags#microsoft-excel"
           },
           {
             "@type": "ListItem",
-            "position": 36,
+            "position": 37,
             "name": "Property portals",
             "url": "https://ndcompany.in/tags#property-portals"
           },
           {
             "@type": "ListItem",
-            "position": 37,
+            "position": 38,
             "name": "YouTube thumbnails",
             "url": "https://ndcompany.in/tags#youtube-thumbnails"
           }
@@ -935,7 +952,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

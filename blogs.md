@@ -3,7 +3,7 @@ title: "Blogs: business insights, tips and guides | N&D Co."
 description: "Insights, quick tips and plain guides from N&D Co., a brand and growth agency in Kolkata, on branding, websites, SEO and marketing for growing businesses."
 url: "https://ndcompany.in/blogs"
 type: "CollectionPage"
-modified: "2026-12-24"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/blogs.png"
 ---
 
@@ -13,9 +13,19 @@ N&D Co. Blogs
 
 What we learn building brands, websites and campaigns for businesses across India and worldwide, written up for business owners: quick tips, longer guides and our take on what is changing.
 
-Updated 24 December 2026
+Updated 25 December 2026
 
 ## Latest posts
+
+Business
+
+Guide · 25 Dec 2026
+
+### [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+
+A PermissionRequest hook is the Claude Code feature that lets a program answer permission prompts for you. How Anthropic's Remote Control works, and how a hook sends those prompts to an Android phone with no cloud relay.
+
+Read the guide
 
 Websites
 
@@ -569,6 +579,8 @@ Read the guide
 
 ## Recently updated
 
+- [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
+  25 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
   24 Dec 2026
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
@@ -577,8 +589,6 @@ Read the guide
   23 Dec 2026
 - [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   23 Dec 2026
-- [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
-  22 Dec 2026
 
 ## Trending tags
 
@@ -697,7 +707,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "Blog",
@@ -710,6 +720,19 @@ Send a few lines about your business and what you want to fix or build. We will 
       },
       "inLanguage": "en-IN",
       "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://ndcompany.in/blogs/approve-claude-code-from-phone#article",
+          "headline": "How to approve Claude Code prompts from your phone",
+          "description": "Anthropic's Remote Control answers Claude Code from the Claude app. A PermissionRequest hook can also send prompts to an Android phone, with no relay.",
+          "image": "https://ndcompany.in/assets/blog/approve-claude-code-from-phone-16x9.png",
+          "url": "https://ndcompany.in/blogs/approve-claude-code-from-phone",
+          "datePublished": "2026-12-25T00:00:00+05:30",
+          "dateModified": "2026-12-25T00:00:00+05:30",
+          "author": {
+            "@id": "https://ndcompany.in/#founder"
+          }
+        },
         {
           "@type": "BlogPosting",
           "@id": "https://ndcompany.in/blogs/shopify-monthly-cost#article",
