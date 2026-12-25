@@ -1,0 +1,12 @@
+"group","measure","websites","value","lower_quartile","upper_quartile","ci95_low","ci95_high"
+"all websites, lowest listed landing page price","median USD",145,500,250.0,999.0,400,600
+"one fixed price","median USD",53,500,300.0,1000.0,399,750
+"price given as from or as a range, lowest price","median USD",87,500,274.5,996.0,399,699
+"stated delivery time, longest end","median days",42,7.0,5.0,14.0,5.0,10.0
+"starting price under $200","share of websites, percent",145,16.6,"","",11.4,23.4
+"starting price $200 to $499","share of websites, percent",145,29.0,"","",22.2,36.8
+"starting price $500 to $999","share of websites, percent",145,30.3,"","",23.4,38.3
+"starting price $1,000 to $1,999","share of websites, percent",145,13.8,"","",9.1,20.3
+"starting price $2,000 or more","share of websites, percent",145,10.3,"","",6.4,16.4
+"starting price under $500","share of websites, percent",145,45.5,"","",37.6,53.6
+"starting price $1,000 or more","share of websites, percent",145,24.1,"","",17.9,31.7
