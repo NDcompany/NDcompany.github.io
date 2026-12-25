@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/google-core-update-november-2026"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-17T00:00:00+05:30"
-modified: "2026-12-05T00:00:00+05:30"
+modified: "2026-12-26T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/google-core-update-november-2026-16x9.png"
 ---
 
@@ -19,7 +19,7 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Fou
 
 Published 17 November 2026
 
-Updated 5 December 2026
+Updated 26 December 2026
 
 23 min read
 
@@ -38,7 +38,7 @@ Key takeaways
 
 ## What has Google said about the November 2026 core update?
 
-Very little, and all of it on the [Google Search Status Dashboard](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc), which we read on 17 November and again on 5 December 2026. According to that incident page, the update began at 10:06 US Pacific time on 10 November with one notice: the core update "applies globally and to all languages" and the rollout "may take up to 2 weeks" to complete. A second notice at 06:03 Pacific time on 24 November said "The rollout was complete as of November 24, 2026", again with no advice. The page now gives the duration as 13 days, 19 hours and 57 minutes. The [ranking history on the same dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history) shows how long recent core updates took:
+Very little, and all of it on the [Google Search Status Dashboard](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc), which we read on 17 November and again on 5 December 2026. According to that incident page, the update began at 10:06 US Pacific time on 10 November with one notice: the core update "applies globally and to all languages" and the rollout "may take up to 2 weeks" to complete. A second notice at 06:03 Pacific time on 24 November said "The rollout was complete as of November 24, 2026", again with no advice. The [ranking history on the same dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history) shows how long recent core updates took:
 
 **Core updates on Google's Search Status Dashboard, read 17 November and 5 December 2026**
 
@@ -301,7 +301,7 @@ We are an agency based in India that works with clients abroad. If you want a se
 
 ### When did the November 2026 core update start and finish?
 
-It started at 10:06 US Pacific time on 10 November 2026 and Google marked it complete at 06:03 Pacific on 24 November. Google's Search Status Dashboard gives the duration as 13 days, 19 hours and 57 minutes, inside the two weeks it first announced.
+It started at 10:06 US Pacific time on 10 November 2026 and Google marked it complete at 06:03 Pacific on 24 November. Google's Search Status Dashboard gives the duration as 13 days, 20 hours, inside the two weeks it first announced.
 
 ### Is a December 2026 core update coming?
 
@@ -445,7 +445,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-17T00:00:00+05:30",
-      "dateModified": "2026-12-05T00:00:00+05:30",
+      "dateModified": "2026-12-26T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -475,7 +475,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Google Search Console, SEO audits",
       "genre": "News",
-      "wordCount": 5072,
+      "wordCount": 5055,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

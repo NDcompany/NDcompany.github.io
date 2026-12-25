@@ -3,7 +3,7 @@ title: "SEO tips and guides for small businesses | N&D Co."
 description: "SEO tips, guides and insights from N&D Co. for small businesses: technical checks, indexing and Google Business Profile, with links to Google documentation."
 url: "https://ndcompany.in/blogs/topic/seo"
 type: "CollectionPage"
-modified: "2026-12-21"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/topic-seo.png"
 ---
 
@@ -13,7 +13,7 @@ Topic
 
 Getting a business found in Google search, from the technical basics that keep a site crawlable to the local listing that puts you on the map. Technical claims link to the Google documentation they come from.
 
-Updated 21 December 2026
+Updated 26 December 2026
 
 ## Latest posts
 
@@ -211,13 +211,13 @@ Read the guide
 
 - [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
   26 Dec 2026
+- [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
+  26 Dec 2026
 - [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
   25 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
   24 Dec 2026
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
-  23 Dec 2026
-- [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
   23 Dec 2026
 
 ## Trending tags
@@ -429,7 +429,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-21"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "Blog",

@@ -20,7 +20,7 @@ Updated 26 December 2026
 - **Built by:** N&D Co.
 - **Language:** Rust
 - **Licence:** AGPL-3.0
-- **Version:** v1.4.1, released on 25 December 2026
+- **Version:** v1.5.0, released on 26 December 2026
 - **Runs on:** Windows 10 and 11, macOS 11 or newer, 64-bit x86 Linux
 - **Checks:** 484 built-in checks in 30 categories
 
@@ -42,7 +42,7 @@ We built ShoutingToad at N&D Co., the team behind our [SEO services](https://ndc
 | --- | --- |
 | Source code | [The ShoutingToad repository on GitHub](https://github.com/NDcompany/ShoutingToad) |
 | Documentation | [The ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki) |
-| Current version | v1.4.1, released on 25 December 2026: [release notes for v1.4.1](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.4.1) |
+| Current version | v1.5.0, released on 26 December 2026: [release notes for v1.5.0](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.5.0) |
 | All releases | [Every ShoutingToad release on GitHub](https://github.com/NDcompany/ShoutingToad/releases) |
 | Commit history | [Every ShoutingToad commit on GitHub](https://github.com/NDcompany/ShoutingToad/commits/main), from the first on 23 November 2026 |
 | Contribute | [Starter tasks for ShoutingToad](https://github.com/NDcompany/ShoutingToad/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and [the ShoutingToad contributing guide](https://github.com/NDcompany/ShoutingToad/blob/main/CONTRIBUTING.md) |
@@ -165,6 +165,14 @@ Tools > Title & description writer suggests titles and meta descriptions for ind
 
 What a local model can do depends on your computer. Our founder [tested eight local model setups on two laptops](https://scriptxeno.github.io/posts/local-llm-for-coding-tested/) with small coding tasks, which shows the speeds to expect on that kind of machine.
 
+### Descriptions for pictures that have none
+
+Version 1.5.0 added a picture description writer, in Tools and as the alt-text command. It finds pictures with no alt attribute, or with only a generic word or a file name, and asks a vision model for a suggestion. A model on your own computer, through Ollama or LM Studio, does it for free and keeps the pictures with you; OpenAI, Anthropic and Gemini work with your own key and charge you for each picture. Nothing is sent until you choose a service. A model can be wrong about what it sees, so read every suggestion before you use it.
+
+### Which pictures say they were made with AI?
+
+The --ai-labels option, or Read AI labels in pictures in Spider settings, shows which picture files say they were made or edited with AI. It reads the IPTC source type and C2PA content credentials, and it does not verify their signature. A picture without a label can still be made with AI, because many tools write none and many websites remove it. The option is off by default because it downloads every picture. The guide on [picture descriptions and AI labels](https://github.com/NDcompany/ShoutingToad/wiki/Picture-Descriptions-and-AI-Labels) covers both.
+
 ## JavaScript rendering and Core Web Vitals
 
 Some sites build their pages with JavaScript, so the HTML a crawler first receives is nearly empty. Turn on JavaScript rendering and ShoutingToad opens each page in a Chromium-based browser already on your computer (Chrome, Chromium, Edge or Brave; it downloads nothing), headless, in a temporary profile that is deleted afterwards. The Rendered tab shows the raw HTML and the rendered page side by side, and nine Rendering checks flag content and links that only exist after JavaScript, titles, H1s, canonicals and robots tags that JavaScript changes, plus JavaScript errors and timeouts. Links that appear only after rendering are followed too.
@@ -243,6 +251,14 @@ Version 1.4.0 also added --axe. It runs about 70 WCAG A and AA rules of [axe-cor
 
 ```bash
 shouting-toad list urls.txt --axe --phone --out report
+```
+
+### Are the quotes and numbers really on the page you link to?
+
+Version 1.5.0 added check-sources. It looks up the quotes and numbers of an article on the pages it links to and writes one row for each: found, rounded, not found, or why a page could not be read. It uses no AI. Not found means a person should look, because the figure can be your own or sit in a picture. PDF files are not read. The guide on [checking sources](https://github.com/NDcompany/ShoutingToad/wiki/Checking-Sources) explains every result.
+
+```bash
+shouting-toad check-sources draft.html --out check.csv
 ```
 
 ### Many sites and archived pages
@@ -341,7 +357,7 @@ The builds are not code-signed on Windows or notarised on macOS, because signing
 
 **Does ShoutingToad send my data anywhere?**
 
-No. It has no telemetry, no account and no licence server, and it never checks for updates in the background. It sends requests only to the site you crawl, the external links and files that site uses (unless you turn external checks off) and, if you choose to use them, your AI provider for the title writer, Google's Chrome UX Report API for Core Web Vitals, the Internet Archive or Common Crawl for archived pages, and a DNS server you name. API keys stay in memory and are never written to disk.
+No. It has no telemetry, no account and no licence server, and it never checks for updates in the background. It sends requests only to the site you crawl, the external links and files that site uses (unless you turn external checks off) and, if you choose to use them, your AI provider for suggested titles and picture descriptions, Google's Chrome UX Report API for Core Web Vitals, the Internet Archive or Common Crawl for archived pages, and a DNS server you name. API keys stay in memory and are never written to disk.
 
 **Does it respect robots.txt?**
 
@@ -362,6 +378,10 @@ Yes. An orphan page is one that no other page links to. Turn on crawling of the 
 **Can I check a list of URLs without crawling the whole site?**
 
 Yes. List mode audits only the URLs you give it and follows no links: paste them into the app, or run shouting-toad list urls.txt --out report from the command line. We use list mode for our own studies, to recheck hundreds of thousands of URLs at a time.
+
+**Can ShoutingToad check the sources in an article?**
+
+Yes, since version 1.5.0. Run shouting-toad check-sources with the address of a page or a saved HTML file, and it looks up every quote and number on the pages the text links to, without AI. Each one is marked found, rounded, not found or on a page it could not read. Not found means a person should look, not that the claim is wrong.
 
 **Can it check my redirects after a site migration?**
 
@@ -445,7 +465,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "codeRepository": "https://github.com/NDcompany/ShoutingToad",
       "programmingLanguage": "Rust",
       "license": "https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE",
-      "version": "v1.4.1",
+      "version": "v1.5.0",
       "dateCreated": "2026-11-23",
       "image": [
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-v3.webp",

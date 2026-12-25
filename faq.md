@@ -2019,6 +2019,18 @@ Yes. List mode audits only the URLs you give it and follows no links: paste them
 
 [ShoutingToad](https://ndcompany.in/open-source/shoutingtoad#work-faq)
 
+**Can ShoutingToad check the sources in an article? ShoutingToad (open source)**
+
+Yes, since version 1.5.0. Run shouting-toad check-sources with the address of a page or a saved HTML file, and it looks up every quote and number on the pages the text links to, without AI.
+
+[Read the full answer on the ShoutingToad page](https://ndcompany.in/open-source/shoutingtoad#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[ShoutingToad](https://ndcompany.in/open-source/shoutingtoad#work-faq)
+
 **Can it check my redirects after a site migration? ShoutingToad (open source)**
 
 Yes. Before launch, write a redirect map of old URLs and their new pages.
