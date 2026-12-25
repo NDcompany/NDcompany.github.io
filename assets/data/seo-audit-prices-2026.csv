@@ -1,0 +1,16 @@
+"group","measure","websites","value","lower_quartile","upper_quartile","ci95_low","ci95_high"
+"all websites, lowest listed audit price","median USD",207,490,199.0,900.0,395.0,499.0
+"one fixed price","median USD",98,398.0,150.0,732.25,299.0,497.0
+"price given as from or as a range, lowest price","median USD",75,500,293.5,1250.0,400.0,750.0
+"first package named technical audit","median USD",31,450,249.0,1100.0,300.0,900.0
+"several sizes, smallest package","median USD",51,400,200.0,672.5,299.0,500.0
+"several sizes, largest package","median USD",51,1250,449.0,2367.5,799.0,1499.0
+"several sizes, largest price divided by smallest","median ratio",51,2.5,1.81,3.81,2.0,3.0
+"starting price under $100","share of websites, percent",207,14.0,"","",9.9,19.4
+"starting price $100 to $249","share of websites, percent",207,15.0,"","",10.8,20.5
+"starting price $250 to $499","share of websites, percent",207,30.0,"","",24.1,36.5
+"starting price $500 to $999","share of websites, percent",207,18.4,"","",13.7,24.2
+"starting price $1,000 to $1,999","share of websites, percent",207,13.5,"","",9.5,18.9
+"starting price $2,000 or more","share of websites, percent",207,9.2,"","",6.0,13.9
+"starting price under $500","share of websites, percent",207,58.9,"","",52.1,65.4
+"starting price $1,000 or more","share of websites, percent",207,22.7,"","",17.5,28.9
