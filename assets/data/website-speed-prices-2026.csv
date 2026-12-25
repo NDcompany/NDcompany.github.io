@@ -1,0 +1,13 @@
+"group","measure","websites","value","lower_quartile","upper_quartile","ci95_low","ci95_high"
+"all websites, lowest listed price for speed work","median USD",89,290,149.0,550.0,200,390
+"one fixed price","median USD",33,250,150.0,450.0,199,390
+"one price given as from or as a range, lowest price","median USD",38,299.5,199.0,587.5,200.0,497.0
+"WordPress speed work, lowest listed price","median USD",36,219.5,144.0,399.25,149.0,319.5
+"starting price under $100","share of websites, percent",89,12.4,"","",7.0,20.8
+"starting price $100 to $199","share of websites, percent",89,24.7,"","",16.9,34.6
+"starting price $200 to $499","share of websites, percent",89,34.8,"","",25.7,45.2
+"starting price $500 to $999","share of websites, percent",89,18.0,"","",11.4,27.2
+"starting price $1,000 or more","share of websites, percent",89,10.1,"","",5.4,18.1
+"starting price under $200","share of websites, percent",89,37.1,"","",27.8,47.5
+"starting price $1,500 or more","share of websites, percent",89,6.7,"","",3.1,13.9
+"page promises or aims for 90 or more in the Google speed score","share of websites, percent",89,18.0,"","",11.4,27.2

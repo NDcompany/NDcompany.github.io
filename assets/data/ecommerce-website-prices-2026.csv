@@ -1,0 +1,13 @@
+"group","measure","websites","value","lower_quartile","upper_quartile","ci95_low","ci95_high"
+"all websites, lowest listed online store package","median USD",143,1525,599.0,3500.0,1100,2499
+"one package priced as from or as a range, lowest price","median USD",81,2499,799.0,4300.0,1399,2798
+"several packages, smallest","median USD",37,999.99,500.0,2900.0,500,1999.99
+"several packages, largest","median USD",37,3600,1800.0,10000.0,2499,7500
+"Shopify stores, lowest listed price","median USD",74,1409.5,500.0,3000.0,799.0,2499.5
+"starting price under $500","share of websites, percent",143,18.9,"","",13.3,26.1
+"starting price $500 to $999","share of websites, percent",143,21.0,"","",15.1,28.4
+"starting price $1,000 to $2,499","share of websites, percent",143,19.6,"","",13.9,26.8
+"starting price $2,500 to $4,999","share of websites, percent",143,25.2,"","",18.8,32.9
+"starting price $5,000 or more","share of websites, percent",143,15.4,"","",10.4,22.2
+"starting price under $1,000","share of websites, percent",143,39.9,"","",32.2,48.0
+"starting price $10,000 or more","share of websites, percent",143,4.2,"","",1.9,8.9

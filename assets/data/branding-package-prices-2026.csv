@@ -1,0 +1,13 @@
+"group","measure","websites","value","lower_quartile","upper_quartile","ci95_low","ci95_high"
+"all websites, lowest listed brand identity package","median USD",242,1194.5,499.99,3000.0,935.0,1500.0
+"one package at a fixed price","median USD",71,800,469.0,1693.7,550,1200
+"one package priced as from or as a range, lowest price","median USD",90,2500.0,535.0,4500.0,1500.0,3000.0
+"several packages, smallest","median USD",81,999,499.0,2250.0,750,1200
+"several packages, largest","median USD",81,2899,1229.0,5000.0,1999,3500
+"starting price under $500","share of websites, percent",242,25.2,"","",20.2,31.0
+"starting price $500 to $999","share of websites, percent",242,20.7,"","",16.0,26.2
+"starting price $1,000 to $2,499","share of websites, percent",242,21.5,"","",16.8,27.1
+"starting price $2,500 to $4,999","share of websites, percent",242,17.8,"","",13.5,23.1
+"starting price $5,000 or more","share of websites, percent",242,14.9,"","",10.9,19.9
+"starting price under $1,000","share of websites, percent",242,45.9,"","",39.7,52.2
+"starting price $10,000 or more","share of websites, percent",242,5.0,"","",2.9,8.5

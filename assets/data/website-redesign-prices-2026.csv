@@ -1,0 +1,13 @@
+"group","measure","websites","value","lower_quartile","upper_quartile","ci95_low","ci95_high"
+"all websites, lowest listed redesign price","median USD",105,1500,637.0,3500.0,1490,2000
+"one price given as from or as a range, lowest price","median USD",64,2000.0,799.0,4625.0,1498.5,3000.0
+"several packages, smallest","median USD",30,999.5,583.75,2499.25,600.0,1750.0
+"several packages, largest","median USD",30,3250.0,1349.25,5500.0,1750.0,4749.5
+"starting price under $500","share of websites, percent",105,15.2,"","",9.6,23.3
+"starting price $500 to $999","share of websites, percent",105,21.0,"","",14.3,29.7
+"starting price $1,000 to $2,499","share of websites, percent",105,25.7,"","",18.3,34.8
+"starting price $2,500 to $4,999","share of websites, percent",105,18.1,"","",11.9,26.5
+"starting price $5,000 or more","share of websites, percent",105,20.0,"","",13.5,28.6
+"starting price under $1,000","share of websites, percent",105,36.2,"","",27.6,45.7
+"starting price $10,000 or more","share of websites, percent",105,7.6,"","",3.9,14.3
+"page mentions redirects from old addresses","share of websites, percent",105,65.7,"","",56.2,74.1
