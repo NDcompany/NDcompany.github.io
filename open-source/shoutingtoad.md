@@ -20,7 +20,7 @@ Updated 26 December 2026
 - **Built by:** N&D Co.
 - **Language:** Rust
 - **Licence:** AGPL-3.0
-- **Version:** v1.5.0, released on 26 December 2026
+- **Version:** v1.5.1, released on 26 December 2026
 - **Runs on:** Windows 10 and 11, macOS 11 or newer, 64-bit x86 Linux
 - **Checks:** 484 built-in checks in 30 categories
 
@@ -42,7 +42,7 @@ We built ShoutingToad at N&D Co., the team behind our [SEO services](https://ndc
 | --- | --- |
 | Source code | [The ShoutingToad repository on GitHub](https://github.com/NDcompany/ShoutingToad) |
 | Documentation | [The ShoutingToad documentation](https://github.com/NDcompany/ShoutingToad/wiki) |
-| Current version | v1.5.0, released on 26 December 2026: [release notes for v1.5.0](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.5.0) |
+| Current version | v1.5.1, released on 26 December 2026: [release notes for v1.5.1](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.5.1) |
 | All releases | [Every ShoutingToad release on GitHub](https://github.com/NDcompany/ShoutingToad/releases) |
 | Commit history | [Every ShoutingToad commit on GitHub](https://github.com/NDcompany/ShoutingToad/commits/main), from the first on 23 November 2026 |
 | Contribute | [Starter tasks for ShoutingToad](https://github.com/NDcompany/ShoutingToad/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and [the ShoutingToad contributing guide](https://github.com/NDcompany/ShoutingToad/blob/main/CONTRIBUTING.md) |
@@ -95,6 +95,8 @@ The table lists every crawled URL with its status, indexability, title and title
 ### Spider settings and list mode
 
 Spider settings control how the crawl behaves: the URL limit (100,000 by default, up to 5,000,000), depth, threads, the delay between requests to the same host, the timeout, the user agent (with presets for Googlebot on phones and desktops, Bingbot and Chrome), robots.txt, subdomains, external link checks, include and exclude patterns, and custom search and extraction with regular expressions. List mode audits exactly the URLs you paste in (or a text file of URLs on the command line), without following links on the page, and gives you the same tables, panels and reports. A URL that redirects is followed to its final page.
+
+Use version 1.5.1 or later for large pages. In older versions a page whose download broke off could count as whole, with a wrong word count and no headings. The guide on [finding such pages in an older crawl](https://github.com/NDcompany/ShoutingToad/wiki/Troubleshooting-and-FAQ#large-pages-with-a-wrong-word-count-and-no-headings-before-151) shows what to look for.
 
 ## What does ShoutingToad check?
 
@@ -465,7 +467,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "codeRepository": "https://github.com/NDcompany/ShoutingToad",
       "programmingLanguage": "Rust",
       "license": "https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE",
-      "version": "v1.5.0",
+      "version": "v1.5.1",
       "dateCreated": "2026-11-23",
       "image": [
         "https://ndcompany.in/assets/images/open-source/shoutingtoad-v3.webp",
