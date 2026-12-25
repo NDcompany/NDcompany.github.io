@@ -1,0 +1,130 @@
+market,homepage_shows,websites,count,percent,ci95_low,ci95_high
+all,phone number,4772,4051,84.9,83.8,85.9
+all,phone number that can be tapped to call,4772,2432,51.0,49.5,52.4
+all,email address,4772,2543,53.3,51.9,54.7
+all,opening hours with times,4772,2482,52.0,50.6,53.4
+all,street address or postcode,4772,3605,75.5,74.3,76.7
+all,"phone, hours and address together",4772,2044,42.8,41.4,44.2
+all,link or button to book or request an appointment,4772,3507,73.5,72.2,74.7
+all,link to an outside booking platform,4772,2154,45.1,43.7,46.6
+all,price of a salon service,4772,680,14.2,13.3,15.3
+all,gift cards or vouchers,4772,931,19.5,18.4,20.7
+all,jobs at the salon,4772,893,18.7,17.6,19.8
+all,instagram link,4772,3443,72.2,70.9,73.4
+all,facebook link,4772,3225,67.6,66.2,68.9
+all,tiktok link,4772,425,8.9,8.1,9.7
+all,whatsapp link,4772,166,3.5,3.0,4.0
+all,google or other map link,4772,1466,30.7,29.4,32.0
+all,structured data for a business,4772,1799,37.7,36.3,39.1
+all,structured data of the type HairSalon,4772,406,8.5,7.7,9.3
+all,"no phone, email, booking or whatsapp",4772,162,3.4,2.9,3.9
+US,phone number,1600,1485,92.8,91.4,94.0
+US,phone number that can be tapped to call,1600,868,54.2,51.8,56.7
+US,email address,1600,842,52.6,50.2,55.1
+US,opening hours with times,1600,959,59.9,57.5,62.3
+US,link or button to book or request an appointment,1600,1215,75.9,73.8,78.0
+US,link to an outside booking platform,1600,782,48.9,46.4,51.3
+US,price of a salon service,1600,212,13.2,11.7,15.0
+US,gift cards or vouchers,1600,353,22.1,20.1,24.2
+US,jobs at the salon,1600,392,24.5,22.5,26.7
+US,instagram link,1600,1183,73.9,71.7,76.0
+US,facebook link,1600,1110,69.4,67.1,71.6
+US,tiktok link,1600,153,9.6,8.2,11.1
+US,whatsapp link,1600,15,0.9,0.6,1.5
+US,google or other map link,1600,575,35.9,33.6,38.3
+US,structured data for a business,1600,679,42.4,40.0,44.9
+US,structured data of the type HairSalon,1600,179,11.2,9.7,12.8
+US,"no phone, email, booking or whatsapp",1600,14,0.9,0.5,1.5
+AU,phone number,603,509,84.4,81.3,87.1
+AU,phone number that can be tapped to call,603,329,54.6,50.6,58.5
+AU,email address,603,343,56.9,52.9,60.8
+AU,opening hours with times,603,344,57.0,53.1,60.9
+AU,street address or postcode,603,472,78.3,74.8,81.4
+AU,"phone, hours and address together",603,288,47.8,43.8,51.7
+AU,link or button to book or request an appointment,603,466,77.3,73.8,80.4
+AU,link to an outside booking platform,603,325,53.9,49.9,57.8
+AU,price of a salon service,603,97,16.1,13.4,19.2
+AU,gift cards or vouchers,603,145,24.0,20.8,27.6
+AU,jobs at the salon,603,84,13.9,11.4,16.9
+AU,instagram link,603,463,76.8,73.2,80.0
+AU,facebook link,603,440,73.0,69.3,76.4
+AU,tiktok link,603,64,10.6,8.4,13.3
+AU,whatsapp link,603,10,1.7,0.9,3.0
+AU,google or other map link,603,184,30.5,27.0,34.3
+AU,structured data for a business,603,219,36.3,32.6,40.2
+AU,structured data of the type HairSalon,603,52,8.6,6.6,11.1
+AU,"no phone, email, booking or whatsapp",603,26,4.3,3.0,6.2
+CA,phone number,616,522,84.7,81.7,87.4
+CA,phone number that can be tapped to call,616,322,52.3,48.3,56.2
+CA,email address,616,374,60.7,56.8,64.5
+CA,opening hours with times,616,342,55.5,51.6,59.4
+CA,street address or postcode,616,498,80.8,77.5,83.8
+CA,"phone, hours and address together",616,298,48.4,44.5,52.3
+CA,link or button to book or request an appointment,616,471,76.5,73.0,79.6
+CA,link to an outside booking platform,616,278,45.1,41.2,49.1
+CA,price of a salon service,616,124,20.1,17.2,23.5
+CA,gift cards or vouchers,616,106,17.2,14.4,20.4
+CA,jobs at the salon,616,122,19.8,16.8,23.1
+CA,instagram link,616,481,78.1,74.6,81.2
+CA,facebook link,616,398,64.6,60.8,68.3
+CA,tiktok link,616,54,8.8,6.8,11.3
+CA,whatsapp link,616,2,0.3,0.1,1.2
+CA,google or other map link,616,228,37.0,33.3,40.9
+CA,structured data for a business,616,217,35.2,31.6,39.1
+CA,structured data of the type HairSalon,616,62,10.1,7.9,12.7
+CA,"no phone, email, booking or whatsapp",616,16,2.6,1.6,4.2
+GB,phone number,571,502,87.9,85.0,90.3
+GB,phone number that can be tapped to call,571,299,52.4,48.3,56.4
+GB,email address,571,356,62.3,58.3,66.2
+GB,opening hours with times,571,284,49.7,45.7,53.8
+GB,street address or postcode,571,420,73.6,69.8,77.0
+GB,"phone, hours and address together",571,243,42.6,38.6,46.6
+GB,link or button to book or request an appointment,571,375,65.7,61.7,69.5
+GB,link to an outside booking platform,571,228,39.9,36.0,44.0
+GB,price of a salon service,571,112,19.6,16.6,23.1
+GB,gift cards or vouchers,571,90,15.8,13.0,19.0
+GB,jobs at the salon,571,72,12.6,10.1,15.6
+GB,instagram link,571,407,71.3,67.4,74.8
+GB,facebook link,571,408,71.5,67.6,75.0
+GB,tiktok link,571,55,9.6,7.5,12.3
+GB,whatsapp link,571,35,6.1,4.4,8.4
+GB,google or other map link,571,173,30.3,26.7,34.2
+GB,structured data for a business,571,163,28.5,25.0,32.4
+GB,structured data of the type HairSalon,571,53,9.3,7.2,11.9
+GB,"no phone, email, booking or whatsapp",571,16,2.8,1.7,4.5
+NZ,phone number,85,69,81.2,71.6,88.1
+NZ,phone number that can be tapped to call,85,46,54.1,43.6,64.3
+NZ,email address,85,47,55.3,44.7,65.4
+NZ,opening hours with times,85,43,50.6,40.2,61.0
+NZ,street address or postcode,85,60,70.6,60.2,79.2
+NZ,"phone, hours and address together",85,28,32.9,23.9,43.5
+NZ,link or button to book or request an appointment,85,72,84.7,75.6,90.8
+NZ,link to an outside booking platform,85,54,63.5,52.9,73.0
+NZ,price of a salon service,85,18,21.2,13.8,31.0
+NZ,gift cards or vouchers,85,20,23.5,15.8,33.6
+NZ,jobs at the salon,85,13,15.3,9.2,24.4
+NZ,instagram link,85,63,74.1,63.9,82.2
+NZ,facebook link,85,62,72.9,62.7,81.2
+NZ,tiktok link,85,7,8.2,4.0,16.0
+NZ,whatsapp link,85,4,4.7,1.8,11.5
+NZ,google or other map link,85,21,24.7,16.8,34.8
+NZ,structured data for a business,85,27,31.8,22.8,42.3
+NZ,structured data of the type HairSalon,85,4,4.7,1.8,11.5
+NZ,"no phone, email, booking or whatsapp",85,5,5.9,2.5,13.0
+all,"tappable phone link, among homepages with a phone number",4051,2432,60.0,58.5,61.5
+all,"outside booking platform, among homepages with a booking link",3507,2137,60.9,59.3,62.5
+all,phone number but no booking link,4772,1050,22.0,20.9,23.2
+all,"copyright year 2024 or older, among homepages that show one",2829,1042,36.8,35.1,38.6
+all,"copyright year 2021 or older, among homepages that show one",2829,523,18.5,17.1,20.0
+all,sample text left from a template,4772,53,1.1,0.9,1.4
+all,opening hours in structured data but not found on the page,4772,268,5.6,5.0,6.3
+all,client reviews shown or linked (sample read by two AI models),492,202,41.1,36.8,45.5
+all,test: page is a hair salon,240,225,93.8,89.9,96.2
+all,test: script and models agree on phone number,224,223,99.6,97.5,99.9
+all,test: script and models agree on email address,224,217,96.9,93.7,98.5
+all,test: script and models agree on opening hours,224,217,96.9,93.7,98.5
+all,test: script and models agree on address,225,211,93.8,89.8,96.3
+all,test: script and models agree on service price,225,217,96.4,93.1,98.2
+all,test: script and models agree on booking link,221,214,96.8,93.6,98.5
+all,test: script and models agree on gift cards,225,223,99.1,96.8,99.8
+all,test: script and models agree on jobs,225,220,97.8,94.9,99.0
