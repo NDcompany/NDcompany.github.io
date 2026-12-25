@@ -1,0 +1,29 @@
+group,measure,plans,value,lower_quartile,upper_quartile,ci95_low,ci95_high
+US dollars,"lowest monthly price, USD",85,150.0,99.0,200.0,120.0,150.0
+US dollars,"monthly price under 50 USD, percent",85,14.1,,,8.3,23.1
+US dollars,"monthly price 50 to 99 USD, percent",85,23.5,,,15.8,33.6
+US dollars,"monthly price 100 to 199 USD, percent",85,34.1,,,24.9,44.7
+US dollars,"monthly price 200 or more USD, percent",85,28.2,,,19.8,38.6
+US dollars,"nothing to pay upfront, of plans that state it, percent",70,72.9,,,61.5,81.9
+US dollars,"no minimum term, of plans that state it, percent",63,38.1,,,27.1,50.4
+US dollars,"12-month minimum term, of plans that state it, percent",63,41.3,,,30.0,53.6
+US dollars,"24-month minimum term, of plans that state it, percent",63,9.5,,,4.4,19.3
+US dollars,"total paid after 12 months, setup fee included, USD",69,1800.0,1188.0,2400.0,1500.0,2100.0
+US dollars,"total paid after 24 months, setup fee included, USD",69,3600.0,2376.0,4800.0,2875.0,4200.0
+US dollars,"total paid after 36 months, setup fee included, USD",69,5400.0,3564.0,7200.0,4063.0,6264.0
+US dollars,"5 pages in the lowest plan, of plans that state a number, percent",50,56.0,,,42.3,68.8
+pounds,"lowest monthly price, GBP",38,50.0,39.0,99.0,47.5,77.0
+pounds,"monthly price under 50 GBP, percent",38,39.5,,,25.6,55.3
+pounds,"monthly price 50 to 99 GBP, percent",38,44.7,,,30.1,60.3
+pounds,"monthly price 100 to 199 GBP, percent",38,7.9,,,2.7,20.8
+pounds,"monthly price 200 or more GBP, percent",38,7.9,,,2.7,20.8
+pounds,"nothing to pay upfront, of plans that state it, percent",31,67.7,,,50.1,81.4
+pounds,"no minimum term, of plans that state it, percent",33,36.4,,,22.2,53.4
+pounds,"12-month minimum term, of plans that state it, percent",33,45.5,,,29.8,62.0
+pounds,"24-month minimum term, of plans that state it, percent",33,15.2,,,6.7,30.9
+all currencies,"says who owns the website, percent",149,53.0,,,45.0,60.9
+all currencies,"client owns it from the start, of plans that say, percent",79,17.7,,,10.9,27.6
+all currencies,"client owns it after a term, a number of payments or a buyout, of plans that say, percent",79,44.3,,,33.9,55.3
+all currencies,"agency keeps it, of plans that say, percent",79,38.0,,,28.1,49.0
+all currencies,"hosting included, percent",149,87.2,,,80.9,91.7
+all currencies,"content changes included, percent",149,63.1,,,55.1,70.4

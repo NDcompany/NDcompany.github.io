@@ -57,6 +57,8 @@ Read the guide
 
 ## Recently updated
 
+- [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+  26 Dec 2026
 - [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
   25 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
@@ -64,8 +66,6 @@ Read the guide
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
   23 Dec 2026
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  23 Dec 2026
-- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   23 Dec 2026
 
 ## Trending tags

@@ -3,7 +3,7 @@ title: "Tags: every subject on the blogs and projects | N&D Co."
 description: "Every tag on the N&D Co. blogs and projects, with the posts and the work that cover it, so one subject, from search to branding, is in one place."
 url: "https://ndcompany.in/tags"
 type: "CollectionPage"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/tags.png"
 ---
 
@@ -13,14 +13,16 @@ Blogs and projects
 
 Every subject our posts and projects cover, most used first, with the posts and projects that go into it.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 ## Working with an agency
 
-22 posts
+23 posts
 
 Hiring a designer, developer or agency: what to ask before you pay, what to put in writing and how to keep ownership of your domain, accounts and files.
 
+- [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+  26 Dec 2026
 - [How much does a logo cost? What 319 US designers charge](https://ndcompany.in/blogs/logo-design-cost)
   6 Dec 2026
 - [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
@@ -531,6 +533,17 @@ Software and systems built for community organisations and the people they serve
 - [Affidavit generator desktop app for an advocate's office](https://ndcompany.in/projects/affidavit-generator-software)
   Software
 
+## Content writing
+
+2 posts
+
+Buying and judging written content: blog posts and web copy, prices per post, AI use, sources, revisions and who owns the words after payment.
+
+- [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+  26 Dec 2026
+- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+  5 Dec 2026
+
 ## Document generation
 
 2 projects
@@ -615,15 +628,6 @@ Anthropic's coding agent: Remote Control, permission prompts and the hooks that 
 
 - [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
   25 Dec 2026
-
-## Content writing
-
-1 post
-
-Buying and judging written content: blog posts and web copy, prices per post, AI use, sources, revisions and who owns the words after payment.
-
-- [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
-  5 Dec 2026
 
 ## Data management
 
@@ -851,56 +855,56 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 23,
+            "name": "Content writing",
+            "url": "https://ndcompany.in/tags#content-writing"
+          },
+          {
+            "@type": "ListItem",
+            "position": 24,
             "name": "Document generation",
             "url": "https://ndcompany.in/tags#document-generation"
           },
           {
             "@type": "ListItem",
-            "position": 24,
+            "position": 25,
             "name": "Online payments",
             "url": "https://ndcompany.in/tags#online-payments"
           },
           {
             "@type": "ListItem",
-            "position": 25,
+            "position": 26,
             "name": "Online reviews",
             "url": "https://ndcompany.in/tags#online-reviews"
           },
           {
             "@type": "ListItem",
-            "position": 26,
+            "position": 27,
             "name": "Payment fraud",
             "url": "https://ndcompany.in/tags#payment-fraud"
           },
           {
             "@type": "ListItem",
-            "position": 27,
+            "position": 28,
             "name": "Trade marks",
             "url": "https://ndcompany.in/tags#trade-marks"
           },
           {
             "@type": "ListItem",
-            "position": 28,
+            "position": 29,
             "name": "WhatsApp orders",
             "url": "https://ndcompany.in/tags#whatsapp-orders"
           },
           {
             "@type": "ListItem",
-            "position": 29,
+            "position": 30,
             "name": "Case management",
             "url": "https://ndcompany.in/tags#case-management"
           },
           {
             "@type": "ListItem",
-            "position": 30,
+            "position": 31,
             "name": "Claude Code",
             "url": "https://ndcompany.in/tags#claude-code"
-          },
-          {
-            "@type": "ListItem",
-            "position": 31,
-            "name": "Content writing",
-            "url": "https://ndcompany.in/tags#content-writing"
           },
           {
             "@type": "ListItem",
@@ -952,7 +956,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",

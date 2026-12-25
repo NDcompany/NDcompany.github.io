@@ -31,9 +31,9 @@ Updated 25 December 2026
 
 ## Latest from the blog
 
+- [Content marketing agency cost: 245 monthly plans compared: 26 Dec 2026](https://ndcompany.in/blogs/content-marketing-agency-cost)
 - [How to approve Claude Code prompts from your phone: 25 Dec 2026](https://ndcompany.in/blogs/approve-claude-code-from-phone)
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps: 23 Dec 2026](https://ndcompany.in/blogs/shopify-monthly-cost)
-- [How to find orphan pages on your website, with our own site as the test: 21 Dec 2026](https://ndcompany.in/blogs/find-orphan-pages)
 
 [All posts](https://ndcompany.in/blogs)
 

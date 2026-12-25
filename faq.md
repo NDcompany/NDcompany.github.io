@@ -3,7 +3,7 @@ title: "Frequently Asked Questions | N&D Co."
 description: "Every question about working with N&D Co. in one searchable place: pricing, timelines, process and support for every service, and our case studies."
 url: "https://ndcompany.in/faq"
 type: "WebPage"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/faq.png"
 ---
 
@@ -11,7 +11,7 @@ image: "https://ndcompany.in/assets/share/faq.png"
 
 Every answer in one place, from general questions about how we work to the details of each of our services and case studies. Search below, or filter by topic.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 **What services does N&D Co. offer? General**
 
@@ -2175,7 +2175,7 @@ Yes. Report bugs as issues in the MailGrab repository on GitHub, or fork it and 
 
 **What is CHERNOBYL? CHERNOBYL (open source)**
 
-CHERNOBYL is a free, open-source Android app that shows you what the AI coding agents on your PC are doing and lets you answer their permission requests.
+CHERNOBYL is a free, open-source Android app that shows what the AI coding agents on your Windows PC are doing and lets you answer what they ask, write to them and start new tasks.
 
 [Read the full answer on the CHERNOBYL page](https://ndcompany.in/open-source/chernobyl#work-faq)
 
@@ -2187,7 +2187,19 @@ CHERNOBYL is a free, open-source Android app that shows you what the AI coding a
 
 **Which AI agents does CHERNOBYL work with? CHERNOBYL (open source)**
 
-Claude Code, OpenCode, Codex and Google Antigravity. The companion starts Claude Code, Codex and Antigravity in the folders you allow and attaches to an OpenCode server you already run.
+Eight, as of version 0.5.0: Claude Code, Codex, Google Antigravity, OpenCode, Hermes, Goose, GitHub Copilot CLI and Crush.
+
+[Read the full answer on the CHERNOBYL page](https://ndcompany.in/open-source/chernobyl#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[CHERNOBYL](https://ndcompany.in/open-source/chernobyl#work-faq)
+
+**Does CHERNOBYL work away from home? CHERNOBYL (open source)**
+
+Yes. Turn on Use it away from home in the Windows app and scan a new code once. Phone and PC then find each other over the Tor network and, where their networks allow it, talk directly.
 
 [Read the full answer on the CHERNOBYL page](https://ndcompany.in/open-source/chernobyl#work-faq)
 
@@ -2199,9 +2211,7 @@ Claude Code, OpenCode, Codex and Google Antigravity. The companion starts Claude
 
 **Does CHERNOBYL need an account or a cloud server? CHERNOBYL (open source)**
 
-No. There is no CHERNOBYL account, relay, hosted database, analytics or telemetry. The phone talks only to the companion on your PC, over your own network or a tunnel you run yourself.
-
-[Read the full answer on the CHERNOBYL page](https://ndcompany.in/open-source/chernobyl#work-faq)
+No. There is no CHERNOBYL account, server, analytics or paid version. The agents still send your prompts to their own providers, as they do at the desk.
 
 [Home](https://ndcompany.in/)
 
@@ -2211,7 +2221,19 @@ No. There is no CHERNOBYL account, relay, hosted database, analytics or telemetr
 
 **How is the connection between phone and PC protected? CHERNOBYL (open source)**
 
-You pair the phone by scanning a QR code that works once and expires after 5 minutes.
+You pair a phone by scanning a QR code that works once and expires after five minutes. It carries a key made for that phone, which both sides use to prove who they are.
+
+[Read the full answer on the CHERNOBYL page](https://ndcompany.in/open-source/chernobyl#work-faq)
+
+[Home](https://ndcompany.in/)
+
+[Open source](https://ndcompany.in/open-source)
+
+[CHERNOBYL](https://ndcompany.in/open-source/chernobyl#work-faq)
+
+**Can several phones use the same computer? CHERNOBYL (open source)**
+
+Yes, since version 0.5.0. They can work at the same time, in the same session or in different ones, and a request answered on one phone disappears from the others.
 
 [Read the full answer on the CHERNOBYL page](https://ndcompany.in/open-source/chernobyl#work-faq)
 
@@ -2223,7 +2245,7 @@ You pair the phone by scanning a QR code that works once and expires after 5 min
 
 **Which phones and computers does CHERNOBYL run on? CHERNOBYL (open source)**
 
-The app needs Android 7.0 or later, and a separate small client covers Android 4.4 tablets. The companion runs on Windows. There is no iPhone release.
+The app needs Android 7.0 or later, and a separate app covers Android 4.4 tablets. The computer needs Windows 10 or 11. There is no iPhone app and no version for Mac or Linux.
 
 [Home](https://ndcompany.in/)
 
@@ -2233,7 +2255,7 @@ The app needs Android 7.0 or later, and a separate small client covers Android 4
 
 **Is CHERNOBYL on Google Play? CHERNOBYL (open source)**
 
-No. The signed APK, the Windows companion and their SHA-256 checksums are published on the project's GitHub releases page. Obtainium, a free Android app, can install it from there and keep it updated.
+No. The signed Android app, the Windows app and their checksums are on the project's GitHub releases page. Obtainium, a free Android app, can install it from there and keep it updated.
 
 [Home](https://ndcompany.in/)
 
@@ -2243,7 +2265,7 @@ No. The signed APK, the Windows companion and their SHA-256 checksums are publis
 
 **Can I try CHERNOBYL without setting up a PC? CHERNOBYL (open source)**
 
-Yes. Choose Explore the demo on the first screen. The demo shows sample hosts, agents, sessions and approvals, marked Simulation on every screen, and runs nothing on any computer.
+Yes. Choose Try the demo on the first screen. It shows made-up agents, sessions and requests, is marked Demo at the top, and runs nothing on any computer.
 
 [Home](https://ndcompany.in/)
 
@@ -2253,7 +2275,7 @@ Yes. Choose Explore the demo on the first screen. The demo shows sample hosts, a
 
 **Who built CHERNOBYL, and what is its licence? CHERNOBYL (open source)**
 
-Our founder, Nakshatra Ranjan Saha, CEO of N&D Co., designed and built it, and N&D Co. publishes it on GitHub.
+Our founder, Nakshatra Ranjan Saha, CEO of N&D Co., designed and built it, using AI coding assistants for some of the work, and N&D Co. publishes it on GitHub.
 
 [Read the full answer on the CHERNOBYL page](https://ndcompany.in/open-source/chernobyl#work-faq)
 
@@ -2391,7 +2413,7 @@ Send a few lines about your business and we will reply with answers or a quote.
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",

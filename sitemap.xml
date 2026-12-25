@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: every page (198 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: every page (200 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/</loc>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/faq</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools-we-use</loc>
@@ -258,7 +258,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tools</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/website-cost-calculator</loc>
@@ -289,12 +289,16 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://ndcompany.in/tools/website-benchmark</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
     <loc>https://ndcompany.in/tools/brand-style-guide-generator</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/seo</loc>
@@ -310,7 +314,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/marketing</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/blogs/topic/business</loc>
@@ -318,11 +322,11 @@
   </url>
   <url>
     <loc>https://ndcompany.in/tags</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/working-with-an-agency</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tags/technical-seo</loc>
@@ -398,7 +402,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/team/nakshatra-ranjan-saha</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp</image:loc>
     </image:image>
@@ -981,11 +985,11 @@
   </url>
   <url>
     <loc>https://ndcompany.in/open-source</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/open-source/shoutingtoad</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/open-source/shoutingtoad-icon.webp</image:loc>
     </image:image>
@@ -1034,7 +1038,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/open-source/nosyjackdaw</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/open-source/nosyjackdaw-icon.webp</image:loc>
     </image:image>
@@ -1053,7 +1057,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/open-source/mailgrab</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/open-source/mailgrab-icon.webp</image:loc>
     </image:image>
@@ -1072,7 +1076,7 @@
   </url>
   <url>
     <loc>https://ndcompany.in/open-source/chernobyl</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-icon.webp</image:loc>
     </image:image>
@@ -1080,49 +1084,53 @@
       <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-v2.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-phone-session-approval.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-agents.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-phone-approval-options.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-home.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-phone-plan.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-request.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-phone-session-running.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-file-change.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-phone-home.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-allow-everything.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-phone-approvals.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-finished.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-phone-audit.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-changes.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-phone-entry.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-terminal.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-tablet-inline-approval.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-decided.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-tablet-conversation.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-computers.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-tablet-home.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-tablet-session.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-tablet-approvals.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-tablet-approvals.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-tablet-sessions.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-welcome.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-tablet-alerts.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-05-new-task.webp</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/blogs/content-marketing-agency-cost</loc>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
-      <image:loc>https://ndcompany.in/assets/images/open-source/chernobyl-tablet-pair.webp</image:loc>
+      <image:loc>https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp</image:loc>
     </image:image>
   </url>
   <url>

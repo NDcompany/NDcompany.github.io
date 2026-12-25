@@ -342,6 +342,16 @@ See the project
 
 Guides on the work behind Content Creation.
 
+Marketing
+
+Insight · 26 Dec 2026
+
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
+
+Read the post
+
 Business
 
 Guide · 27 Nov 2026
@@ -359,16 +369,6 @@ Guide · 30 Oct 2026
 ### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
 
 LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
-
-Read the guide
-
-Websites
-
-Guide · 23 Oct 2026
-
-### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
-
-A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 Read the guide
 

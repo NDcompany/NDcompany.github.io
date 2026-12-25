@@ -96,6 +96,12 @@ Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and Clau
 
 Open the tool
 
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
+
+Open the tool
+
 ### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
 
 Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.

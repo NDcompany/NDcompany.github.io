@@ -1,6 +1,6 @@
 # N&D Co.
 
-> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (161 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
+> Brand and growth agency in Barrackpore, Kolkata, India. This file is the full text of the site's main pages, generated from the same build as the site (163 pages). /llms.txt is the short index of every page; each page is also available alone as Markdown at its address plus .md (/index.md for the homepage).
 
 # We build brands that convert
 
@@ -1058,6 +1058,16 @@ See the project
 
 Guides on the work behind SEO Services.
 
+Marketing
+
+Insight · 26 Dec 2026
+
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
+
+Read the post
+
 SEO
 
 Guide · 21 Dec 2026
@@ -1075,16 +1085,6 @@ Guide · 20 Dec 2026
 ### [SEO or Google Ads first? What 9,948 websites show](https://ndcompany.in/blogs/seo-or-google-ads-first)
 
 Ads are the faster of the two, SEO costs nothing per visitor once it works, and Google keeps the two apart. In November 2026 we checked 9,948 homepages: 3.2% carried a Google Ads tag, and 43 of those still missed a basic of search.
-
-Read the guide
-
-SEO
-
-Guide · 18 Dec 2026
-
-### [How to check which AI crawlers your robots.txt lets in](https://ndcompany.in/blogs/check-ai-crawlers-robots-txt)
-
-A robots.txt file is a plain text file that asks crawlers which pages they may fetch. How to check, bot by bot, which AI crawlers yours lets in and which rule decides each one, with our own file as the worked example.
 
 Read the guide
 
@@ -4701,6 +4701,16 @@ See the project
 
 Guides on the work behind Content Creation.
 
+Marketing
+
+Insight · 26 Dec 2026
+
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
+
+Read the post
+
 Business
 
 Guide · 27 Nov 2026
@@ -4718,16 +4728,6 @@ Guide · 30 Oct 2026
 ### [How do you optimize content for LLMs?](https://ndcompany.in/blogs/optimize-content-for-llms)
 
 LLM optimization is the work of making pages easy for AI search to fetch, read and cite, and Google says it is still SEO. What each company states about its crawlers, robots.txt, content and measurement.
-
-Read the guide
-
-Websites
-
-Guide · 23 Oct 2026
-
-### [How to plan a business website before you hire anyone](https://ndcompany.in/blogs/plan-a-business-website)
-
-A website brief is the one page that makes every quote price the same job. Decide the site's one job, keep accounts in your name, set speed and accessibility targets, know your privacy duties, and brief every provider alike.
 
 Read the guide
 
@@ -11505,6 +11505,12 @@ Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and Clau
 
 Open the tool
 
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
+
+Open the tool
+
 ### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
 
 Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
@@ -11621,6 +11627,12 @@ Open the tool
 ### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
 
 Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
 
 Open the tool
 
@@ -11751,6 +11763,12 @@ Open the tool
 ### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
 
 Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
 
 Open the tool
 
@@ -11901,6 +11919,12 @@ Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and Clau
 
 Open the tool
 
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
+
+Open the tool
+
 ### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
 
 Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
@@ -12031,6 +12055,12 @@ Open the tool
 ### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
 
 Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
 
 Open the tool
 
@@ -12344,6 +12374,12 @@ Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and Clau
 
 Open the tool
 
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
+
+Open the tool
+
 ### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
 
 Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
@@ -12497,6 +12533,12 @@ Add your brand colors and see every text and background pair that passes WCAG co
 
 Open the tool
 
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
+
+Open the tool
+
 ### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
 
 Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
@@ -12512,6 +12554,163 @@ Open the tool
 ### [SEO Services](https://ndcompany.in/services/seo-services)
 
 A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+See the service
+
+[Every free tool, and how they handle your data](https://ndcompany.in/tools)
+
+## Need more than a tool?
+
+Send a few lines about your business and we will reply with questions or a quote.
+
+[Get a quote](https://ndcompany.in/#contact)
+
+---
+
+Free tool
+
+# Website benchmark by industry
+
+Source: https://ndcompany.in/tools/website-benchmark
+Updated: 2026-12-23
+
+Pick your industry and country, tick what your homepage shows, and see how many websites in the same line of work show it too. The figures come from 62,734 English-language homepages that we read in December 2026. Your own site is not fetched, and it needs no account.
+
+Updated 23 December 2026
+
+Your industry
+
+Country
+
+Choose your industry to see what its websites show on the homepage.
+
+## How to use it
+
+### Pick your industry
+
+There are 72 to choose from, from accountants to wine shops.
+
+### Pick your country
+
+You get figures for your country when we have at least 30 websites from it, and for all countries otherwise.
+
+### Tick what you have
+
+Open your own homepage beside this one and tick what a visitor can see on it.
+
+### Look at the gaps
+
+The tool lists what at least half of the websites show and you did not tick.
+
+## What the figures can and cannot tell you
+
+Of the 62,734 homepages, 85% showed a phone number, 62% a street address or a map, 49% an email address and 45% opening hours. The gaps between industries are wide, which is why the tool compares you with your own.
+
+### How we counted
+
+We looked in Common Crawl, a public archive of the web, for web addresses with a word for the industry in them, such as "dental" for a dentist, and read the homepage of each with a script between 1 and 14 December 2026. We kept pages written in English with at least 50 words, and counted copies of the same page once. No figure rests on fewer than 30 websites.
+
+### How we checked the industries
+
+A word in a web address does not prove what a business does. So AI models read homepages picked at random from every industry, 20 in a first round and 40 in a second, and we left out seven industries where 5 or more of the 40 were something else, such as a grooming school or a shop selling gym supplements. In the industries we kept, about 3 in 100 of the pages checked were still the wrong kind. Most of those show less than a real business does, so a figure can be a few points too low. For cafes we went further: two AI models read every homepage and we kept the 594 of 706 that belong to a cafe.
+
+### Only the homepage
+
+A business can have its reviews, opening hours or booking form on another page. We did not look there, so the figures are lower than the share of businesses that have these things somewhere on their site.
+
+### Countries
+
+A website on a country's own domain ending, such as .co.uk, counts for that country. For a .com we read the country from what the page shows, such as its address, phone number or currency. That would make addresses and phone numbers look more common, so for those two and for schema a country's figure uses only websites on its own ending, and is left out when there are too few. Websites that show where they are may also be more complete in other ways, so read country figures as a guide.
+
+### A script can be wrong
+
+It looks for words, links and code. It misses a phone number inside an image, and it can count a word that means something else. Read a small gap between two figures as no gap.
+
+### Common does not mean needed
+
+These are counts, not advice, and they say nothing about search rankings. If most websites in your industry leave something out and your customers ask for it, it is still worth adding.
+
+## Frequently asked questions
+
+**What do most business homepages show?**
+
+In our count of 62,734 homepages, 85% showed a phone number, 62% a street address or a map, 59% a link to Facebook or Instagram, 49% an email address, 46% customer reviews and 45% opening hours. It varies a lot by industry, so pick yours in the tool.
+
+**Do you visit or check my website?**
+
+No. You tick the boxes yourself, and what you pick and tick stays in your browser.
+
+**Why is my industry not in the list?**
+
+We list an industry only when a check of random homepages showed that our sample really holds that kind of business. Gyms, travel agents, funeral homes, wedding planners, dog groomers, printers and security companies failed it, so we left them out.
+
+**Can I see which websites you counted?**
+
+No. We publish totals only and never name a site.
+
+**Is it free?**
+
+Yes. It runs in your browser and needs no account.
+
+## More free tools
+
+### [Website cost calculator](https://ndcompany.in/tools/website-cost-calculator)
+
+Answer a few questions about the website or online store you need and see which of our plans it fits, its starting price in your currency and what it includes.
+
+Open the tool
+
+### [RankGuru](https://ndcompany.in/tools/rankguru)
+
+Checks a web page's title, description, headings, links, images and structured data, and compares its words with up to three competitor pages.
+
+Open the tool
+
+### [Invoice generator](https://ndcompany.in/tools/invoice-generator)
+
+Makes an invoice, proforma invoice or quote with GST or other taxes, discounts and a UPI QR code, with a live preview, then prints it or saves it as a PDF.
+
+Open the tool
+
+### [Image to PDF](https://ndcompany.in/tools/image-to-pdf)
+
+Turns JPEG, PNG, WebP and other images into one PDF, in the order you choose, on A4, Letter or image-sized pages. Your images never leave your device.
+
+Open the tool
+
+### [Restaurant schema generator](https://ndcompany.in/tools/restaurant-schema-generator)
+
+Fill in your restaurant's name, address, hours, cuisine and menu link and copy schema markup (JSON-LD) that follows Google's local business guidelines.
+
+Open the tool
+
+### [Color palette contrast checker](https://ndcompany.in/tools/color-palette-contrast-checker)
+
+Add your brand colors and see every text and background pair that passes WCAG contrast, with the nearest passing shade for each color that fails.
+
+Open the tool
+
+### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
+
+Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Brand style guide maker](https://ndcompany.in/tools/brand-style-guide-generator)
+
+Fill in your logo, colors, fonts and voice and save a one-page brand style guide as a PDF, with a contrast check on every color. Free, no sign-up.
+
+Open the tool
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Shopify logo](https://ndcompany.in/assets/brands/shopify.svg)
+
+![React logo](https://ndcompany.in/assets/brands/react.svg)
+
+### [Website Design & Development](https://ndcompany.in/services/website-design-development)
+
+Business websites, WordPress builds and landing pages, designed for phones first and set up for search before launch.
 
 See the service
 
@@ -12740,6 +12939,12 @@ Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and Clau
 
 Open the tool
 
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
+
+Open the tool
+
 ![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
 
 ![Figma logo](https://ndcompany.in/assets/brands/figma.svg)
@@ -12767,7 +12972,7 @@ Team
 # Nakshatra Ranjan Saha
 
 Source: https://ndcompany.in/team/nakshatra-ranjan-saha
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 - CEO
 - Founder
@@ -12775,7 +12980,7 @@ Updated: 2026-12-25
 
 Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 ![Nakshatra Ranjan Saha, Founder, CEO & Managing Director of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
@@ -12803,6 +13008,16 @@ Nakshatra Ranjan Saha also edits PromptCherry, a blog of AI prompts shown with t
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+Marketing
+
+Insight · 26 Dec 2026
+
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
+
+Read the post
 
 Business
 
@@ -17650,11 +17865,11 @@ Open source · Rust
 # ShoutingToad SEO Spider: a free, open-source website crawler
 
 Source: https://ndcompany.in/open-source/shoutingtoad
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 484 checks, with reports you can hand to a client.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -17684,6 +17899,7 @@ We built ShoutingToad at N&D Co., the team behind our [SEO services](https://ndc
 | Current version | v1.4.1, released on 25 December 2026: [release notes for v1.4.1](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.4.1) |
 | All releases | [Every ShoutingToad release on GitHub](https://github.com/NDcompany/ShoutingToad/releases) |
 | Commit history | [Every ShoutingToad commit on GitHub](https://github.com/NDcompany/ShoutingToad/commits/main), from the first on 23 November 2026 |
+| Contribute | [Starter tasks for ShoutingToad](https://github.com/NDcompany/ShoutingToad/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and [the ShoutingToad contributing guide](https://github.com/NDcompany/ShoutingToad/blob/main/CONTRIBUTING.md) |
 | Licence | [The AGPL-3.0 licence](https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE) |
 
 ## Download ShoutingToad
@@ -18033,7 +18249,7 @@ By Nakshatra Ranjan Saha, GPL-3.0 licence
 
 ### [CHERNOBYL](https://ndcompany.in/open-source/chernobyl)
 
-An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
+A free Android app to follow, steer and approve the AI agents on your PC, from Claude Code and Codex to Antigravity and Goose. It is encrypted end to end, with no cloud server and no account.
 
 See the project
 
@@ -18052,11 +18268,11 @@ Open source · Rust
 # NosyJackdaw: an open-source engine for website research
 
 Source: https://ndcompany.in/open-source/nosyjackdaw
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -18281,7 +18497,7 @@ By Nakshatra Ranjan Saha, GPL-3.0 licence
 
 ### [CHERNOBYL](https://ndcompany.in/open-source/chernobyl)
 
-An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
+A free Android app to follow, steer and approve the AI agents on your PC, from Claude Code and Codex to Antigravity and Goose. It is encrypted end to end, with no cloud server and no account.
 
 See the project
 
@@ -18300,11 +18516,11 @@ Open source · Python
 # MailGrab: see which email addresses your website exposes
 
 Source: https://ndcompany.in/open-source/mailgrab
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 A crawler for checking which email addresses your own websites publish, and on which pages. It checks robots.txt by default and also runs as an MCP server.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** Python
@@ -18714,7 +18930,7 @@ By Nakshatra Ranjan Saha, GPL-3.0 licence
 
 ### [CHERNOBYL](https://ndcompany.in/open-source/chernobyl)
 
-An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
+A free Android app to follow, steer and approve the AI agents on your PC, from Claude Code and Codex to Antigravity and Goose. It is encrypted end to end, with no cloud server and no account.
 
 See the project
 
@@ -18730,31 +18946,32 @@ Our [software development](https://ndcompany.in/services/software-development) s
 
 Open source · TypeScript and Rust
 
-# CHERNOBYL: approve your AI coding agents from your phone
+# CHERNOBYL: control the AI agents on your PC from your phone
 
 Source: https://ndcompany.in/open-source/chernobyl
-Updated: 2026-12-25
+Updated: 2026-12-26
 
-An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
+A free Android app to follow, steer and approve the AI agents on your PC, from Claude Code and Codex to Antigravity and Goose. It is encrypted end to end, with no cloud server and no account.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 - **Built by:** [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
 - **Language:** TypeScript and Rust
 - **Licence:** GPL-3.0
-- **Version:** v0.1.2, released on 24 November 2026
-- **Phone:** Android 7.0 or later, plus a separate client for Android 4.4 tablets
-- **Desktop:** Windows companion, one Rust program
+- **Version:** v0.5.0, released on 26 December 2026
+- **Phone:** Android 7.0 or later, plus a separate app for Android 4.4 tablets
+- **Computer:** Windows 10 or 11
+- **Price:** Free, with no paid version
 
 [Download CHERNOBYL](https://github.com/NDcompany/Chernobyl/releases/latest)[CHERNOBYL on GitHub](https://github.com/NDcompany/Chernobyl)[CHERNOBYL documentation](https://github.com/NDcompany/Chernobyl/wiki)
 
 ## Overview
 
-CHERNOBYL is a free, open-source Android app that lets you watch, steer and approve Claude Code, Codex and other AI coding agents running on your PC, from your phone. It talks to a small desktop companion on your own computer, with no cloud server, account or relay in between. Our founder, [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), CEO of N&D Co., designed and built it.
+CHERNOBYL is a free, open-source Android app that lets you follow and control the AI coding agents running on your Windows PC. You see what each agent is doing, allow or deny the commands it wants to run, write to it and start new tasks, whether you are in the next room or in another city. It works with eight agents: Claude Code, Codex, Google Antigravity, OpenCode, Hermes, Goose, GitHub Copilot CLI and Crush.
 
-It works with Claude Code, OpenCode, Codex and Google Antigravity. It is an independent project, not made by or affiliated with Anthropic, OpenAI or Google. When an agent stops to ask whether it may run a command or edit a file, the request appears on your phone with the exact command and its risk, and you approve or reject it there. You can also follow the conversation as it streams, send the next instruction, stop a run, browse the project's files and review its git changes.
+The phone talks to a small program on your own computer. There is no CHERNOBYL server, no account and no paid version, and everything between phone and PC is encrypted end to end. You install one Windows app, scan one code with the phone, and you are connected.
 
-The phone app is built with React Native and Expo, the same stack we use for [mobile app development](https://ndcompany.in/services/mobile-app-development) for clients. The desktop companion is a single Rust program with no third-party libraries. The code is free software under the [GNU General Public License v3.0](https://github.com/NDcompany/Chernobyl/blob/main/LICENSE), and its first releases, 0.1.0 and 0.1.1, came out on 22 November 2026, and 0.1.2, which fixed entering the access token before pairing, on 24 November 2026.
+Our founder, Nakshatra Ranjan Saha, started it in October 2026 and uses it at work every day. This page also tells how it was built: which versions there have been, what broke once it was in real use, and how each fault was fixed.
 
 ## Links, versions and releases
 
@@ -18764,192 +18981,281 @@ The phone app is built with React Native and Expo, the same stack we use for [mo
 | --- | --- |
 | Source code | [The CHERNOBYL repository on GitHub](https://github.com/NDcompany/Chernobyl) |
 | Documentation | [The CHERNOBYL documentation](https://github.com/NDcompany/Chernobyl/wiki) |
-| Current version | v0.1.2, released on 24 November 2026: [release notes for v0.1.2](https://github.com/NDcompany/Chernobyl/releases/tag/v0.1.2) |
+| Current version | v0.5.0, released on 26 December 2026: [release notes for v0.5.0](https://github.com/NDcompany/Chernobyl/releases/tag/v0.5.0) |
 | All releases | [Every CHERNOBYL release on GitHub](https://github.com/NDcompany/Chernobyl/releases) |
 | Commit history | [Every CHERNOBYL commit on GitHub](https://github.com/NDcompany/Chernobyl/commits/main), from the first on 21 October 2026 |
+| Contribute | [Starter tasks for CHERNOBYL](https://github.com/NDcompany/Chernobyl/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and [the CHERNOBYL contributing guide](https://github.com/NDcompany/Chernobyl/blob/main/CONTRIBUTING.md) |
 | Licence | [The GPL-3.0 licence](https://github.com/NDcompany/Chernobyl/blob/main/LICENSE) |
 
 ## Download CHERNOBYL
 
-Every build is on [the CHERNOBYL releases page](https://github.com/NDcompany/Chernobyl/releases) on GitHub. These buttons download the current release, 0.1.2, straight from there:
+Every build is on [the CHERNOBYL releases page](https://github.com/NDcompany/Chernobyl/releases) on GitHub. These buttons download version 0.5.0 straight from there. Most people need the first two:
 
-- [Android app: chernobyl-0.1.1-android.apk, Android 7.0 or later](https://github.com/NDcompany/Chernobyl/releases/download/v0.1.2/chernobyl-0.1.1-android.apk)
-- [Android 4.4 tablet client: chernobyl-kitkat-0.2.0-android4.4.apk, about 300 KB](https://github.com/NDcompany/Chernobyl/releases/download/v0.1.2/chernobyl-kitkat-0.2.0-android4.4.apk)
-- [Windows companion: chernobyl-companion-0.1.1-windows-x64.exe, Windows 64-bit](https://github.com/NDcompany/Chernobyl/releases/download/v0.1.2/chernobyl-companion-0.1.1-windows-x64.exe)
-- [Checksums: SHA256SUMS.txt, to check a download](https://github.com/NDcompany/Chernobyl/releases/download/v0.1.2/SHA256SUMS.txt)
+- [Windows app: CHERNOBYL-Setup.exe, Windows 10 or 11, 12.5 MB](https://github.com/NDcompany/Chernobyl/releases/download/v0.5.0/CHERNOBYL-Setup.exe)
+- [Android app: chernobyl-0.5.0-android.apk, Android 7.0 or later, 93 MB](https://github.com/NDcompany/Chernobyl/releases/download/v0.5.0/chernobyl-0.5.0-android.apk)
+- [Android 4.4 tablet app: chernobyl-kitkat-0.5.0-android4.4.apk, 350 KB](https://github.com/NDcompany/Chernobyl/releases/download/v0.5.0/chernobyl-kitkat-0.5.0-android4.4.apk)
+- [Companion on its own: chernobyl-companion-0.5.0-windows-x64.exe, for the setup script](https://github.com/NDcompany/Chernobyl/releases/download/v0.5.0/chernobyl-companion-0.5.0-windows-x64.exe)
+- [Checksums: SHA256SUMS.txt, to check a download](https://github.com/NDcompany/Chernobyl/releases/download/v0.5.0/SHA256SUMS.txt)
 
-The Windows companion is not code-signed, so Windows SmartScreen warns before the first run. Check each file against SHA256SUMS.txt if you want to be sure it is the one we published. The steps to set it all up are in How to install CHERNOBYL, further down this page.
+The Windows app is not signed with a paid certificate yet, so Windows warns before the first run. Compare the file with SHA256SUMS.txt, then choose More info and Run anyway. The setup steps are in How to install CHERNOBYL, further down.
 
 ## What problem does CHERNOBYL solve?
 
-AI coding agents such as Claude Code and Codex work for minutes at a time, then stop and wait for permission before they run a command or change a file. If you are away from the desk, the work waits until you are back. Leaving every request on auto-approve fixes the waiting but means nobody checks what the agent runs.
+AI coding agents work for minutes at a time, then stop and ask before they run a command or change a file. If you are away from the desk, the work waits until you come back. Approving everything in advance ends the waiting, but then nobody checks what the agent runs.
 
-The usual way to reach a desktop from a phone is a cloud relay: the app and the computer both connect to someone else's server. For coding agents, that server would see your prompts, your code and every approval. In CHERNOBYL the phone connects straight to a companion program on your own PC, over your network or a tunnel you run yourself, and everything after pairing is encrypted end to end.
+The usual way to reach a desktop from a phone is a cloud relay: the app and the computer both connect to someone else's server. For coding agents, your prompts, your code and every approval pass through it. In CHERNOBYL the phone talks to a program on your own PC, and we run no server at all, not even one that introduces the two to each other.
 
-- Approvals reach you wherever you are, with the exact command, so you can check it before you say yes.
-- Nothing runs on a CHERNOBYL server, because there is none: no account, relay, hosted database, analytics or telemetry.
-- Each agent keeps its own sign-in and its own data on your PC. CHERNOBYL never copies your credentials.
+## Which AI agents can you control from the phone?
+
+Eight. The Windows app finds the ones installed on your computer and you tick those you want on the phone. Each agent keeps its own sign-in and its own plan or model; CHERNOBYL never copies either.
+
+**What you can do with each AI agent from the phone, version 0.5.0**
+
+| Agent | Start tasks | Allow or deny | Good to know |
+| --- | --- | --- | --- |
+| Claude Code | Yes | Yes | Sessions open in a terminal or VS Code show on the phone too, with their sub-agents and tasks |
+| Codex | Yes | Yes | Lists the threads of your allowed folders, the Codex app's included |
+| Google Antigravity | Yes | Yes, once each time | Uses the agy command line and its own session history |
+| OpenCode | Yes | Yes | Connects to an OpenCode server you run; set up with the script |
+| Hermes | Yes | Yes, after one setting | Runs most commands without asking until you change one setting |
+| Goose | Yes | Yes, once each time | Runs in its approve mode |
+| GitHub Copilot CLI | Yes | Yes, once each time | Asks for commands and edits |
+| Crush | Yes | Yes, once each time | Skips the question for a short list of read-only commands |
+
+*The Agents tab with all eight agents set up on a test computer.*
+
+Take care with Hermes. By default a model decides whether a command is safe, and in our test it approved deleting a folder without asking. To be asked every time, run this once on the computer:
+
+```bash
+hermes config set approvals.tools.terminal ask
+```
+
+We do not change another program's settings for you, so the app shows this command when you choose Hermes. OpenClaw is not supported yet: it needs a service of its own set up first.
 
 ## What can you do from the phone?
 
-### Watch and steer agents
+*Home: everything that waits for you, from every agent on the computer.*
 
-- See every host, agent and session on one dashboard, with pending approvals and recent activity.
-- Follow a live conversation as it streams: the agent's text and reasoning, tool cards with their input, output and diffs.
-- Send a follow-up prompt, attach a photo from the camera to a Claude Code prompt, switch the model or stop a run.
-- Start a new task: pick an agent and an allow-listed folder, then describe the job.
-- Open past Claude Code, Codex and Antigravity sessions from the folders you allow, including ones started in a terminal or VS Code.
+*A request inside the conversation, with the exact command.*
 
-### Approve or reject requests
+*A file change shows the lines before you allow it.*
 
-- Each permission request shows the exact command or edit and its risk, with Approve once and Reject, and a separate choice to approve for the rest of the session.
-- Requests from the agent's own options appear inside the conversation too, such as allow once or deny with a reason.
-- Claude Code sessions running in a terminal or VS Code can ask the phone as well, once you install its approval hook. If the phone does not answer within 120 seconds, the PC asks as usual.
-- Ways to bypass permissions are never reachable from the phone.
+*The session menu, with Allow everything on for this session only.*
+
+### Follow and steer a session
+
+- Read the conversation as it happens, with the commands, their output and the changes to files.
+- Write to Claude Code, Codex or Antigravity while it is still working. For a session you started at the computer, the message waits until that turn ends. The other agents take the next message when they are done.
+- Say a message instead of typing it, send a photo to agents that read pictures, change the model or stop the run.
+- Start a task: choose an agent and one of the folders you allowed, then describe the job.
+- See how much of your Claude Code, Codex and Antigravity limits is used and when they start again.
+
+### Allow or deny what an agent asks
+
+- A request shows the exact command, its folder and its risk. Any command counts as high risk, whatever the agent calls it.
+- For work you trust, allow everything in one session. It is off until you turn it on, covers that session only, and questions and plans still come to you.
+- Every answer is kept in a history on the phone, with the phone that gave it.
+- If no phone answers within two minutes, a Claude Code session at the computer asks there as usual.
 
 ### Files, git and a terminal
 
-- Browse an allow-listed project folder read-only, with secrets masked and every value in .env files hidden.
-- Review git status and diffs, stage and unstage, commit, pull (fast-forward only) and push the current branch, never forced.
-- Run one command line at a time in a project folder, if you turn the terminal on in the PC's settings. It is off by default.
+- Browse a project folder read-only, with known kinds of secrets hidden.
+- Read git changes, stage, commit, pull and push the current branch. A push is never forced.
+- Run one command line at a time, if you switch the terminal on with the setup script. It is off by default.
 
-A demo mode, marked Simulation on every screen, shows the app with sample data and no PC, so you can look around before you install the companion.
+*A finished run, with the command and its output.*
 
-*A Claude Code session waiting for your answer, with the exact command and folder.*
+*What changed in a file, before you commit it.*
 
-*More answers: a rule for the project, or a deny with a reason the agent reads.*
+*One command in the terminal, with its output and exit code.*
 
-*The agent's plan and reasoning as the session runs.*
+You can look around first. The demo in the app shows made-up agents and sessions, is marked Demo at the top, and needs no computer.
 
-*A running Codex session with its steps, output and a Stop button.*
+## Can you use several phones and computers together?
 
-*Home: hosts, agents, sessions and approvals at a glance.*
+Yes. One phone can hold several computers, and one computer can serve several phones and tablets at the same time.
 
-*Requests waiting for an answer. The PC enforces every decision, not the phone.*
+- Two people, or one person with two devices, can work in the same session or in different ones. When one phone answers a request, the alert disappears from the others.
+- The computer lists each phone by its model or by the name you give it, and you can remove one there at any time.
+- Your name and picture are the same on every phone and in the Windows app.
+- With several computers, one is on screen at a time and its name is at the top. Lists, messages and answers belong to that computer, so an answer cannot go to the wrong one.
 
-*Every approval decision, stored on the phone only.*
+*Decided requests say which device answered.*
 
-*The first screen: pair with your PC or explore the demo. No account.*
+*Two computers, both connected. Tap Show to change to the other.*
 
-## An old Android tablet as an agent screen
+### An old Android 4.4 tablet as an agent screen
 
-The main app needs Android 7.0 or later. For older devices, CHERNOBYL has a second client written in plain Java for Android 4.4 (KitKat) tablets. It is about 300 KB, needs no Google Play services and pairs and encrypts exactly like the phone app, byte for byte, so an old tablet can sit beside the desk as a screen for your agents. Its one outside library is ZXing, an open-source QR code reader.
+The main app needs Android 7.0. For older tablets there is a second app, written in plain Java, of 350 KB. It pairs and encrypts exactly like the main one, byte for byte, and brings its own encryption code and certificates because Android 4.4 lacks them. Version 0.5.0 gave it most of what the main app can do, voice typing and sub-agents included. It needs the script setup and the same Wi-Fi as the computer, or a tunnel you run.
 
-- Sessions, live conversations, approvals, alerts, files and git, like the phone app.
-- Its own encryption code, because Android 4.4 has no ChaCha20-Poly1305 built in, with TLS 1.2 switched on and the certificates a tunnel needs bundled, since Android 4.4 lacks them.
-- Signed so that Android 4.4 accepts it, and published as its own APK next to the phone app.
+*The tablet app: the sessions on the left, the open one with its request on the right.*
 
-The screenshots below are the tablet client on an Android 4.4 emulator, paired with a companion running its demo data, so every agent and session is marked Simulated.
-
-*An approval inside a live session: the exact command, its risk and three answers.*
-
-*Following a Claude Code session as it works, with a box for the next instruction.*
-
-*Home: hosts, agents, running sessions and approvals waiting.*
-
-*Every request waiting for an answer, across agents.*
-
-*Sessions from every connected agent, with their status.*
-
-*Alerts for approvals and finished tasks, and an audit history kept on the tablet.*
-
-*Pairing: paste the line the companion prints, or scan its QR code.*
+*Requests on the tablet, with the ones already decided below.*
 
 ## How does CHERNOBYL work?
 
-CHERNOBYL has two parts: the phone app and a companion program on your Windows PC. The companion starts or attaches to your agents, and the phone talks only to the companion.
+1. The Windows app installs the companion, a small program that starts with Windows and comes back by itself after a crash. You choose the folders the agents may work in.
+2. It shows a QR code that works once and expires after five minutes. The code carries a key made for that one phone.
+3. Phone and PC prove to each other that they hold the key. From then on every message is encrypted and numbered, so a copied or altered message is refused.
+4. The companion starts your agents in the allowed folders and passes their output and questions to the phone.
+5. Your answer goes back to the companion, which checks it before the agent continues. The PC enforces every decision, not the phone.
 
-1. You install the companion on your PC and list the project folders the agents may work in. A setup script writes the settings, creates an access token, adds a firewall rule and starts the companion with Windows.
-2. The companion prints a pairing QR code that works once and expires after 5 minutes. You scan it with the phone app.
-3. The QR code carries a key made for that one phone. Phone and PC prove to each other that they hold it, and from then on every message between them is encrypted and numbered, so a copied or altered message is refused.
-4. The companion runs Claude Code, Codex and Antigravity in the allowed folders, or attaches to an OpenCode server you already run, and passes their output and permission requests to the phone.
-5. Your answers go back to the companion, which checks each one before the agent continues. A request that has expired can no longer be approved, on either side.
+### How does the phone reach the PC away from home?
 
-At home the phone connects over your own network. Away from home it can use a tunnel you run yourself, such as ngrok or Tailscale; the companion then insists on the encrypted session for every command, so a stolen token alone cannot run anything.
+On the same Wi-Fi the two talk directly. For everywhere else there is a switch in the Windows app, Use it away from home. Phone and PC then meet over the Tor network and, where their networks allow it, move to a direct connection. It is free, needs no account and no change to your router. In our test between a home line and another network, a message took about 42 ms on the direct connection, against 370 to 750 ms over Tor. Networks that block Tor still need a VPN such as Tailscale or a tunnel such as ngrok.
 
 ## Privacy and security
 
-CHERNOBYL is local-only. Data moves between your PC and your paired phone and nowhere else; there is no CHERNOBYL server to send it to. The agents themselves still send your prompts to their own providers (Anthropic for Claude Code, OpenAI for Codex, Google for Antigravity) under those providers' terms, as they do when you use them at the desk.
+CHERNOBYL moves your data only between your PC and your paired phones. We receive nothing: the app has no analytics and sends no crash reports. The agents still send your prompts to their own providers, as they do at the desk.
 
-- Live conversations are held in memory only, on both sides, cut to a size limit, cleaned of known secret formats such as API keys, and dropped an hour after a session ends.
-- The companion keeps a local record of the commands and approvals it handled (the newest 5,000, events for 7 days at most) so that a repeated command is never run twice. Each phone's pairing key is stored encrypted with Windows' own data protection.
-- Allow-listing a folder means trusting it: an agent started there loads that project's own settings and tools. The companion refuses drive roots, your user folder and its own data folder.
-- You can revoke a phone from the PC at any time. Its live connection closes at once and its next attempt to connect is refused.
+- Conversations are held in memory, not saved by CHERNOBYL, and known kinds of secrets are masked before they reach the phone.
+- Allowing a folder means trusting it: an agent started there loads that project's own settings and tools. Drive roots and your user folder are refused.
+- With Use it away from home on, phone and PC each ask a public server for their own internet address: Cloudflare's, or Google's if that does not answer. Those servers see the address and nothing else.
+- Voice typing uses the phone's own speech service, which may send the sound to its maker. The app says so before the first time.
+- Everyone who holds a paired phone can approve commands on your computer. If you lose one, remove it in the Windows app; its connection closes at once.
 
-The repository's privacy document lists every item the companion stores, where and for how long.
+[The privacy document](https://github.com/NDcompany/Chernobyl/blob/main/docs/PRIVACY.md) lists everything the companion stores, where and for how long.
 
-## How CHERNOBYL was built and tested
+## How CHERNOBYL was built, version by version
+
+The first commit is from 21 October 2026. The first public version came a month later, on 22 November, after tests on emulators only. On 24 December our founder began using it for real work and sent back 13 points and 3 bugs from the first day alone. Most of what changed since version 0.3.0 comes from that use.
+
+**CHERNOBYL versions and what each one changed**
+
+| Version | Date in 2026 | What changed |
+| --- | --- | --- |
+| 0.1.0 | 22 Nov | First public version: Claude Code, Codex, OpenCode and Antigravity, a PowerShell setup, an Android 4.4 app |
+| 0.1.1 and 0.1.2 | 22 and 24 Nov | A folder check that Windows short names could get past, and an access token the phone lost while pairing |
+| 0.1.3 | 23 Dec | Pairing became one scan, and the phone stopped waiting on addresses that do not answer |
+| 0.2.0 | 24 Dec | A Windows app in place of the script |
+| 0.3.0 | 24 Dec | Messages reach the right session, far fewer approval requests, access from anywhere over Tor |
+| 0.3.1 | 25 Dec | More room for the conversation, and allow everything for one session |
+| 0.3.2 | 25 Dec | Accounts and limits, voice typing, and a fix for letters missing on Android 15 |
+| 0.4.0 | 25 Dec | Several computers on one phone, the direct connection, sub-agents and tasks |
+| 0.5.0 | 26 Dec | Four more agents, several phones on one computer, the Android 4.4 app brought up to date |
+
+These faults changed the app the most. The release notes and decision records in the repository describe them in more detail.
+
+### Messages went into a copy of the session
+
+On the first real day, a message typed on the phone for a Claude Code session that was busy on the PC went into a copy of that session. The session on the PC never saw it. The copy had also fallen back to the strictest permission mode: it asked for 110 approvals where the PC had asked for two or three. Since 0.3.0 the message waits for the turn to end and goes into the same session, in the permission mode it has at the computer.
+
+### Two minutes of silence on mobile data
+
+Away from home, the phone first tried the PC's home Wi-Fi address and could wait more than two minutes for an answer that would never come. Each address now gets three seconds before the next one is tried. On the emulator, reconnecting past a dead address went from over 120 seconds to 13.
+
+### Reaching the PC without a server of ours
+
+Every easy way to reach a home computer needed an account, router settings or a relay. We did not want a relay, because then we could see who connects to whom. Tor solved that for free, but half a second per message is tiring in a chat. So since 0.4.0 phone and PC use Tor only to find each other, and then talk directly. The first attempts failed on a home line behind three routers, which shut out the phone if its first packets arrived too early. The PC now sends first, with packets that travel just far enough to open its own routers.
+
+### Letters missing at the end of words
+
+On Android 15 the last letters of some lines were cut off. Android had changed how it measures the width of text. One setting in the app's text style turned that off, in 0.3.2.
+
+### A command shown as low risk
+
+While adding Goose and Crush for 0.5.0 we saw that one calls a shell command "other" and the other leaves the kind out, so the phone showed commands as low risk. The companion now looks at what the request would do instead of what the agent calls it.
+
+### Finished, before it had begun
+
+With two phones connected, a new session could announce that it had finished while it was still waiting for its first answer. It now has a state of its own until its first task begins.
+
+## How is CHERNOBYL tested, and what is not proven yet?
+
+Every change runs through the test suites on GitHub before it can be merged. On 25 December 2026 that was 618 tests of the companion, 264 of the phone app and the shared code, and separate suites for the tablet app, the Tor connection and the setup script, with none failing. They check the encryption against published answers, make phone and PC read the same sample messages, and attack the connection with altered and repeated ones.
+
+- Before a release, the app runs on an Android emulator against a real companion and real agents: pairing, answering requests, restarts, a lost network and removing a phone.
+- A 24-hour run of the companion under load passed on 24 October 2026.
+- An adversarial review by AI agents found 22 faults before the first public version. All were fixed.
+- Every file of a release is built and signed by GitHub Actions, and GitHub can confirm which source it was built from.
 
 **What CHERNOBYL is built with**
 
 | Part | Built with |
 | --- | --- |
-| Phone app | React Native 0.88 and Expo SDK 58 in TypeScript, with Expo Router, TanStack Query, Zustand, React Hook Form and Zod, SQLite and the device keystore |
-| Desktop companion | Rust, using only the standard library: one program with the WebSocket server, pairing, encryption and the agent connections |
-| Shared code | TypeScript packages for the message protocol, the app's data rules and the encrypted session |
-| Android 4.4 client | A separate plain Java app of about 300 KB with the same pairing and encryption, for older tablets |
+| Phone app | React Native 0.88 and Expo SDK 58, in TypeScript |
+| Companion on the PC | Rust, with its standard library only: one program with no outside packages |
+| Connection away from home | Arti, the Tor Project's Rust version of Tor, and QUIC for the direct connection |
+| Windows app | C# on the .NET Framework that Windows already has |
+| Android 4.4 app | Plain Java, with ZXing to read QR codes as its one outside library |
 
-Our founder started the project on 21 October 2026 and designed and built it, using AI coding assistants for some of the work. It has two test suites: one for the TypeScript code and one for the Rust companion, whose run on 4 November 2026 counted 369 unit tests, 13 command-line tests and 5 lifecycle tests with none failing. They include known-answer tests for the encryption, sample encrypted messages that the phone's code and the companion's code must both read the same way, and tests that send tampered and replayed messages. A 24-hour soak test of the companion passed on 24 October 2026.
-
-The release app was checked on an Android 15 emulator against a real companion: pairing, reconnecting after the app or the companion restarts, losing the network, running in the background and revoking a phone.
+Our founder designed and built it, using AI coding assistants for some of the work.
 
 ### Known limits
 
-- The app has been tested on emulators, not yet on a physical phone, so camera scanning and phone makers' battery settings are not yet confirmed.
-- No independent security assessment has been done. Automated tests and our own review are not a substitute for one.
-- The Windows companion is not code-signed, so Windows SmartScreen warns before the first run. Each release publishes SHA-256 checksums so you can check the download is the one we published.
-- The Android app includes Google's ML Kit barcode scanner, which the camera library uses to read the pairing QR code, and Google Play services libraries that the notifications library brings in.
-- In the background, Android keeps the connection only while the app is not swiped away from recent apps. Notifications come from the app itself, not a push service, so nothing arrives while the connection is down.
+- It is in daily use on our founder's own phone and tested on emulators. Other phone makers' battery settings may still stop it in the background.
+- The direct connection has not been tested on a mobile network yet. Where it does not open, everything stays on Tor.
+- No independent security assessment has been done. Our own tests and reviews are not a substitute for one.
+- It runs with Windows only. There is no iPhone app and no companion for Mac or Linux.
+- Notifications come from the app itself, not from a push service, so nothing arrives while the connection is down or after you swipe the app away.
+- The Android app includes Google's barcode scanner, which the camera library uses to read the QR code.
 
 ## How to install CHERNOBYL
 
-CHERNOBYL is not on Google Play. The signed Android app, the Windows companion and their SHA-256 checksums are the downloads at the top of this page, from the CHERNOBYL releases page on GitHub.
+CHERNOBYL is not on Google Play. You install it from the downloads at the top of this page:
 
-1. Download the APK from the latest release and install it. Android asks you to allow installs from your browser or file manager the first time.
-2. On the PC, download the companion (or build it with Cargo) and the source code, then run the setup script from the source folder with the folders your agents may work in. For a downloaded companion, add -Exe with its path.
-3. Open the app, choose Pair with a host and scan the QR code the setup script prints. Then enter the access token the script printed, as [the pairing guide](https://github.com/NDcompany/Chernobyl/wiki/Pairing) shows: app 0.1.1 keeps a token typed in before you scan, which 0.1.0 dropped.
+1. On the PC, run CHERNOBYL-Setup.exe. If Windows warns that it does not know the app, choose More info and then Run anyway.
+2. Choose the folders your agents may work in, tick your agents and press Continue. The app shows the code for your phone.
+3. On the phone, install the APK. Android asks you to allow installs from your browser or file manager the first time.
+4. Open the app, choose Connect your computer and scan the code. You do this once.
+5. To use it away from home, turn on Use it away from home in the Windows app and scan a new code.
 
-```plaintext
-powershell -ExecutionPolicy Bypass -File scripts\setup-windows.ps1 -Workspaces 'C:\Projects\my-app' -Exe "$HOME\Downloads\chernobyl-companion-0.1.1-windows-x64.exe"
-```
+*The first screen: connect your computer, or look around in the demo.*
 
-The script turns on Claude Code for those folders. Add -Codex, -OpenCode or -Antigravity to connect those agents, and -PhoneApprovals to let terminal and VS Code sessions of Claude Code ask the phone. Sign in to each agent on the PC once first; CHERNOBYL uses its sign-in and never copies it.
+*Your first task: an agent, what it should do and a folder.*
 
-To get updates automatically, add the repository to [Obtainium](https://github.com/ImranR98/Obtainium), a free Android app that installs and updates apps straight from their GitHub releases.
+[The CHERNOBYL user guide](https://github.com/NDcompany/Chernobyl/wiki) has marked pictures for every step and a page for when something does not work. OpenCode, the terminal and the Android 4.4 app are set up with [the PowerShell script](https://github.com/NDcompany/Chernobyl/wiki/Set-up-with-the-script). For automatic updates, add the repository to [Obtainium](https://github.com/ImranR98/Obtainium), a free Android app that installs apps from their GitHub releases.
+
+We have also written guides for two of the agents: [how to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone) and [how to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone), with each vendor's own remote control compared.
+
+## Help build CHERNOBYL
+
+You do not need to write code to help. Trying the app on your phone and telling us what broke is worth as much, because we cannot buy every phone. Design, translations and clearer instructions are welcome too.
+
+- [Starter tasks](https://github.com/NDcompany/Chernobyl/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22) are small, each says what done looks like, and we answer questions on the task itself.
+- [The contributing guide](https://github.com/NDcompany/Chernobyl/blob/main/CONTRIBUTING.md) explains how to set up the project, how a change is reviewed and how you are credited.
 
 ## Frequently asked questions
 
 **What is CHERNOBYL?**
 
-CHERNOBYL is a free, open-source Android app that shows you what the AI coding agents on your PC are doing and lets you answer their permission requests. It connects to a small companion program on your own computer, so permission requests, live conversations and git changes reach your phone without a cloud server in between.
+CHERNOBYL is a free, open-source Android app that shows what the AI coding agents on your Windows PC are doing and lets you answer what they ask, write to them and start new tasks. It connects to a small program on your own computer, with no cloud server in between.
 
 **Which AI agents does CHERNOBYL work with?**
 
-Claude Code, OpenCode, Codex and Google Antigravity. The companion starts Claude Code, Codex and Antigravity in the folders you allow and attaches to an OpenCode server you already run. Claude Code sessions started in a terminal or VS Code can show on the phone too.
+Eight, as of version 0.5.0: Claude Code, Codex, Google Antigravity, OpenCode, Hermes, Goose, GitHub Copilot CLI and Crush. Claude Code sessions you started in a terminal or VS Code show on the phone too. OpenClaw is not supported yet.
+
+**Does CHERNOBYL work away from home?**
+
+Yes. Turn on Use it away from home in the Windows app and scan a new code once. Phone and PC then find each other over the Tor network and, where their networks allow it, talk directly. It is free and needs no account or router settings. On a network that blocks Tor you need a VPN such as Tailscale or a tunnel such as ngrok.
 
 **Does CHERNOBYL need an account or a cloud server?**
 
-No. There is no CHERNOBYL account, relay, hosted database, analytics or telemetry. The phone talks only to the companion on your PC, over your own network or a tunnel you run yourself. The agents still send your prompts to their own providers, as they do at the desk.
+No. There is no CHERNOBYL account, server, analytics or paid version. The agents still send your prompts to their own providers, as they do at the desk.
 
 **How is the connection between phone and PC protected?**
 
-You pair the phone by scanning a QR code that works once and expires after 5 minutes. It carries a key made for that phone, which both sides use to prove who they are; after that every message is encrypted and numbered, so a copied or altered message is refused. You can revoke a phone from the PC at any time. No independent security assessment has been done yet.
+You pair a phone by scanning a QR code that works once and expires after five minutes. It carries a key made for that phone, which both sides use to prove who they are. After that every message is encrypted and numbered, so a copied or altered message is refused. You can remove a phone from the PC at any time. No independent security assessment has been done yet.
+
+**Can several phones use the same computer?**
+
+Yes, since version 0.5.0. They can work at the same time, in the same session or in different ones, and a request answered on one phone disappears from the others. One phone can also hold several computers.
 
 **Which phones and computers does CHERNOBYL run on?**
 
-The app needs Android 7.0 or later, and a separate small client covers Android 4.4 tablets. The companion runs on Windows. There is no iPhone release.
+The app needs Android 7.0 or later, and a separate app covers Android 4.4 tablets. The computer needs Windows 10 or 11. There is no iPhone app and no version for Mac or Linux.
 
 **Is CHERNOBYL on Google Play?**
 
-No. The signed APK, the Windows companion and their SHA-256 checksums are published on the project's GitHub releases page. Obtainium, a free Android app, can install it from there and keep it updated.
+No. The signed Android app, the Windows app and their checksums are on the project's GitHub releases page. Obtainium, a free Android app, can install it from there and keep it updated.
 
 **Can I try CHERNOBYL without setting up a PC?**
 
-Yes. Choose Explore the demo on the first screen. The demo shows sample hosts, agents, sessions and approvals, marked Simulation on every screen, and runs nothing on any computer.
+Yes. Choose Try the demo on the first screen. It shows made-up agents, sessions and requests, is marked Demo at the top, and runs nothing on any computer.
 
 **Who built CHERNOBYL, and what is its licence?**
 
-Our founder, Nakshatra Ranjan Saha, CEO of N&D Co., designed and built it, and N&D Co. publishes it on GitHub. It is free software under the GNU General Public License v3.0: you may use, study, change and share it, commercially too, and if you share a changed version you must publish its source under the same licence.
+Our founder, Nakshatra Ranjan Saha, CEO of N&D Co., designed and built it, using AI coding assistants for some of the work, and N&D Co. publishes it on GitHub. It is free software under the GNU General Public License v3.0: you may use, study, change and share it, commercially too, and if you share a changed version you must publish its source under the same licence.
 
 ## More open-source work
 
@@ -18988,6 +19294,256 @@ See the project
 Our [software development](https://ndcompany.in/services/software-development) service builds web applications and internal tools. Tell us what you need in a few lines and we will reply with questions or a quote.
 
 [Get a quote](https://ndcompany.in/#contact)
+
+---
+
+[Marketing](https://ndcompany.in/blogs/topic/marketing) · Insight
+
+# Content marketing agency cost: 245 monthly plans compared
+
+Source: https://ndcompany.in/blogs/content-marketing-agency-cost
+Updated: 2026-12-26
+
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
+
+By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
+
+Published 26 December 2026
+
+7 min read
+
+![Illustration of a content calendar with four finished articles and four empty slots beside a yellow price tag and a pencil, for content marketing agency cost](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'/%3e%3crect%20x='150'%20y='150'%20width='820'%20height='600'%20rx='24'%20fill='%23090814'/%3e%3crect%20x='172'%20y='172'%20width='776'%20height='556'%20rx='12'%20fill='%23ffffff'/%3e%3crect%20x='172'%20y='172'%20width='776'%20height='84'%20rx='12'%20fill='%233d5a80'/%3e%3cpath%20d='M212%20214h210'%20stroke='%23ffffff'%20stroke-width='18'%20stroke-linecap='round'/%3e%3cg%20fill='%23e6e6e6'%3e%3crect%20x='212'%20y='296'%20width='160'%20height='190'%20rx='14'/%3e%3crect%20x='392'%20y='296'%20width='160'%20height='190'%20rx='14'/%3e%3crect%20x='572'%20y='296'%20width='160'%20height='190'%20rx='14'/%3e%3crect%20x='752'%20y='296'%20width='160'%20height='190'%20rx='14'/%3e%3c/g%3e%3cg%20fill='%232a9d8f'%3e%3crect%20x='232'%20y='316'%20width='120'%20height='70'%20rx='8'/%3e%3crect%20x='592'%20y='316'%20width='120'%20height='70'%20rx='8'/%3e%3c/g%3e%3cg%20fill='%23e76f51'%3e%3crect%20x='412'%20y='316'%20width='120'%20height='70'%20rx='8'/%3e%3crect%20x='772'%20y='316'%20width='120'%20height='70'%20rx='8'/%3e%3c/g%3e%3cpath%20d='M236%20414h112M236%20444h72M416%20414h112M416%20444h72M596%20414h112M596%20444h72M776%20414h112M776%20444h72'%20stroke='%23090814'%20stroke-width='12'%20stroke-linecap='round'/%3e%3cg%20fill='none'%20stroke='%23cccccc'%20stroke-width='6'%20stroke-dasharray='16%2014'%3e%3crect%20x='215'%20y='519'%20width='154'%20height='164'%20rx='14'/%3e%3crect%20x='395'%20y='519'%20width='154'%20height='164'%20rx='14'/%3e%3crect%20x='575'%20y='519'%20width='154'%20height='164'%20rx='14'/%3e%3crect%20x='755'%20y='519'%20width='154'%20height='164'%20rx='14'/%3e%3c/g%3e%3cpath%20d='M970%20450h70'%20stroke='%23090814'%20stroke-width='10'%20stroke-dasharray='4%2022'%20stroke-linecap='round'/%3e%3cpath%20d='M1070%20300l70-90h250l70%2090v440a24%2024%200%200%201-24%2024h-342a24%2024%200%200%201-24-24z'%20fill='%23e0a33b'/%3e%3ccircle%20cx='1265'%20cy='290'%20r='26'%20fill='%23090814'/%3e%3cpath%20d='M1265%20290C1250%20200%201290%20130%201350%20110'%20fill='none'%20stroke='%23090814'%20stroke-width='10'%20stroke-linecap='round'/%3e%3ccircle%20cx='1265'%20cy='520'%20r='130'%20fill='%23ffffff'/%3e%3cpath%20d='M1312%20462c-18-26-94-30-94%2014%200%2050%2098%2024%2098%2078%200%2048-82%2046-102%2014M1265%20420v200'%20fill='none'%20stroke='%23090814'%20stroke-width='20'%20stroke-linecap='round'/%3e%3cpath%20d='M1130%20700h270'%20stroke='%23ffffff'%20stroke-width='14'%20stroke-linecap='round'/%3e%3cpath%20d='M930%20780l150-150%2040%2040-150%20150-54%2014z'%20fill='%23e76f51'/%3e%3cpath%20d='M930%20780l40%2040-54%2014z'%20fill='%23090814'/%3e%3cpath%20d='M1080%20630l20-20a14%2014%200%200%201%2020%200l20%2020a14%2014%200%200%201%200%2020l-20%2020z'%20fill='%233d5a80'/%3e%3c/svg%3e)
+
+For plans that agencies list online, content marketing agency cost has a median of $450 a month for four articles, $199 for two and $749.50 for eight. That is about $100 an article. We read 245 monthly article plans in US dollars on the websites of 130 agencies and writing services in December 2026. Every figure is in [our open data file](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv).
+
+Key takeaways
+
+- Four articles a month is the most common plan. Half of those plans cost between $299.50 and $925 a month.
+- The median price is $100 per article, and 12.9 cents a word where the plan states a length.
+- A bigger plan is not always better value. At 26 of 72 companies the largest plan costs more per article than the smallest.
+- Freelance writers in one US survey charge 25 to 45 cents a word for blog posts. The typical plan works out at about half the lower rate.
+
+## How much does a content marketing agency cost per month?
+
+It depends mostly on how many articles you order. These are fixed monthly prices for plans where articles are the main item. The median is the middle price, and "middle half" leaves out the cheapest and dearest quarter of plans in [our December 2026 sample](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv).
+
+**Monthly content marketing plans in US dollars, December 2026**
+
+| Articles a month | Median price | Middle half | Plans |
+| --- | --- | --- | --- |
+| 2 | $199 | $172.50 to $665 | 31 |
+| 4 | $450 | $299.50 to $925 | 83 |
+| 8 | $749.50 | $361.50 to $1,489.25 | 34 |
+| 10 or more | $850 | $349.74 to $1,500 | 52 |
+
+Median monthly price by articles
+
+**Median monthly price by articles**
+
+| Category | Value (USD) |
+| --- | --- |
+| 2 articles | 199 |
+| 4 articles | 450 |
+| 8 articles | 749.5 |
+| 10 or more | 850 |
+
+*Source: [N&D Co. reading of 130 agency and writing service websites, December 2026](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv).*
+
+Prices for the same number of articles vary a lot. Of the 83 plans with four articles, 21 cost less than $300 a month and 18 cost $1,000 or more ([data file](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)). Both are sold as four SEO articles, so the price alone tells you little about what arrives.
+
+## How much does a blog post cost from an agency?
+
+The median is $100 for one article inside a monthly plan, and half of the plans fall between $53.57 and $199.83. Length explains part of it. An article under 1,000 words has a median of $88.75, and one of 1,000 words or more has a median of $149.75 ([data file](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)).
+
+About half of the plans say how long the articles are. Across those 123 plans the median is 12.9 cents a word ([data file](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)). If a quote gives no length, ask for one before you compare it with another.
+
+Longer isn't better by itself. According to [Google's guide to helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), writing to a word count is a warning sign. It asks whether you do so because you heard Google has a preferred one, and answers:
+
+> "(No, we don't.)"
+>
+> Google Search Central, [creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+
+## Do bigger content marketing packages cost less per article?
+
+Usually by a little. 72 companies list at least two plan sizes. At 38 of them the largest plan is cheaper per article than the smallest, at 8 it is the same and at 26 it is dearer. The typical difference is 4% ([the price per article by plan size is in the CSV](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)).
+
+Some bigger plans add longer articles, a strategy call or an editor, so each piece can cost more. Don't order eight articles to save money. Order the number you can check, correct and add your own knowledge to each month.
+
+Very large plans are a different product. With nine or more articles a month the median falls to $66.58 each, and a quarter of those plans charge $23 or less ([data file](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)). According to [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies), publishing many pages mainly to manipulate rankings is scaled content abuse, whoever or whatever writes them. The policy describes it as:
+
+> "unoriginal content that provides little to no value to users"
+>
+> Google Search Central, [spam policies for Google web search](https://developers.google.com/search/docs/essentials/spam-policies)
+
+## Agency plan vs freelance writer: which costs less?
+
+By the word, the listed agency plans cost less. According to the [Editorial Freelancers Association's 2026 rate chart](https://www.the-efa.org/rates/), its members charge 25 to 45 cents a word for blog posts written as work for hire. At those rates a 1,000-word post is $250 to $450, and four of them are $1,000 to $1,800 by our arithmetic.
+
+The typical plan charges about half that, or less, and the agency still has to pay a writer and an editor out of it ([our data file](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)). The saving can come from a lower-cost country, less research, a shorter edit or a draft written by AI. Ask which, because a page won't always say. We work from India, so a lower price for good writing is possible, and [our guide to outsourcing content writing to India](https://ndcompany.in/blogs/outsource-content-writing-india) covers how to check it.
+
+## Why is my quote much higher than these prices?
+
+Because many agencies sell a whole programme and don't list a price for it. A quote for several thousand dollars a month usually covers work that these plans leave out:
+
+- a content strategy, with interviews and keyword research
+- experts who review or sign the articles
+- design, video, newsletters and social posts
+- updating pages you already have
+- promotion and links
+
+Ask for the articles and the rest as separate lines. Then you can hold the article line against the table above and judge the other lines on their own.
+
+## What should you ask before you sign?
+
+1. How long is each article, and who picks the topic?
+2. Who writes it, who edits it, and is any of it drafted by AI?
+3. What does the writer need from us, such as an interview or product facts?
+4. How many rounds of changes are included?
+5. Do you publish it on our site, with the links, images and descriptions?
+6. What is the shortest contract, and do unused articles carry over?
+7. Do we own the articles once they are paid for, and where is that written?
+
+The last one is easy to miss. According to the [US Copyright Office](https://www.copyright.gov/what-is-copyright/), the person who creates a work normally owns it, and ownership can move through a contract such as an assignment. We explain what to look for in [NDAs and ownership when you outsource](https://ndcompany.in/blogs/outsourcing-nda-ip-ownership). This is not legal advice.
+
+Give a plan time before you judge it, too. New articles need time to be found, and [how long SEO takes](https://ndcompany.in/blogs/how-long-does-seo-take) explains what to expect.
+
+## Our methodology
+
+On 23 and 24 December 2026 our crawler, ShoutingToad, read two groups of pages: 45,475 pages from marketing agencies we already knew, and 79,695 service and price pages that we found through the public Common Crawl index. A script picked out the content writing and content marketing pages that show a monthly price near a number of articles.
+
+An AI model then read each of those and noted the price, the number of articles and the length. A plan counts only if articles are its main item and it has one fixed monthly price. We left out SEO retainers with link building, social media plans, advertising, prices per single article, price ranges and writing software.
+
+Last, a script compared every dollar price and article count with the page text, and each mismatch was read again. That removed 10 websites and 4 more plans, mostly price ranges and counts the model had inferred.
+
+### Ethics
+
+We read public pages only. The crawler names itself, obeys robots.txt and fills in no forms. No company is named here or in the data file, and every group has at least 30 websites. We sell content writing, so we have an interest in the subject. Our own prices are on our [content creation](https://ndcompany.in/services/content-creation) page and are not in the sample.
+
+### Limitations of this data
+
+- These are companies that publish a price. Those that quote on request are missing, and they may charge more.
+- A price in US dollars doesn't mean a US company. Some of these sites are run from other countries.
+- We read the offer, not the articles, so we can't say which plans are worth the money.
+- The 95% confidence interval for four articles is $399 to $594.50, and for one article $90 to $124.25. The others are in [the CSV](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv).
+- Plans in other currencies came from fewer than 30 websites each, so we don't publish them. For India, see [what Indian agencies charge](https://ndcompany.in/blogs/agency-prices-india).
+
+## Questions people ask
+
+### How much should a small business pay for content marketing?
+
+Four articles a month has a median of $450, and half of those plans cost between $299.50 and $925 in [our December 2026 data](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv). If the budget is smaller, two good articles are a better start than eight thin ones.
+
+### How much does a 1,000-word blog post cost?
+
+At the median of 12.9 cents a word in [our plan data](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv), about $129. At the freelance rates in the [EFA rate chart](https://www.the-efa.org/rates/) it is $250 to $450.
+
+### What is a content marketing retainer?
+
+A content marketing retainer is a fixed monthly fee for an agreed amount of work, such as four articles. Check the notice period and what happens to articles you don't use.
+
+### Are cheap content marketing packages worth it?
+
+Sometimes. 21 of the 83 plans with four articles cost less than $300 a month ([data file](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)). Ask for two finished articles on a subject you know well, and pay for one test article before you commit to a year.
+
+How to cite this study
+
+N&D Co. (2026). "Content marketing agency cost: 245 monthly plans compared". Data collected December 2026. https://ndcompany.in/blogs/content-marketing-agency-cost
+
+The data is free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with credit and a link to this page. [Download the study data (CSV)](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv).
+
+- [Content writing](https://ndcompany.in/tags#content-writing)
+- [Working with an agency](https://ndcompany.in/tags/working-with-an-agency)
+
+## Share this post
+
+- [Share on X](https://twitter.com/intent/tweet?text=Content%20marketing%20agency%20cost%3A%20245%20monthly%20plans%20compared&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost&via=NDCoofficial)
+- [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost)
+- [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost)
+- [Share on WhatsApp](https://wa.me/?text=Content%20marketing%20agency%20cost%3A%20245%20monthly%20plans%20compared%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost&text=Content%20marketing%20agency%20cost%3A%20245%20monthly%20plans%20compared)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost&title=Content%20marketing%20agency%20cost%3A%20245%20monthly%20plans%20compared)
+- [Share on Threads](https://www.threads.net/intent/post?text=Content%20marketing%20agency%20cost%3A%20245%20monthly%20plans%20compared%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost)
+- [Share on Bluesky](https://bsky.app/intent/compose?text=Content%20marketing%20agency%20cost%3A%20245%20monthly%20plans%20compared%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost)
+- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fcontent-marketing-agency-cost-16x9.png&description=Content%20marketing%20agency%20cost%3A%20245%20monthly%20plans%20compared)
+- [Share by email](mailto:?subject=Content%20marketing%20agency%20cost%3A%20245%20monthly%20plans%20compared&body=See%20content%20marketing%20agency%20cost%20from%20245%20listed%20plans%3A%20monthly%20prices%20for%202%2C%204%2C%208%20and%2010%2B%20articles%2C%20the%20price%20per%20article%20and%20what%20to%20ask%20first.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fcontent-marketing-agency-cost)
+
+![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
+
+[Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha)
+
+Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata. Nakshatra has more than 5 years of freelance experience in code and writing, since January 2021, has worked in SEO since July 2025 and writes our guides on SEO, websites and branding.
+
+Our monthly newsletter
+
+One email a month: our newest study, new guides and free tools. Unsubscribe any time.
+
+## Keep reading
+
+Business
+
+Guide · 27 Nov 2026
+
+### [Outsourcing content writing to India: what 21 agency websites tell a buyer](https://ndcompany.in/blogs/outsource-content-writing-india)
+
+Outsourcing content writing to India is a choice made on terms most agencies never publish: of 21 Indian agencies that sell writing, 4 publish a price, 3 mention ownership and none offers a sample. Here is what to ask and put in writing.
+
+Read the guide
+
+Marketing
+
+Guide · 25 Nov 2026
+
+### [Your ads report shows a high return but you are losing money: how to check it](https://ndcompany.in/blogs/check-ads-agency-report)
+
+ROAS is the revenue an ad platform credits, divided by ad cost, counted by each platform's own rules. Here is how to work out the return you need to break even, and how to check an agency's report against your own orders in 30 minutes.
+
+Read the guide
+
+Business
+
+Guide · 25 Nov 2026
+
+### [Got an email from a "Shopify expert"? How to check it before you reply](https://ndcompany.in/blogs/shopify-expert-email-offers)
+
+The right answer to a cold "Shopify expert" email is a check, not a reply. New stores get these offers within a day. How to tell a real partner from a scam, share access safely, and where to report one.
+
+Read the guide
+
+[More on Marketing](https://ndcompany.in/blogs/topic/marketing)
+
+## How we can help
+
+If you would rather have this handled for you, these are the services that cover it.
+
+![WordPress logo](https://ndcompany.in/assets/brands/wordpress.svg)
+
+![Notion logo](https://ndcompany.in/assets/brands/notion.svg)
+
+![Grammarly logo](https://ndcompany.in/assets/brands/grammarly.svg)
+
+### [Content Creation](https://ndcompany.in/services/content-creation)
+
+SEO blog posts, website copy, product descriptions and social captions, planned in a content calendar.
+
+Learn more
+
+![Google logo](https://ndcompany.in/assets/brands/google.svg)
+
+![Google Analytics logo](https://ndcompany.in/assets/brands/googleAnalytics.svg)
+
+![Semrush logo](https://ndcompany.in/assets/brands/semrush.svg)
+
+### [SEO Services](https://ndcompany.in/services/seo-services)
+
+A technical audit, keyword research, on-page fixes, content and link building, with a report on what changed each month.
+
+Learn more
+
+## Have a question about your own business?
+
+Send a few lines about your business and what you are trying to fix. We will reply with questions or a quote.
+
+[Get started](https://ndcompany.in/#contact)
 
 ---
 
@@ -23651,6 +24207,16 @@ One email a month: our newest study, new guides and free tools. Unsubscribe any 
 
 ## Keep reading
 
+Marketing
+
+Insight · 26 Dec 2026
+
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
+
+Read the post
+
 Business
 
 Guide · 25 Nov 2026
@@ -23670,16 +24236,6 @@ Guide · 25 Nov 2026
 The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
 
 Read the guide
-
-Business
-
-Insight · 29 Oct 2026
-
-### [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
-
-An Indian agency website is a ₹15,000 job at the median published starting price, and monthly SEO starts at ₹15,000 too. Only 35 of the 101 agency websites we could read show any price, and 29 of those 35 say nothing about GST.
-
-Read the post
 
 [More on Business](https://ndcompany.in/blogs/topic/business)
 
@@ -25106,15 +25662,15 @@ Ads are the faster of the two, SEO costs nothing per visitor once it works, and 
 
 Read the guide
 
-Business
+Marketing
 
-Guide · 25 Nov 2026
+Insight · 26 Dec 2026
 
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
 
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
 
-Read the guide
+Read the post
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 
@@ -37032,7 +37588,18 @@ Every data file is free to reuse under [CC BY 4.0](https://creativecommons.org/l
 
 The data files of our published studies are also archived for good on Zenodo, under one DOI that always points to the newest version: [10.5281/zenodo.25358309](https://doi.org/10.5281/zenodo.25358309). Files of newer studies join it once their posts are live.
 
-19 studies so far, newest first.
+20 studies so far, newest first.
+
+## [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+Sample: 245 monthly article plans from 130 agency and writing service websites, Agency websites pricing in US dollars. Collected December 2026.
+
+- Four articles a month is the most common plan. Half of those plans cost between $299.50 and $925 a month.
+- At 26 of 72 companies the largest plan costs more per article than the smallest.
+
+[Data file: content-marketing-plan-prices-2026.csv](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)
+
+How to cite: N&D Co. (2026). "Content marketing agency cost: 245 monthly plans compared". Data collected December 2026. https://ndcompany.in/blogs/content-marketing-agency-cost
 
 ## [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
 
@@ -38376,9 +38943,9 @@ Updated 25 December 2026
 
 ## Latest from the blog
 
+- [Content marketing agency cost: 245 monthly plans compared: 26 Dec 2026](https://ndcompany.in/blogs/content-marketing-agency-cost)
 - [How to approve Claude Code prompts from your phone: 25 Dec 2026](https://ndcompany.in/blogs/approve-claude-code-from-phone)
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps: 23 Dec 2026](https://ndcompany.in/blogs/shopify-monthly-cost)
-- [How to find orphan pages on your website, with our own site as the test: 21 Dec 2026](https://ndcompany.in/blogs/find-orphan-pages)
 
 [All posts](https://ndcompany.in/blogs)
 

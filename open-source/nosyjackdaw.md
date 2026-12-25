@@ -3,7 +3,7 @@ title: "NosyJackdaw: open-source website research engine"
 description: "NosyJackdaw is a free, open-source Rust engine for studying thousands of websites: DNS, TLS, crawls and hand-checked classes, stored as Parquet, asked in SQL."
 url: "https://ndcompany.in/open-source/nosyjackdaw"
 type: "SoftwareSourceCode"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/open-source/nosyjackdaw-16x9.png"
 ---
 
@@ -15,7 +15,7 @@ Open source · Rust
 
 A free, open-source engine for studying thousands of websites at once. Describe a study as a job file, let it collect DNS, TLS, pages and archive history unattended, then ask questions of the results with SQL.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -240,7 +240,7 @@ By Nakshatra Ranjan Saha, GPL-3.0 licence
 
 ### [CHERNOBYL](https://ndcompany.in/open-source/chernobyl)
 
-An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
+A free Android app to follow, steer and approve the AI agents on your PC, from Claude Code and Codex to Antigravity and Goose. It is encrypted end to end, with no cloud server and no account.
 
 See the project
 
@@ -278,7 +278,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/nosyjackdaw#code"
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "SoftwareSourceCode",

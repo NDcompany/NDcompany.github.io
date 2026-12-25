@@ -198,15 +198,15 @@ Ads are the faster of the two, SEO costs nothing per visitor once it works, and 
 
 Read the guide
 
-Business
+Marketing
 
-Guide · 25 Nov 2026
+Insight · 26 Dec 2026
 
-### [How much access should you give a developer, SEO or ads agency?](https://ndcompany.in/blogs/agency-access-guide)
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
 
-The safe setup is a login of its own for each person, with the lowest role that does the job. Keep the owner role yourself and never share a password. Here is the right role on each platform, from its own help pages, and how to remove it when the work ends.
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
 
-Read the guide
+Read the post
 
 [More on Marketing](https://ndcompany.in/blogs/topic/marketing)
 

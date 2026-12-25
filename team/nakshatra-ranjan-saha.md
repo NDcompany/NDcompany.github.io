@@ -3,7 +3,7 @@ title: "Nakshatra Ranjan Saha, Founder, CEO & Managing Director | N&D Co."
 description: "Nakshatra Ranjan Saha is the Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata: profile and articles on SEO, websites and branding."
 url: "https://ndcompany.in/team/nakshatra-ranjan-saha"
 type: "ProfilePage"
-modified: "2026-12-25T00:00:00+05:30"
+modified: "2026-12-26T00:00:00+05:30"
 image: "https://ndcompany.in/assets/share/team.png"
 ---
 
@@ -17,7 +17,7 @@ Team
 
 Founder, CEO & Managing Director of N&D Co., a brand and growth agency in Barrackpore, Kolkata, West Bengal, India.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 ![Nakshatra Ranjan Saha, Founder, CEO & Managing Director of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha.webp)
 
@@ -45,6 +45,16 @@ Nakshatra Ranjan Saha also edits PromptCherry, a blog of AI prompts shown with t
 The blogs are where N&D Co. shares what it learns: quick tips, longer guides and insights for business owners. Technical claims link to the documentation they come from, most often Google's own. Guides by topic: [SEO](https://ndcompany.in/blogs/topic/seo), [websites](https://ndcompany.in/blogs/topic/websites) and [branding](https://ndcompany.in/blogs/topic/branding). Questions about an article: [hello@ndcompany.in](mailto:hello@ndcompany.in).
 
 ## Articles by Nakshatra Ranjan Saha
+
+Marketing
+
+Insight · 26 Dec 2026
+
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
+
+Read the post
 
 Business
 
@@ -633,7 +643,7 @@ Send a few lines about your business and what you need. We will reply with quest
         "@id": "https://ndcompany.in/team/nakshatra-ranjan-saha#breadcrumb"
       },
       "inLanguage": "en-IN",
-      "dateModified": "2026-12-25T00:00:00+05:30",
+      "dateModified": "2026-12-26T00:00:00+05:30",
       "mainEntity": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",

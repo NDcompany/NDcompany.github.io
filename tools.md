@@ -3,7 +3,7 @@ title: "Free SEO, branding and business tools | N&D Co."
 description: "Free tools that run in your browser: an on-page SEO checker, AI crawler checker, restaurant schema, palette contrast, style guides, invoices and more."
 url: "https://ndcompany.in/tools"
 type: "CollectionPage"
-modified: "2026-12-14"
+modified: "2026-12-25"
 image: "https://ndcompany.in/assets/share/tools.png"
 ---
 
@@ -13,7 +13,7 @@ Free tools
 
 Check a page for on-page SEO, see which AI crawlers your robots.txt lets in, write schema markup for a restaurant, test your brand colors for contrast, make a one-page style guide, estimate what a website costs, make an invoice or turn images into one PDF. The tools are free, need no account and run in your browser.
 
-Updated 14 December 2026
+Updated 25 December 2026
 
 [See the tools](https://ndcompany.in/tools#tools-all)
 
@@ -60,6 +60,12 @@ Open the tool
 ### [AI crawler checker](https://ndcompany.in/tools/ai-crawler-checker)
 
 Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and ClaudeBot to the bots behind ChatGPT search and Perplexity, and which rule decides each one.
+
+Open the tool
+
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
 
 Open the tool
 
@@ -120,6 +126,10 @@ At least 4.5:1 for normal text and 3:1 for large text, the WCAG 2.2 level AA min
 **How do I check if my site blocks AI crawlers?**
 
 Open yourdomain.com/robots.txt, copy the file and paste it into the checker. It lists every AI crawler it knows, whether the file lets it read the page you name and which rule decided it.
+
+**What do most business homepages show?**
+
+In our count of 62,734 homepages, 85% showed a phone number, 62% a street address or a map, 59% a link to Facebook or Instagram, 49% an email address, 46% customer reviews and 45% opening hours. It varies a lot by industry, so pick yours in the tool.
 
 **What is a brand style guide?**
 
@@ -202,6 +212,12 @@ Our team handles SEO, websites, design and marketing for businesses in India and
           {
             "@type": "ListItem",
             "position": 8,
+            "name": "Website benchmark by industry",
+            "url": "https://ndcompany.in/tools/website-benchmark"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
             "name": "Brand style guide maker",
             "url": "https://ndcompany.in/tools/brand-style-guide-generator"
           }
@@ -213,7 +229,7 @@ Our team handles SEO, websites, design and marketing for businesses in India and
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-14"
+      "dateModified": "2026-12-25"
     },
     {
       "@type": "BreadcrumbList",

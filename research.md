@@ -21,7 +21,18 @@ Every data file is free to reuse under [CC BY 4.0](https://creativecommons.org/l
 
 The data files of our published studies are also archived for good on Zenodo, under one DOI that always points to the newest version: [10.5281/zenodo.25358309](https://doi.org/10.5281/zenodo.25358309). Files of newer studies join it once their posts are live.
 
-19 studies so far, newest first.
+20 studies so far, newest first.
+
+## [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+Sample: 245 monthly article plans from 130 agency and writing service websites, Agency websites pricing in US dollars. Collected December 2026.
+
+- Four articles a month is the most common plan. Half of those plans cost between $299.50 and $925 a month.
+- At 26 of 72 companies the largest plan costs more per article than the smallest.
+
+[Data file: content-marketing-plan-prices-2026.csv](https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv)
+
+How to cite: N&D Co. (2026). "Content marketing agency cost: 245 monthly plans compared". Data collected December 2026. https://ndcompany.in/blogs/content-marketing-agency-cost
 
 ## [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
 
@@ -271,114 +282,120 @@ Send a few lines about your business and what you are trying to fix. We will rep
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "Content marketing agency cost: 245 monthly plans compared",
+            "url": "https://ndcompany.in/blogs/content-marketing-agency-cost"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "How much does Shopify cost per month? Plans, fees and 25,572 apps",
             "url": "https://ndcompany.in/blogs/shopify-monthly-cost"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "SEO or Google Ads first? What 9,948 websites show",
             "url": "https://ndcompany.in/blogs/seo-or-google-ads-first"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "Multilingual website mistakes: what 5,783 sites get wrong",
             "url": "https://ndcompany.in/blogs/multilingual-website-mistakes"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "How secure is your website? What 76,158 homepages show",
             "url": "https://ndcompany.in/blogs/website-security-study"
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 6,
             "name": "How to stop contact form spam: what 31,017 website forms use",
             "url": "https://ndcompany.in/blogs/contact-form-spam"
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 7,
             "name": "How much does a logo cost? What 319 US designers charge",
             "url": "https://ndcompany.in/blogs/logo-design-cost"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
             "name": "How secure are Dutch websites? What 13,827 .nl homepages show",
             "url": "https://ndcompany.in/blogs/dutch-website-security"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 9,
             "name": "Outsourcing content writing to India: what 21 agency websites tell a buyer",
             "url": "https://ndcompany.in/blogs/outsource-content-writing-india"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 10,
             "name": "White label WordPress development: what 16 providers charge and how a build runs",
             "url": "https://ndcompany.in/blogs/white-label-wordpress-development"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 11,
             "name": "How many small business websites block AI crawlers? A study of 4,564 sites",
             "url": "https://ndcompany.in/blogs/ai-crawler-blocking-study"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 12,
             "name": "How accessible are US small business websites? A study of 385 sites",
             "url": "https://ndcompany.in/blogs/small-business-website-accessibility-study"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 13,
             "name": "Shopify development in India: what partners charge, from Shopify's own directory",
             "url": "https://ndcompany.in/blogs/shopify-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 14,
             "name": "Hire a WordPress developer in India: what 30 agency websites show",
             "url": "https://ndcompany.in/blogs/hire-wordpress-developer-india"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 15,
             "name": "Food logo ideas: what the logos of 50 big restaurant chains tell a small food business",
             "url": "https://ndcompany.in/blogs/food-restaurant-logo-ideas"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 16,
             "name": "How to choose an SEO agency in India: what 37 agency websites show",
             "url": "https://ndcompany.in/blogs/choose-seo-agency-india"
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 17,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 18,
             "name": "What Indian agencies charge in 2026: prices from 108 agency websites",
             "url": "https://ndcompany.in/blogs/agency-prices-india"
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 19,
             "name": "How to outsource web development to India: costs, contracts and time zones",
             "url": "https://ndcompany.in/blogs/outsource-web-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 20,
             "name": "Google Business Profile guide: setup, cost, suspensions and removal",
             "url": "https://ndcompany.in/blogs/google-business-profile-guide"
           }
@@ -391,6 +408,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "height": 675
       },
       "dateModified": "2026-12-25"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/content-marketing-agency-cost#dataset",
+      "name": "Content marketing agency cost: 245 monthly plans compared",
+      "description": "See content marketing agency cost from 245 listed plans: monthly prices for 2, 4, 8 and 10+ articles, the price per article and what to ask first. Sample: 245 monthly article plans from 130 agency and writing service websites, Agency websites pricing in US dollars, collected December 2026.",
+      "url": "https://ndcompany.in/blogs/content-marketing-agency-cost",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Content writing",
+        "Working with an agency"
+      ],
+      "temporalCoverage": "2026-12",
+      "spatialCoverage": "Agency websites pricing in US dollars",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/content-marketing-plan-prices-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/content-marketing-agency-cost#article"
+      }
     },
     {
       "@type": "Dataset",

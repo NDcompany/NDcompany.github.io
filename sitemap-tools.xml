@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- N&D Co. sitemap: the free tools hub and every tool (9 URLs). Built by scripts/prerender.mjs. -->
+<!-- N&D Co. sitemap: the free tools hub and every tool (10 URLs). Built by scripts/prerender.mjs. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ndcompany.in/tools</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/website-cost-calculator</loc>
@@ -32,6 +32,10 @@
   <url>
     <loc>https://ndcompany.in/tools/ai-crawler-checker</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ndcompany.in/tools/website-benchmark</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://ndcompany.in/tools/brand-style-guide-generator</loc>

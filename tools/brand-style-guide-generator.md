@@ -220,6 +220,12 @@ Paste your robots.txt and see which AI crawlers it lets in, from GPTBot and Clau
 
 Open the tool
 
+### [Website benchmark by industry](https://ndcompany.in/tools/website-benchmark)
+
+Pick your industry and country, tick what your homepage shows and see how many websites in the same line of work show it too.
+
+Open the tool
+
 ![Sketch logo](https://ndcompany.in/assets/brands/sketch.svg)
 
 ![Figma logo](https://ndcompany.in/assets/brands/figma.svg)

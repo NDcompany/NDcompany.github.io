@@ -3,7 +3,7 @@ title: "Marketing tips and insights for businesses | N&D Co."
 description: "Marketing tips and insights from N&D Co. for small and growing businesses: digital marketing, social media and content, what to try and what to measure."
 url: "https://ndcompany.in/blogs/topic/marketing"
 type: "CollectionPage"
-modified: "2026-12-23"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/topic-marketing.png"
 ---
 
@@ -13,9 +13,19 @@ Topic
 
 Digital marketing, social media and content for small and growing businesses: what to try, what to measure and what to skip.
 
-Updated 23 December 2026
+Updated 26 December 2026
 
 ## Latest posts
+
+Marketing
+
+Insight · 26 Dec 2026
+
+### [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+
+A content marketing plan is a fixed monthly price for a set number of articles. We compared 245 of them, priced in US dollars. Four articles a month has a median of $450, and the biggest plan is not always the best value.
+
+Read the post
 
 Marketing
 
@@ -49,6 +59,8 @@ Read the post
 
 ## Recently updated
 
+- [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
+  26 Dec 2026
 - [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
   25 Dec 2026
 - [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
@@ -56,8 +68,6 @@ Read the post
 - [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
   23 Dec 2026
 - [12 restaurant ad examples and ideas, with food ads from our own work](https://ndcompany.in/blogs/restaurant-ad-ideas)
-  23 Dec 2026
-- [Food logo ideas: what the logos of 50 big restaurant chains tell a small food business](https://ndcompany.in/blogs/food-restaurant-logo-ideas)
   23 Dec 2026
 
 ## Trending tags
@@ -150,18 +160,24 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "Content marketing agency cost: 245 monthly plans compared",
+            "url": "https://ndcompany.in/blogs/content-marketing-agency-cost"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "SEO or Google Ads first? What 9,948 websites show",
             "url": "https://ndcompany.in/blogs/seo-or-google-ads-first"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "Your ads report shows a high return but you are losing money: how to check it",
             "url": "https://ndcompany.in/blogs/check-ads-agency-report"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "12 restaurant ad examples and ideas, with food ads from our own work",
             "url": "https://ndcompany.in/blogs/restaurant-ad-ideas"
           }
@@ -173,7 +189,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "Blog",

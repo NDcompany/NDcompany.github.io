@@ -265,7 +265,7 @@ By Nakshatra Ranjan Saha, GPL-3.0 licence
 
 ### [CHERNOBYL](https://ndcompany.in/open-source/chernobyl)
 
-An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
+A free Android app to follow, steer and approve the AI agents on your PC, from Claude Code and Codex to Antigravity and Goose. It is encrypted end to end, with no cloud server and no account.
 
 See the project
 

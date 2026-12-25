@@ -3,7 +3,7 @@ title: "ShoutingToad: free SEO spider for Windows, Mac and Linux"
 description: "A free, open-source SEO spider for Windows, macOS and Linux: 484 checks, client-ready reports and up to 5 million URLs, with no account and no paid tier."
 url: "https://ndcompany.in/open-source/shoutingtoad"
 type: "SoftwareSourceCode"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/open-source/shoutingtoad-16x9.png"
 ---
 
@@ -15,7 +15,7 @@ Open source · Rust
 
 A free, open-source SEO spider for Windows, macOS and Linux. It crawls your site like a search engine and audits every page against 484 checks, with reports you can hand to a client.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 - **Built by:** N&D Co.
 - **Language:** Rust
@@ -45,6 +45,7 @@ We built ShoutingToad at N&D Co., the team behind our [SEO services](https://ndc
 | Current version | v1.4.1, released on 25 December 2026: [release notes for v1.4.1](https://github.com/NDcompany/ShoutingToad/releases/tag/v1.4.1) |
 | All releases | [Every ShoutingToad release on GitHub](https://github.com/NDcompany/ShoutingToad/releases) |
 | Commit history | [Every ShoutingToad commit on GitHub](https://github.com/NDcompany/ShoutingToad/commits/main), from the first on 23 November 2026 |
+| Contribute | [Starter tasks for ShoutingToad](https://github.com/NDcompany/ShoutingToad/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and [the ShoutingToad contributing guide](https://github.com/NDcompany/ShoutingToad/blob/main/CONTRIBUTING.md) |
 | Licence | [The AGPL-3.0 licence](https://github.com/NDcompany/ShoutingToad/blob/main/LICENSE) |
 
 ## Download ShoutingToad
@@ -394,7 +395,7 @@ By Nakshatra Ranjan Saha, GPL-3.0 licence
 
 ### [CHERNOBYL](https://ndcompany.in/open-source/chernobyl)
 
-An Android app to watch, steer and approve Claude Code, Codex, OpenCode and Antigravity agents on your PC, through a local companion with end-to-end encryption and no cloud.
+A free Android app to follow, steer and approve the AI agents on your PC, from Claude Code and Codex to Antigravity and Goose. It is encrypted end to end, with no cloud server and no account.
 
 See the project
 
@@ -432,7 +433,7 @@ Our [software development](https://ndcompany.in/services/software-development) s
       "mainEntity": {
         "@id": "https://ndcompany.in/open-source/shoutingtoad#code"
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "SoftwareSourceCode",
