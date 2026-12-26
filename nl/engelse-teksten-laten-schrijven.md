@@ -3,7 +3,7 @@ title: "Engelse teksten laten schrijven vanaf € 189 | N&D Co."
 description: "Engelse teksten laten schrijven voor je website en blog: 4 Engelse SEO-artikelen per maand vanaf € 189, in Brits of Amerikaans Engels, met bronnen."
 url: "https://ndcompany.in/nl/engelse-teksten-laten-schrijven"
 type: "Service"
-modified: "2026-12-09"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/nl-engelse-teksten-laten-schrijven.png"
 ---
 
@@ -13,7 +13,7 @@ Engelse teksten laten schrijven
 
 Verkoop je ook buiten Nederland? Wij schrijven Engelse teksten voor Nederlandse bedrijven: blogartikelen, websiteteksten, landingspagina's en productbeschrijvingen, in Brits of Amerikaans Engels. We werken op afstand vanuit Kolkata, India, en al ons werk is in het Engels.
 
-Bijgewerkt op 9 december 2026
+Bijgewerkt op 26 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -160,7 +160,7 @@ Van jou. Zodra je volledig hebt betaald, worden de in je offerte genoemde eindpr
 
 ## Ook in het Nederlands
 
-[Website laten maken](https://ndcompany.in/nl/website-laten-maken) · [Webshop laten maken](https://ndcompany.in/nl/webshop-laten-maken) · [Logo laten ontwerpen](https://ndcompany.in/nl/logo-laten-ontwerpen) · [Huisstijl laten maken](https://ndcompany.in/nl/huisstijl-laten-maken) · [Website vernieuwen](https://ndcompany.in/nl/website-vernieuwen) · [WordPress-website laten maken](https://ndcompany.in/nl/wordpress-website-laten-maken) · [Maatwerkwebsite laten maken](https://ndcompany.in/nl/maatwerk-website-laten-maken) · [Dashboard laten maken](https://ndcompany.in/nl/dashboard-laten-maken) · [Brandbook laten maken](https://ndcompany.in/nl/brandbook-laten-maken) · [Software op maat laten maken](https://ndcompany.in/nl/software-op-maat-laten-maken) · [Social media video laten maken](https://ndcompany.in/nl/social-media-video-laten-maken) · [Website voor aannemers](https://ndcompany.in/nl/aannemer-website-laten-maken) · [Website laten maken in Friesland](https://ndcompany.in/nl/website-laten-maken-friesland) · [Website laten maken in Zoetermeer](https://ndcompany.in/nl/website-laten-maken-zoetermeer) · [SEO-bureau Zoetermeer](https://ndcompany.in/nl/seo-bureau-zoetermeer) · [SEO-bureau Nijmegen](https://ndcompany.in/nl/seo-bureau-nijmegen) · [SEO Roosendaal](https://ndcompany.in/nl/seo-roosendaal)
+[Website laten maken](https://ndcompany.in/nl/website-laten-maken) · [Webshop laten maken](https://ndcompany.in/nl/webshop-laten-maken) · [Logo laten ontwerpen](https://ndcompany.in/nl/logo-laten-ontwerpen) · [Huisstijl laten maken](https://ndcompany.in/nl/huisstijl-laten-maken) · [Website vernieuwen](https://ndcompany.in/nl/website-vernieuwen) · [WordPress-website laten maken](https://ndcompany.in/nl/wordpress-website-laten-maken) · [Maatwerkwebsite laten maken](https://ndcompany.in/nl/maatwerk-website-laten-maken) · [Dashboard laten maken](https://ndcompany.in/nl/dashboard-laten-maken) · [Brandbook laten maken](https://ndcompany.in/nl/brandbook-laten-maken) · [Software op maat laten maken](https://ndcompany.in/nl/software-op-maat-laten-maken) · [Social media video laten maken](https://ndcompany.in/nl/social-media-video-laten-maken) · [Website voor aannemers](https://ndcompany.in/nl/aannemer-website-laten-maken) · [Website laten maken in Friesland](https://ndcompany.in/nl/website-laten-maken-friesland) · [Website laten maken in Zoetermeer](https://ndcompany.in/nl/website-laten-maken-zoetermeer) · [SEO-kosten](https://ndcompany.in/nl/seo-kosten) · [SEO-bureau Zoetermeer](https://ndcompany.in/nl/seo-bureau-zoetermeer) · [SEO-bureau Nijmegen](https://ndcompany.in/nl/seo-bureau-nijmegen) · [SEO Roosendaal](https://ndcompany.in/nl/seo-roosendaal)
 
 ## Benieuwd wat het voor jou kost?
 
@@ -250,7 +250,7 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",

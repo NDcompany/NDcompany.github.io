@@ -21,16 +21,16 @@ Published 17 November 2026
 
 Updated 26 December 2026
 
-23 min read
+24 min read
 
 ![Illustration of a timeline where a rankings line wobbles inside a shaded two-week window and then settles, followed by a dashed window for the next update, beside two bars comparing the week before and the week after](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='80'%20y='120'%20width='1000'%20height='560'%20rx='28'%20fill='%23ffffff'%20stroke='%23333446'%20stroke-width='8'/%3e%3crect%20x='380'%20y='128'%20width='300'%20height='544'%20fill='%23f2f2f2'/%3e%3crect%20x='800'%20y='150'%20width='240'%20height='500'%20rx='10'%20fill='none'%20stroke='%23d6d6e3'%20stroke-width='6'%20stroke-dasharray='20%2014'/%3e%3cpath%20d='M130%20600h900M130%20480h900M130%20360h900M130%20240h900'%20stroke='%23e6e6e6'%20stroke-width='3'%20fill='none'/%3e%3cpath%20d='M130%20420l80-10l80%2015l90-5l40-150l40%20210l40-170l40%20200l40-120l40%2060l40-40l50%2010l90-20l100%205'%20stroke='%23333446'%20stroke-width='10'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3ccircle%20cx='380'%20cy='420'%20r='16'%20fill='%234285f4'/%3e%3ccircle%20cx='680'%20cy='414'%20r='16'%20fill='%234285f4'/%3e%3cpath%20d='M380%20690v40M680%20690v40'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3crect%20x='1180'%20y='440'%20width='110'%20height='160'%20rx='12'%20fill='%23d6d6e3'/%3e%3crect%20x='1340'%20y='200'%20width='110'%20height='400'%20rx='12'%20fill='%234285f4'/%3e%3cpath%20d='M1150%20600h330'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20fill='none'/%3e%3c/svg%3e)
 
-Google's November 2026 core update is complete. It ran from 10 to 24 November 2026, 13 days and 20 hours by Google's own dashboard, and applies to every country and language. Google has given no advice specific to it and has not said what it changes. What to do now: compare 25 November to 1 December with 3 to 9 November in Search Console, before the next update lands, because Google has already preannounced a December 2026 core update. We wrote this on 17 November, day 7 of the rollout, added Google's completion notice on 24 November, and added our own before and after comparison and the December notice on 5 December.
+Google's November 2026 core update is complete. It ran from 10 to 24 November 2026, 13 days and 20 hours by Google's own dashboard, and applies to every country and language. Google has given no advice specific to it and has not said what it changes. What to do now: compare 25 November to 1 December with 3 to 9 November in Search Console, and stop at 1 December, because Google released the December 2026 core update on 2 December and completed it on 18 December. We wrote this on 17 November, day 7 of the rollout, added Google's completion notice on 24 November and our own before and after comparison on 5 December, and the December update's dates on 26 December.
 
 Key takeaways
 
 - Google marked the rollout complete on 24 November, 13 days 20 hours after it started. The three previous core updates in its history took 11 days 21 hours, 12 days 4 hours and 18 days 2 hours ([Search Status Dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)).
-- A December 2026 core update was preannounced on 24 November and had not started when we checked on 5 December, so do your comparison now.
+- The December 2026 core update ran from 2 to 18 December, and Google has announced another for January 2027 ([Google's ranking history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)). A November comparison should end on 1 December.
 - We read 51 pages about the update. 31 (61%) sell SEO, audits, recovery or a related tool, 30 (59%) carry advice or claims with no source, and none has data on which sites won or lost.
 - One of the 51 pages, a forum comment, links AI-written content to drops, with no data. Google's pages say quality matters, not how a page was made.
 - AI detectors misfire: [one study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/) found an average false-positive rate of 61.3% on essays by non-native English writers. Check facts, sources and first-hand content instead.
@@ -40,10 +40,11 @@ Key takeaways
 
 Very little, and all of it on the [Google Search Status Dashboard](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc), which we read on 17 November and again on 5 December 2026. According to that incident page, the update began at 10:06 US Pacific time on 10 November with one notice: the core update "applies globally and to all languages" and the rollout "may take up to 2 weeks" to complete. A second notice at 06:03 Pacific time on 24 November said "The rollout was complete as of November 24, 2026", again with no advice. The [ranking history on the same dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history) shows how long recent core updates took:
 
-**Core updates on Google's Search Status Dashboard, read 17 November and 5 December 2026**
+**Core updates on Google's Search Status Dashboard, read 17 November, 5 December and 26 December 2026**
 
 | Core update | Started | Duration shown |
 | --- | --- | --- |
+| December 2026 | 2 Dec 2026 | 23 days 19 hours, counted from the 24 November announcement (complete 18 Dec 2026) |
 | November 2026 | 10 Nov 2026 | 13 days 20 hours (complete 24 Nov 2026) |
 | May 2026 | 21 May 2026 | 11 days 21 hours |
 | March 2026 | 27 Mar 2026 | 12 days 4 hours |
@@ -51,15 +52,17 @@ Very little, and all of it on the [Google Search Status Dashboard](https://statu
 
 Trade press reports that Google's Search Central account on LinkedIn called this a regular update that improves how relevant content shows up for all types of sites. We did not open that post, and we found no statement about this update on any Google documentation page or the Search Central blog, so treat that line as reported, not confirmed.
 
-### Is there a December 2026 core update?
+### When did the December 2026 core update run?
 
-Yes, announced but not yet started when we checked. One hour after it marked the November rollout complete, Google opened a new incident on the dashboard. According to [the December 2026 core update notice](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X), posted at 07:03 Pacific time on 24 November, the next update is already scheduled:
+From 2 to 18 December 2026. One hour after it marked the November rollout complete, Google opened a new incident on the dashboard. According to [the December 2026 core update notice](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X), first posted at 07:03 Pacific time on 24 November, the update was announced before it began:
 
 > "This core update applies to all locations and languages where Google Search is available, and our guidance about general core updates applies. This update is scheduled to be released in December 2026."
 >
 > Google Search Status Dashboard, [December 2026 core update](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)
 
-The same notice says it focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalised results for people who have personalisation turned on. On 5 December the dashboard listed it as information only, with no rollout started. That matters for anyone still measuring November: once December begins, the two updates' effects blur together, so take your before and after numbers now.
+The same notice says it focuses on how Google's systems understand and rank relevant content, including for longer and more complex questions, and on personalised results for people who have personalisation turned on. Google only said on 16 December that the release had happened on 2 December, so when we checked on 5 December the dashboard still showed the announcement alone. It marked the rollout complete on 18 December.
+
+For November, that means any data from 2 December on mixes two updates. For December, Google's advice to wait a full week after completion makes 19 to 25 December the first clean week. Compare it with 25 November to 1 December, and remember that it is the week of Christmas, when many businesses get fewer searches anyway. A third update is on its way: on 16 December Google [announced a January 2027 core update](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history), which had not started when we checked on 26 December.
 
 Google's general position is on its [core updates page](https://developers.google.com/search/docs/appearance/core-updates). Core updates are significant, broad changes to its search systems, made several times a year. They do not target specific sites or pages, and most sites may not notice one. A site that drops has not necessarily done anything wrong, because other pages may have been reassessed as better answers. The "helpful content" system has been part of the core ranking systems [since March 2024](https://developers.google.com/search/docs/appearance/ranking-systems-guide), so there is no separate helpful content update to recover from.
 
@@ -283,7 +286,7 @@ Before you spend, do the free first pass from the section above. Then you can ju
 
 ## Our methodology
 
-We read everything on 17 November 2026, the seventh day of the rollout, using web search and automated page fetching. On 24 November we read Google's dashboard again and added its completion notice. On 5 December we read the dashboard and the core updates page once more, added the December preannouncement, and pulled our own Search Console figures for the comparison weeks; everything else is as read on 17 November. For what Google says, we read Google's own pages: the dashboard, the core updates page, the helpful content guide, the spam policies, the AI guides, the debugging page, the rater guidelines and the "Do you need an SEO?" page.
+We read everything on 17 November 2026, the seventh day of the rollout, using web search and automated page fetching. On 24 November we read Google's dashboard again and added its completion notice. On 5 December we read the dashboard and the core updates page once more, added the December preannouncement, and pulled our own Search Console figures for the comparison weeks. On 26 December we read the dashboard again and added the December update's dates and the January announcement; everything else is as read on 17 November. For what Google says, we read Google's own pages: the dashboard, the core updates page, the helpful content guide, the spam policies, the AI guides, the debugging page, the rater guidelines and the "Do you need an SEO?" page.
 
 For what others say, we read 51 distinct pages. The search tool kept returning the same 25 to 30 pages for every query, so 51 is what the first week gave us. We sorted them into 28 sales blogs (agencies, tool vendors and hosts), 17 news pages, 3 community reports, 2 practitioners with data and 1 page of primary data, and recorded each page's claims, advice, sources and whether its site sells SEO, audits, recovery, a related tool or course, or runs an agency directory.
 
@@ -295,7 +298,7 @@ The limits are real. We could not read posts on X, so no X post is used. More th
 
 ## How N&D Co. works
 
-We are an agency based in India that works with clients abroad. If you want a second pair of eyes on your site, our [free SEO audit](https://ndcompany.in/free-seo-audit) sends you a PDF report on your site, and [how the audit works](https://ndcompany.in/blogs/free-seo-audit-how-it-works) explains what it checks. Our [SEO services](https://ndcompany.in/services/seo-services) page describes the ongoing work, and agencies can read how our [white-label SEO](https://ndcompany.in/white-label/seo) works. We do not promise rankings or recovery, because nobody can. When the December 2026 core update rolls out, we will cover it in a post of its own.
+We are an agency based in India that works with clients abroad. If you want a second pair of eyes on your site, our [free SEO audit](https://ndcompany.in/free-seo-audit) sends you a PDF report on your site, and [how the audit works](https://ndcompany.in/blogs/free-seo-audit-how-it-works) explains what it checks. Our [SEO services](https://ndcompany.in/services/seo-services) page describes the ongoing work, and agencies can read how our [white-label SEO](https://ndcompany.in/white-label/seo) works. We do not promise rankings or recovery, because nobody can.
 
 ## Questions people ask
 
@@ -303,9 +306,9 @@ We are an agency based in India that works with clients abroad. If you want a se
 
 It started at 10:06 US Pacific time on 10 November 2026 and Google marked it complete at 06:03 Pacific on 24 November. Google's Search Status Dashboard gives the duration as 13 days, 20 hours, inside the two weeks it first announced.
 
-### Is a December 2026 core update coming?
+### Is the December 2026 core update finished?
 
-Yes. Google preannounced it on 24 November and says it is scheduled for December 2026, for all locations and languages. When we checked on 5 December it had not started. Compare your November weeks before it does, or the two updates will be hard to tell apart.
+Yes. Google released it on 2 December and marked it complete on 18 December 2026, for all locations and languages. To judge it, compare 19 to 25 December with 25 November to 1 December. Google has announced a January 2027 core update too, which had not started on 26 December.
 
 ### How do I know if the core update hit my site?
 
@@ -475,7 +478,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "SEO",
       "keywords": "Google Search Console, SEO audits",
       "genre": "News",
-      "wordCount": 5055,
+      "wordCount": 5179,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",

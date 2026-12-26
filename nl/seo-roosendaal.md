@@ -3,7 +3,7 @@ title: "SEO-specialist Roosendaal vanaf € 199 per maand | N&D Co."
 description: "SEO voor bedrijven in Roosendaal met klanten aan beide kanten van de grens: audit, on-page SEO, Nederlandse content en een maandrapport, vanaf € 199 per maand."
 url: "https://ndcompany.in/nl/seo-roosendaal"
 type: "Service"
-modified: "2026-12-09"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/nl-seo-roosendaal.png"
 ---
 
@@ -13,7 +13,7 @@ SEO voor Roosendaal
 
 Roosendaal grenst aan België, en wie in Essen of Antwerpen zoekt, krijgt in Google andere resultaten dan iemand in Roosendaal. Wij doen SEO voor bedrijven in Roosendaal zonder kantoor in de stad: we werken op afstand vanuit Kolkata, India, met een audit, vast werk per maand, teksten in het Nederlands en een maandrapport.
 
-Bijgewerkt op 9 december 2026
+Bijgewerkt op 26 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -37,7 +37,7 @@ Heb je aparte pagina's voor klanten in Nederland en in België, bijvoorbeeld met
 
 ### Wat SEO-bureaus voor Roosendaal vragen
 
-Op 11 november 2026 zochten we naar SEO-bureaus voor Roosendaal en openden we 11 pagina's, waarvan er één ons weigerde. Van de 10 die we konden lezen, zijn er 8 van bureaus die elders zitten. Maar één bureau heeft zelf een kantoor in Roosendaal, en dat noemt geen prijs. Op één pagina staat een maandprijs: € 300, zonder te zeggen of dat met of zonder btw is. Bij ons is Starter € 199 per maand. Wij rekenen geen btw: bij zakelijke klanten is die verlegd.
+Op 11 november 2026 zochten we naar SEO-bureaus voor Roosendaal en openden we 11 pagina's, waarvan er één ons weigerde. Van de 10 die we konden lezen, zijn er 8 van bureaus die elders zitten. Maar één bureau heeft zelf een kantoor in Roosendaal, en dat noemt geen prijs. Op één pagina staat een maandprijs: € 300. Of dat met of zonder btw is, staat er niet bij. Dat is € 55 minder dan de landelijke mediaan van € 355 voor het goedkoopste pakket, uit onze telling van [SEO-prijzen in Nederland](https://ndcompany.in/nl/seo-kosten) bij 214 bedrijven in december 2026. Bij ons is Starter € 199 per maand. Wij rekenen geen btw: bij zakelijke klanten is die verlegd.
 
 Bronnen: [CBS, bevolking per gemeente](https://www.cbs.nl/nl-nl/cijfers/detail/85644NED) · [CBS, vestigingen per gemeente](https://www.cbs.nl/nl-nl/cijfers/detail/81575NED) · [Statbel, Essen in de provincie Antwerpen](https://bestat.statbel.fgov.be/bestat/api/views/ca552835-6319-4825-bf78-7bc12bb09cfe/result/PDF) · [Verkeersonderzoek Designer Outlet Roosendaal](https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.1674.2149UITBREIDINGDOR-0601/b_NL.IMRO.1674.2149UITBREIDINGDOR-0601_tb1.pdf) · [Google, sites voor meerdere regio's](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) · [Google, hreflang](https://developers.google.com/search/docs/specialty/international/localized-versions) · [Google, resultaten per regio](https://support.google.com/websearch/answer/873)
 
@@ -181,7 +181,7 @@ Nee. Google kijkt naar je website, je Google Bedrijfsprofiel en je reviews, niet
 
 ## Ook in het Nederlands
 
-[Website laten maken](https://ndcompany.in/nl/website-laten-maken) · [Webshop laten maken](https://ndcompany.in/nl/webshop-laten-maken) · [Logo laten ontwerpen](https://ndcompany.in/nl/logo-laten-ontwerpen) · [Huisstijl laten maken](https://ndcompany.in/nl/huisstijl-laten-maken) · [Website vernieuwen](https://ndcompany.in/nl/website-vernieuwen) · [WordPress-website laten maken](https://ndcompany.in/nl/wordpress-website-laten-maken) · [Maatwerkwebsite laten maken](https://ndcompany.in/nl/maatwerk-website-laten-maken) · [Dashboard laten maken](https://ndcompany.in/nl/dashboard-laten-maken) · [Brandbook laten maken](https://ndcompany.in/nl/brandbook-laten-maken) · [Software op maat laten maken](https://ndcompany.in/nl/software-op-maat-laten-maken) · [Social media video laten maken](https://ndcompany.in/nl/social-media-video-laten-maken) · [Website voor aannemers](https://ndcompany.in/nl/aannemer-website-laten-maken) · [Website laten maken in Friesland](https://ndcompany.in/nl/website-laten-maken-friesland) · [Website laten maken in Zoetermeer](https://ndcompany.in/nl/website-laten-maken-zoetermeer) · [SEO-bureau Zoetermeer](https://ndcompany.in/nl/seo-bureau-zoetermeer) · [SEO-bureau Nijmegen](https://ndcompany.in/nl/seo-bureau-nijmegen) · [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven)
+[Website laten maken](https://ndcompany.in/nl/website-laten-maken) · [Webshop laten maken](https://ndcompany.in/nl/webshop-laten-maken) · [Logo laten ontwerpen](https://ndcompany.in/nl/logo-laten-ontwerpen) · [Huisstijl laten maken](https://ndcompany.in/nl/huisstijl-laten-maken) · [Website vernieuwen](https://ndcompany.in/nl/website-vernieuwen) · [WordPress-website laten maken](https://ndcompany.in/nl/wordpress-website-laten-maken) · [Maatwerkwebsite laten maken](https://ndcompany.in/nl/maatwerk-website-laten-maken) · [Dashboard laten maken](https://ndcompany.in/nl/dashboard-laten-maken) · [Brandbook laten maken](https://ndcompany.in/nl/brandbook-laten-maken) · [Software op maat laten maken](https://ndcompany.in/nl/software-op-maat-laten-maken) · [Social media video laten maken](https://ndcompany.in/nl/social-media-video-laten-maken) · [Website voor aannemers](https://ndcompany.in/nl/aannemer-website-laten-maken) · [Website laten maken in Friesland](https://ndcompany.in/nl/website-laten-maken-friesland) · [Website laten maken in Zoetermeer](https://ndcompany.in/nl/website-laten-maken-zoetermeer) · [SEO-kosten](https://ndcompany.in/nl/seo-kosten) · [SEO-bureau Zoetermeer](https://ndcompany.in/nl/seo-bureau-zoetermeer) · [SEO-bureau Nijmegen](https://ndcompany.in/nl/seo-bureau-nijmegen) · [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven)
 
 ## Benieuwd wat het voor jou kost?
 
@@ -271,7 +271,7 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",

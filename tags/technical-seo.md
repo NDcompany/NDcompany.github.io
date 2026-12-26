@@ -3,7 +3,7 @@ title: "Technical SEO: posts and guides | N&D Co."
 description: "Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages."
 url: "https://ndcompany.in/tags/technical-seo"
 type: "CollectionPage"
-modified: "2026-12-21"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/tag-technical-seo.png"
 ---
 
@@ -13,7 +13,7 @@ Tag
 
 Crawling, indexing, sitemaps, canonical URLs, HTTPS and the other site settings that decide whether Google can find, read and show your pages.
 
-Updated 21 December 2026
+Updated 26 December 2026
 
 ## What decides whether Google can index a page
 
@@ -189,14 +189,14 @@ Read the guide
 
 - [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
   26 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  26 Dec 2026
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
   26 Dec 2026
 - [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
   26 Dec 2026
 - [SEO price in India in 2027: what 369 companies charge](https://ndcompany.in/blogs/seo-cost-india)
   26 Dec 2026
-- [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
-  25 Dec 2026
 
 ## Trending tags
 
@@ -389,7 +389,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-21"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "Blog",

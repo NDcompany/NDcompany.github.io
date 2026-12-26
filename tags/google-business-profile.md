@@ -59,14 +59,14 @@ Read the guide
 
 - [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
   26 Dec 2026
+- [How long does SEO take? What Google says, and our own first weeks](https://ndcompany.in/blogs/how-long-does-seo-take)
+  26 Dec 2026
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
   26 Dec 2026
 - [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
   26 Dec 2026
 - [SEO price in India in 2027: what 369 companies charge](https://ndcompany.in/blogs/seo-cost-india)
   26 Dec 2026
-- [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
-  25 Dec 2026
 
 ## Trending tags
 

@@ -5,7 +5,7 @@ url: "https://ndcompany.in/blogs/how-long-does-seo-take"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-11-26T00:00:00+05:30"
-modified: "2026-12-05T00:00:00+05:30"
+modified: "2026-12-26T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/how-long-does-seo-take-16x9.png"
 ---
 
@@ -19,7 +19,7 @@ By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Fou
 
 Published 26 November 2026
 
-Updated 5 December 2026
+Updated 26 December 2026
 
 11 min read
 
@@ -113,7 +113,7 @@ How long Google's recent core updates took to roll out, in days
 | May 2026 | 11.9 |
 | November 2026 | 13.8 |
 
-*Days and hours as listed by Google, converted to days. A December 2026 core update began on 24 November 2026 and was still listed as rolling out on 5 December. Source: [Google Search Status Dashboard, ranking incident history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history).*
+*Days and hours as listed by Google, converted to days. The December 2026 core update is left out: Google released it on 2 December and completed it on 18 December, but its dashboard counts from the announcement on 24 November. Source: [Google Search Status Dashboard, ranking incident history](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history).*
 
 Google's advice on timing is direct: "We recommend waiting at least a full week after a core update completes before analyzing your site in Search Console" ([core updates guide](https://developers.google.com/search/docs/appearance/core-updates)).
 
@@ -315,7 +315,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-11-26T00:00:00+05:30",
-      "dateModified": "2026-12-05T00:00:00+05:30",
+      "dateModified": "2026-12-26T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",

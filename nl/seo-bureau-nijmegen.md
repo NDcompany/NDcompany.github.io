@@ -3,7 +3,7 @@ title: "SEO-bureau Nijmegen: SEO vanaf € 199 per maand | N&D Co."
 description: "SEO-bureau en SEO-specialist voor Nijmegen, ook voor de zorg: een audit, vast werk per maand en blogartikelen in het Nederlands, vanaf € 199 per maand."
 url: "https://ndcompany.in/nl/seo-bureau-nijmegen"
 type: "Service"
-modified: "2026-12-09"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/nl-seo-bureau-nijmegen.png"
 ---
 
@@ -13,7 +13,7 @@ SEO voor Nijmegen
 
 Ruim een op de zes bedrijfsvestigingen in Nijmegen zit in de zorg, en bij zorgonderwerpen let Google extra op betrouwbaarheid. Wij doen SEO voor bedrijven in Nijmegen zonder kantoor in de stad, op afstand vanuit Kolkata, India. Je werkt met één vast team, van de audit tot het maandrapport, voor een vast bedrag per maand.
 
-Bijgewerkt op 9 december 2026
+Bijgewerkt op 26 december 2026
 
 [Offerte aanvragen](https://ndcompany.in/#contact)
 
@@ -45,7 +45,7 @@ Het eerste wat we oplossen, is alles wat Google tegenhoudt bij het indexeren van
 
 ### Wat SEO-bureaus voor Nijmegen vragen
 
-Voor "seo bureau nijmegen" en "seo specialist nijmegen" kwamen we op 11 november 2026 uit op 17 pagina's, waarvan we er 5 niet konden openen. Van de 12 die wel opengingen, staat bij 3 een maandprijs, van € 250 tot € 999 per maand. Twee daarvan vermelden dat het bedrag exclusief btw is. Zes van de 12 bedrijven zeggen dat ze in Nijmegen zitten, en geen van die zes noemt een prijs op de site. Bij ons staat de prijs gewoon op de pagina: vanaf € 199 per maand. Zie de pakketten hieronder.
+Voor "seo bureau nijmegen" en "seo specialist nijmegen" kwamen we op 11 november 2026 uit op 17 pagina's, waarvan we er 5 niet konden openen. Van de 12 die wel opengingen, staat bij 3 een maandprijs, van € 250 tot € 999 per maand. Twee daarvan vermelden dat het bedrag exclusief btw is. Zes van de 12 bedrijven zeggen dat ze in Nijmegen zitten, en geen van die zes noemt een prijs op de site. In december 2026 bekeken we ook 214 bedrijven in heel Nederland die wel een maandprijs op hun site zetten. De mediaan van hun goedkoopste pakket is € 355 per maand. Lees meer over [wat SEO per maand kost](https://ndcompany.in/nl/seo-kosten). Bij ons staat de prijs gewoon op de pagina: vanaf € 199 per maand. Zie de pakketten hieronder.
 
 Bronnen: [CBS, bevolking per gemeente](https://www.cbs.nl/nl-nl/cijfers/detail/85644NED) · [CBS, vestigingen per gemeente](https://www.cbs.nl/nl-nl/cijfers/detail/81575NED) · [Radboud Universiteit, studentenaantallen](https://www.ru.nl/over-ons/organisatie/feiten-en-cijfers/onderwijs) · [Google, nuttige content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
@@ -205,7 +205,7 @@ Technische verbeteringen pikt Google meestal binnen een paar weken op. Hogere po
 
 ## Ook in het Nederlands
 
-[Website laten maken](https://ndcompany.in/nl/website-laten-maken) · [Webshop laten maken](https://ndcompany.in/nl/webshop-laten-maken) · [Logo laten ontwerpen](https://ndcompany.in/nl/logo-laten-ontwerpen) · [Huisstijl laten maken](https://ndcompany.in/nl/huisstijl-laten-maken) · [Website vernieuwen](https://ndcompany.in/nl/website-vernieuwen) · [WordPress-website laten maken](https://ndcompany.in/nl/wordpress-website-laten-maken) · [Maatwerkwebsite laten maken](https://ndcompany.in/nl/maatwerk-website-laten-maken) · [Dashboard laten maken](https://ndcompany.in/nl/dashboard-laten-maken) · [Brandbook laten maken](https://ndcompany.in/nl/brandbook-laten-maken) · [Software op maat laten maken](https://ndcompany.in/nl/software-op-maat-laten-maken) · [Social media video laten maken](https://ndcompany.in/nl/social-media-video-laten-maken) · [Website voor aannemers](https://ndcompany.in/nl/aannemer-website-laten-maken) · [Website laten maken in Friesland](https://ndcompany.in/nl/website-laten-maken-friesland) · [Website laten maken in Zoetermeer](https://ndcompany.in/nl/website-laten-maken-zoetermeer) · [SEO-bureau Zoetermeer](https://ndcompany.in/nl/seo-bureau-zoetermeer) · [SEO Roosendaal](https://ndcompany.in/nl/seo-roosendaal) · [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven)
+[Website laten maken](https://ndcompany.in/nl/website-laten-maken) · [Webshop laten maken](https://ndcompany.in/nl/webshop-laten-maken) · [Logo laten ontwerpen](https://ndcompany.in/nl/logo-laten-ontwerpen) · [Huisstijl laten maken](https://ndcompany.in/nl/huisstijl-laten-maken) · [Website vernieuwen](https://ndcompany.in/nl/website-vernieuwen) · [WordPress-website laten maken](https://ndcompany.in/nl/wordpress-website-laten-maken) · [Maatwerkwebsite laten maken](https://ndcompany.in/nl/maatwerk-website-laten-maken) · [Dashboard laten maken](https://ndcompany.in/nl/dashboard-laten-maken) · [Brandbook laten maken](https://ndcompany.in/nl/brandbook-laten-maken) · [Software op maat laten maken](https://ndcompany.in/nl/software-op-maat-laten-maken) · [Social media video laten maken](https://ndcompany.in/nl/social-media-video-laten-maken) · [Website voor aannemers](https://ndcompany.in/nl/aannemer-website-laten-maken) · [Website laten maken in Friesland](https://ndcompany.in/nl/website-laten-maken-friesland) · [Website laten maken in Zoetermeer](https://ndcompany.in/nl/website-laten-maken-zoetermeer) · [SEO-kosten](https://ndcompany.in/nl/seo-kosten) · [SEO-bureau Zoetermeer](https://ndcompany.in/nl/seo-bureau-zoetermeer) · [SEO Roosendaal](https://ndcompany.in/nl/seo-roosendaal) · [Engelse teksten laten schrijven](https://ndcompany.in/nl/engelse-teksten-laten-schrijven)
 
 ## Benieuwd wat het voor jou kost?
 
@@ -295,7 +295,7 @@ Vertel ons wat je nodig hebt, dan sturen we je een paar vragen of meteen een sch
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",
