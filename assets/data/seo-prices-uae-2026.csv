@@ -1,0 +1,22 @@
+group,measure,companies,plans,value,lower_quartile,upper_quartile,ci95_low,ci95_high
+All,"cheapest plan, AED a month",61,61,1500,1000,2500,1495,1999
+All,"all plans, AED a month",61,157,2500,1499,4000,2000,3000
+Companies with two or more plans,"cheapest plan, AED a month",41,41,1500,1000,2000,1200,1850
+Companies with two or more plans,"dearest plan, AED a month",41,41,4799,3000,7500,3500,5000
+Cheapest plan,"percent of companies under 1,000",61,61,21.3,,,12.9,33.1
+Cheapest plan,"percent of companies 1,000 to 1,499",61,61,21.3,,,12.9,33.1
+Cheapest plan,"percent of companies 1,500 to 1,999",61,61,19.7,,,11.6,31.3
+Cheapest plan,"percent of companies 2,000 to 2,999",61,61,16.4,,,9.2,27.6
+Cheapest plan,"percent of companies 3,000 to 4,999",61,61,18.0,,,10.4,29.5
+Cheapest plan,"percent of companies 5,000 and above",61,61,3.3,,,0.9,11.2
+All plans,"percent of plans under 1,000",61,157,12.1,,,7.9,18.1
+All plans,"percent of plans 1,000 to 1,499",61,157,14.6,,,10.0,21.0
+All plans,"percent of plans 1,500 to 1,999",61,157,11.5,,,7.4,17.4
+All plans,"percent of plans 2,000 to 2,999",61,157,18.5,,,13.2,25.3
+All plans,"percent of plans 3,000 to 4,999",61,157,24.8,,,18.7,32.1
+All plans,"percent of plans 5,000 and above",61,157,18.5,,,13.2,25.3
+Companies with a UAE phone number or address,"cheapest plan, AED a month",46,46,1500.0,1050,2500,1497,2000
+All,percent of companies with a UAE phone number or address on the site,61,61,75.4,,,63.3,84.5
+All,percent of companies saying beside the price that VAT or tax is extra,61,61,6.6,,,2.6,15.7
+All,percent of companies stating a minimum term or none,61,61,24.6,,,15.5,36.7
+All,"percent of plans with a ""from"" price",61,157,22.9,,,17.0,30.1

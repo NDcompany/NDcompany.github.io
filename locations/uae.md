@@ -3,7 +3,7 @@ title: "Web Design & Digital Marketing in Dubai and the UAE | N&D Co."
 description: "N&D Co. builds websites in Arabic and English, online stores, brand identities and SEO for businesses in Dubai and the UAE, remotely from Kolkata."
 url: "https://ndcompany.in/locations/uae"
 type: "Service"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/locations-uae.png"
 ---
 
@@ -13,7 +13,7 @@ Serving Dubai and the UAE from Kolkata
 
 We are a brand and growth agency based in Kolkata, India, taking on projects for businesses in Dubai and across the UAE, fully remotely. Websites in Arabic and English, online stores, brand identities, SEO and marketing, with a written quote before any work starts.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -155,7 +155,7 @@ Each service page shows its starting prices in UAE dirhams to visitors in the UA
 
 **How much do a website and SEO cost in Dubai?**
 
-Among Dubai agencies that publish prices, the cheapest website package had a median of AED 4,250 and monthly SEO a median of AED 3,700, in our check of 40 agency websites on 5 November 2026. Only 15 of the 37 we could read showed any price. Agencies found by searching for "packages" were cheaper: a median of AED 1,750 for a website and AED 2,000 a month for SEO. Our post on bilingual websites in Dubai has the full figures and what to compare beyond the price.
+Among Dubai agencies that publish prices, the cheapest website package had a median of AED 4,250 in our check of 40 agency websites on 5 November 2026. Only 15 of the 37 we could read showed any price. Monthly SEO starts at a median of AED 1,500 at the 61 companies that list a price in dirhams, in our larger count of December 2026. Our post on bilingual websites in Dubai has the full figures and what to compare beyond the price.
 
 [Browse all questions, for every service](https://ndcompany.in/faq)
 
@@ -217,7 +217,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",

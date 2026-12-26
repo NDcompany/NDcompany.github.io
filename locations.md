@@ -3,7 +3,7 @@ title: "Locations: countries we work with from Kolkata | N&D Co."
 description: "We serve businesses in the USA, the UK, the Netherlands, the UAE, Bangladesh, India and more, remotely from Kolkata. See how hours, calls and payment work from each."
 url: "https://ndcompany.in/locations"
 type: "CollectionPage"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/locations.png"
 ---
 
@@ -13,7 +13,7 @@ Where we work
 
 N&D Co. is a brand and growth agency in Barrackpore, Kolkata, West Bengal, India, founded by [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha). We work with businesses across India and worldwide, remotely over calls and email. India, Bangladesh, the United States, the UK, the Netherlands and the UAE each have their own page below, with the time difference, how payment works and answers to common questions.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -273,7 +273,7 @@ Send a few lines about your business and where you are, and we will reply with q
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",

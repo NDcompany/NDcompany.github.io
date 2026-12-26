@@ -3,7 +3,7 @@ title: "Outsource Web Development to India from the US | N&D Co."
 description: "Outsource web development, e-commerce, SEO and design to N&D Co. in Kolkata, India: prices in US dollars, overnight turnaround, and white label for agencies."
 url: "https://ndcompany.in/locations/usa"
 type: "Service"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/locations-usa.png"
 ---
 
@@ -13,7 +13,7 @@ Outsourcing for US businesses and agencies
 
 We are a brand and growth agency in Kolkata, India, working with US businesses and agencies fully remotely: custom websites, e-commerce stores, brand identities, SEO and marketing. Prices are set in US dollars for the US market, every project is quoted in writing before work starts, and the work moves while your office sleeps.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -245,7 +245,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",

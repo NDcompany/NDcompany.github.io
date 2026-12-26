@@ -3,7 +3,7 @@ title: "Web Design & Marketing in the Netherlands | N&D Co."
 description: "N&D Co. works remotely with businesses in the Netherlands: websites, webshops, branding, SEO and marketing, with hours overlapping most of the Dutch workday."
 url: "https://ndcompany.in/locations/netherlands"
 type: "Service"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/locations-netherlands.png"
 ---
 
@@ -13,7 +13,7 @@ Serving the Netherlands from Kolkata
 
 We are a brand and growth agency based in Kolkata, India, working with businesses in the Netherlands fully remotely. Websites, webshops, brand identities, SEO and marketing, in English, with a written quote before any work starts.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 [Get a quote](https://ndcompany.in/#contact)
 
@@ -273,7 +273,7 @@ Send a few lines about your business and we will reply with questions or a quote
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "BreadcrumbList",
