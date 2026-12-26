@@ -21,7 +21,7 @@ Every data file is free to reuse under [CC BY 4.0](https://creativecommons.org/l
 
 The data files of our published studies are also archived for good on Zenodo, under one DOI that always points to the newest version: [10.5281/zenodo.25358309](https://doi.org/10.5281/zenodo.25358309). Files of newer studies join it once their posts are live.
 
-20 studies so far, newest first.
+21 studies so far, newest first.
 
 ## [Content marketing agency cost: 245 monthly plans compared](https://ndcompany.in/blogs/content-marketing-agency-cost)
 
@@ -203,6 +203,17 @@ Sample: 37 agency websites, India. Collected November 2026.
 
 How to cite: N&D Co. (2026). "How to choose an SEO agency in India: what 37 agency websites show". Data collected November 2026. https://ndcompany.in/blogs/choose-seo-agency-india. Data: https://doi.org/10.5281/zenodo.25358309
 
+## [SEO price in India in 2027: what 369 companies charge](https://ndcompany.in/blogs/seo-cost-india)
+
+Sample: 936 monthly SEO plans from 369 companies, India. Collected December 2026.
+
+- The cheapest monthly SEO plan has a median price of ₹12,000 across 369 companies.
+- A plan under ₹10,000 covers a median of 10 keywords.
+
+[Data file: seo-prices-india-2026.csv](https://ndcompany.in/assets/data/seo-prices-india-2026.csv)
+
+How to cite: N&D Co. (2026). "SEO price in India in 2027: what 369 companies charge". Data collected December 2026. https://ndcompany.in/blogs/seo-cost-india
+
 ## [How healthy are Kolkata small-business websites? We checked 901 businesses](https://ndcompany.in/blogs/kolkata-small-business-websites)
 
 Sample: 901 businesses, Kolkata, India. Collected October 2026.
@@ -378,24 +389,30 @@ Send a few lines about your business and what you are trying to fix. We will rep
           {
             "@type": "ListItem",
             "position": 17,
+            "name": "SEO price in India in 2027: what 369 companies charge",
+            "url": "https://ndcompany.in/blogs/seo-cost-india"
+          },
+          {
+            "@type": "ListItem",
+            "position": 18,
             "name": "How healthy are Kolkata small-business websites? We checked 901 businesses",
             "url": "https://ndcompany.in/blogs/kolkata-small-business-websites"
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 19,
             "name": "What Indian agencies charge in 2026: prices from 108 agency websites",
             "url": "https://ndcompany.in/blogs/agency-prices-india"
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 20,
             "name": "How to outsource web development to India: costs, contracts and time zones",
             "url": "https://ndcompany.in/blogs/outsource-web-development-india"
           },
           {
             "@type": "ListItem",
-            "position": 20,
+            "position": 21,
             "name": "Google Business Profile guide: setup, cost, suspensions and removal",
             "url": "https://ndcompany.in/blogs/google-business-profile-guide"
           }
@@ -1039,6 +1056,37 @@ Send a few lines about your business and what you are trying to fix. We will rep
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "identifier": "https://doi.org/10.5281/zenodo.25358309",
         "url": "https://doi.org/10.5281/zenodo.25358309"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ndcompany.in/blogs/seo-cost-india#dataset",
+      "name": "SEO price in India in 2027: what 369 companies charge",
+      "description": "SEO price in India for 2027, counted from 936 monthly plans at 369 companies: starting costs, three-tier package prices and what each price buys. Sample: 936 monthly SEO plans from 369 companies, India, collected December 2026.",
+      "url": "https://ndcompany.in/blogs/seo-cost-india",
+      "creator": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "publisher": {
+        "@id": "https://ndcompany.in/#ndco-organization"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Working with an agency",
+        "SEO audits"
+      ],
+      "temporalCoverage": "2026-12",
+      "spatialCoverage": "India",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://ndcompany.in/assets/data/seo-prices-india-2026.csv"
+        }
+      ],
+      "subjectOf": {
+        "@id": "https://ndcompany.in/blogs/seo-cost-india#article"
       }
     },
     {

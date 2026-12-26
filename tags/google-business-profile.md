@@ -61,12 +61,12 @@ Read the guide
   26 Dec 2026
 - [Google's November 2026 core update is complete: what to do now](https://ndcompany.in/blogs/google-core-update-november-2026)
   26 Dec 2026
+- [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
+  26 Dec 2026
+- [SEO price in India in 2027: what 369 companies charge](https://ndcompany.in/blogs/seo-cost-india)
+  26 Dec 2026
 - [How to approve Claude Code prompts from your phone](https://ndcompany.in/blogs/approve-claude-code-from-phone)
   25 Dec 2026
-- [How to control Google Antigravity from your phone](https://ndcompany.in/blogs/antigravity-remote-control-phone)
-  24 Dec 2026
-- [How much does Shopify cost per month? Plans, fees and 25,572 apps](https://ndcompany.in/blogs/shopify-monthly-cost)
-  23 Dec 2026
 
 ## Trending tags
 
