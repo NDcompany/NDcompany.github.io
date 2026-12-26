@@ -1,34 +1,35 @@
 ---
-title: "Play Store and App Store requirements for apps | N&D Co."
-description: "What Google Play and the App Store require from a business app in 2026: developer accounts, D-U-N-S, 12-tester closed testing, privacy forms and review times."
+title: "Play Store and App Store Requirements 2027 | N&D Co."
+description: "What Google Play and the App Store require from a business app in 2027: new dates, accounts, D-U-N-S, the 12-tester test, privacy forms and review times."
 url: "https://ndcompany.in/blogs/play-store-app-store-requirements"
 type: "BlogPosting"
 author: "Nakshatra Ranjan Saha"
 published: "2026-10-31T00:00:00+05:30"
-modified: "2026-12-04T00:00:00+05:30"
+modified: "2026-12-26T00:00:00+05:30"
 image: "https://ndcompany.in/assets/blog/play-store-app-store-requirements-16x9.png"
 ---
 
 [Business](https://ndcompany.in/blogs/topic/business) · Guide
 
-# What do Google Play and the App Store require from a business app in 2026?
+# Play Store and App Store requirements for a business app in 2027
 
-This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
+This guide is the checklist of what Google Play and the App Store require from a business app: the new dates for 2027, developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 By [Nakshatra Ranjan Saha](https://ndcompany.in/team/nakshatra-ranjan-saha), Founder, CEO & Managing Director
 
 Published 31 October 2026
 
-Updated 4 December 2026
+Updated 26 December 2026
 
-15 min read
+17 min read
 
 ![Illustration of a person standing beside a large phone showing an app screen](data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201600%20900'%3e%3cpath%20d='M60%20820h1480'%20stroke='%23e6e6e6'%20stroke-width='4'%20fill='none'/%3e%3crect%20x='620'%20y='80'%20width='360'%20height='700'%20rx='52'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3crect%20x='740'%20y='102'%20width='120'%20height='14'%20rx='7'%20fill='%23d6d6e3'/%3e%3crect%20x='710'%20y='190'%20width='180'%20height='180'%20rx='44'%20fill='%23333446'/%3e%3cpath%20d='M752%20282l32%2032%2066-72'%20stroke='%23fff'%20stroke-width='16'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='690'%20y='410'%20width='220'%20height='20'%20rx='10'%20fill='%23d6d6e3'/%3e%3crect%20x='730'%20y='446'%20width='140'%20height='14'%20rx='7'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='500'%20width='220'%20height='64'%20rx='32'%20fill='%23333446'/%3e%3crect%20x='750'%20y='526'%20width='100'%20height='12'%20rx='6'%20fill='%23fff'/%3e%3crect%20x='690'%20y='610'%20width='220'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='640'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='690'%20y='670'%20width='190'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='110'%20y='200'%20width='400'%20height='440'%20rx='24'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3crect%20x='150'%20y='240'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20268l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='246'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='274'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='340'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20368l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='346'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='374'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='440'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3cpath%20d='M164%20468l14%2014%2022-26'%20stroke='%23333446'%20stroke-width='8'%20stroke-linecap='round'%20stroke-linejoin='round'%20fill='none'/%3e%3crect%20x='230'%20y='446'%20width='250'%20height='18'%20rx='9'%20fill='%23d6d6e3'/%3e%3crect%20x='230'%20y='474'%20width='160'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3crect%20x='150'%20y='540'%20width='56'%20height='56'%20rx='12'%20fill='%23fff'%20stroke='%23333446'%20stroke-width='6'/%3e%3ccircle%20cx='178'%20cy='568'%20r='14'%20fill='%23e76f51'/%3e%3crect%20x='230'%20y='546'%20width='180'%20height='18'%20rx='9'%20fill='%23e76f51'/%3e%3crect%20x='230'%20y='574'%20width='90'%20height='12'%20rx='6'%20fill='%23e4e4e4'/%3e%3cg%20fill='%23333446'%3e%3ccircle%20cx='1130'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='240'%20r='30'/%3e%3ccircle%20cx='1130'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='330'%20r='30'/%3e%3ccircle%20cx='1130'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1220'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1310'%20cy='420'%20r='30'/%3e%3ccircle%20cx='1400'%20cy='420'%20r='30'/%3e%3c/g%3e%3crect%20x='1090'%20y='500'%20width='360'%20height='120'%20rx='20'%20fill='%23f2f2f2'%20stroke='%23333446'%20stroke-width='6'/%3e%3cg%20fill='%23333446'%3e%3crect%20x='1112'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1160'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1208'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1256'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1304'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1352'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1400'%20y='524'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1112'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1160'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1208'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1256'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1304'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1352'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3crect%20x='1400'%20y='572'%20width='34'%20height='34'%20rx='8'/%3e%3c/g%3e%3c/svg%3e)
 
-To publish a business app you need a developer account on each store: Google Play charges US$25 once, and the Apple Developer Program charges US$99 for each membership year. Both stores then want the same set of things before a review: a build made with their current tools, a privacy policy page, a statement of what data the app collects, and a way to delete an account if the app has sign-up. Apple also checks the app against its written guidelines, and a business app that is only a website in a frame can be refused. Each requirement below is as Google and Apple state it on 31 October 2026.
+To publish a business app you need a developer account on each store: Google Play charges US$25 once, and the Apple Developer Program charges US$99 for each membership year. Both stores then want the same set of things before a review: a build made with their current tools, a privacy policy page, a statement of what data the app collects, and a way to delete an account if the app has sign-up. Apple also checks the app against its written guidelines, and a business app that is only a website in a frame can be refused. For 2027, plan for two dates in January: 12 January at Apple and 27 January at Google. Each requirement below is as Google and Apple state it on 26 December 2026.
 
 Key takeaways
 
+- By 12 January 2027 every App Store app must have answered [two new age rating questions](https://developer.apple.com/news/?id=yxkh08us). From 27 January 2027 Google Play limits [access to contacts, location and call logs](https://support.google.com/googleplay/android-developer/table/12921780).
 - Create both developer accounts in the business's own name, not in your developer's or agency's, and give the developer a team role.
 - Apple needs a D-U-N-S number for an organisation account, and Google needs one for an organisation account too. Applying is free but can take up to 30 days, so start first.
 - A new personal Google Play account must run a closed test with at least 12 testers for 14 days before it can apply for production access.
@@ -38,11 +39,36 @@ Key takeaways
 - Apple can refuse a website wrapped as an app, or a template app not submitted by the content provider.
 - Apple says on its [App Review page](https://developer.apple.com/distribute/app-review/) that it reviews at least 50% of submissions in under 24 hours and 90% in under 48 hours. Google states no standard time, and says some reviews take up to seven days or longer.
 
+## What changes for app owners in 2027?
+
+Google lists its dates on the [Play developer program deadlines](https://support.google.com/googleplay/android-developer/table/12921780) page. Apple announces its own in [Apple Developer news](https://developer.apple.com/news/). These are the ones a business app is most likely to meet.
+
+**Store dates for 2027 that affect business apps, checked 26 December 2026**
+
+| Date | What changes | What to do |
+| --- | --- | --- |
+| 12 January 2027, Apple | All apps must have declared whether they include location sharing between people, or dating and relationship features ([Apple's age rating notice](https://developer.apple.com/news/?id=yxkh08us)). | Answer the new age rating questions in App Store Connect, even if both answers are no. |
+| 27 January 2027, Google | An app that does not need the whole contact list must use the Android Contact Picker. The location button becomes the recommended minimum for precise location. Reading the call log to verify an account by phone call is no longer allowed ([Google's deadline list](https://support.google.com/googleplay/android-developer/table/12921780)). | Ask your developer which permissions the app requests, and drop the ones it can work without. |
+| 25 August 2027, Google | Managing contacts, and reaching other devices on the local network in apps that target Android 17, are limited to apps that need them for their main function ([same list](https://support.google.com/googleplay/android-developer/table/12921780)). | Check this if the app prints bills or talks to a device in the shop. It may need a declaration in Play Console. |
+| During 2027, Google | Developer verification expands worldwide to all apps on certified Android devices ([Google's verification timeline](https://developer.android.com/developer-verification)). | Register any app you hand out outside Google Play. |
+
+We found no new build requirement for 2027 on either store's page. Google's target level is still the one from August 2026, and [Apple's upcoming requirements page](https://developer.apple.com/news/upcoming-requirements/) shows no date after September 2026.
+
+### Do you need Android developer verification?
+
+If the app is on Google Play, most of it is done for you. Google says it [registers a new app's package name automatically](https://developer.android.com/developer-verification/guides/google-play-console) when you create the app in Play Console. The work falls on businesses that send an app file to customers or staff directly, from a website or over chat. They need an Android Developer Console account, which has a [US$25 fee for full distribution](https://developer.android.com/developer-verification/guides/faq), and must register the app there.
+
+The checks began on 30 September 2026 for some app stores in Brazil, Indonesia, Singapore and Thailand. According to [Google's verification questions page](https://developer.android.com/developer-verification/guides/faq), apps given out through a company's own store on managed devices do not need it.
+
+### New age rules by country
+
+Apple keeps a [page of age assurance rules by region](https://developer.apple.com/support/age-assurance/). From 1 January 2027, a parent or guardian must confirm the age on new Apple Accounts for under-18s in California. For the UAE and Indonesia, Apple says new requirements "will soon apply in both countries" and gives no date. If your app treats children differently, or sells something with an age limit, ask a lawyer in that country what applies to you.
+
 ## What do you need to open the two developer accounts?
 
 One account per store, each with its own fee, its own identity check and its own rules about who the account holder is. Before anyone writes code, decide which legal name goes on each. That name is public: Apple shows it as the seller name of your apps on the App Store.
 
-**Developer accounts on Google Play and the App Store, as the stores state them, checked 31 October 2026**
+**Developer accounts on Google Play and the App Store, as the stores state them, checked 26 December 2026**
 
 | Topic | Google Play | Apple App Store |
 | --- | --- | --- |
@@ -67,7 +93,7 @@ A D-U-N-S number is a nine-digit business identifier from Dun & Bradstreet. Acco
 
 ### Apple enrolment in India
 
-Apple's enrolment page carries one note for India: enrolment "is only available through the Apple Developer app". So whoever enrols the business needs a device that can run that app. Apple shows the rupee price during enrolment; its pages do not state the figure.
+Apple's [enrolment requirements page](https://developer.apple.com/help/account/membership/program-enrollment) carries one note for India: enrolment "is only available through the Apple Developer app". So whoever enrols the business needs a device that can run that app. Apple shows the rupee price during enrolment; its pages do not state the figure.
 
 ## What is the Play Store closed testing rule?
 
@@ -83,7 +109,7 @@ The same page does not mention organisation accounts. It states the rule for per
 
 ## Which tools and API levels must the app be built with?
 
-- **Google Play.** From 31 August 2026, new apps and app updates must target Android 16 (API level 36) or higher. Existing apps must target Android 15 (API level 35) or higher to stay available to new users on newer Android versions. Google's page also offered an extension request to 1 November 2026, but a new app should simply target API 36. See Google's [target API level requirements](https://developer.android.com/google/play/requirements/target-sdk).
+- **Google Play.** From 31 August 2026, new apps and app updates must target Android 16 (API level 36) or higher. Existing apps must target Android 15 (API level 35) or higher to stay available to new users on newer Android versions. The extension Google offered ended on 1 November 2026. See Google's [target API level requirements](https://developer.android.com/google/play/requirements/target-sdk).
 - **Apple.** Since 28 April 2026, apps uploaded to App Store Connect must be built with Xcode 26 or later using the iOS 26 SDK. Since 9 September 2026, iOS and iPadOS apps must target iOS 13 or later. Apple's [upcoming requirements page](https://developer.apple.com/news/upcoming-requirements/) lists each date.
 
 An app is not finished at launch: these minimums move, so ask in any quote who updates the app for them and what it costs. Our [mobile app development](https://ndcompany.in/services/mobile-app-development) service covers it.
@@ -123,7 +149,7 @@ So decide early whether the app needs an account at all. If it does, the delete 
 
 Apple publishes its [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) in full. Apple does not say which rules cause the most rejections, so this is our selection for a small business app.
 
-**Apple App Review Guidelines that matter most for business apps, checked 31 October 2026**
+**Apple App Review Guidelines that matter most for business apps, checked 26 December 2026**
 
 | Guideline | What it says | What it means for a business app |
 | --- | --- | --- |
@@ -193,11 +219,11 @@ According to [Apple's App Review page](https://developer.apple.com/distribute/ap
 
 ## Our methodology
 
-Each rule comes from Google's Play Console Help and developer pages and from Apple's developer and App Store Connect pages, linked where it is used. We wrote them as the stores stated them on 31 October 2026, and on 4 December 2026 we re-read the closed testing, D-U-N-S, icon and App Review pages to check every quoted line. The timeline table is a planning estimate built from the times the stores state, not a measurement of our own submissions.
+Each rule comes from Google's Play Console Help and developer pages and from Apple's developer and App Store Connect pages, linked where it is used. We first wrote them down on 31 October 2026. On 26 December 2026 we opened every linked page again, compared each rule and quotation with its current text, and added the dates for 2027. The timeline table is a planning estimate built from the times the stores state, not a measurement of our own submissions.
 
 ### Limitations of this guide
 
-Store rules, fees and deadlines change, and the API level and Xcode dates are as stated on 31 October 2026. Google's closed testing page does not say whether organisation accounts are exempt, so we do not promise that. The stores decide every review, and this guide is not legal or tax advice. For what agencies in India publish as prices, see [our agency price survey](https://ndcompany.in/blogs/agency-prices-india), and for other guides like this one, the [business topic](https://ndcompany.in/blogs/topic/business).
+Store rules, fees and deadlines change, and the dates here are as stated on 26 December 2026. Google's closed testing page does not say whether organisation accounts are exempt, so we do not promise that. The stores decide every review, and this guide is not legal or tax advice. For what agencies in India publish as prices, see [our agency price survey](https://ndcompany.in/blogs/agency-prices-india), and for other guides like this one, the [business topic](https://ndcompany.in/blogs/topic/business).
 
 ## How we handle this
 
@@ -210,16 +236,16 @@ Rules change, so check Google's and Apple's pages again before you rely on any d
 
 ## Share this post
 
-- [Share on X](https://twitter.com/intent/tweet?text=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&via=NDCoofficial)
+- [Share on X](https://twitter.com/intent/tweet?text=Play%20Store%20and%20App%20Store%20requirements%20for%20a%20business%20app%20in%202027&url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&via=NDCoofficial)
 - [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
 - [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
-- [Share on WhatsApp](https://wa.me/?text=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
-- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&text=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F)
-- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&title=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F)
-- [Share on Threads](https://www.threads.net/intent/post?text=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
-- [Share on Bluesky](https://bsky.app/intent/compose?text=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
-- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fplay-store-app-store-requirements-16x9.png&description=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F)
-- [Share by email](mailto:?subject=What%20do%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3F&body=What%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202026%3A%20developer%20accounts%2C%20D-U-N-S%2C%2012-tester%20closed%20testing%2C%20privacy%20forms%20and%20review%20times.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
+- [Share on WhatsApp](https://wa.me/?text=Play%20Store%20and%20App%20Store%20requirements%20for%20a%20business%20app%20in%202027%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
+- [Share on Telegram](https://t.me/share/url?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&text=Play%20Store%20and%20App%20Store%20requirements%20for%20a%20business%20app%20in%202027)
+- [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&title=Play%20Store%20and%20App%20Store%20requirements%20for%20a%20business%20app%20in%202027)
+- [Share on Threads](https://www.threads.net/intent/post?text=Play%20Store%20and%20App%20Store%20requirements%20for%20a%20business%20app%20in%202027%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
+- [Share on Bluesky](https://bsky.app/intent/compose?text=Play%20Store%20and%20App%20Store%20requirements%20for%20a%20business%20app%20in%202027%20https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
+- [Share on Pinterest](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements&media=https%3A%2F%2Fndcompany.in%2Fassets%2Fblog%2Fplay-store-app-store-requirements-16x9.png&description=Play%20Store%20and%20App%20Store%20requirements%20for%20a%20business%20app%20in%202027)
+- [Share by email](mailto:?subject=Play%20Store%20and%20App%20Store%20requirements%20for%20a%20business%20app%20in%202027&body=What%20Google%20Play%20and%20the%20App%20Store%20require%20from%20a%20business%20app%20in%202027%3A%20new%20dates%2C%20accounts%2C%20D-U-N-S%2C%20the%2012-tester%20test%2C%20privacy%20forms%20and%20review%20times.%0A%0Ahttps%3A%2F%2Fndcompany.in%2Fblogs%2Fplay-store-app-store-requirements)
 
 ![Nakshatra Ranjan Saha, founder of N&D Co.](https://ndcompany.in/assets/images/team/nakshatra-ranjan-saha-head-112.webp)
 
@@ -308,8 +334,8 @@ Send a few lines about your business and what you are trying to fix. We will rep
     {
       "@type": "BlogPosting",
       "@id": "https://ndcompany.in/blogs/play-store-app-store-requirements#article",
-      "headline": "What do Google Play and the App Store require from a business app in 2026?",
-      "description": "What Google Play and the App Store require from a business app in 2026: developer accounts, D-U-N-S, 12-tester closed testing, privacy forms and review times.",
+      "headline": "Play Store and App Store requirements for a business app in 2027",
+      "description": "What Google Play and the App Store require from a business app in 2027: new dates, accounts, D-U-N-S, the 12-tester test, privacy forms and review times.",
       "image": [
         {
           "@type": "ImageObject",
@@ -331,7 +357,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
         }
       ],
       "datePublished": "2026-10-31T00:00:00+05:30",
-      "dateModified": "2026-12-04T00:00:00+05:30",
+      "dateModified": "2026-12-26T00:00:00+05:30",
       "author": {
         "@type": "Person",
         "@id": "https://ndcompany.in/#founder",
@@ -361,7 +387,7 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "articleSection": "Business",
       "keywords": "Working with an agency, App stores",
       "genre": "Guide",
-      "wordCount": 3287,
+      "wordCount": 3807,
       "inLanguage": "en-IN",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -375,8 +401,8 @@ Send a few lines about your business and what you are trying to fix. We will rep
       "@type": "WebPage",
       "@id": "https://ndcompany.in/blogs/play-store-app-store-requirements#webpage",
       "url": "https://ndcompany.in/blogs/play-store-app-store-requirements",
-      "name": "Play Store and App Store requirements for apps | N&D Co.",
-      "description": "What Google Play and the App Store require from a business app in 2026: developer accounts, D-U-N-S, 12-tester closed testing, privacy forms and review times.",
+      "name": "Play Store and App Store Requirements 2027 | N&D Co.",
+      "description": "What Google Play and the App Store require from a business app in 2027: new dates, accounts, D-U-N-S, the 12-tester test, privacy forms and review times.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },

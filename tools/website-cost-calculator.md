@@ -1,20 +1,20 @@
 ---
-title: "Website cost calculator: estimate your price | N&D Co."
-description: "Estimate what your website or online store costs: pick the pages and features you need and see the plan it fits, its starting price and what is included."
+title: "Free website cost calculator: estimate your price | N&D Co."
+description: "Free website cost calculator, no sign-up: pick the site and features you need, see a starting price, and compare it with what other agencies publish."
 url: "https://ndcompany.in/tools/website-cost-calculator"
 type: "WebPage"
 published: "2026-11-06"
-modified: "2026-11-24"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/website-cost-calculator.png"
 ---
 
 Free tool
 
-# Website cost calculator
+# Free website cost calculator
 
-Choose what you need, a small site, a business website, an online store or a web app, and tick the features you want. The calculator shows which of our plans your project fits, its published starting price in your currency, how long it takes and everything the plan includes.
+This calculator is free and needs no sign-up. Choose what you need, a small site, a business website, an online store or a web app, and tick the features you want. The calculator shows which of our plans your project fits, its published starting price in your currency, how long it takes and everything the plan includes.
 
-Updated 24 November 2026
+Updated 26 December 2026
 
 What do you need?
 
@@ -35,6 +35,8 @@ I need the page text written
 ## Your project fits our Website Design & Development Business plan
 
 Starting price **$299** · ready in 2 to 4 weeks
+
+For comparison, the median price we found published for website packages of 6 to 10 pages is $2,000.
 
 It lands here because you want several pages, editing the content yourself.
 
@@ -74,6 +76,30 @@ See the plan your project fits, its starting price in your currency, the deliver
 ### Ask for a quote
 
 Send us your brief. Your final price is set in a written quote before any work starts.
+
+## What do other agencies charge for a website?
+
+In December 2026 we read the prices that agencies and freelancers publish on their own websites in US dollars. These are the middle prices we found, so you can hold any quote, ours included, against them. Our own prices are not in the figures.
+
+### How much does a landing page cost?
+
+The median is $500 across 145 websites that sell a single landing page for a listed price. Half of them start between $250 and $999.
+
+### How much does a 5-page website cost?
+
+Packages of 2 to 5 pages have a median price of $1,115. We compared 98 of them from 83 agencies. The number of pages alone says little about the price: of the 75 packages with exactly 5 pages, 16 cost $500 or less and 27 cost $2,000 or more. See [our guide to small business website costs](https://ndcompany.in/blogs/small-business-website-cost).
+
+### How much does a 10-page website cost?
+
+Packages of 6 to 10 pages have a median price of $2,000 (78 packages from 71 agencies). For 11 to 20 pages the median is $2,500 (53 packages from 45 agencies).
+
+### How much does an online store cost to build?
+
+The median starting price is $1,525 on 143 websites that build stores, and half of them start between $599 and $3,500. The store platform, card fees and paid apps are extra. See [what Shopify costs each month](https://ndcompany.in/blogs/shopify-monthly-cost).
+
+### What does a website cost to keep running?
+
+Upkeep is a separate, monthly cost. On 316 websites of US web designers, the cheapest maintenance plan had a median of $99 a month when we read them on 30 November 2026. Half of them started between $60 and $175.
 
 ## Frequently asked questions
 
@@ -177,8 +203,8 @@ Send a few lines about your business and we will reply with questions or a quote
       "@type": "WebPage",
       "@id": "https://ndcompany.in/tools/website-cost-calculator#webpage",
       "url": "https://ndcompany.in/tools/website-cost-calculator",
-      "name": "Website cost calculator: estimate your price | N&D Co.",
-      "description": "Estimate what your website or online store costs: pick the pages and features you need and see the plan it fits, its starting price and what is included.",
+      "name": "Free website cost calculator: estimate your price | N&D Co.",
+      "description": "Free website cost calculator, no sign-up: pick the site and features you need, see a starting price, and compare it with what other agencies publish.",
       "isPartOf": {
         "@id": "https://ndcompany.in/#website"
       },
@@ -191,7 +217,7 @@ Send a few lines about your business and we will reply with questions or a quote
       "isAccessibleForFree": true,
       "inLanguage": "en-IN",
       "datePublished": "2026-11-06",
-      "dateModified": "2026-11-24",
+      "dateModified": "2026-12-26",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://ndcompany.in/assets/share/website-cost-calculator.png",

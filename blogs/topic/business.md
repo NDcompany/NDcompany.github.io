@@ -3,7 +3,7 @@ title: "Business insights for owners and founders | N&D Co."
 description: "Business insights from N&D Co. for owners and founders: working with agencies and freelancers, budgeting for marketing, choosing tools and lessons learned."
 url: "https://ndcompany.in/blogs/topic/business"
 type: "CollectionPage"
-modified: "2026-12-25"
+modified: "2026-12-26"
 image: "https://ndcompany.in/assets/share/topic-business.png"
 ---
 
@@ -13,7 +13,7 @@ Topic
 
 Notes on running and growing a business: working with agencies and freelancers, budgeting for marketing, choosing tools, and the lessons we pick up along the way.
 
-Updated 25 December 2026
+Updated 26 December 2026
 
 ## Latest posts
 
@@ -111,9 +111,9 @@ Business
 
 Guide · 31 Oct 2026
 
-### [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
+### [Play Store and App Store requirements for a business app in 2027](https://ndcompany.in/blogs/play-store-app-store-requirements)
 
-This guide is the checklist of what Google Play and the App Store require from a business app: developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
+This guide is the checklist of what Google Play and the App Store require from a business app: the new dates for 2027, developer accounts and fees, the D-U-N-S wait, the 12-tester closed test, API 36 and Xcode 26, privacy forms, account deletion and the Apple guidelines that reject business apps, with a timeline to launch.
 
 Read the guide
 
@@ -147,7 +147,7 @@ Read the guide
   26 Dec 2026
 - [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
   26 Dec 2026
-- [SEO price in India in 2027: what 369 companies charge](https://ndcompany.in/blogs/seo-cost-india)
+- [Play Store and App Store requirements for a business app in 2027](https://ndcompany.in/blogs/play-store-app-store-requirements)
   26 Dec 2026
 
 ## Trending tags
@@ -294,7 +294,7 @@ Send a few lines about your business and what you want to fix or build. We will 
           {
             "@type": "ListItem",
             "position": 10,
-            "name": "What do Google Play and the App Store require from a business app in 2026?",
+            "name": "Play Store and App Store requirements for a business app in 2027",
             "url": "https://ndcompany.in/blogs/play-store-app-store-requirements"
           },
           {
@@ -317,7 +317,7 @@ Send a few lines about your business and what you want to fix or build. We will 
         "width": 1200,
         "height": 675
       },
-      "dateModified": "2026-12-25"
+      "dateModified": "2026-12-26"
     },
     {
       "@type": "Blog",

@@ -51,8 +51,8 @@ Hiring a designer, developer or agency: what to ask before you pay, what to put 
   5 Dec 2026
 - [Arabic websites in Dubai: what 40 agencies offer, and what bilingual costs](https://ndcompany.in/blogs/bilingual-websites-dubai)
   5 Dec 2026
-- [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
-  4 Dec 2026
+- [Play Store and App Store requirements for a business app in 2027](https://ndcompany.in/blogs/play-store-app-store-requirements)
+  26 Dec 2026
 - [SEO price in India in 2027: what 369 companies charge](https://ndcompany.in/blogs/seo-cost-india)
   26 Dec 2026
 - [What Indian agencies charge in 2026: prices from 108 agency websites](https://ndcompany.in/blogs/agency-prices-india)
@@ -507,8 +507,8 @@ Publishing on Google Play and the App Store: developer accounts and fees, D-U-N-
 
 - [How much does app development cost in India? A guide for US and UK buyers](https://ndcompany.in/blogs/app-development-cost-india)
   5 Dec 2026
-- [What do Google Play and the App Store require from a business app in 2026?](https://ndcompany.in/blogs/play-store-app-store-requirements)
-  4 Dec 2026
+- [Play Store and App Store requirements for a business app in 2027](https://ndcompany.in/blogs/play-store-app-store-requirements)
+  26 Dec 2026
 
 ## Blogger
 

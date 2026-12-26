@@ -89,7 +89,7 @@ See the project
   26 Dec 2026
 - [How to choose an SEO agency in India: what 37 agency websites show](https://ndcompany.in/blogs/choose-seo-agency-india)
   26 Dec 2026
-- [SEO price in India in 2027: what 369 companies charge](https://ndcompany.in/blogs/seo-cost-india)
+- [Play Store and App Store requirements for a business app in 2027](https://ndcompany.in/blogs/play-store-app-store-requirements)
   26 Dec 2026
 
 ## Trending tags
